@@ -15,6 +15,7 @@
 | **[Maxey0 Context Plane](apps/maxey0-context-plane)** | A live map of where any task belongs and who should handle it: an MCP server for Claude and an interactive 3D graph. [Open the app](https://app.maxey0.com/app) · [Docs](https://app.maxey0.com/docs/) · [Research](https://app.maxey0.com/research/) |
 | **[Space-at-Scale](plugins/space-at-scale)**<br><img src="plugins/space-at-scale/docs/images/milky-way-hero.jpg" width="260" alt="Space-at-Scale"> | A true-scale 3D simulation at three scales: the solar system in AU, the Local Bubble in light years and the Milky Way in thousands of light years, each running forward and backward in time to its physical limits. Runs inline in Claude (MCP App plus 25 tools) or as one offline HTML file (`plugins/space-at-scale/server/dist/space-at-scale.html`). [Play it on the web](https://app.maxey0.com/apps/space-at-scale/). |
 | **[SCW Modeler](plugins/scw-modeler)** | Model any system as Structured Context Windows: `/scw-modeler text, …` returns the SCW tree, holdings, laws and typed relations; `/scw-modeler viz, …` opens it as an inline graph with the Context Plane route and data servers around it. |
+| **[My Usage](plugins/my-usage)** | See where your Claude subscription usage goes: measured Claude Code tokens per request from this machine's session files, plus the plan usage-meter readings you type in, which cover Claude, Claude Duet and Claude Code together. Local only, no network. Not for Claude Platform API usage. |
 
 ## Skills
 
@@ -57,5 +58,6 @@ Each skill below is one folder in [`skills/`](skills), packaged for the Claude p
 /plugin install maxey0-context-plane-graph@human0
 /plugin install space-at-scale@human0
 /plugin install scw-modeler@human0
+/plugin install my-usage@human0
 /plugin install zero-to-one@human0   # any skill in the table above, by name
 ```

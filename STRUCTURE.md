@@ -9,7 +9,7 @@ Every Claude customization lives in exactly one place, decided by one question:
 |---|---|---|---|
 | One skill only: `SKILL.md` plus its own references, scripts, assets or tests | `skills/<name>/` | Yes, this is the source | `skills/zero-to-one/` |
 | The directory package for that skill | `plugins/<name>/` | No, `scripts/build.py` generates it | `plugins/zero-to-one/` |
-| More than a skill: an MCP server, an MCP app, hooks, commands or several skills | `plugins/<name>/` | Yes, written by hand | `plugins/space-at-scale/`, `plugins/scw-modeler/` |
+| More than a skill: an MCP server, an MCP app, hooks, commands or several skills, or files the build does not make (a privacy policy, plugin tests) | `plugins/<name>/` | Yes, written by hand and listed in `HAND_BUILT` in `scripts/build.py` | `plugins/space-at-scale/`, `plugins/scw-modeler/`, `plugins/my-usage/` |
 | An app or service that runs on its own (a website, a Worker) | `apps/<name>/` | Yes | `apps/maxey0-context-plane/` |
 | Downloads: `<name>.zip` (skill, upload to Claude) and `<name>.plugin` (install in Claude Code) | `dist/` | No, generated | `dist/zero-to-one.zip` |
 | The Human0 logo and the directory icon | `assets/` | Only to replace the logo | `assets/human0-logo.png` |

@@ -28,6 +28,7 @@ HAND_BUILT = {  # plugins written by hand; build.py never touches them
     "space-at-scale": "./plugins/space-at-scale",
     "scw-modeler": "./plugins/scw-modeler",
     "maxey0-context-plane-graph": "./apps/maxey0-context-plane/plugin/maxey0-context-plane-graph",
+    "my-usage": "./plugins/my-usage",  # one skill, plus a privacy policy and plugin tests the build does not make
 }
 FIXED_TIME = (2026, 11, 15, 0, 0, 0)
 
