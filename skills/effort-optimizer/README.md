@@ -24,9 +24,28 @@ effort-optimizer sets how hard each step of another skill is pushed. These mappi
 
 Details: [how effort-optimizer works with each skill](https://github.com/mmc7676/skills#how-effort-optimizer-works-with-each-skill).
 
-## Does it stay active across a session?
+## Make it always on
 
-No. Invoking it applies it to that turn only, and nothing in it schedules itself or persists. Invoke it again for each later turn where you want it. In Claude Duet, put `/effort-optimizer` on the first line of each brief a thread receives, so every session that does the work loads it. In the author's own Claude Code session logs it ran only when it was invoked by name, and it never invoked itself. Whether its effect lingers over later turns after one load, or survives context compaction, has not been tested, so don't rely on it.
+The skill runs only when it is invoked: when you type `/effort-optimizer`, or when a standing instruction tells Claude to load it. Nothing in it schedules itself or persists. To stop typing it on every message, add this line once where Claude reads your instructions on every turn:
+
+```text
+EFFORT (always on): Apply the effort-optimizer skill to every request, from me or from any agent, without being asked. Load the skill where it is installed, and start every brief or prompt you write for another session, agent or subagent with /effort-optimizer. Never print it as a header in replies to me.
+```
+
+Where the line goes:
+
+| Surface | Where | Applies to |
+|---|---|---|
+| Claude (web, desktop and mobile apps) | Settings > Your Claude > Instructions (Settings > Account > Instructions for Claude in the older layout) | Every conversation on your account |
+| One Claude project | That project's instructions | Chats in that project only |
+| Claude Code | `~/.claude/CLAUDE.md` | Every project on your machine |
+| Claude Code, one repository | `CLAUDE.md` at the repository root | That repository only |
+| Claude Duet | The same account Instructions as Claude | The main chat and every thread; the line also puts `/effort-optimizer` at the top of each brief, so each thread loads the skill |
+
+- The skill still has to be installed and turned on where you use it. The line only tells Claude to load it.
+- `~/.claude/CLAUDE.md` is a file on your machine, so it does not reach Claude Code sessions that run in the cloud. Use the repository's `CLAUDE.md` for those.
+- This is an instruction Claude follows, not a switch. Claude reads it on every turn, but instructions files are context, not enforced configuration.
+- Without the line, in the author's own Claude Code session logs the skill ran only when it was invoked by name, and it never invoked itself. Whether one load keeps working over later turns, or survives context compaction, has not been tested, so use the line rather than rely on that.
 
 ## License
 
