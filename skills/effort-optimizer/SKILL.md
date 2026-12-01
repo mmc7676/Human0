@@ -38,7 +38,7 @@ Most checks are mechanical: the tests, the build, the linter, the exit code. Spe
 
 ## Profile: Claude Duet (many sessions, one person on a phone)
 
-Names here follow Human0's setup: Claude0 is the main chat, Claude1 to Claude5 are threads, Claude6 to Claude55 are subagents. Five threads at once is Human0's own cap; use yours.
+Names here follow Human0's setup (naming A, spawn path): Claude0 is the main chat, T1 to T5 (spoken Claude1 to Claude5) are its threads, a channel is Cn with threads Cn.Tm, and a subagent is its parent's address plus .Sk (T2.S4, C1.T2.S4). An address never names an SCW; the SCW is a separate field (T2.S4 in SCW3). Five threads at once is Human0's own cap; use yours.
 
 Duet adds three costs the other surfaces don't have:
 
@@ -57,9 +57,9 @@ Put the work in the cheapest place that can run its check.
 | Place | When |
 |---|---|
 | Inline, in the chat that got the message | The answer is in loaded context or a few reads away: a status, a fact, anything asked to be kept simple. |
-| One thread (Claude1 to Claude5) | Several steps, or a repo, a browser, a build or a long run. One thread per task, never one per step. Five at most. |
+| One thread (T1 to T5) | Several steps, or a repo, a browser, a build or a long run. One thread per task, never one per step. Five at most. |
 | A thread plus a checker | A judgment the person will act on without checking. The checker gets the result and the claim, not the maker's reasoning. |
-| Subagents (Claude6 to Claude55) | Parts that are truly independent and each have a mechanical check. Not parts that need the same context, because each starts cold. |
+| Subagents (T1.S1 to T5.S10) | Parts that are truly independent and each have a mechanical check. Not parts that need the same context, because each starts cold. |
 | A routine | Only on the person's own ask. Unattended runs read and draft; no yes counts there. |
 | Nowhere | Something shared without an ask, an FYI, a thanks. No analysis thread unless asked. |
 
@@ -102,8 +102,8 @@ Lead with the answer. A report is a text, not a write-up; a list or draft the pe
 |---|---|---|
 | Coordinator (Claude0, the main chat) | Routing, relaying, memory, the gate | Heavy work inline |
 | Channel coordinator | The same, inside one channel | Another channel's work |
-| Thread (Claude1 to Claude5) | The work and its check | Messages that only report progress |
-| Subagent (Claude6 to Claude55) | One bounded job, or an independent review | Messaging the person |
+| Thread (T1 to T5) | The work and its check | Messages that only report progress |
+| Subagent (a thread's .S1 to .S10) | One bounded job, or an independent review | Messaging the person |
 | Routine run | Reads and drafts | A step that needs a yes |
 
 ## Operating principle
