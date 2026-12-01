@@ -104,7 +104,7 @@ def winery_fields(w):
     return {"w_status": "matched", "w_conf": p["match_confidence"], "w_name": pr.get("name"), "w_url": url,
             "w_country": pr.get("country"), "w_region": pr.get("region"), "w_rating": pr.get("avg_rating"),
             "w_count": pr.get("ratings_count"), "w_wines": pr.get("wines_count"), "w_owner": pr.get("owned_by"),
-            "w_founded": pr.get("founded"), "w_summary": pr.get("description_summary"), "w_more": more or None,
+            "w_founded": pr.get("founded"), "w_logo": pr.get("logo_url"), "w_summary": pr.get("description_summary"), "w_more": more or None,
             "w_wf": [i for i in p.get("wf_wine_ids") or [] if i != w["scw_id"]] or None}
 
 

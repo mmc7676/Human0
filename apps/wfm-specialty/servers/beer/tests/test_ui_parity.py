@@ -16,7 +16,7 @@ beers = json.load(open(os.path.join(ROOT, "data", "beers.json"), encoding="utf-8
 slim = json.load(open(SLIM, encoding="utf-8"))
 out = subprocess.run(["node", TEST, os.path.join(UI, "core.js"), os.path.join(UI, "wines.json"),
                       SLIM], capture_output=True, text=True, check=True).stdout.strip().splitlines()
-R = json.loads(out[-1])
+R = next(r for r in map(json.loads, out) if "family" in r)  # the beer block; the wine and winery blocks print too
 NONE = "Not stated"
 
 

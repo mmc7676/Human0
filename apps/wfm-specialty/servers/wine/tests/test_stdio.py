@@ -148,6 +148,10 @@ def main():
     rr = [r["avg_rating"] for r in hi]
     ok(len(hi) == sum(1 for p in M_W if (p["profile"].get("avg_rating") or 0) >= 4.0) and rr == sorted(rr, reverse=True),
        f"list_wineries min_rating 4.0 sorted high to low ({len(hi)})")
+    logos = {p["winery_slug"]: p["profile"].get("logo_url") for p in PROF.values()}
+    lw_all = c.call("list_wineries", {"limit": 300, "include_low_confidence": True})["structuredContent"]["results"]
+    ok(all(r["logo_url"] == logos[r["slug"]] for r in lw_all) and sum(1 for v in logos.values() if v) == 33,
+       f"list_wineries logo_url equals the stored profile logo for all {len(lw_all)} ({sum(1 for v in logos.values() if v)} with a logo)")
     errs, checked = 0, 0
     for scw, link in WIDX["wine_to_winery"].items():
         if link["match_status"] != "matched":

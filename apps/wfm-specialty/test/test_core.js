@@ -77,6 +77,8 @@ if(process.argv[5]){
   const wr=C.sortRows(rows,'wrating','desc').map(r=>r.w_rating==null?-1:r.w_rating);W.wrating_sorted=wr.every((v,i)=>!i||wr[i-1]>=v);
   W.no_w_on_unmatched=rows.filter(r=>r.w_status!=='matched'&&(r.w_name||r.w_url)).length===0;
   W.links_vivino_only=rows.every(r=>(r.w_more||[]).every(m=>m[1].startsWith('https://www.vivino.com/'))&&(!r.w_url||r.w_url.startsWith('https://www.vivino.com/')));
+  const LG=/^https:\/\/images\.vivino\.com\/wineries\/\d+\/logos\/[\w-]+\.(jpe?g|png|webp)$/;
+  W.with_logo=rows.filter(r=>r.w_logo).length;W.logos_ok=rows.filter(r=>r.w_logo).every(r=>r.w_status==='matched'&&LG.test(r.w_logo));
   W.base_counts_unchanged=C.filterRows(rows,S4({})).length===out.total&&C.filterRows(rows,S4({color:['red'],priceMax:20})).length===out.red_under20;
   console.log(JSON.stringify(W));
 }

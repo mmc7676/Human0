@@ -298,7 +298,7 @@ def winery_summary(p):
             "match_status": p["match_status"], "match_confidence": p["match_confidence"],
             "country": pr.get("country"), "region": pr.get("region"), "avg_rating": pr.get("avg_rating"),
             "ratings_count": pr.get("ratings_count"), "wines_count": pr.get("wines_count"),
-            "wf_wine_ids": p.get("wf_wine_ids") or []}
+            "logo_url": pr.get("logo_url"), "wf_wine_ids": p.get("wf_wine_ids") or []}
 
 
 def _find_winery(args):

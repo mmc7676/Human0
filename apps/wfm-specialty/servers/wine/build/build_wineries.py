@@ -294,6 +294,9 @@ def main():
     print(json.dumps(doc["stats"], indent=1))
     missing = [g["idx"] for g in queue if g["idx"] not in recs]
     print("missing idx:", missing)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import add_winery_logos  # profile.logo_url from the recorded winery logo link
+    add_winery_logos.main(OUT)
     return 0
 
 

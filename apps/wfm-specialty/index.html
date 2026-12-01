@@ -181,6 +181,8 @@ aside.rail .chip:disabled { opacity: .6; }
 .vgroups .label { font-weight:700; margin-right:4px; }
 .wnry { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
 .wnry h3 { margin: 0; font-size: 1rem; }
+.wnry .whead { display: flex; align-items: center; gap: 10px; }
+.wnry .wlogo { width: 56px; height: 56px; flex: none; object-fit: contain; background: #ffffff; border: 1px solid var(--line); border-radius: 8px; padding: 4px; }
 .wnry p { margin: 0; }
 .wnry a { color: var(--accent); font-size: .85rem; }
 .wnry .wstats { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
@@ -781,7 +783,9 @@ button.opt:hover { border-color: var(--accent); }
     var more = (r.w_more && r.w_more.length) ? '<div class="wsub"><span class="label">More from this winery on Vivino</span><ul>' + r.w_more.map(function (m) {
       return '<li><a href="' + esc(m[1]) + '" target="_blank" rel="noopener noreferrer">' + esc(m[0]) + ' ↗</a></li>';
     }).join("") + '</ul></div>' : '';
-    return '<div class="wnry" data-winery="matched"><h3>Winery: ' + esc(r.w_name || r.brand) + '</h3>' +
+    var logo = (r.w_logo && /^https:\/\/images\.vivino\.com\/wineries\/\d+\/logos\/[\w-]+\.(jpe?g|png|webp)$/.test(r.w_logo)) ?
+      '<img class="wlogo" src="' + esc(r.w_logo) + '" alt="' + esc((r.w_name || r.brand) + " logo") + '" width="56" height="56" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : '';
+    return '<div class="wnry" data-winery="matched"><div class="whead">' + logo + '<h3>Winery: ' + esc(r.w_name || r.brand) + '</h3></div>' +
       (place ? '<div class="hint">' + esc(place) + '</div>' : '') +
       (stats.length ? '<div class="wstats">' + stats.join("") + '</div>' : '') +
       (r.w_summary ? '<p>' + esc(r.w_summary) + '</p>' : '') +
