@@ -1,0 +1,195 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "trivia-escape-rooms-and-party-games",
+ "topic": {
+  "id": "trivia-escape-rooms-and-party-games",
+  "label": "Trivia, Escape Rooms and Party Games",
+  "desc": "Social games for groups: hosting a trivia night or pub quiz, writing trivia questions, beating an escape room, and party games like charades, murder mystery parties and scavenger hunts."
+ },
+ "concepts": [
+  [
+   "trep-trivia",
+   "Trivia Nights and Pub Quizzes",
+   "trivia-escape-rooms-and-party-games",
+   "Hosting a trivia night or pub quiz at a bar, school or home: rounds and categories, writing trivia questions, scoring and prizes.",
+   [
+    "trivia",
+    "quiz",
+    "pub",
+    "quizzes",
+    "rounds",
+    "round",
+    "categories",
+    "host",
+    "hosting",
+    "prizes",
+    "answers"
+   ]
+  ],
+  [
+   "trep-escape-rooms",
+   "Escape Rooms",
+   "trivia-escape-rooms-and-party-games",
+   "Doing an escape room with friends or a team: how the puzzles work, splitting up the clues, getting out in time, and making an escape room at home.",
+   [
+    "escape",
+    "room",
+    "rooms",
+    "clues",
+    "clue",
+    "locks",
+    "padlock",
+    "out",
+    "minutes",
+    "beat"
+   ]
+  ],
+  [
+   "trep-party-games",
+   "Party Games, Murder Mysteries and Scavenger Hunts",
+   "trivia-escape-rooms-and-party-games",
+   "Games for parties and family nights: charades, drawing games, a murder mystery dinner party and scavenger hunts.",
+   [
+    "party",
+    "charades",
+    "murder",
+    "mystery",
+    "scavenger",
+    "icebreaker",
+    "icebreakers",
+    "guests",
+    "drawing"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "trep-trivia-night-planner",
+   "trep-trivia",
+   "Trivia Night Planner",
+   "Plans a trivia night: rounds, categories, scoring and pacing.",
+   "procedural",
+   [
+    [
+     "trivia-escape-rooms-and-party-games-host",
+     "primary"
+    ],
+    [
+     "trivia-escape-rooms-and-party-games-checker",
+     "checker"
+    ],
+    [
+     "trivia-escape-rooms-and-party-games-party",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "trep-trivia-question-writer",
+   "trep-trivia",
+   "Trivia Question Writer",
+   "Writes trivia questions with answers for a theme and a crowd's level.",
+   "procedural",
+   [
+    [
+     "trivia-escape-rooms-and-party-games-checker",
+     "primary"
+    ],
+    [
+     "trivia-escape-rooms-and-party-games-host",
+     "checker"
+    ],
+    [
+     "trivia-escape-rooms-and-party-games-party",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "trep-escape-room-strategy-coach",
+   "trep-escape-rooms",
+   "Escape Room Strategy Coach",
+   "Shares team tactics for escape rooms, from searching the room to splitting up clues.",
+   "semantic",
+   [
+    [
+     "trivia-escape-rooms-and-party-games-host",
+     "primary"
+    ],
+    [
+     "trivia-escape-rooms-and-party-games-checker",
+     "checker"
+    ],
+    [
+     "trivia-escape-rooms-and-party-games-party",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "trep-murder-mystery-party-planner",
+   "trep-party-games",
+   "Murder Mystery Party Planner",
+   "Writes characters, clues and a running order for a murder mystery dinner party.",
+   "procedural",
+   [
+    [
+     "trivia-escape-rooms-and-party-games-party",
+     "primary"
+    ],
+    [
+     "trivia-escape-rooms-and-party-games-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "trep-party-game-picker",
+   "trep-party-games",
+   "Party Game Picker",
+   "Picks party games by group size, ages and setting.",
+   "semantic",
+   [
+    [
+     "trivia-escape-rooms-and-party-games-party",
+     "primary"
+    ],
+    [
+     "trivia-escape-rooms-and-party-games-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "trivia-escape-rooms-and-party-games-host": "Game Night Host Agent",
+  "trivia-escape-rooms-and-party-games-checker": "Question and Clue Checker Agent",
+  "trivia-escape-rooms-and-party-games-party": "Party Games Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "treptrivia": "trivia quiz pub quizzes rounds round categories host hosting prizes answers",
+  "trepescaperooms": "escape room rooms clues clue locks padlock out minutes beat",
+  "treppartygames": "party charades murder mystery scavenger icebreaker icebreakers guests drawing"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-008, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "a47",
+   "a48"
+  ],
+  "broadened": false,
+  "proposed_domain": "sports-games-recreation",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action."
+ }
+}

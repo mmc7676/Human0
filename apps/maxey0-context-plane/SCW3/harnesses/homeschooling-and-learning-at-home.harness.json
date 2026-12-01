@@ -1,0 +1,300 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "society-governance",
+ "topic": {
+  "id": "homeschooling-and-learning-at-home",
+  "label": "Homeschooling and Learning at Home",
+  "desc": "Homeschooling and Learning at Home: Starting to Homeschool, Choosing a Homeschool Curriculum, Schedules and Lesson Plans and Co-ops, Socializing and Records."
+ },
+ "concepts": [
+  {
+   "id": "hsla-community-records",
+   "label": "Co-ops, Socializing and Records",
+   "desc": "Homeschool co-ops, sports and friends, keeping attendance, portfolios and test records, and moving back to school.",
+   "keywords": [
+    "co",
+    "op",
+    "coop",
+    "coops",
+    "socializing",
+    "friends",
+    "sports",
+    "attendance",
+    "portfolio",
+    "records",
+    "testing",
+    "transcript"
+   ],
+   "topic": "homeschooling-and-learning-at-home",
+   "source": "homeschooling-and-learning-at-home",
+   "source_topic": "homeschooling-and-learning-at-home",
+   "related": []
+  },
+  {
+   "id": "hsla-curriculum",
+   "label": "Choosing a Homeschool Curriculum",
+   "desc": "Picking a curriculum for math, reading, science and history by grade and how your child learns.",
+   "keywords": [
+    "curriculum",
+    "curricula",
+    "math",
+    "reading",
+    "phonics",
+    "science",
+    "history",
+    "grade",
+    "grades",
+    "subjects",
+    "workbooks",
+    "online",
+    "learns"
+   ],
+   "topic": "homeschooling-and-learning-at-home",
+   "source": "homeschooling-and-learning-at-home",
+   "source_topic": "homeschooling-and-learning-at-home",
+   "related": []
+  },
+  {
+   "id": "hsla-getting-started",
+   "label": "Starting to Homeschool",
+   "desc": "Deciding to homeschool, the rules where you live, notices and withdrawing a child from school, and homeschool styles.",
+   "keywords": [
+    "homeschool",
+    "homeschooling",
+    "homeschooled",
+    "start",
+    "starting",
+    "withdraw",
+    "law",
+    "laws",
+    "requirements",
+    "notice",
+    "state",
+    "styles",
+    "unschooling",
+    "classical"
+   ],
+   "topic": "homeschooling-and-learning-at-home",
+   "source": "homeschooling-and-learning-at-home",
+   "source_topic": "homeschooling-and-learning-at-home",
+   "related": []
+  },
+  {
+   "id": "hsla-schedules-lessons",
+   "label": "Schedules and Lesson Plans",
+   "desc": "A daily or weekly homeschool schedule, lesson plans, teaching more than one grade, and field trips.",
+   "keywords": [
+    "schedule",
+    "daily",
+    "weekly",
+    "lesson",
+    "lessons",
+    "plan",
+    "plans",
+    "siblings",
+    "field",
+    "trips",
+    "year",
+    "old"
+   ],
+   "topic": "homeschooling-and-learning-at-home",
+   "source": "homeschooling-and-learning-at-home",
+   "source_topic": "homeschooling-and-learning-at-home",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "hsla-homeschool-records-keeper",
+   "concept": "hsla-community-records",
+   "label": "Homeschool Records Keeper",
+   "desc": "Keeps attendance, work samples and test records that meet the rules where you live.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1975",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1976",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1977",
+     "role": "support"
+    }
+   ],
+   "source": "homeschooling-and-learning-at-home"
+  },
+  {
+   "id": "hsla-curriculum-picker",
+   "concept": "hsla-curriculum",
+   "label": "Homeschool Curriculum Picker",
+   "desc": "Compares curriculum options by grade, subject, cost and teaching style.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1977",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1975",
+     "role": "checker"
+    }
+   ],
+   "source": "homeschooling-and-learning-at-home"
+  },
+  {
+   "id": "hsla-homeschool-start-plan",
+   "concept": "hsla-getting-started",
+   "label": "Homeschool Start Plan",
+   "desc": "Plans the first steps to start homeschooling: the rules to check, notices and a first month.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1975",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1976",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1977",
+     "role": "support"
+    }
+   ],
+   "source": "homeschooling-and-learning-at-home"
+  },
+  {
+   "id": "hsla-homeschool-schedule-builder",
+   "concept": "hsla-schedules-lessons",
+   "label": "Homeschool Schedule Builder",
+   "desc": "Builds a daily or weekly homeschool schedule by subject and age.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1976",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1975",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1977",
+     "role": "support"
+    }
+   ],
+   "source": "homeschooling-and-learning-at-home"
+  },
+  {
+   "id": "hsla-lesson-plan-writer",
+   "concept": "hsla-schedules-lessons",
+   "label": "Homeschool Lesson Plan Writer",
+   "desc": "Writes a week of lesson plans for a subject and grade with activities.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1977",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1975",
+     "role": "checker"
+    }
+   ],
+   "source": "homeschooling-and-learning-at-home"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1975",
+   "name": "Requirements and Records Checker Agent",
+   "legacy_key": "homeschooling-and-learning-at-home-checker",
+   "mcp": [
+    "1399f75f-e240-4046-a3c9-711c6cd5d66a"
+   ]
+  },
+  {
+   "key": "Maxey1976",
+   "name": "Homeschool Planner Agent",
+   "legacy_key": "homeschooling-and-learning-at-home-teacher",
+   "mcp": [
+    "1399f75f-e240-4046-a3c9-711c6cd5d66a"
+   ]
+  },
+  {
+   "key": "Maxey1977",
+   "name": "Curriculum Advisor Agent",
+   "legacy_key": "homeschooling-and-learning-at-home-curriculum",
+   "mcp": [
+    "1399f75f-e240-4046-a3c9-711c6cd5d66a"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "1399f75f-e240-4046-a3c9-711c6cd5d66a",
+   "name": "Oak National Academy",
+   "desc": "Oak National Academy connector: free teaching resources aligned to the national curriculum for England, by key stage, subject and topic.",
+   "tools": [
+    "browse-curriculum",
+    "explore-topic",
+    "get-key-stages",
+    "get-curriculum-model",
+    "fetch",
+    "download-asset"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "1399f75f-e240-4046-a3c9-711c6cd5d66a",
+   "origins": [
+    "homeschooling-and-learning-at-home"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "1399f75f-e240-4046-a3c9-711c6cd5d66a"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1975",
+   "mcp": "1399f75f-e240-4046-a3c9-711c6cd5d66a",
+   "topic": "homeschooling-and-learning-at-home",
+   "score": 0.2996,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "homeschooling-and-learning-at-home"
+  },
+  {
+   "agent": "Maxey1976",
+   "mcp": "1399f75f-e240-4046-a3c9-711c6cd5d66a",
+   "topic": "homeschooling-and-learning-at-home",
+   "score": 0.2996,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1975",
+    "skill": "hsla-homeschool-records-keeper"
+   },
+   "source_topic": "homeschooling-and-learning-at-home"
+  },
+  {
+   "agent": "Maxey1977",
+   "mcp": "1399f75f-e240-4046-a3c9-711c6cd5d66a",
+   "topic": "homeschooling-and-learning-at-home",
+   "score": 0.334,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "homeschooling-and-learning-at-home"
+  }
+ ],
+ "lexicon": {
+  "hslagettingstarted": "homeschool homeschooling homeschooled start starting withdraw law laws requirements notice state styles unschooling classical",
+  "hslacurriculum": "curriculum curricula math reading phonics science history grade grades subjects workbooks online learns",
+  "hslascheduleslessons": "schedule daily weekly lesson lessons plan plans siblings field trips year old",
+  "hslacommunityrecords": "co op coop coops socializing friends sports attendance portfolio records testing transcript"
+ },
+ "sources": [
+  "homeschooling-and-learning-at-home"
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "engineering",
+ "topic": {
+  "id": "flight-training-gliding-and-skydiving",
+  "label": "Flight Training, Gliding and Skydiving",
+  "desc": "Flight Training, Gliding and Skydiving: Getting a Private Pilot License, Discovery Flights and First Lessons and Gliding, Paragliding and Skydiving."
+ },
+ "concepts": [
+  {
+   "id": "ftgs-air-sports",
+   "label": "Gliding, Paragliding and Skydiving",
+   "desc": "A first tandem skydive, skydiving courses, glider ratings and soaring, paragliding lessons, weight limits and waivers.",
+   "keywords": [
+    "skydive",
+    "skydiving",
+    "tandem",
+    "parachute",
+    "jump",
+    "glider",
+    "gliding",
+    "paraglide",
+    "paragliding",
+    "soaring",
+    "waiver",
+    "ride",
+    "rides",
+    "flight"
+   ],
+   "topic": "flight-training-gliding-and-skydiving",
+   "source": "flight-training-gliding-and-skydiving",
+   "source_topic": "flight-training-gliding-and-skydiving",
+   "related": []
+  },
+  {
+   "id": "ftgs-first-lessons",
+   "label": "Discovery Flights and First Lessons",
+   "desc": "Booking a discovery flight, what happens on a first lesson in a small plane, and picking a flight school at a local airport.",
+   "keywords": [
+    "discovery",
+    "lesson",
+    "lessons",
+    "airport",
+    "airfield",
+    "cockpit",
+    "takeoff",
+    "plane",
+    "school",
+    "flying",
+    "fly",
+    "glider",
+    "ride",
+    "intro"
+   ],
+   "topic": "flight-training-gliding-and-skydiving",
+   "source": "flight-training-gliding-and-skydiving",
+   "source_topic": "flight-training-gliding-and-skydiving",
+   "related": []
+  },
+  {
+   "id": "ftgs-pilot-certificate",
+   "label": "Getting a Private Pilot License",
+   "desc": "Private or sport pilot certificates: flight time, the medical, the written test and checkride, flight school costs and finding an instructor.",
+   "keywords": [
+    "pilot",
+    "pilots",
+    "private",
+    "sport",
+    "ppl",
+    "checkride",
+    "medical",
+    "cessna",
+    "instructor",
+    "cfi",
+    "aviation",
+    "certificate"
+   ],
+   "topic": "flight-training-gliding-and-skydiving",
+   "source": "flight-training-gliding-and-skydiving",
+   "source_topic": "flight-training-gliding-and-skydiving",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "ftgs-first-skydive-guide",
+   "concept": "ftgs-air-sports",
+   "label": "First Tandem Skydive Guide",
+   "desc": "Explains what happens on a first tandem skydive: training, the jump, the canopy ride and weight limits.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1935",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1936",
+     "role": "checker"
+    }
+   ],
+   "source": "flight-training-gliding-and-skydiving"
+  },
+  {
+   "id": "ftgs-discovery-flight-guide",
+   "concept": "ftgs-first-lessons",
+   "label": "Discovery Flight Guide",
+   "desc": "Books a discovery flight at a small airport and explains what happens on a first lesson.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1937",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1936",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1935",
+     "role": "support"
+    }
+   ],
+   "source": "flight-training-gliding-and-skydiving"
+  },
+  {
+   "id": "ftgs-flight-school-picker",
+   "concept": "ftgs-first-lessons",
+   "label": "Flight School Picker",
+   "desc": "Compares flight schools and instructors by cost, aircraft, schedule and safety record.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1936",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1937",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1935",
+     "role": "support"
+    }
+   ],
+   "source": "flight-training-gliding-and-skydiving"
+  },
+  {
+   "id": "ftgs-pilot-license-planner",
+   "concept": "ftgs-pilot-certificate",
+   "label": "Pilot License Planner",
+   "desc": "Lays out the steps, flight time, medical and cost to earn a private or sport pilot certificate.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1937",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1936",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1935",
+     "role": "support"
+    }
+   ],
+   "source": "flight-training-gliding-and-skydiving"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1935",
+   "name": "Skydiving and Air Sports Agent",
+   "legacy_key": "flight-training-gliding-and-skydiving-skydive",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1936",
+   "name": "Aviation Safety Checker Agent",
+   "legacy_key": "flight-training-gliding-and-skydiving-checker",
+   "mcp": [
+    "f46ee3b5-3b9f-40d1-9d49-c071d6e1d28b"
+   ]
+  },
+  {
+   "key": "Maxey1937",
+   "name": "Flight Training Agent",
+   "legacy_key": "flight-training-gliding-and-skydiving-instructor",
+   "mcp": [
+    "f46ee3b5-3b9f-40d1-9d49-c071d6e1d28b"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "f46ee3b5-3b9f-40d1-9d49-c071d6e1d28b",
+   "name": "Airfield Directory",
+   "desc": "Airfield Directory connector: airfield reports, fees, weather and webcams for general aviation pilots, such as a small airport for a discovery flight.",
+   "tools": [
+    "taxonomy_list",
+    "airfield_search",
+    "airfield_list_by_h3",
+    "airfield_get",
+    "airfield_weather_get",
+    "airfield_webcam_image"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "f46ee3b5-3b9f-40d1-9d49-c071d6e1d28b",
+   "origins": [
+    "flight-training-gliding-and-skydiving"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "f46ee3b5-3b9f-40d1-9d49-c071d6e1d28b"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1936",
+   "mcp": "f46ee3b5-3b9f-40d1-9d49-c071d6e1d28b",
+   "topic": "flight-training-gliding-and-skydiving",
+   "score": 0.2697,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "flight-training-gliding-and-skydiving"
+  },
+  {
+   "agent": "Maxey1937",
+   "mcp": "f46ee3b5-3b9f-40d1-9d49-c071d6e1d28b",
+   "topic": "flight-training-gliding-and-skydiving",
+   "score": 0.2321,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "flight-training-gliding-and-skydiving"
+  }
+ ],
+ "lexicon": {
+  "ftgspilotcertificate": "pilot pilots private sport ppl checkride medical cessna instructor cfi aviation certificate",
+  "ftgsfirstlessons": "discovery lesson lessons airport airfield cockpit takeoff plane school flying fly glider ride intro",
+  "ftgsairsports": "skydive skydiving tandem parachute jump glider gliding paraglide paragliding soaring waiver ride rides flight"
+ },
+ "sources": [
+  "flight-training-gliding-and-skydiving"
+ ]
+}

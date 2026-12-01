@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.5.0 - Prefederation — 2026-12-01
+
+- **137 new topics, 14 domains.** 149 → 286 topics, 844 → 1,421 concepts, 2,845 → 3,778 skills (3 runnable), 1,064 → 1,445 agents, 116 → 169 MCP servers, 562 → 699 links.
+  - 135 topic packs from the gap loop (batches 001–009): real everyday requests were routed, the ones with no good route became packs, and each batch was checked on gap tasks, held-out tasks and a regression of every earlier task. Human0 approved every row, including the four overlapping pairs kept on both sides, and tarot as entertainment.
+  - Two new domains for them: **Home, Food and Everyday Living** (28 topics) and **Sports, Games and Recreation** (24 topics). The other new topics join existing domains (for example Astronomy and Astrophysics in Mathematical and Physical Sciences, Tenant Rights and Housing in Society, Governance and Ethics).
+  - **Human0 Skills Library** (Claude domain): Human0's own skills, from the approval digest and ship-and-verify to the SCW modeler and zero-to-one.
+  - **Storytelling and Narrative** (Languages, Literatures and Communication): story arcs, narrator voice, project histories, evidence-labeled narrative and illustrated books.
+  - Every pack is filed with `regroup.pack_domains`; every existing topic, concept and skill is unchanged. TF-IDF weights are shared, so derived scores shift.
+- **Checks (run 2026-12-01, local Worker, TF-IDF only).** 1,003 tasks from the gap-loop evidence plus 8 new ones, routed on v1.4.1, on batches 1–9 alone and on this release:
+  - first route on the 566 tasks with an expected topic: v1.4.1 9, batches 1–9 alone 485, v1.5.0 491;
+  - against batches 1–9 alone, the two extra packs change 6 first routes, all to the right topic, and lose none; against v1.4.1, no first route that was right is lost;
+  - the 8 tasks for the two extra packs were written after the packs, so they are not held out: 6 of 8 first, 7 of 8 in the top three.
+  - One wording change came out of the checks: the approval digest in the Human0 Skills Library says "scheduled runs" where it said "routines", so "set up a routine in Claude Duet" still routes to Claude Duet.
+- The lens fixture (`server/test/lens.fixture.json`) was regenerated on the new map: 3 of its 8 tasks route differently. "Plan a three day hike" now goes to Camping, Hiking and Outdoor Recreation; "detect anomalies in server logs" now starts at Linux, Shell and Server Administration, with Metal Detecting and Treasure Hunting as a weak second topic (the word "detect"); its skills are unchanged.
+- The tests that list the domains now list all 14.
+- The dense (bge-m3) index is per graph digest, so it is rebuilt after deploy; routing is TF-IDF only until it is complete.
+
 ## v1.4.1 - Prefederation — 2026-11-27
 
 - **The Context Plane is SCW3.** The Maxey0 workspace numbers the SCWs under SCW0 as SCW1 Space-at-Scale App + Agents, SCW2 Space-at-Scale MCP Server, SCW3 Maxey0 Context Plane Graph + Server and SCW4 WFM-Specialty App. This app used the name SCW1, which belongs to Space at Scale, so every name now says SCW3:

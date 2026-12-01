@@ -1,0 +1,353 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "tile-card-and-board-games",
+  "label": "Tile, Card and Board Games",
+  "desc": "Tile, Card and Board Games: Mahjong Rules and Scoring, Origins and History of Games, Card Games and Odds, Board Games and Rules Questions and Teaching and Hosting Game Nights."
+ },
+ "concepts": [
+  {
+   "id": "tcbg-board",
+   "label": "Board Games and Rules Questions",
+   "desc": "Choosing board games, strategy, turn order and settling rules questions.",
+   "keywords": [
+    "board",
+    "strategy",
+    "turn",
+    "players",
+    "rulebook",
+    "dispute",
+    "chess",
+    "cooperative",
+    "family",
+    "party"
+   ],
+   "topic": "tile-card-and-board-games",
+   "source": "tile-card-and-board-games",
+   "source_topic": "tile-card-and-board-games",
+   "related": []
+  },
+  {
+   "id": "tcbg-cards",
+   "label": "Card Games and Odds",
+   "desc": "Card game rules, house rules and the odds of drawing or holding a hand.",
+   "keywords": [
+    "card",
+    "deck",
+    "poker",
+    "rummy",
+    "bridge",
+    "odds",
+    "bidding",
+    "trick",
+    "trump",
+    "spades",
+    "cribbage",
+    "gin",
+    "canasta"
+   ],
+   "topic": "tile-card-and-board-games",
+   "source": "tile-card-and-board-games",
+   "source_topic": "tile-card-and-board-games",
+   "related": []
+  },
+  {
+   "id": "tcbg-history",
+   "label": "Origins and History of Games",
+   "desc": "Where games began, how they spread and how rules changed by region.",
+   "keywords": [
+    "origins",
+    "history",
+    "spread",
+    "game",
+    "culture",
+    "region"
+   ],
+   "topic": "tile-card-and-board-games",
+   "source": "tile-card-and-board-games",
+   "source_topic": "tile-card-and-board-games",
+   "related": []
+  },
+  {
+   "id": "tcbg-hosting",
+   "label": "Teaching and Hosting Game Nights",
+   "desc": "Teaching beginners, practice rounds and running a game night.",
+   "keywords": [
+    "teach",
+    "beginner",
+    "host",
+    "night",
+    "learn",
+    "practice"
+   ],
+   "topic": "tile-card-and-board-games",
+   "source": "tile-card-and-board-games",
+   "source_topic": "tile-card-and-board-games",
+   "related": []
+  },
+  {
+   "id": "tcbg-mahjong",
+   "label": "Mahjong Rules and Scoring",
+   "desc": "Mahjong tiles, hands and scoring under Chinese, Hong Kong, Japanese riichi and American rules.",
+   "keywords": [
+    "mahjong",
+    "tiles",
+    "hand",
+    "scoring",
+    "riichi",
+    "american"
+   ],
+   "topic": "tile-card-and-board-games",
+   "source": "tile-card-and-board-games",
+   "source_topic": "tile-card-and-board-games",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "tcbg-board-game-picker",
+   "concept": "tcbg-board",
+   "label": "Board Game Picker",
+   "desc": "Picks board games for a group's size, ages and time.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2159",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2160",
+     "role": "checker"
+    }
+   ],
+   "source": "tile-card-and-board-games"
+  },
+  {
+   "id": "tcbg-board-game-recommender",
+   "concept": "tcbg-board",
+   "label": "Board Game Recommender",
+   "desc": "Recommends board games for a group by player count, ages, length and style, such as cooperative, party or strategy games.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2159",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2160",
+     "role": "checker"
+    }
+   ],
+   "source": "tile-card-and-board-games"
+  },
+  {
+   "id": "tcbg-chess-coach",
+   "concept": "tcbg-board",
+   "label": "Chess Rules and Tactics Coach",
+   "desc": "Explains chess rules, openings and basic tactics for a beginner or casual player.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2159",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2160",
+     "role": "checker"
+    }
+   ],
+   "source": "tile-card-and-board-games"
+  },
+  {
+   "id": "tcbg-rules-dispute-resolver",
+   "concept": "tcbg-board",
+   "label": "Rules Dispute Resolver",
+   "desc": "Settles a rules question from the official rulebook and notes common house rules.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2160",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2159",
+     "role": "checker"
+    }
+   ],
+   "source": "tile-card-and-board-games"
+  },
+  {
+   "id": "tcbg-card-rules-guide",
+   "concept": "tcbg-cards",
+   "label": "Card Game Rules Guide",
+   "desc": "Explains the rules of a card game and its common house rules.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2159",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2160",
+     "role": "checker"
+    }
+   ],
+   "source": "tile-card-and-board-games"
+  },
+  {
+   "id": "tcbg-card-scoring-helper",
+   "concept": "tcbg-cards",
+   "label": "Card Game Scoring Helper",
+   "desc": "Scores hands and rounds in card games such as cribbage, rummy, gin, hearts and canasta.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2159",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2160",
+     "role": "checker"
+    }
+   ],
+   "source": "tile-card-and-board-games"
+  },
+  {
+   "id": "tcbg-hand-odds-calculator",
+   "concept": "tcbg-cards",
+   "label": "Hand Odds Calculator",
+   "desc": "Calculates the odds of drawing or holding a given hand.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2159",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2160",
+     "role": "checker"
+    }
+   ],
+   "source": "tile-card-and-board-games"
+  },
+  {
+   "id": "tcbg-trick-taking-explainer",
+   "concept": "tcbg-cards",
+   "label": "Bidding and Trick-Taking Explainer",
+   "desc": "Explains bidding, trumps and trick-taking in games such as bridge, spades, hearts and euchre for beginners.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2159",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2160",
+     "role": "checker"
+    }
+   ],
+   "source": "tile-card-and-board-games"
+  },
+  {
+   "id": "tcbg-game-origins-explainer",
+   "concept": "tcbg-history",
+   "label": "Game Origins Explainer",
+   "desc": "Explains the origins of a game such as mahjong and how it spread and changed by region.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2159",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2160",
+     "role": "checker"
+    }
+   ],
+   "source": "tile-card-and-board-games"
+  },
+  {
+   "id": "tcbg-teaching-plan",
+   "concept": "tcbg-hosting",
+   "label": "Game Teaching Plan Builder",
+   "desc": "Builds a short plan to teach a game to beginners, with a practice round.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2159",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2160",
+     "role": "checker"
+    }
+   ],
+   "source": "tile-card-and-board-games"
+  },
+  {
+   "id": "tcbg-mahjong-hand-checker",
+   "concept": "tcbg-mahjong",
+   "label": "Mahjong Hand Checker",
+   "desc": "Checks whether a mahjong hand is complete and scores it under a named rule set.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2160",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2159",
+     "role": "checker"
+    }
+   ],
+   "source": "tile-card-and-board-games"
+  },
+  {
+   "id": "tcbg-mahjong-scoring-explainer",
+   "concept": "tcbg-mahjong",
+   "label": "Mahjong Scoring Explainer",
+   "desc": "Explains how mahjong scoring rules differ by region: Chinese, Hong Kong, Japanese riichi and American.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2159",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2160",
+     "role": "checker"
+    }
+   ],
+   "source": "tile-card-and-board-games"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2159",
+   "name": "Tabletop Games Agent",
+   "legacy_key": "tile-card-and-board-games-games",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2160",
+   "name": "Rules Checker Agent",
+   "legacy_key": "tile-card-and-board-games-rules",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "tcbgmahjong": "mahjong tiles hand scoring riichi american",
+  "tcbghistory": "origins history spread game culture region",
+  "tcbgcards": "card deck poker rummy bridge odds bidding trick trump spades cribbage gin canasta",
+  "tcbgboard": "board strategy turn players rulebook dispute chess cooperative family party",
+  "tcbghosting": "teach beginner host night learn practice"
+ },
+ "sources": [
+  "tile-card-and-board-games"
+ ]
+}

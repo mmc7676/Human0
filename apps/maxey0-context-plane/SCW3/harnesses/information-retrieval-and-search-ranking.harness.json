@@ -1,0 +1,335 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "data-science",
+ "topic": {
+  "id": "information-retrieval-and-search-ranking",
+  "label": "Information Retrieval and Search Ranking",
+  "desc": "Information Retrieval and Search Ranking: Lexical Retrieval with BM25 and TF-IDF, Dense Embedding Retrieval, Hybrid Ranking and Score Fusion and Retrieval Evaluation."
+ },
+ "concepts": [
+  {
+   "id": "irsr-dense",
+   "label": "Dense Embedding Retrieval",
+   "desc": "Embedding documents and queries, approximate nearest neighbor indexes and cosine similarity.",
+   "keywords": [
+    "embedding",
+    "dense",
+    "vector",
+    "cosine",
+    "nearest",
+    "neighbor",
+    "semantic",
+    "knowledge",
+    "base",
+    "articles"
+   ],
+   "topic": "information-retrieval-and-search-ranking",
+   "source": "information-retrieval-and-search-ranking",
+   "source_topic": "information-retrieval-and-search-ranking",
+   "related": []
+  },
+  {
+   "id": "irsr-evaluation",
+   "label": "Retrieval Evaluation",
+   "desc": "Labeled query sets, relevance judgments, recall at k, precision, MRR and nDCG.",
+   "keywords": [
+    "recall",
+    "precision",
+    "mrr",
+    "ndcg",
+    "relevance",
+    "judgment"
+   ],
+   "topic": "information-retrieval-and-search-ranking",
+   "source": "information-retrieval-and-search-ranking",
+   "source_topic": "information-retrieval-and-search-ranking",
+   "related": []
+  },
+  {
+   "id": "irsr-hybrid",
+   "label": "Hybrid Ranking and Score Fusion",
+   "desc": "Combining lexical and dense scores by weighted sum or reciprocal rank fusion, and adding a reranking stage.",
+   "keywords": [
+    "hybrid",
+    "fusion",
+    "weight",
+    "reciprocal",
+    "rank",
+    "reranking"
+   ],
+   "topic": "information-retrieval-and-search-ranking",
+   "source": "information-retrieval-and-search-ranking",
+   "source_topic": "information-retrieval-and-search-ranking",
+   "related": []
+  },
+  {
+   "id": "irsr-lexical",
+   "label": "Lexical Retrieval with BM25 and TF-IDF",
+   "desc": "Inverted indexes, tokenizers, stop words, stemming, TF-IDF and BM25 scoring.",
+   "keywords": [
+    "bm25",
+    "tfidf",
+    "inverted",
+    "index",
+    "tokenizer",
+    "stemming",
+    "search",
+    "boost",
+    "synonyms",
+    "typo",
+    "site"
+   ],
+   "topic": "information-retrieval-and-search-ranking",
+   "source": "information-retrieval-and-search-ranking",
+   "source_topic": "information-retrieval-and-search-ranking",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "irsr-embedding-index-builder",
+   "concept": "irsr-dense",
+   "label": "Embedding Index Builder",
+   "desc": "Embeds documents, stores the vectors in an approximate nearest neighbor index and queries it by cosine similarity.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1992",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1993",
+     "role": "checker"
+    }
+   ],
+   "source": "information-retrieval-and-search-ranking"
+  },
+  {
+   "id": "irsr-embedding-model-chooser",
+   "concept": "irsr-dense",
+   "label": "Embedding Model Chooser",
+   "desc": "Compares embedding models by language coverage, dimension, cost and retrieval quality.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1992",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1993",
+     "role": "checker"
+    }
+   ],
+   "source": "information-retrieval-and-search-ranking"
+  },
+  {
+   "id": "irsr-semantic-search-builder",
+   "concept": "irsr-dense",
+   "label": "Semantic Search Builder",
+   "desc": "Sets up semantic search over documents, help articles or a knowledge base so people find answers in their own words.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1992",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1993",
+     "role": "checker"
+    }
+   ],
+   "source": "information-retrieval-and-search-ranking"
+  },
+  {
+   "id": "irsr-recall-at-k-evaluator",
+   "concept": "irsr-evaluation",
+   "label": "Recall at K Evaluator",
+   "desc": "Measures recall at 10, MRR and nDCG for a ranker against a labeled set of queries and relevant documents.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1993",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1992",
+     "role": "checker"
+    }
+   ],
+   "source": "information-retrieval-and-search-ranking"
+  },
+  {
+   "id": "irsr-relevance-set-builder",
+   "concept": "irsr-evaluation",
+   "label": "Relevance Test Set Builder",
+   "desc": "Builds a test set of queries with judged relevant results, including hard negatives and queries with no answer.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1993",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1992",
+     "role": "checker"
+    }
+   ],
+   "source": "information-retrieval-and-search-ranking"
+  },
+  {
+   "id": "irsr-hybrid-ranker-builder",
+   "concept": "irsr-hybrid",
+   "label": "Hybrid Ranker Builder",
+   "desc": "Builds a hybrid TF-IDF or BM25 and dense embedding search ranker by weighted sum or reciprocal rank fusion and tunes the weight.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1992",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1993",
+     "role": "checker"
+    }
+   ],
+   "source": "information-retrieval-and-search-ranking"
+  },
+  {
+   "id": "irsr-reranker-planner",
+   "concept": "irsr-hybrid",
+   "label": "Reranker Planner",
+   "desc": "Adds a cross-encoder or model reranking stage on the top candidates and measures what it changes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1992",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1993",
+     "role": "checker"
+    }
+   ],
+   "source": "information-retrieval-and-search-ranking"
+  },
+  {
+   "id": "irsr-bm25-index-builder",
+   "concept": "irsr-lexical",
+   "label": "BM25 Index Builder",
+   "desc": "Builds an inverted index with BM25 or TF-IDF scoring for a document collection, with tokenizer and stop-word choices.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1992",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1993",
+     "role": "checker"
+    }
+   ],
+   "source": "information-retrieval-and-search-ranking"
+  },
+  {
+   "id": "irsr-lexical-match-debugger",
+   "concept": "irsr-lexical",
+   "label": "Lexical Match Debugger",
+   "desc": "Explains term by term why a query matched or missed a document under TF-IDF or BM25.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1992",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1993",
+     "role": "checker"
+    }
+   ],
+   "source": "information-retrieval-and-search-ranking"
+  },
+  {
+   "id": "irsr-site-search-tuner",
+   "concept": "irsr-lexical",
+   "label": "Site Search Relevance Tuner",
+   "desc": "Tunes field boosts, BM25 k1 and b, synonyms and typo tolerance when a site or product search returns the wrong results first.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1992",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1993",
+     "role": "checker"
+    }
+   ],
+   "source": "information-retrieval-and-search-ranking"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1992",
+   "name": "Search Engineer Agent",
+   "legacy_key": "information-retrieval-and-search-ranking-engineer",
+   "mcp": [
+    "local:redis-mcp"
+   ]
+  },
+  {
+   "key": "Maxey1993",
+   "name": "Retrieval Evaluator Agent",
+   "legacy_key": "information-retrieval-and-search-ranking-evaluator",
+   "mcp": [
+    "local:redis-mcp"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Redis MCP",
+   "desc": "Redis official MCP server: store, read and search data in Redis, including vector search over embeddings.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/redis/mcp-redis (git ls-remote, 2026-11-27)",
+   "id": "local:redis-mcp",
+   "origins": [
+    "information-retrieval-and-search-ranking",
+    "job-scheduling-queues-and-retries",
+    "state"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:redis-mcp"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1992",
+   "mcp": "local:redis-mcp",
+   "topic": "information-retrieval-and-search-ranking",
+   "score": 0.2079,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "information-retrieval-and-search-ranking"
+  },
+  {
+   "agent": "Maxey1993",
+   "mcp": "local:redis-mcp",
+   "topic": "information-retrieval-and-search-ranking",
+   "score": 0.1655,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "information-retrieval-and-search-ranking"
+  }
+ ],
+ "lexicon": {
+  "irsrlexical": "bm25 tfidf inverted index tokenizer stemming search boost synonyms typo site",
+  "irsrdense": "embedding dense vector cosine nearest neighbor semantic knowledge base articles",
+  "irsrhybrid": "hybrid fusion weight reciprocal rank reranking",
+  "irsrevaluation": "recall precision mrr ndcg relevance judgment"
+ },
+ "sources": [
+  "information-retrieval-and-search-ranking"
+ ]
+}

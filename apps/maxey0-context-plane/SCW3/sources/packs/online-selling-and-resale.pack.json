@@ -1,0 +1,313 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "online-selling-and-resale",
+ "topic": {
+  "id": "online-selling-and-resale",
+  "label": "Online Selling and Resale",
+  "desc": "Selling used and new goods online: pricing from retail and sold comparables, writing listings with photos and condition notes, choosing a marketplace, answering buyers, safe payment and pickup, and running a small online store."
+ },
+ "concepts": [
+  [
+   "olsr-pricing",
+   "Resale Pricing and Comparables",
+   "online-selling-and-resale",
+   "Asking prices for used goods from retail price, age, condition and sold comparables.",
+   [
+    "price",
+    "comparable",
+    "sold",
+    "used",
+    "resale",
+    "asking",
+    "ebay",
+    "sell",
+    "fast",
+    "week"
+   ]
+  ],
+  [
+   "olsr-listings",
+   "Listing Writing and Photos",
+   "online-selling-and-resale",
+   "Listing titles, descriptions, details, features, condition notes, retailer links and photos.",
+   [
+    "listing",
+    "title",
+    "description",
+    "condition",
+    "photo",
+    "details"
+   ]
+  ],
+  [
+   "olsr-marketplaces",
+   "Marketplaces and Sales Channels",
+   "online-selling-and-resale",
+   "Local pickup and shipped marketplaces, fees, reach and effort.",
+   [
+    "marketplace",
+    "local",
+    "pickup",
+    "shipping",
+    "fee",
+    "channel",
+    "facebook",
+    "craigslist",
+    "poshmark",
+    "mercari",
+    "etsy",
+    "delivery"
+   ]
+  ],
+  [
+   "olsr-buyers",
+   "Buyers, Payment and Safety",
+   "online-selling-and-resale",
+   "Buyer questions and offers, counteroffers, pickup, safe payment and common scams.",
+   [
+    "buyer",
+    "offer",
+    "scam",
+    "payment",
+    "pickup",
+    "meetup"
+   ]
+  ],
+  [
+   "olsr-store",
+   "Small Online Store Operations",
+   "online-selling-and-resale",
+   "Product records, variants, prices, inventory and orders for a small online store.",
+   [
+    "store",
+    "product",
+    "catalog",
+    "orders",
+    "inventory",
+    "variant"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "olsr-resale-price-finder",
+   "olsr-pricing",
+   "Resale Price Finder",
+   "Sets a fair asking price for a used item from its retail price, age, condition and comparable sold listings.",
+   "procedural",
+   [
+    [
+     "online-selling-and-resale-seller",
+     "primary"
+    ],
+    [
+     "online-selling-and-resale-reviewer",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "olsr-price-drop-planner",
+   "olsr-pricing",
+   "Price Drop Planner",
+   "Plans when and how far to lower an asking price if the item does not sell.",
+   "procedural",
+   [
+    [
+     "online-selling-and-resale-seller",
+     "primary"
+    ],
+    [
+     "online-selling-and-resale-reviewer",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "olsr-used-item-price-checker",
+   "olsr-pricing",
+   "Used Item Price Checker",
+   "Prices a used item, such as books, clothes, electronics or furniture, from recently sold listings so it sells within a target time.",
+   "procedural",
+   [
+    [
+     "online-selling-and-resale-seller",
+     "primary"
+    ],
+    [
+     "online-selling-and-resale-reviewer",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "olsr-resale-listing-writer",
+   "olsr-listings",
+   "Resale Listing Writer",
+   "Writes a resale listing for a used item such as a window air conditioner: title, asking price, description, details, features, condition notes and real retailer links.",
+   "procedural",
+   [
+    [
+     "online-selling-and-resale-seller",
+     "primary"
+    ],
+    [
+     "online-selling-and-resale-reviewer",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "olsr-listing-photo-checklist",
+   "olsr-listings",
+   "Listing Photo Checklist",
+   "Lists the photos a buyer needs to trust a listing, including model labels, defects and scale.",
+   "procedural",
+   [
+    [
+     "online-selling-and-resale-seller",
+     "primary"
+    ],
+    [
+     "online-selling-and-resale-reviewer",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "olsr-marketplace-chooser",
+   "olsr-marketplaces",
+   "Marketplace Chooser",
+   "Compares local pickup and shipped marketplaces, such as eBay, Facebook Marketplace, Craigslist, Poshmark, Mercari and Etsy, by fees, reach and effort for a given item.",
+   "semantic",
+   [
+    [
+     "online-selling-and-resale-seller",
+     "primary"
+    ],
+    [
+     "online-selling-and-resale-reviewer",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "olsr-large-item-seller",
+   "olsr-marketplaces",
+   "Furniture and Large Item Seller",
+   "Sells a couch, table, bike or other large item locally: listing, price, pickup or delivery, and a safe meetup.",
+   "procedural",
+   [
+    [
+     "online-selling-and-resale-seller",
+     "primary"
+    ],
+    [
+     "online-selling-and-resale-reviewer",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "olsr-buyer-reply-drafter",
+   "olsr-buyers",
+   "Buyer Reply Drafter",
+   "Drafts replies to buyer questions and offers, including counteroffers and pickup times, for the seller to send.",
+   "procedural",
+   [
+    [
+     "online-selling-and-resale-seller",
+     "primary"
+    ],
+    [
+     "online-selling-and-resale-reviewer",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "olsr-resale-scam-checker",
+   "olsr-buyers",
+   "Resale Scam Checker",
+   "Spots common buyer scams such as overpayment, fake payment notices and requests for verification codes.",
+   "semantic",
+   [
+    [
+     "online-selling-and-resale-reviewer",
+     "primary"
+    ],
+    [
+     "online-selling-and-resale-seller",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "olsr-product-catalog-builder",
+   "olsr-store",
+   "Product Catalog Builder",
+   "Builds product records with titles, variants, prices and inventory for a small online store.",
+   "procedural",
+   [
+    [
+     "online-selling-and-resale-seller",
+     "primary"
+    ],
+    [
+     "online-selling-and-resale-reviewer",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "online-selling-and-resale-seller": "Resale Seller Agent",
+  "online-selling-and-resale-reviewer": "Listing Reviewer Agent"
+ },
+ "mcp": [
+  [
+   "Shopify",
+   "80917cb7-3071-4fca-b053-a4262d356c60",
+   "Shopify connector: build, manage and analyze a Shopify store: products, orders and customers.",
+   [
+    "search_products",
+    "get-shop-info",
+    "get-product",
+    "create-product",
+    "update-product",
+    "list-orders",
+    "get-order",
+    "list-customers"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)"
+  ]
+ ],
+ "lexicon": {
+  "olsrpricing": "price comparable sold used resale asking ebay sell fast week",
+  "olsrlistings": "listing title description condition photo details",
+  "olsrmarketplaces": "marketplace local pickup shipping fee channel facebook craigslist poshmark mercari etsy delivery",
+  "olsrbuyers": "buyer offer scam payment pickup meetup",
+  "olsrstore": "store product catalog orders inventory variant"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-001, 2026-11-27",
+  "broadened": "second pass after held-out routing checks (see gap-log.md)",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "t21"
+  ],
+  "proposed_domain": "business-finance",
+  "mcp_checked_at": "2026-11-27",
+  "mcp_notes": {
+   "Shopify": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Context only: nothing here posts a listing, accepts an offer or takes a payment."
+ }
+}

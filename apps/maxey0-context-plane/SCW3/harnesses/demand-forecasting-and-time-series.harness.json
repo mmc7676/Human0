@@ -1,0 +1,402 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "data-science",
+ "topic": {
+  "id": "demand-forecasting-and-time-series",
+  "label": "Demand Forecasting and Time Series",
+  "desc": "Demand Forecasting and Time Series: Trend, Seasonality and Holiday Effects, Forecasting Models, Forecast Accuracy and Backtesting and Demand and Inventory Planning."
+ },
+ "concepts": [
+  {
+   "id": "dfts-accuracy",
+   "label": "Forecast Accuracy and Backtesting",
+   "desc": "Rolling-origin backtests, holdout weeks, error measures such as MAPE, WAPE and bias, and explaining misses.",
+   "keywords": [
+    "backtest",
+    "accuracy",
+    "mape",
+    "wape",
+    "error",
+    "holdout"
+   ],
+   "topic": "demand-forecasting-and-time-series",
+   "source": "demand-forecasting-and-time-series",
+   "source_topic": "demand-forecasting-and-time-series",
+   "related": []
+  },
+  {
+   "id": "dfts-demand-planning",
+   "label": "Demand and Inventory Planning",
+   "desc": "Turning forecasts into orders, safety stock and replenishment for perishable and shelf-stable items.",
+   "keywords": [
+    "demand",
+    "inventory",
+    "replenishment",
+    "order",
+    "stockout",
+    "perishable",
+    "staffing",
+    "volume",
+    "bake"
+   ],
+   "topic": "demand-forecasting-and-time-series",
+   "source": "demand-forecasting-and-time-series",
+   "source_topic": "demand-forecasting-and-time-series",
+   "related": []
+  },
+  {
+   "id": "dfts-models",
+   "label": "Forecasting Models",
+   "desc": "Naive and seasonal naive baselines, exponential smoothing, ARIMA, regression with regressors and gradient boosted models, and the forecast horizon.",
+   "keywords": [
+    "forecast",
+    "arima",
+    "exponential",
+    "smoothing",
+    "regression",
+    "horizon",
+    "predict",
+    "prediction",
+    "series",
+    "prophet",
+    "daily",
+    "monthly"
+   ],
+   "topic": "demand-forecasting-and-time-series",
+   "source": "demand-forecasting-and-time-series",
+   "source_topic": "demand-forecasting-and-time-series",
+   "related": []
+  },
+  {
+   "id": "dfts-seasonality",
+   "label": "Trend, Seasonality and Holiday Effects",
+   "desc": "Splitting a series into trend, weekly and yearly seasonality and holiday or promotion effects.",
+   "keywords": [
+    "seasonality",
+    "seasonal",
+    "trend",
+    "holiday",
+    "decomposition",
+    "weekly"
+   ],
+   "topic": "demand-forecasting-and-time-series",
+   "source": "demand-forecasting-and-time-series",
+   "source_topic": "demand-forecasting-and-time-series",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "dfts-backtester",
+   "concept": "dfts-accuracy",
+   "label": "Forecast Backtester",
+   "desc": "Backtests a forecast on rolling holdout weeks and reports MAPE, WAPE and bias by item and week.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1899",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1900",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1901",
+     "role": "support"
+    }
+   ],
+   "source": "demand-forecasting-and-time-series"
+  },
+  {
+   "id": "dfts-miss-explainer",
+   "concept": "dfts-accuracy",
+   "label": "Forecast Miss Explainer",
+   "desc": "Explains why a forecast missed, separating level shifts, seasonality and one-off events.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1900",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1899",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1901",
+     "role": "support"
+    }
+   ],
+   "source": "demand-forecasting-and-time-series"
+  },
+  {
+   "id": "dfts-event-order-estimator",
+   "concept": "dfts-demand-planning",
+   "label": "Holiday and Event Order Estimator",
+   "desc": "Estimates how much to order, make or bake for a holiday or one-time event from the same period in past years, with a buffer for uncertainty.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1901",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1899",
+     "role": "checker"
+    }
+   ],
+   "source": "demand-forecasting-and-time-series"
+  },
+  {
+   "id": "dfts-order-quantity-planner",
+   "concept": "dfts-demand-planning",
+   "label": "Order Quantity Planner",
+   "desc": "Turns a demand forecast into order quantities and safety stock for perishable grocery items.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1901",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1899",
+     "role": "checker"
+    }
+   ],
+   "source": "demand-forecasting-and-time-series"
+  },
+  {
+   "id": "dfts-staffing-forecast-planner",
+   "concept": "dfts-demand-planning",
+   "label": "Staffing Forecast Planner",
+   "desc": "Turns a forecast of calls, orders or visitors into staff needed per shift and day.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1901",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1899",
+     "role": "checker"
+    }
+   ],
+   "source": "demand-forecasting-and-time-series"
+  },
+  {
+   "id": "dfts-stockout-risk-reviewer",
+   "concept": "dfts-demand-planning",
+   "label": "Stockout and Spoilage Risk Reviewer",
+   "desc": "Flags items where forecast uncertainty makes a stockout or spoilage likely.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1901",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1899",
+     "role": "checker"
+    }
+   ],
+   "source": "demand-forecasting-and-time-series"
+  },
+  {
+   "id": "dfts-baseline-picker",
+   "concept": "dfts-models",
+   "label": "Baseline Forecast Picker",
+   "desc": "Explains when a naive, seasonal naive, exponential smoothing or ARIMA model is the right baseline for a series.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1900",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1899",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1901",
+     "role": "support"
+    }
+   ],
+   "source": "demand-forecasting-and-time-series"
+  },
+  {
+   "id": "dfts-sales-forecast-builder",
+   "concept": "dfts-models",
+   "label": "Sales Forecast Builder",
+   "desc": "Forecasts weekly sales for a grocery or retail department with seasonality and holidays, choosing a model and a horizon.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1900",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1899",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1901",
+     "role": "support"
+    }
+   ],
+   "source": "demand-forecasting-and-time-series"
+  },
+  {
+   "id": "dfts-series-predictor",
+   "concept": "dfts-models",
+   "label": "Time Series Predictor",
+   "desc": "Predicts future values of any daily, weekly or monthly series, such as call volume, web traffic, energy use or sales, from its history with Prophet, ARIMA or exponential smoothing.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1900",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1899",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1901",
+     "role": "support"
+    }
+   ],
+   "source": "demand-forecasting-and-time-series"
+  },
+  {
+   "id": "dfts-event-calendar-builder",
+   "concept": "dfts-seasonality",
+   "label": "Holiday and Promotion Calendar Builder",
+   "desc": "Builds the calendar of holidays, promotions and local events that shift demand, ready to use as forecast regressors.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1900",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1899",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1901",
+     "role": "support"
+    }
+   ],
+   "source": "demand-forecasting-and-time-series"
+  },
+  {
+   "id": "dfts-seasonality-decomposer",
+   "concept": "dfts-seasonality",
+   "label": "Seasonality Decomposer",
+   "desc": "Splits weekly sales into trend, seasonality and holiday effects so each part can be forecast and explained.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1900",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1899",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1901",
+     "role": "support"
+    }
+   ],
+   "source": "demand-forecasting-and-time-series"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1899",
+   "name": "Forecast Reviewer Agent",
+   "legacy_key": "demand-forecasting-and-time-series-reviewer",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1900",
+   "name": "Demand Forecaster Agent",
+   "legacy_key": "demand-forecasting-and-time-series-forecaster",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1901",
+   "name": "Inventory Planner Agent",
+   "legacy_key": "demand-forecasting-and-time-series-planner",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "7c316b77-98a0-4dbb-8b54-a96ae26a884f",
+   "name": "Google Cloud BigQuery",
+   "desc": "BigQuery: Advanced analytical insights for agents",
+   "tools": [
+    "list_dataset_ids",
+    "get_dataset_info",
+    "list_table_ids",
+    "get_table_info",
+    "execute_sql"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-10-23)",
+   "id": "7c316b77-98a0-4dbb-8b54-a96ae26a884f",
+   "origins": [
+    "atmosphere-energy",
+    "comparative-studies-in-race-and-ethnicity",
+    "data",
+    "data-science",
+    "demand-forecasting-and-time-series",
+    "earth-systems",
+    "economics",
+    "energy-science-and-engineering",
+    "management-science-and-engineering",
+    "mathematical-and-computational-science",
+    "maxey0_base",
+    "political-science",
+    "public-policy",
+    "sociology",
+    "urban-studies"
+   ]
+  },
+  {
+   "uuid": "ee49809c-50e1-4b24-bc17-17ce8887bfdf",
+   "name": "Snowflake",
+   "desc": "Retrieve both structured and unstructured data",
+   "tools": [
+    "Cortex Agents",
+    "Cortex Search"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-10-23)",
+   "id": "ee49809c-50e1-4b24-bc17-17ce8887bfdf",
+   "origins": [
+    "data",
+    "data-science",
+    "demand-forecasting-and-time-series"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "7c316b77-98a0-4dbb-8b54-a96ae26a884f",
+  "ee49809c-50e1-4b24-bc17-17ce8887bfdf"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "dftsseasonality": "seasonality seasonal trend holiday decomposition weekly",
+  "dftsmodels": "forecast arima exponential smoothing regression horizon predict prediction series prophet daily monthly",
+  "dftsaccuracy": "backtest accuracy mape wape error holdout",
+  "dftsdemandplanning": "demand inventory replenishment order stockout perishable staffing volume bake"
+ },
+ "sources": [
+  "demand-forecasting-and-time-series"
+ ]
+}

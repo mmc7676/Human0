@@ -1,0 +1,431 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "woodworking-and-diy-furniture",
+  "label": "Woodworking and DIY Furniture",
+  "desc": "Woodworking and DIY Furniture: Tools and Shop Setup, Cuts, Joinery and Assembly, Furniture and Shelf Projects, Sanding, Staining and Finishing and Furniture Repair and Upcycling."
+ },
+ "concepts": [
+  {
+   "id": "wwdf-finishing",
+   "label": "Sanding, Staining and Finishing",
+   "desc": "Sanding grits, pre-stain conditioner, stains, paint, oil, wax, polyurethane and varnish on oak, pine, maple or walnut.",
+   "keywords": [
+    "sand",
+    "sanding",
+    "sandpaper",
+    "grit",
+    "stain",
+    "staining",
+    "blotchy",
+    "finish",
+    "finishing",
+    "polyurethane",
+    "oil",
+    "varnish",
+    "wax",
+    "wood",
+    "oak",
+    "pine",
+    "maple",
+    "walnut"
+   ],
+   "topic": "woodworking-and-diy-furniture",
+   "source": "woodworking-and-diy-furniture",
+   "source_topic": "woodworking-and-diy-furniture",
+   "related": []
+  },
+  {
+   "id": "wwdf-joinery",
+   "label": "Cuts, Joinery and Assembly",
+   "desc": "Measuring and cutting plywood and lumber, joints such as dados, rabbets, dowels, pocket screws and mortise and tenon, glue-ups and keeping things square.",
+   "keywords": [
+    "joinery",
+    "joint",
+    "joints",
+    "dado",
+    "rabbet",
+    "dowel",
+    "dowels",
+    "pocket",
+    "screws",
+    "glue",
+    "cuts",
+    "cut",
+    "plywood",
+    "lumber",
+    "boards",
+    "square",
+    "assembly",
+    "mortise",
+    "tenon"
+   ],
+   "topic": "woodworking-and-diy-furniture",
+   "source": "woodworking-and-diy-furniture",
+   "source_topic": "woodworking-and-diy-furniture",
+   "related": []
+  },
+  {
+   "id": "wwdf-projects",
+   "label": "Furniture and Shelf Projects",
+   "desc": "Turning an idea into a build: bookshelves, benches, desks, cabinets, bed frames and other furniture, with dimensions, plans and materials.",
+   "keywords": [
+    "bookshelf",
+    "bookcase",
+    "shelf",
+    "shelves",
+    "shelving",
+    "desk",
+    "bench",
+    "cabinet",
+    "cabinets",
+    "bed",
+    "frame",
+    "furniture",
+    "build",
+    "plans",
+    "project",
+    "projects",
+    "diy"
+   ],
+   "topic": "woodworking-and-diy-furniture",
+   "source": "woodworking-and-diy-furniture",
+   "source_topic": "woodworking-and-diy-furniture",
+   "related": []
+  },
+  {
+   "id": "wwdf-repair",
+   "label": "Furniture Repair and Upcycling",
+   "desc": "Fixing wobbly chairs and loose joints, scratches and lifted veneer, and refinishing thrifted or antique pieces.",
+   "keywords": [
+    "refinish",
+    "refinishing",
+    "restore",
+    "restoring",
+    "wobbly",
+    "loose",
+    "scratch",
+    "scratches",
+    "veneer",
+    "upcycle",
+    "upcycling",
+    "thrift",
+    "thrifted",
+    "antique",
+    "chair",
+    "chairs"
+   ],
+   "topic": "woodworking-and-diy-furniture",
+   "source": "woodworking-and-diy-furniture",
+   "source_topic": "woodworking-and-diy-furniture",
+   "related": []
+  },
+  {
+   "id": "wwdf-tools",
+   "label": "Tools and Shop Setup",
+   "desc": "First tools and a small shop or garage: circular, miter and table saws, jigsaws, drills, routers, sanders, clamps, chisels and a workbench.",
+   "keywords": [
+    "saw",
+    "saws",
+    "circular",
+    "miter",
+    "jigsaw",
+    "drill",
+    "router",
+    "sander",
+    "clamps",
+    "chisel",
+    "chisels",
+    "workbench",
+    "shop",
+    "garage",
+    "tools",
+    "blade",
+    "blades",
+    "woodshop"
+   ],
+   "topic": "woodworking-and-diy-furniture",
+   "source": "woodworking-and-diy-furniture",
+   "source_topic": "woodworking-and-diy-furniture",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "wwdf-finish-planner",
+   "concept": "wwdf-finishing",
+   "label": "Wood Finish Planner",
+   "desc": "Plans sanding grits, pre-stain conditioner, stain, and a topcoat such as polyurethane, oil or wax for the wood and how it will be used.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2182",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2183",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2184",
+     "role": "support"
+    }
+   ],
+   "source": "woodworking-and-diy-furniture"
+  },
+  {
+   "id": "wwdf-finish-problem-fixer",
+   "concept": "wwdf-finishing",
+   "label": "Finish Problem Fixer",
+   "desc": "Fixes blotchy stain, raised grain, drips, bubbles and sticky finishes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2183",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2182",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2184",
+     "role": "support"
+    }
+   ],
+   "source": "woodworking-and-diy-furniture"
+  },
+  {
+   "id": "wwdf-cut-list-builder",
+   "concept": "wwdf-joinery",
+   "label": "Cut List and Plywood Layout Builder",
+   "desc": "Builds a cut list and lays out parts on plywood sheets or lumber to cut waste.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2184",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2183",
+     "role": "checker"
+    }
+   ],
+   "source": "woodworking-and-diy-furniture"
+  },
+  {
+   "id": "wwdf-joinery-picker",
+   "concept": "wwdf-joinery",
+   "label": "Joinery Picker",
+   "desc": "Chooses joints for a project, such as butt joints with pocket screws, dados, rabbets, dowels or mortise and tenon, by strength and the tools at hand.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2182",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2183",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2184",
+     "role": "support"
+    }
+   ],
+   "source": "woodworking-and-diy-furniture"
+  },
+  {
+   "id": "wwdf-furniture-3d-modeler",
+   "concept": "wwdf-projects",
+   "label": "Furniture 3D Model Sketcher",
+   "desc": "Sketches a piece in 3D, for example in SketchUp, to check proportions before cutting.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2184",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2183",
+     "role": "checker"
+    }
+   ],
+   "source": "woodworking-and-diy-furniture"
+  },
+  {
+   "id": "wwdf-project-plan-builder",
+   "concept": "wwdf-projects",
+   "label": "Furniture Project Plan Builder",
+   "desc": "Turns a furniture idea, such as a bookshelf, bench, desk or bed frame, into dimensions, a materials list and build steps.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2184",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2183",
+     "role": "checker"
+    }
+   ],
+   "source": "woodworking-and-diy-furniture"
+  },
+  {
+   "id": "wwdf-furniture-repair-guide",
+   "concept": "wwdf-repair",
+   "label": "Furniture Repair Guide",
+   "desc": "Repairs wobbly chairs, loose joints, scratches and lifted veneer, and plans a refinish of thrifted or antique furniture.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2182",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2183",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2184",
+     "role": "support"
+    }
+   ],
+   "source": "woodworking-and-diy-furniture"
+  },
+  {
+   "id": "wwdf-starter-tool-kit-planner",
+   "concept": "wwdf-tools",
+   "label": "Starter Tool Kit Planner",
+   "desc": "Picks the first saws, drill, clamps and sander for a small shop or garage on a budget, and what to rent instead.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2182",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2183",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2184",
+     "role": "support"
+    }
+   ],
+   "source": "woodworking-and-diy-furniture"
+  },
+  {
+   "id": "wwdf-tool-technique-coach",
+   "concept": "wwdf-tools",
+   "label": "Saw and Router Technique Coach",
+   "desc": "Teaches safe, straight cuts with a circular saw, miter saw, jigsaw or router.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2183",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2182",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2184",
+     "role": "support"
+    }
+   ],
+   "source": "woodworking-and-diy-furniture"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2182",
+   "name": "Woodworking Agent",
+   "legacy_key": "woodworking-and-diy-furniture-maker",
+   "mcp": [
+    "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c"
+   ]
+  },
+  {
+   "key": "Maxey2183",
+   "name": "Shop Safety Checker Agent",
+   "legacy_key": "woodworking-and-diy-furniture-checker",
+   "mcp": [
+    "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c"
+   ]
+  },
+  {
+   "key": "Maxey2184",
+   "name": "Furniture Design Agent",
+   "legacy_key": "woodworking-and-diy-furniture-designer",
+   "mcp": [
+    "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c",
+   "name": "Trimble SketchUp",
+   "desc": "Trimble SketchUp connector: create and iterate 3D models in SketchUp, such as furniture and rooms.",
+   "tools": [
+    "build_model",
+    "get_docs",
+    "save_model"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c",
+   "origins": [
+    "interior-design-and-home-decor",
+    "woodworking-and-diy-furniture"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2182",
+   "mcp": "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c",
+   "topic": "woodworking-and-diy-furniture",
+   "score": 0.2981,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2183",
+    "skill": "wwdf-finish-problem-fixer"
+   },
+   "source_topic": "woodworking-and-diy-furniture"
+  },
+  {
+   "agent": "Maxey2183",
+   "mcp": "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c",
+   "topic": "woodworking-and-diy-furniture",
+   "score": 0.2981,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "woodworking-and-diy-furniture"
+  },
+  {
+   "agent": "Maxey2184",
+   "mcp": "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c",
+   "topic": "woodworking-and-diy-furniture",
+   "score": 0.3418,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "woodworking-and-diy-furniture"
+  }
+ ],
+ "lexicon": {
+  "wwdftools": "saw saws circular miter jigsaw drill router sander clamps chisel chisels workbench shop garage tools blade blades woodshop",
+  "wwdfjoinery": "joinery joint joints dado rabbet dowel dowels pocket screws glue cuts cut plywood lumber boards square assembly mortise tenon",
+  "wwdfprojects": "bookshelf bookcase shelf shelves shelving desk bench cabinet cabinets bed frame furniture build plans project projects diy",
+  "wwdffinishing": "sand sanding sandpaper grit stain staining blotchy finish finishing polyurethane oil varnish wax wood oak pine maple walnut",
+  "wwdfrepair": "refinish refinishing restore restoring wobbly loose scratch scratches veneer upcycle upcycling thrift thrifted antique chair chairs"
+ },
+ "sources": [
+  "woodworking-and-diy-furniture"
+ ]
+}

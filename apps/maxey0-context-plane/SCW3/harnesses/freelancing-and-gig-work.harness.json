@@ -1,0 +1,359 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "business-finance",
+ "topic": {
+  "id": "freelancing-and-gig-work",
+  "label": "Freelancing and Gig Work",
+  "desc": "Freelancing and Gig Work: Freelance Rates, Proposals and Clients, Invoices and Getting Paid and Gig Driving and Delivery Apps."
+ },
+ "concepts": [
+  {
+   "id": "fgwk-gig-driving",
+   "label": "Gig Driving and Delivery Apps",
+   "desc": "Driving or delivering for DoorDash, Uber, Lyft or Instacart: tracking mileage and expenses for taxes, which hours pay best, and what the car costs you.",
+   "keywords": [
+    "doordash",
+    "uber",
+    "lyft",
+    "instacart",
+    "delivery",
+    "deliveries",
+    "driver",
+    "dasher",
+    "rideshare",
+    "gig",
+    "gigs",
+    "mileage",
+    "miles",
+    "expenses",
+    "tips",
+    "earnings",
+    "taxes"
+   ],
+   "topic": "freelancing-and-gig-work",
+   "source": "freelancing-and-gig-work",
+   "source_topic": "freelancing-and-gig-work",
+   "related": []
+  },
+  {
+   "id": "fgwk-invoicing",
+   "label": "Invoices and Getting Paid",
+   "desc": "Sending invoices, payment terms, chasing a client who pays late, and tracking hours and freelance income.",
+   "keywords": [
+    "invoice",
+    "invoices",
+    "invoicing",
+    "paid",
+    "payment",
+    "late",
+    "overdue",
+    "terms",
+    "hours",
+    "income",
+    "chase",
+    "unpaid"
+   ],
+   "topic": "freelancing-and-gig-work",
+   "source": "freelancing-and-gig-work",
+   "source_topic": "freelancing-and-gig-work",
+   "related": []
+  },
+  {
+   "id": "fgwk-rates-proposals",
+   "label": "Freelance Rates, Proposals and Clients",
+   "desc": "Setting a freelance hourly or project rate, writing proposals and pitches on Upwork or Fiverr, building a portfolio and finding first clients.",
+   "keywords": [
+    "freelance",
+    "freelancer",
+    "freelancing",
+    "rate",
+    "rates",
+    "hourly",
+    "charge",
+    "charging",
+    "pricing",
+    "proposal",
+    "proposals",
+    "upwork",
+    "fiverr",
+    "client",
+    "clients",
+    "portfolio",
+    "designer",
+    "writer",
+    "winning",
+    "self",
+    "employed"
+   ],
+   "topic": "freelancing-and-gig-work",
+   "source": "freelancing-and-gig-work",
+   "source_topic": "freelancing-and-gig-work",
+   "related": [
+    "h0sl-applications"
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "fgwk-gig-earnings-planner",
+   "concept": "fgwk-gig-driving",
+   "label": "Gig Earnings Planner",
+   "desc": "Compares delivery and rideshare apps, hours and areas by what you take home after gas and car costs.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1944",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1945",
+     "role": "checker"
+    }
+   ],
+   "source": "freelancing-and-gig-work"
+  },
+  {
+   "id": "fgwk-mileage-expense-log",
+   "concept": "fgwk-gig-driving",
+   "label": "Mileage and Expense Log Builder",
+   "desc": "Sets up a log of miles, gas and other costs from gig driving so they can be deducted at tax time.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1944",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1945",
+     "role": "checker"
+    }
+   ],
+   "source": "freelancing-and-gig-work"
+  },
+  {
+   "id": "fgwk-freelance-invoice-builder",
+   "concept": "fgwk-invoicing",
+   "label": "Freelance Invoice Builder",
+   "desc": "Builds an invoice with payment terms and a polite reminder for a client who pays late.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1946",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1945",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1944",
+     "role": "support"
+    }
+   ],
+   "source": "freelancing-and-gig-work"
+  },
+  {
+   "id": "fgwk-first-clients-finder",
+   "concept": "fgwk-rates-proposals",
+   "label": "First Clients Finder",
+   "desc": "Plans how to find first freelance clients through a portfolio, referrals and job boards.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1946",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1945",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1944",
+     "role": "support"
+    }
+   ],
+   "source": "freelancing-and-gig-work"
+  },
+  {
+   "id": "fgwk-freelance-proposal-writer",
+   "concept": "fgwk-rates-proposals",
+   "label": "Freelance Proposal Writer",
+   "desc": "Writes a proposal for a freelance job on Upwork or Fiverr that answers what the client asked.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1946",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1945",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1944",
+     "role": "support"
+    }
+   ],
+   "source": "freelancing-and-gig-work"
+  },
+  {
+   "id": "fgwk-freelance-rate-calculator",
+   "concept": "fgwk-rates-proposals",
+   "label": "Freelance Rate Calculator",
+   "desc": "Works out an hourly or project rate from your costs, taxes, time off and what clients in your field pay.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1945",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1946",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1944",
+     "role": "support"
+    }
+   ],
+   "source": "freelancing-and-gig-work"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1944",
+   "name": "Gig Driver Agent",
+   "legacy_key": "freelancing-and-gig-work-gig",
+   "mcp": [
+    "bab2230b-9dd2-4781-a247-a333cb2c1066"
+   ]
+  },
+  {
+   "key": "Maxey1945",
+   "name": "Rate and Records Checker Agent",
+   "legacy_key": "freelancing-and-gig-work-checker",
+   "mcp": [
+    "27973c01-c053-413b-997b-a08064f5b444",
+    "bab2230b-9dd2-4781-a247-a333cb2c1066"
+   ]
+  },
+  {
+   "key": "Maxey1946",
+   "name": "Freelance Business Coach Agent",
+   "legacy_key": "freelancing-and-gig-work-coach",
+   "mcp": [
+    "27973c01-c053-413b-997b-a08064f5b444"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "27973c01-c053-413b-997b-a08064f5b444",
+   "name": "Upwork",
+   "desc": "Upwork connector: find freelance jobs and freelancers, and manage proposals, offers and contracts on Upwork.",
+   "tools": [
+    "upwork__find_jobs",
+    "upwork__find_freelancers",
+    "upwork__find_saved_jobs",
+    "upwork__get_account",
+    "upwork__boost_profile"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "27973c01-c053-413b-997b-a08064f5b444",
+   "origins": [
+    "freelancing-and-gig-work",
+    "human0-skills-library"
+   ]
+  },
+  {
+   "uuid": "2dc67572-c7a2-425e-8ccb-423b3cf29ec4",
+   "name": "Bonsai",
+   "desc": "Bonsai connector: CRM, proposals, contracts, time tracking and invoices for freelancers and consultants.",
+   "tools": [
+    "create_contact",
+    "create_deal",
+    "create_doc",
+    "create_invoice",
+    "create_invoice_item",
+    "create_note"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "2dc67572-c7a2-425e-8ccb-423b3cf29ec4",
+   "origins": [
+    "freelancing-and-gig-work"
+   ]
+  },
+  {
+   "uuid": "bab2230b-9dd2-4781-a247-a333cb2c1066",
+   "name": "Fiverr",
+   "desc": "Fiverr connector: find and hire freelancers, and read sellers' gigs, profiles and reviews.",
+   "tools": [
+    "find_freelancers",
+    "get_seller_profile",
+    "get_seller_reviews_summary",
+    "list_seller_gigs",
+    "list_seller_reviews"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "bab2230b-9dd2-4781-a247-a333cb2c1066",
+   "origins": [
+    "freelancing-and-gig-work"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "27973c01-c053-413b-997b-a08064f5b444",
+  "2dc67572-c7a2-425e-8ccb-423b3cf29ec4",
+  "bab2230b-9dd2-4781-a247-a333cb2c1066"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1944",
+   "mcp": "bab2230b-9dd2-4781-a247-a333cb2c1066",
+   "topic": "freelancing-and-gig-work",
+   "score": 0.2195,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "freelancing-and-gig-work"
+  },
+  {
+   "agent": "Maxey1945",
+   "mcp": "27973c01-c053-413b-997b-a08064f5b444",
+   "topic": "freelancing-and-gig-work",
+   "score": 0.4102,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "freelancing-and-gig-work"
+  },
+  {
+   "agent": "Maxey1945",
+   "mcp": "bab2230b-9dd2-4781-a247-a333cb2c1066",
+   "topic": "freelancing-and-gig-work",
+   "score": 0.2195,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1944",
+    "skill": "fgwk-gig-earnings-planner"
+   },
+   "source_topic": "freelancing-and-gig-work"
+  },
+  {
+   "agent": "Maxey1946",
+   "mcp": "27973c01-c053-413b-997b-a08064f5b444",
+   "topic": "freelancing-and-gig-work",
+   "score": 0.4104,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "freelancing-and-gig-work"
+  }
+ ],
+ "lexicon": {
+  "fgwkratesproposals": "freelance freelancer freelancing rate rates hourly charge charging pricing proposal proposals upwork fiverr client clients portfolio designer writer winning self employed",
+  "fgwkinvoicing": "invoice invoices invoicing paid payment late overdue terms hours income chase unpaid",
+  "fgwkgigdriving": "doordash uber lyft instacart delivery deliveries driver dasher rideshare gig gigs mileage miles expenses tips earnings taxes"
+ },
+ "sources": [
+  "freelancing-and-gig-work"
+ ]
+}

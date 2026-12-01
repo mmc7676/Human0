@@ -1,0 +1,283 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "agentic-systems",
+ "topic": {
+  "id": "mobile-apps-and-browser-extensions",
+  "label": "Mobile Apps and Browser Extensions",
+  "desc": "Mobile Apps and Browser Extensions: iPhone and iPad Apps, Android Apps, Cross-Platform Apps, Browser Extensions and Publishing to App Stores."
+ },
+ "concepts": [
+  {
+   "id": "mabe-android",
+   "label": "Android Apps",
+   "desc": "Building Android apps in Kotlin with Jetpack Compose, the emulator and Android Studio.",
+   "keywords": [
+    "android",
+    "kotlin",
+    "jetpack",
+    "compose",
+    "studio",
+    "emulator",
+    "apk"
+   ],
+   "topic": "mobile-apps-and-browser-extensions",
+   "source": "mobile-apps-and-browser-extensions",
+   "source_topic": "mobile-apps-and-browser-extensions",
+   "related": []
+  },
+  {
+   "id": "mabe-cross-platform",
+   "label": "Cross-Platform Apps",
+   "desc": "React Native, Expo and Flutter apps, push notifications, offline storage and sharing code between iOS and Android.",
+   "keywords": [
+    "react",
+    "native",
+    "expo",
+    "flutter",
+    "cross",
+    "platform",
+    "mobile",
+    "push",
+    "notifications",
+    "notification",
+    "offline",
+    "app",
+    "apps"
+   ],
+   "topic": "mobile-apps-and-browser-extensions",
+   "source": "mobile-apps-and-browser-extensions",
+   "source_topic": "mobile-apps-and-browser-extensions",
+   "related": []
+  },
+  {
+   "id": "mabe-extensions",
+   "label": "Browser Extensions",
+   "desc": "Chrome and Firefox extensions: manifest v3, content scripts, popups, and hiding or changing parts of a website such as YouTube.",
+   "keywords": [
+    "chrome",
+    "extension",
+    "extensions",
+    "firefox",
+    "manifest",
+    "content",
+    "popup",
+    "browser",
+    "hide",
+    "hides",
+    "block",
+    "youtube",
+    "website",
+    "userscript"
+   ],
+   "topic": "mobile-apps-and-browser-extensions",
+   "source": "mobile-apps-and-browser-extensions",
+   "source_topic": "mobile-apps-and-browser-extensions",
+   "related": []
+  },
+  {
+   "id": "mabe-ios",
+   "label": "iPhone and iPad Apps",
+   "desc": "Building iOS apps in Swift and SwiftUI with Xcode: lists, detail screens, navigation, data and TestFlight.",
+   "keywords": [
+    "iphone",
+    "ios",
+    "ipad",
+    "swift",
+    "swiftui",
+    "xcode",
+    "apple",
+    "testflight",
+    "screen",
+    "screens",
+    "navigation",
+    "list",
+    "detail"
+   ],
+   "topic": "mobile-apps-and-browser-extensions",
+   "source": "mobile-apps-and-browser-extensions",
+   "source_topic": "mobile-apps-and-browser-extensions",
+   "related": []
+  },
+  {
+   "id": "mabe-publishing",
+   "label": "Publishing to App Stores",
+   "desc": "Publishing to the App Store, Google Play and the Chrome Web Store: listings, screenshots, review rules, rejections and beta testers.",
+   "keywords": [
+    "publish",
+    "publishing",
+    "store",
+    "play",
+    "review",
+    "release",
+    "screenshots",
+    "listing",
+    "rejected",
+    "rejection",
+    "submit",
+    "beta",
+    "testers",
+    "web"
+   ],
+   "topic": "mobile-apps-and-browser-extensions",
+   "source": "mobile-apps-and-browser-extensions",
+   "source_topic": "mobile-apps-and-browser-extensions",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "mabe-android-app-builder",
+   "concept": "mabe-android",
+   "label": "Android App Builder",
+   "desc": "Builds an Android app in Kotlin with Jetpack Compose screens and navigation.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2022",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2023",
+     "role": "checker"
+    }
+   ],
+   "source": "mobile-apps-and-browser-extensions"
+  },
+  {
+   "id": "mabe-cross-platform-app-builder",
+   "concept": "mabe-cross-platform",
+   "label": "Cross-Platform App Builder",
+   "desc": "Builds a React Native, Expo or Flutter app for iOS and Android with push notifications and offline storage.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2022",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2023",
+     "role": "checker"
+    }
+   ],
+   "source": "mobile-apps-and-browser-extensions"
+  },
+  {
+   "id": "mabe-mobile-framework-chooser",
+   "concept": "mabe-cross-platform",
+   "label": "Mobile Framework Chooser",
+   "desc": "Compares native Swift or Kotlin, React Native, Expo and Flutter for a given app.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2023",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2022",
+     "role": "checker"
+    }
+   ],
+   "source": "mobile-apps-and-browser-extensions"
+  },
+  {
+   "id": "mabe-browser-extension-builder",
+   "concept": "mabe-extensions",
+   "label": "Browser Extension Builder",
+   "desc": "Builds a Chrome or Firefox extension with manifest v3, a content script and a popup, for example to hide YouTube recommendations or block a site.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2022",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2023",
+     "role": "checker"
+    }
+   ],
+   "source": "mobile-apps-and-browser-extensions"
+  },
+  {
+   "id": "mabe-extension-permission-reviewer",
+   "concept": "mabe-extensions",
+   "label": "Extension Permission Reviewer",
+   "desc": "Reviews an extension's permissions and content script scope and trims what it does not need.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2023",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2022",
+     "role": "checker"
+    }
+   ],
+   "source": "mobile-apps-and-browser-extensions"
+  },
+  {
+   "id": "mabe-swiftui-app-builder",
+   "concept": "mabe-ios",
+   "label": "SwiftUI App Builder",
+   "desc": "Builds an iPhone app in SwiftUI with a list screen, a detail screen, navigation and saved data.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2022",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2023",
+     "role": "checker"
+    }
+   ],
+   "source": "mobile-apps-and-browser-extensions"
+  },
+  {
+   "id": "mabe-app-store-submission",
+   "concept": "mabe-publishing",
+   "label": "App Store Submission Checklist",
+   "desc": "Prepares an app or extension for the App Store, Google Play or the Chrome Web Store: listing, screenshots, privacy details and fixes for common rejections.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2023",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2022",
+     "role": "checker"
+    }
+   ],
+   "source": "mobile-apps-and-browser-extensions"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2022",
+   "name": "Mobile and Extension Developer Agent",
+   "legacy_key": "mobile-apps-and-browser-extensions-developer",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2023",
+   "name": "App Review Checker Agent",
+   "legacy_key": "mobile-apps-and-browser-extensions-checker",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "mabeios": "iphone ios ipad swift swiftui xcode apple testflight screen screens navigation list detail",
+  "mabeandroid": "android kotlin jetpack compose studio emulator apk",
+  "mabecrossplatform": "react native expo flutter cross platform mobile push notifications notification offline app apps",
+  "mabeextensions": "chrome extension extensions firefox manifest content popup browser hide hides block youtube website userscript",
+  "mabepublishing": "publish publishing store play review release screenshots listing rejected rejection submit beta testers web"
+ },
+ "sources": [
+  "mobile-apps-and-browser-extensions"
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "summer-camps-and-kids-activities",
+  "label": "Summer Camps and Kids' Activities",
+  "desc": "Summer Camps and Kids' Activities: Summer Day Camps, Sleepaway Camp and After-School Clubs and Classes."
+ },
+ "concepts": [
+  {
+   "id": "sckc-after-school",
+   "label": "After-School Clubs and Classes",
+   "desc": "After-school activities and enrichment: clubs, lessons, scouting and classes, a balanced week and signing up early.",
+   "keywords": [
+    "after",
+    "clubs",
+    "club",
+    "enrichment",
+    "scouts",
+    "scouting",
+    "extracurricular",
+    "signup",
+    "waitlist"
+   ],
+   "topic": "summer-camps-and-kids-activities",
+   "source": "summer-camps-and-kids-activities",
+   "source_topic": "summer-camps-and-kids-activities",
+   "related": []
+  },
+  {
+   "id": "sckc-day-camps",
+   "label": "Summer Day Camps",
+   "desc": "Finding a summer day camp by age, pickup time, cost and theme, such as sports, art, science or coding camps, and covering the weeks between school and camp.",
+   "keywords": [
+    "summer",
+    "camp",
+    "camps",
+    "theme",
+    "coding",
+    "pickup",
+    "registration",
+    "ages",
+    "weeks",
+    "until"
+   ],
+   "topic": "summer-camps-and-kids-activities",
+   "source": "summer-camps-and-kids-activities",
+   "source_topic": "summer-camps-and-kids-activities",
+   "related": []
+  },
+  {
+   "id": "sckc-sleepaway",
+   "label": "Sleepaway Camp",
+   "desc": "Sending a child to sleepaway camp: choosing a camp, the packing list, letters and care packages, and homesickness.",
+   "keywords": [
+    "sleepaway",
+    "camp",
+    "packing",
+    "homesick",
+    "homesickness",
+    "letters",
+    "package",
+    "cabin",
+    "counselor",
+    "daughter",
+    "son"
+   ],
+   "topic": "summer-camps-and-kids-activities",
+   "source": "summer-camps-and-kids-activities",
+   "source_topic": "summer-camps-and-kids-activities",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "sckc-activity-schedule-planner",
+   "concept": "sckc-after-school",
+   "label": "After-School Activity Planner",
+   "desc": "Picks after-school activities by a child's interests and the family's week, without overbooking.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2135",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2136",
+     "role": "checker"
+    }
+   ],
+   "source": "summer-camps-and-kids-activities"
+  },
+  {
+   "id": "sckc-day-camp-finder",
+   "concept": "sckc-day-camps",
+   "label": "Summer Day Camp Finder",
+   "desc": "Compares summer day camps by age, pickup time, cost and theme, and fills the weeks of summer.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2137",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2136",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2135",
+     "role": "support"
+    }
+   ],
+   "source": "summer-camps-and-kids-activities"
+  },
+  {
+   "id": "sckc-camp-packing-list",
+   "concept": "sckc-sleepaway",
+   "label": "Sleepaway Camp Packing List",
+   "desc": "Lists what to pack for sleepaway camp, labeled, and what to leave at home.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2136",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2137",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2135",
+     "role": "support"
+    }
+   ],
+   "source": "summer-camps-and-kids-activities"
+  },
+  {
+   "id": "sckc-homesickness-helper",
+   "concept": "sckc-sleepaway",
+   "label": "Homesickness Helper",
+   "desc": "Helps a parent ready a child for time away at camp and answer homesick letters.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2137",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2136",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2135",
+     "role": "support"
+    }
+   ],
+   "source": "summer-camps-and-kids-activities"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2135",
+   "name": "After-School Activities Agent",
+   "legacy_key": "summer-camps-and-kids-activities-activities",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2136",
+   "name": "Camp Safety and Cost Checker Agent",
+   "legacy_key": "summer-camps-and-kids-activities-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2137",
+   "name": "Kids Camp Planner Agent",
+   "legacy_key": "summer-camps-and-kids-activities-planner",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "sckcdaycamps": "summer camp camps theme coding pickup registration ages weeks until",
+  "sckcsleepaway": "sleepaway camp packing homesick homesickness letters package cabin counselor daughter son",
+  "sckcafterschool": "after clubs club enrichment scouts scouting extracurricular signup waitlist"
+ },
+ "sources": [
+  "summer-camps-and-kids-activities"
+ ]
+}

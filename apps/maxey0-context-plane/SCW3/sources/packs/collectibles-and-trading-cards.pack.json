@@ -1,0 +1,325 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "collectibles-and-trading-cards",
+ "topic": {
+  "id": "collectibles-and-trading-cards",
+  "label": "Collectibles and Trading Cards",
+  "desc": "Identifying, grading and valuing collectibles: sports and game trading cards, set numbers and parallels, condition and grading, prices from sold comparables, spotting fakes, selling safely, and digital card collections."
+ },
+ "concepts": [
+  [
+   "cltc-identification",
+   "Card Identification",
+   "collectibles-and-trading-cards",
+   "Set, year, card number, parallels, inserts, rookies and serial numbering.",
+   [
+    "card",
+    "set",
+    "number",
+    "parallel",
+    "rookie",
+    "serial"
+   ]
+  ],
+  [
+   "cltc-grading",
+   "Condition and Grading",
+   "collectibles-and-trading-cards",
+   "Centering, corners, edges, surface and professional grading.",
+   [
+    "condition",
+    "grade",
+    "centering",
+    "corners",
+    "edges",
+    "surface",
+    "psa",
+    "bgs",
+    "cgc",
+    "graded",
+    "vintage",
+    "worth"
+   ]
+  ],
+  [
+   "cltc-valuation",
+   "Valuation from Sold Comparables",
+   "collectibles-and-trading-cards",
+   "Recent sold prices, population counts and price trends.",
+   [
+    "value",
+    "price",
+    "sold",
+    "comps",
+    "population",
+    "trend",
+    "collection",
+    "pokemon",
+    "magic",
+    "old"
+   ]
+  ],
+  [
+   "cltc-buy-sell",
+   "Buying, Selling and Authenticity",
+   "collectibles-and-trading-cards",
+   "Fakes and alterations, selling channels, fees and shipping protection.",
+   [
+    "authentic",
+    "fake",
+    "counterfeit",
+    "sell",
+    "buy",
+    "shipping"
+   ]
+  ],
+  [
+   "cltc-digital",
+   "Digital Collectibles",
+   "collectibles-and-trading-cards",
+   "Digital trading cards in collecting apps: packs, rarity tiers and supply.",
+   [
+    "digital",
+    "collectible",
+    "app",
+    "pack",
+    "rarity",
+    "supply"
+   ]
+  ],
+  [
+   "cltc-other-collectibles",
+   "Coins, Comics and Memorabilia",
+   "collectibles-and-trading-cards",
+   "Coins, stamps, comic books, sports memorabilia, vinyl records and toys: identifying, grading and valuing them.",
+   [
+    "coin",
+    "stamp",
+    "comic",
+    "memorabilia",
+    "vinyl",
+    "toy"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "cltc-card-identifier",
+   "cltc-identification",
+   "Trading Card Identifier",
+   "Identifies a trading card from its set number, year, parallel and markings.",
+   "procedural",
+   [
+    [
+     "collectibles-and-trading-cards-appraiser",
+     "primary"
+    ],
+    [
+     "collectibles-and-trading-cards-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cltc-condition-grader",
+   "cltc-grading",
+   "Card Condition Grader",
+   "Estimates a card's condition from centering, corners, edges and surface, and whether professional grading is worth it.",
+   "procedural",
+   [
+    [
+     "collectibles-and-trading-cards-checker",
+     "primary"
+    ],
+    [
+     "collectibles-and-trading-cards-appraiser",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cltc-grading-worth-it",
+   "cltc-grading",
+   "Grading Worth-It Calculator",
+   "Decides whether a card, coin or comic is worth sending to PSA, BGS, SGC or CGC for grading, from its raw condition, the fee and the graded value.",
+   "procedural",
+   [
+    [
+     "collectibles-and-trading-cards-appraiser",
+     "primary"
+    ],
+    [
+     "collectibles-and-trading-cards-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cltc-price-estimator",
+   "cltc-valuation",
+   "Collectible Price Estimator",
+   "Prices a collectible trading card from its set number, condition and recent sold comparables.",
+   "procedural",
+   [
+    [
+     "collectibles-and-trading-cards-appraiser",
+     "primary"
+    ],
+    [
+     "collectibles-and-trading-cards-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cltc-collection-tracker",
+   "cltc-valuation",
+   "Collection Value Tracker",
+   "Tracks a collection's value over time from sold prices.",
+   "procedural",
+   [
+    [
+     "collectibles-and-trading-cards-appraiser",
+     "primary"
+    ],
+    [
+     "collectibles-and-trading-cards-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cltc-collection-value-estimator",
+   "cltc-valuation",
+   "Collection Value Estimator",
+   "Estimates what a whole collection of Pokemon, Magic or sports cards is worth and which cards to check first.",
+   "procedural",
+   [
+    [
+     "collectibles-and-trading-cards-appraiser",
+     "primary"
+    ],
+    [
+     "collectibles-and-trading-cards-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cltc-counterfeit-checker",
+   "cltc-buy-sell",
+   "Counterfeit Card Checker",
+   "Lists the signs of a fake or altered card for a given set.",
+   "semantic",
+   [
+    [
+     "collectibles-and-trading-cards-checker",
+     "primary"
+    ],
+    [
+     "collectibles-and-trading-cards-appraiser",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cltc-card-sale-planner",
+   "cltc-buy-sell",
+   "Card Sale Planner",
+   "Picks how to sell a card or a lot, with fees and shipping protection.",
+   "procedural",
+   [
+    [
+     "collectibles-and-trading-cards-appraiser",
+     "primary"
+    ],
+    [
+     "collectibles-and-trading-cards-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cltc-digital-rarity-explainer",
+   "cltc-digital",
+   "Digital Card Rarity Explainer",
+   "Explains rarity tiers and supply for digital trading cards in collecting apps.",
+   "semantic",
+   [
+    [
+     "collectibles-and-trading-cards-appraiser",
+     "primary"
+    ],
+    [
+     "collectibles-and-trading-cards-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cltc-coin-valuer",
+   "cltc-other-collectibles",
+   "Coin Identifier and Valuer",
+   "Identifies a coin by date, mint mark and variety and estimates its value by grade.",
+   "procedural",
+   [
+    [
+     "collectibles-and-trading-cards-appraiser",
+     "primary"
+    ],
+    [
+     "collectibles-and-trading-cards-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cltc-comic-valuer",
+   "cltc-other-collectibles",
+   "Comic Book Valuer",
+   "Identifies a comic's issue, printing and key status and estimates its value by grade.",
+   "procedural",
+   [
+    [
+     "collectibles-and-trading-cards-appraiser",
+     "primary"
+    ],
+    [
+     "collectibles-and-trading-cards-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "collectibles-and-trading-cards-appraiser": "Collectibles Appraiser Agent",
+  "collectibles-and-trading-cards-checker": "Collectibles Checker Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "cltcidentification": "card set number parallel rookie serial",
+  "cltcgrading": "condition grade centering corners edges surface psa bgs cgc graded vintage worth",
+  "cltcvaluation": "value price sold comps population trend collection pokemon magic old",
+  "cltcbuysell": "authentic fake counterfeit sell buy shipping",
+  "cltcdigital": "digital collectible app pack rarity supply",
+  "cltcothercollectibles": "coin stamp comic memorabilia vinyl toy"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-001, 2026-11-27",
+  "broadened": "second pass after held-out routing checks (see gap-log.md)",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "t40"
+  ],
+  "proposed_domain": "sports-games-recreation",
+  "mcp_checked_at": "2026-11-27",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Prices are estimates from recent sales and change quickly."
+ }
+}

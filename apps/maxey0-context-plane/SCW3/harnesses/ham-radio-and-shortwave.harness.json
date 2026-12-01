@@ -1,0 +1,238 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "engineering",
+ "topic": {
+  "id": "ham-radio-and-shortwave",
+  "label": "Ham Radio and Shortwave",
+  "desc": "Ham Radio and Shortwave: Getting a Ham Radio License, Radios, Antennas and Your First Station, Getting On the Air and Emergency Nets and Shortwave and Scanner Listening."
+ },
+ "concepts": [
+  {
+   "id": "hrsw-first-station",
+   "label": "Radios, Antennas and Your First Station",
+   "desc": "Choosing a first handheld or mobile radio, antennas for an apartment, balcony or attic, coax and SWR, and setting up local repeaters.",
+   "keywords": [
+    "ham",
+    "radio",
+    "radios",
+    "handheld",
+    "baofeng",
+    "antenna",
+    "antennas",
+    "coax",
+    "swr",
+    "repeater",
+    "repeaters",
+    "balcony",
+    "attic",
+    "station",
+    "setup"
+   ],
+   "topic": "ham-radio-and-shortwave",
+   "source": "ham-radio-and-shortwave",
+   "source_topic": "ham-radio-and-shortwave",
+   "related": []
+  },
+  {
+   "id": "hrsw-license-exam",
+   "label": "Getting a Ham Radio License",
+   "desc": "Studying for the amateur radio Technician, General or Extra exam with the question pool and practice tests, finding an exam session, and getting a call sign.",
+   "keywords": [
+    "ham",
+    "amateur",
+    "radio",
+    "license",
+    "technician",
+    "exam",
+    "callsign",
+    "fcc",
+    "study"
+   ],
+   "topic": "ham-radio-and-shortwave",
+   "source": "ham-radio-and-shortwave",
+   "source_topic": "ham-radio-and-shortwave",
+   "related": []
+  },
+  {
+   "id": "hrsw-on-the-air",
+   "label": "Getting On the Air and Emergency Nets",
+   "desc": "Making a first contact, checking into a net, logging contacts, parks on the air, and emergency communication groups.",
+   "keywords": [
+    "qso",
+    "net",
+    "nets",
+    "pota",
+    "ares",
+    "emcomm",
+    "contact",
+    "contacts",
+    "etiquette",
+    "logbook",
+    "air",
+    "ham"
+   ],
+   "topic": "ham-radio-and-shortwave",
+   "source": "ham-radio-and-shortwave",
+   "source_topic": "ham-radio-and-shortwave",
+   "related": []
+  },
+  {
+   "id": "hrsw-shortwave",
+   "label": "Shortwave and Scanner Listening",
+   "desc": "Listening to shortwave broadcasts, weather and aviation on a scanner, and software-defined radio without a license.",
+   "keywords": [
+    "shortwave",
+    "scanner",
+    "scanners",
+    "sdr",
+    "listening",
+    "listen",
+    "broadcast",
+    "broadcasts",
+    "receiver",
+    "aviation"
+   ],
+   "topic": "ham-radio-and-shortwave",
+   "source": "ham-radio-and-shortwave",
+   "source_topic": "ham-radio-and-shortwave",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "hrsw-first-radio-picker",
+   "concept": "hrsw-first-station",
+   "label": "First Radio Picker",
+   "desc": "Picks a first handheld or mobile ham radio and how to set it up for local repeaters.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1958",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1959",
+     "role": "checker"
+    }
+   ],
+   "source": "ham-radio-and-shortwave"
+  },
+  {
+   "id": "hrsw-small-space-antenna-planner",
+   "concept": "hrsw-first-station",
+   "label": "Small-Space Antenna Planner",
+   "desc": "Plans a ham antenna that fits an apartment, balcony or attic, and how to check SWR.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1958",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1959",
+     "role": "checker"
+    }
+   ],
+   "source": "ham-radio-and-shortwave"
+  },
+  {
+   "id": "hrsw-ham-license-study-plan",
+   "concept": "hrsw-license-exam",
+   "label": "Ham License Study Plan",
+   "desc": "Plans study for the Technician exam with the question pool, practice tests and how to find an exam session.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1960",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1959",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1958",
+     "role": "support"
+    }
+   ],
+   "source": "ham-radio-and-shortwave"
+  },
+  {
+   "id": "hrsw-first-contact-coach",
+   "concept": "hrsw-on-the-air",
+   "label": "First Contact Coach",
+   "desc": "Walks through calling CQ or checking into a net for the first time, and logging the contact.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1960",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1959",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1958",
+     "role": "support"
+    }
+   ],
+   "source": "ham-radio-and-shortwave"
+  },
+  {
+   "id": "hrsw-shortwave-listening-guide",
+   "concept": "hrsw-shortwave",
+   "label": "Shortwave Listening Guide",
+   "desc": "Explains how to pick a receiver or SDR and find shortwave, weather and aviation broadcasts.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1960",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1959",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1958",
+     "role": "support"
+    }
+   ],
+   "source": "ham-radio-and-shortwave"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1958",
+   "name": "Antenna and Station Agent",
+   "legacy_key": "ham-radio-and-shortwave-tech",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1959",
+   "name": "License Rules Checker Agent",
+   "legacy_key": "ham-radio-and-shortwave-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1960",
+   "name": "Ham Radio Mentor Agent",
+   "legacy_key": "ham-radio-and-shortwave-elmer",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "hrswlicenseexam": "ham amateur radio license technician exam callsign fcc study",
+  "hrswfirststation": "ham radio radios handheld baofeng antenna antennas coax swr repeater repeaters balcony attic station setup",
+  "hrswontheair": "qso net nets pota ares emcomm contact contacts etiquette logbook air ham",
+  "hrswshortwave": "shortwave scanner scanners sdr listening listen broadcast broadcasts receiver aviation"
+ },
+ "sources": [
+  "ham-radio-and-shortwave"
+ ]
+}

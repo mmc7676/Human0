@@ -1,0 +1,216 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "humanities-arts",
+ "topic": {
+  "id": "tarot-astrology-and-fortune-telling",
+  "label": "Tarot, Astrology and Fortune Telling",
+  "desc": "Tarot, Astrology and Fortune Telling: Zodiac Signs and Birth Charts, Tarot Cards and Spreads and Numerology, Palmistry and Other Traditions."
+ },
+ "concepts": [
+  {
+   "id": "tafo-astrology",
+   "label": "Zodiac Signs and Birth Charts",
+   "desc": "Western astrology: the twelve zodiac signs, sun, moon and rising signs, reading a birth chart and its houses, horoscopes and compatibility between signs.",
+   "keywords": [
+    "astrology",
+    "zodiac",
+    "sign",
+    "signs",
+    "sun",
+    "moon",
+    "rising",
+    "chart",
+    "houses",
+    "horoscope",
+    "scorpio",
+    "leo",
+    "aries",
+    "gemini",
+    "virgo",
+    "compatibility",
+    "traits"
+   ],
+   "topic": "tarot-astrology-and-fortune-telling",
+   "source": "tarot-astrology-and-fortune-telling",
+   "source_topic": "tarot-astrology-and-fortune-telling",
+   "related": []
+  },
+  {
+   "id": "tafo-divination",
+   "label": "Numerology, Palmistry and Other Traditions",
+   "desc": "Other divination and folk traditions: numerology, palm reading, the I Ching, runes and the animals of the Chinese zodiac, with their history.",
+   "keywords": [
+    "numerology",
+    "palm",
+    "palmistry",
+    "ching",
+    "runes",
+    "divination",
+    "fortune",
+    "telling",
+    "folk"
+   ],
+   "topic": "tarot-astrology-and-fortune-telling",
+   "source": "tarot-astrology-and-fortune-telling",
+   "source_topic": "tarot-astrology-and-fortune-telling",
+   "related": []
+  },
+  {
+   "id": "tafo-tarot",
+   "label": "Tarot Cards and Spreads",
+   "desc": "Tarot as a practice: the major and minor arcana, card meanings such as the Tower or Death, reversed cards, and three-card and Celtic cross spreads.",
+   "keywords": [
+    "tarot",
+    "tower",
+    "arcana",
+    "major",
+    "reversed",
+    "celtic",
+    "cross",
+    "meaning",
+    "meanings",
+    "reading"
+   ],
+   "topic": "tarot-astrology-and-fortune-telling",
+   "source": "tarot-astrology-and-fortune-telling",
+   "source_topic": "tarot-astrology-and-fortune-telling",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "tafo-birth-chart-reader",
+   "concept": "tafo-astrology",
+   "label": "Birth Chart Reader",
+   "desc": "Explains the sun, moon and rising signs and houses in an astrology birth chart, as the tradition reads them.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2147",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2148",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2149",
+     "role": "support"
+    }
+   ],
+   "source": "tarot-astrology-and-fortune-telling"
+  },
+  {
+   "id": "tafo-sign-traits-guide",
+   "concept": "tafo-astrology",
+   "label": "Zodiac Sign Traits Guide",
+   "desc": "Describes the traits astrology gives each zodiac sign and how signs pair up.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2148",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2147",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2149",
+     "role": "support"
+    }
+   ],
+   "source": "tarot-astrology-and-fortune-telling"
+  },
+  {
+   "id": "tafo-divination-history-guide",
+   "concept": "tafo-divination",
+   "label": "Divination Traditions Guide",
+   "desc": "Explains numerology, palm reading, the I Ching, runes and the Chinese zodiac, and where each comes from.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2149",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2148",
+     "role": "checker"
+    }
+   ],
+   "source": "tarot-astrology-and-fortune-telling"
+  },
+  {
+   "id": "tafo-tarot-card-meaning-guide",
+   "concept": "tafo-tarot",
+   "label": "Tarot Card Meaning Guide",
+   "desc": "Gives a tarot card's traditional upright and reversed meanings.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2147",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2148",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2149",
+     "role": "support"
+    }
+   ],
+   "source": "tarot-astrology-and-fortune-telling"
+  },
+  {
+   "id": "tafo-tarot-spread-guide",
+   "concept": "tafo-tarot",
+   "label": "Tarot Spread Guide",
+   "desc": "Lays out simple tarot spreads and what each position stands for.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2149",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2148",
+     "role": "checker"
+    }
+   ],
+   "source": "tarot-astrology-and-fortune-telling"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2147",
+   "name": "Astrology and Tarot Guide Agent",
+   "legacy_key": "tarot-astrology-and-fortune-telling-reader",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2148",
+   "name": "Claims and Context Checker Agent",
+   "legacy_key": "tarot-astrology-and-fortune-telling-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2149",
+   "name": "Divination History Agent",
+   "legacy_key": "tarot-astrology-and-fortune-telling-history",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "tafoastrology": "astrology zodiac sign signs sun moon rising chart houses horoscope scorpio leo aries gemini virgo compatibility traits",
+  "tafotarot": "tarot tower arcana major reversed celtic cross meaning meanings reading",
+  "tafodivination": "numerology palm palmistry ching runes divination fortune telling folk"
+ },
+ "sources": [
+  "tarot-astrology-and-fortune-telling"
+ ]
+}

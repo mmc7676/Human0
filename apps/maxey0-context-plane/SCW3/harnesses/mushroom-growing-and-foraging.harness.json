@@ -1,0 +1,234 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "life-health-mind",
+ "topic": {
+  "id": "mushroom-growing-and-foraging",
+  "label": "Mushroom Growing and Foraging",
+  "desc": "Mushroom Growing and Foraging: Mushroom Identification, Foraging Safety and Rules, Wild Berries and Plants and Growing Mushrooms at Home."
+ },
+ "concepts": [
+  {
+   "id": "mgfr-foraging",
+   "label": "Foraging Safety and Rules",
+   "desc": "Foraging safely: where it's allowed, permits, ethics, gear, and joining a local mycological society.",
+   "keywords": [
+    "forage",
+    "foraging",
+    "wild",
+    "safely",
+    "safe",
+    "permit",
+    "permits",
+    "rules",
+    "society",
+    "season",
+    "fall",
+    "woods",
+    "basket"
+   ],
+   "topic": "mushroom-growing-and-foraging",
+   "source": "mushroom-growing-and-foraging",
+   "source_topic": "mushroom-growing-and-foraging",
+   "related": []
+  },
+  {
+   "id": "mgfr-growing",
+   "label": "Growing Mushrooms at Home",
+   "desc": "Growing oyster, lion's mane and other mushrooms at home from kits or spawn on straw, sawdust or logs: substrate, humidity and fruiting.",
+   "keywords": [
+    "grow",
+    "growing",
+    "oyster",
+    "lion",
+    "mane",
+    "shiitake",
+    "kit",
+    "kits",
+    "spawn",
+    "straw",
+    "sawdust",
+    "logs",
+    "substrate",
+    "humidity",
+    "fruiting",
+    "pasteurize"
+   ],
+   "topic": "mushroom-growing-and-foraging",
+   "source": "mushroom-growing-and-foraging",
+   "source_topic": "mushroom-growing-and-foraging",
+   "related": []
+  },
+  {
+   "id": "mgfr-identification",
+   "label": "Mushroom Identification",
+   "desc": "Telling mushrooms apart by cap, gills, stem, spore print and habitat, and the deadly look-alikes such as death caps.",
+   "keywords": [
+    "mushroom",
+    "mushrooms",
+    "fungi",
+    "fungus",
+    "identify",
+    "identification",
+    "cap",
+    "gills",
+    "stem",
+    "spore",
+    "print",
+    "lookalike",
+    "lookalikes",
+    "poisonous",
+    "toxic",
+    "death",
+    "chanterelle",
+    "morel"
+   ],
+   "topic": "mushroom-growing-and-foraging",
+   "source": "mushroom-growing-and-foraging",
+   "source_topic": "mushroom-growing-and-foraging",
+   "related": []
+  },
+  {
+   "id": "mgfr-wild-plants",
+   "label": "Wild Berries and Plants",
+   "desc": "Wild berries, greens and herbs, which are safe and which are poisonous look-alikes.",
+   "keywords": [
+    "berry",
+    "berries",
+    "plant",
+    "plants",
+    "greens",
+    "herbs",
+    "edible",
+    "eat",
+    "hike",
+    "trail",
+    "blackberry",
+    "elderberry",
+    "nettle"
+   ],
+   "topic": "mushroom-growing-and-foraging",
+   "source": "mushroom-growing-and-foraging",
+   "source_topic": "mushroom-growing-and-foraging",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "mgfr-foraging-trip-planner",
+   "concept": "mgfr-foraging",
+   "label": "Foraging Trip Planner",
+   "desc": "Plans a foraging outing: where it's allowed, season, gear and how to bring finds to an expert.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2033",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2034",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2035",
+     "role": "support"
+    }
+   ],
+   "source": "mushroom-growing-and-foraging"
+  },
+  {
+   "id": "mgfr-oyster-mushroom-grow-plan",
+   "concept": "mgfr-growing",
+   "label": "Oyster Mushroom Grow Plan",
+   "desc": "Plans growing oyster mushrooms on straw: pasteurizing, spawning, humidity and harvest.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2035",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2034",
+     "role": "checker"
+    }
+   ],
+   "source": "mushroom-growing-and-foraging"
+  },
+  {
+   "id": "mgfr-mushroom-id-checklist",
+   "concept": "mgfr-identification",
+   "label": "Mushroom Identification Checklist",
+   "desc": "Lists the features to record and the look-alikes to rule out, and says to get an expert to confirm before eating.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2034",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2033",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2035",
+     "role": "support"
+    }
+   ],
+   "source": "mushroom-growing-and-foraging"
+  },
+  {
+   "id": "mgfr-wild-berry-safety-guide",
+   "concept": "mgfr-wild-plants",
+   "label": "Wild Berry Safety Guide",
+   "desc": "Explains common wild berries and their poisonous look-alikes, and to eat none without an expert's confirmation.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2034",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2033",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2035",
+     "role": "support"
+    }
+   ],
+   "source": "mushroom-growing-and-foraging"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2033",
+   "name": "Foraging Guide Agent",
+   "legacy_key": "mushroom-growing-and-foraging-forager",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2034",
+   "name": "Identification Safety Checker Agent",
+   "legacy_key": "mushroom-growing-and-foraging-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2035",
+   "name": "Mushroom Grower Agent",
+   "legacy_key": "mushroom-growing-and-foraging-grower",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "mgfridentification": "mushroom mushrooms fungi fungus identify identification cap gills stem spore print lookalike lookalikes poisonous toxic death chanterelle morel",
+  "mgfrforaging": "forage foraging wild safely safe permit permits rules society season fall woods basket",
+  "mgfrwildplants": "berry berries plant plants greens herbs edible eat hike trail blackberry elderberry nettle",
+  "mgfrgrowing": "grow growing oyster lion mane shiitake kit kits spawn straw sawdust logs substrate humidity fruiting pasteurize"
+ },
+ "sources": [
+  "mushroom-growing-and-foraging"
+ ]
+}

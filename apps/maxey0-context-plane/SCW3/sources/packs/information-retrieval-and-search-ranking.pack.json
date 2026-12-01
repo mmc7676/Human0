@@ -1,0 +1,288 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "information-retrieval-and-search-ranking",
+ "topic": {
+  "id": "information-retrieval-and-search-ranking",
+  "label": "Information Retrieval and Search Ranking",
+  "desc": "Finding and ranking documents for a query: inverted indexes, BM25 and TF-IDF, dense embedding retrieval, hybrid ranking and score fusion, reranking, and evaluation with recall at k, MRR and nDCG."
+ },
+ "concepts": [
+  [
+   "irsr-lexical",
+   "Lexical Retrieval with BM25 and TF-IDF",
+   "information-retrieval-and-search-ranking",
+   "Inverted indexes, tokenizers, stop words, stemming, TF-IDF and BM25 scoring.",
+   [
+    "bm25",
+    "tfidf",
+    "inverted",
+    "index",
+    "tokenizer",
+    "stemming",
+    "search",
+    "boost",
+    "synonyms",
+    "typo",
+    "site"
+   ]
+  ],
+  [
+   "irsr-dense",
+   "Dense Embedding Retrieval",
+   "information-retrieval-and-search-ranking",
+   "Embedding documents and queries, approximate nearest neighbor indexes and cosine similarity.",
+   [
+    "embedding",
+    "dense",
+    "vector",
+    "cosine",
+    "nearest",
+    "neighbor",
+    "semantic",
+    "knowledge",
+    "base",
+    "articles"
+   ]
+  ],
+  [
+   "irsr-hybrid",
+   "Hybrid Ranking and Score Fusion",
+   "information-retrieval-and-search-ranking",
+   "Combining lexical and dense scores by weighted sum or reciprocal rank fusion, and adding a reranking stage.",
+   [
+    "hybrid",
+    "fusion",
+    "weight",
+    "reciprocal",
+    "rank",
+    "reranking"
+   ]
+  ],
+  [
+   "irsr-evaluation",
+   "Retrieval Evaluation",
+   "information-retrieval-and-search-ranking",
+   "Labeled query sets, relevance judgments, recall at k, precision, MRR and nDCG.",
+   [
+    "recall",
+    "precision",
+    "mrr",
+    "ndcg",
+    "relevance",
+    "judgment"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "irsr-bm25-index-builder",
+   "irsr-lexical",
+   "BM25 Index Builder",
+   "Builds an inverted index with BM25 or TF-IDF scoring for a document collection, with tokenizer and stop-word choices.",
+   "procedural",
+   [
+    [
+     "information-retrieval-and-search-ranking-engineer",
+     "primary"
+    ],
+    [
+     "information-retrieval-and-search-ranking-evaluator",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "irsr-lexical-match-debugger",
+   "irsr-lexical",
+   "Lexical Match Debugger",
+   "Explains term by term why a query matched or missed a document under TF-IDF or BM25.",
+   "procedural",
+   [
+    [
+     "information-retrieval-and-search-ranking-engineer",
+     "primary"
+    ],
+    [
+     "information-retrieval-and-search-ranking-evaluator",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "irsr-site-search-tuner",
+   "irsr-lexical",
+   "Site Search Relevance Tuner",
+   "Tunes field boosts, BM25 k1 and b, synonyms and typo tolerance when a site or product search returns the wrong results first.",
+   "procedural",
+   [
+    [
+     "information-retrieval-and-search-ranking-engineer",
+     "primary"
+    ],
+    [
+     "information-retrieval-and-search-ranking-evaluator",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "irsr-embedding-index-builder",
+   "irsr-dense",
+   "Embedding Index Builder",
+   "Embeds documents, stores the vectors in an approximate nearest neighbor index and queries it by cosine similarity.",
+   "procedural",
+   [
+    [
+     "information-retrieval-and-search-ranking-engineer",
+     "primary"
+    ],
+    [
+     "information-retrieval-and-search-ranking-evaluator",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "irsr-embedding-model-chooser",
+   "irsr-dense",
+   "Embedding Model Chooser",
+   "Compares embedding models by language coverage, dimension, cost and retrieval quality.",
+   "semantic",
+   [
+    [
+     "information-retrieval-and-search-ranking-engineer",
+     "primary"
+    ],
+    [
+     "information-retrieval-and-search-ranking-evaluator",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "irsr-semantic-search-builder",
+   "irsr-dense",
+   "Semantic Search Builder",
+   "Sets up semantic search over documents, help articles or a knowledge base so people find answers in their own words.",
+   "procedural",
+   [
+    [
+     "information-retrieval-and-search-ranking-engineer",
+     "primary"
+    ],
+    [
+     "information-retrieval-and-search-ranking-evaluator",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "irsr-hybrid-ranker-builder",
+   "irsr-hybrid",
+   "Hybrid Ranker Builder",
+   "Builds a hybrid TF-IDF or BM25 and dense embedding search ranker by weighted sum or reciprocal rank fusion and tunes the weight.",
+   "procedural",
+   [
+    [
+     "information-retrieval-and-search-ranking-engineer",
+     "primary"
+    ],
+    [
+     "information-retrieval-and-search-ranking-evaluator",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "irsr-reranker-planner",
+   "irsr-hybrid",
+   "Reranker Planner",
+   "Adds a cross-encoder or model reranking stage on the top candidates and measures what it changes.",
+   "procedural",
+   [
+    [
+     "information-retrieval-and-search-ranking-engineer",
+     "primary"
+    ],
+    [
+     "information-retrieval-and-search-ranking-evaluator",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "irsr-recall-at-k-evaluator",
+   "irsr-evaluation",
+   "Recall at K Evaluator",
+   "Measures recall at 10, MRR and nDCG for a ranker against a labeled set of queries and relevant documents.",
+   "procedural",
+   [
+    [
+     "information-retrieval-and-search-ranking-evaluator",
+     "primary"
+    ],
+    [
+     "information-retrieval-and-search-ranking-engineer",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "irsr-relevance-set-builder",
+   "irsr-evaluation",
+   "Relevance Test Set Builder",
+   "Builds a test set of queries with judged relevant results, including hard negatives and queries with no answer.",
+   "procedural",
+   [
+    [
+     "information-retrieval-and-search-ranking-evaluator",
+     "primary"
+    ],
+    [
+     "information-retrieval-and-search-ranking-engineer",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "information-retrieval-and-search-ranking-engineer": "Search Engineer Agent",
+  "information-retrieval-and-search-ranking-evaluator": "Retrieval Evaluator Agent"
+ },
+ "mcp": [
+  [
+   "Redis MCP",
+   null,
+   "Redis official MCP server: store, read and search data in Redis, including vector search over embeddings.",
+   [],
+   "web-listed",
+   "https://github.com/redis/mcp-redis (git ls-remote, 2026-11-27)"
+  ]
+ ],
+ "lexicon": {
+  "irsrlexical": "bm25 tfidf inverted index tokenizer stemming search boost synonyms typo site",
+  "irsrdense": "embedding dense vector cosine nearest neighbor semantic knowledge base articles",
+  "irsrhybrid": "hybrid fusion weight reciprocal rank reranking",
+  "irsrevaluation": "recall precision mrr ndcg relevance judgment"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-001, 2026-11-27",
+  "broadened": "second pass after held-out routing checks (see gap-log.md)",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "t05"
+  ],
+  "proposed_domain": "data-science",
+  "mcp_checked_at": "2026-11-27",
+  "mcp_notes": {
+   "Redis MCP": "https://github.com/redis/mcp-redis (git ls-remote, 2026-11-27)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action."
+ }
+}

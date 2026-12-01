@@ -1,0 +1,392 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "interior-design-and-home-decor",
+  "label": "Interior Design and Home Decor",
+  "desc": "Interior Design and Home Decor: Paint Colors and Palettes, Furniture Layout and Small Spaces, Lighting, Style, Decor and Art and Budget Makeovers and Sourcing."
+ },
+ "concepts": [
+  {
+   "id": "idhd-color",
+   "label": "Paint Colors and Palettes",
+   "desc": "Choosing wall and trim colors, accents, undertones, sheen and swatches for a room's light.",
+   "keywords": [
+    "paint",
+    "color",
+    "colors",
+    "colour",
+    "palette",
+    "palettes",
+    "wall",
+    "walls",
+    "accent",
+    "neutral",
+    "undertone",
+    "undertones",
+    "sheen",
+    "swatch",
+    "swatches",
+    "trim",
+    "dark"
+   ],
+   "topic": "interior-design-and-home-decor",
+   "source": "interior-design-and-home-decor",
+   "source_topic": "interior-design-and-home-decor",
+   "related": []
+  },
+  {
+   "id": "idhd-layout",
+   "label": "Furniture Layout and Small Spaces",
+   "desc": "Arranging a living room or bedroom: sofa, bed, dresser, rug and table placement, walkways, focal points, and cramped or awkward rooms and studios.",
+   "keywords": [
+    "layout",
+    "arrange",
+    "arranging",
+    "furniture",
+    "sofa",
+    "couch",
+    "rug",
+    "living",
+    "room",
+    "rooms",
+    "bedroom",
+    "dresser",
+    "small",
+    "cramped",
+    "apartment",
+    "studio",
+    "space",
+    "spaces",
+    "awkward"
+   ],
+   "topic": "interior-design-and-home-decor",
+   "source": "interior-design-and-home-decor",
+   "source_topic": "interior-design-and-home-decor",
+   "related": []
+  },
+  {
+   "id": "idhd-lighting",
+   "label": "Lighting",
+   "desc": "Ambient, task and accent lighting, lamps, pendants and sconces, bulb color temperature, and brightening a dark room.",
+   "keywords": [
+    "lighting",
+    "light",
+    "lights",
+    "lamp",
+    "lamps",
+    "dim",
+    "bulb",
+    "bulbs",
+    "natural",
+    "window",
+    "windows",
+    "overhead",
+    "pendant",
+    "sconce",
+    "sconces",
+    "brighten",
+    "brighter"
+   ],
+   "topic": "interior-design-and-home-decor",
+   "source": "interior-design-and-home-decor",
+   "source_topic": "interior-design-and-home-decor",
+   "related": []
+  },
+  {
+   "id": "idhd-makeovers",
+   "label": "Budget Makeovers and Sourcing",
+   "desc": "Refreshing a room on a budget: what to keep, paint, buy secondhand or swap, and finding affordable pieces.",
+   "keywords": [
+    "budget",
+    "makeover",
+    "refresh",
+    "redo",
+    "thrift",
+    "secondhand",
+    "ikea",
+    "affordable",
+    "cheap",
+    "sourcing",
+    "pieces"
+   ],
+   "topic": "interior-design-and-home-decor",
+   "source": "interior-design-and-home-decor",
+   "source_topic": "interior-design-and-home-decor",
+   "related": []
+  },
+  {
+   "id": "idhd-style",
+   "label": "Style, Decor and Art",
+   "desc": "Decor styles such as modern, farmhouse, boho, minimalist and mid-century, art and gallery walls, curtains, pillows and styling shelves.",
+   "keywords": [
+    "style",
+    "styles",
+    "decor",
+    "decorate",
+    "decorating",
+    "modern",
+    "farmhouse",
+    "boho",
+    "minimalist",
+    "century",
+    "art",
+    "gallery",
+    "curtains",
+    "pillows",
+    "styling",
+    "aesthetic",
+    "cozy"
+   ],
+   "topic": "interior-design-and-home-decor",
+   "source": "interior-design-and-home-decor",
+   "source_topic": "interior-design-and-home-decor",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "idhd-paint-color-picker",
+   "concept": "idhd-color",
+   "label": "Paint Color Picker",
+   "desc": "Picks wall colors and an accent for a room by its light, size and furniture, with undertones and sheen.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1994",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1995",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1996",
+     "role": "support"
+    }
+   ],
+   "source": "interior-design-and-home-decor"
+  },
+  {
+   "id": "idhd-room-palette-builder",
+   "concept": "idhd-color",
+   "label": "Room Palette Builder",
+   "desc": "Builds a color palette across walls, trim, textiles and decor for one room or a whole home.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1994",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1995",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1996",
+     "role": "support"
+    }
+   ],
+   "source": "interior-design-and-home-decor"
+  },
+  {
+   "id": "idhd-furniture-layout-planner",
+   "concept": "idhd-layout",
+   "label": "Furniture Layout Planner",
+   "desc": "Plans where the sofa, bed, dresser, rug and tables go, with walkways and a focal point, and fits furniture into small or awkward rooms.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1995",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1994",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1996",
+     "role": "support"
+    }
+   ],
+   "source": "interior-design-and-home-decor"
+  },
+  {
+   "id": "idhd-small-space-planner",
+   "concept": "idhd-layout",
+   "label": "Small Space and Storage Planner",
+   "desc": "Makes a small apartment or studio feel larger with multi-use furniture, storage and zones.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1994",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1995",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1996",
+     "role": "support"
+    }
+   ],
+   "source": "interior-design-and-home-decor"
+  },
+  {
+   "id": "idhd-lighting-plan-builder",
+   "concept": "idhd-lighting",
+   "label": "Lighting Plan Builder",
+   "desc": "Layers ambient, task and accent lighting, picks bulbs by color temperature, and brightens a dark room.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1994",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1995",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1996",
+     "role": "support"
+    }
+   ],
+   "source": "interior-design-and-home-decor"
+  },
+  {
+   "id": "idhd-room-makeover-planner",
+   "concept": "idhd-makeovers",
+   "label": "Room Makeover Planner",
+   "desc": "Plans a room refresh on a budget: what to keep, paint, buy secondhand or swap, in priority order, with options a renter can undo.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1996",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1995",
+     "role": "checker"
+    }
+   ],
+   "source": "interior-design-and-home-decor"
+  },
+  {
+   "id": "idhd-gallery-wall-planner",
+   "concept": "idhd-style",
+   "label": "Art and Gallery Wall Planner",
+   "desc": "Plans art sizes, hanging heights and gallery wall layouts.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1994",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1995",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1996",
+     "role": "support"
+    }
+   ],
+   "source": "interior-design-and-home-decor"
+  },
+  {
+   "id": "idhd-style-finder",
+   "concept": "idhd-style",
+   "label": "Decor Style Finder",
+   "desc": "Names a decor style from photos or likes, and lists pieces that fit it.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1996",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1995",
+     "role": "checker"
+    }
+   ],
+   "source": "interior-design-and-home-decor"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1994",
+   "name": "Interior Design Agent",
+   "legacy_key": "interior-design-and-home-decor-designer",
+   "mcp": [
+    "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c"
+   ]
+  },
+  {
+   "key": "Maxey1995",
+   "name": "Room Layout Checker Agent",
+   "legacy_key": "interior-design-and-home-decor-checker",
+   "mcp": [
+    "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c"
+   ]
+  },
+  {
+   "key": "Maxey1996",
+   "name": "Decor Sourcing Agent",
+   "legacy_key": "interior-design-and-home-decor-shopper",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c",
+   "name": "Trimble SketchUp",
+   "desc": "Trimble SketchUp connector: create and iterate 3D models in SketchUp, such as furniture and rooms.",
+   "tools": [
+    "build_model",
+    "get_docs",
+    "save_model"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c",
+   "origins": [
+    "interior-design-and-home-decor",
+    "woodworking-and-diy-furniture"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1994",
+   "mcp": "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c",
+   "topic": "interior-design-and-home-decor",
+   "score": 0.1256,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "interior-design-and-home-decor"
+  },
+  {
+   "agent": "Maxey1995",
+   "mcp": "b982ecd1-ee51-45f0-99d9-9330a0dd8b0c",
+   "topic": "interior-design-and-home-decor",
+   "score": 0.1472,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "interior-design-and-home-decor"
+  }
+ ],
+ "lexicon": {
+  "idhdcolor": "paint color colors colour palette palettes wall walls accent neutral undertone undertones sheen swatch swatches trim dark",
+  "idhdlayout": "layout arrange arranging furniture sofa couch rug living room rooms bedroom dresser small cramped apartment studio space spaces awkward",
+  "idhdlighting": "lighting light lights lamp lamps dim bulb bulbs natural window windows overhead pendant sconce sconces brighten brighter",
+  "idhdstyle": "style styles decor decorate decorating modern farmhouse boho minimalist century art gallery curtains pillows styling aesthetic cozy",
+  "idhdmakeovers": "budget makeover refresh redo thrift secondhand ikea affordable cheap sourcing pieces"
+ },
+ "sources": [
+  "interior-design-and-home-decor"
+ ]
+}

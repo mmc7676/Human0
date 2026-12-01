@@ -1,0 +1,239 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "aquariums-and-reptiles",
+ "topic": {
+  "id": "aquariums-and-reptiles",
+  "label": "Aquariums and Reptiles",
+  "desc": "Keeping fish and reptiles: setting up and cycling a freshwater aquarium, choosing fish, fixing water problems and sick fish, and housing and feeding reptiles."
+ },
+ "concepts": [
+  [
+   "aqrp-freshwater-setup",
+   "Setting Up a Freshwater Aquarium",
+   "aquariums-and-reptiles",
+   "Setting up a freshwater tank: size, filter, heater, gravel and plants, cycling the tank before adding fish, and stocking fish that get along.",
+   [
+    "aquarium",
+    "aquariums",
+    "tank",
+    "freshwater",
+    "fish",
+    "filter",
+    "heater",
+    "gravel",
+    "substrate",
+    "cycle",
+    "cycling",
+    "stocking",
+    "tetra",
+    "guppy",
+    "betta",
+    "gallon",
+    "gallons",
+    "adding"
+   ]
+  ],
+  [
+   "aqrp-water-quality",
+   "Water Problems and Sick Fish",
+   "aquariums-and-reptiles",
+   "Cloudy or green water, algae, ammonia spikes, water changes and test kits, and signs of sick fish such as ich, fin rot or gasping at the surface.",
+   [
+    "cloudy",
+    "algae",
+    "ammonia",
+    "nitrite",
+    "nitrate",
+    "kit",
+    "change",
+    "changes",
+    "sick",
+    "ich",
+    "fin",
+    "rot",
+    "gasping",
+    "dying",
+    "surface",
+    "water"
+   ]
+  ],
+  [
+   "aqrp-reptiles",
+   "Reptiles and Amphibians",
+   "aquariums-and-reptiles",
+   "Keeping a leopard gecko, bearded dragon, snake, turtle or frog: enclosure setup, heat and UVB lighting, humidity, feeding insects and handling.",
+   [
+    "reptile",
+    "reptiles",
+    "gecko",
+    "leopard",
+    "bearded",
+    "dragon",
+    "snake",
+    "snakes",
+    "turtle",
+    "tortoise",
+    "frog",
+    "amphibian",
+    "enclosure",
+    "terrarium",
+    "uvb",
+    "basking",
+    "humidity",
+    "crickets",
+    "insects"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "aqrp-tank-cycling-guide",
+   "aqrp-freshwater-setup",
+   "Tank Cycling Guide",
+   "Walks through cycling a new tank and testing ammonia, nitrite and nitrate until it is safe to add fish.",
+   "procedural",
+   [
+    [
+     "aquariums-and-reptiles-keeper",
+     "primary"
+    ],
+    [
+     "aquariums-and-reptiles-checker",
+     "checker"
+    ],
+    [
+     "aquariums-and-reptiles-herp",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "aqrp-fish-stocking-planner",
+   "aqrp-freshwater-setup",
+   "Fish Stocking Planner",
+   "Plans which fish and how many fit a tank by size and temperament.",
+   "semantic",
+   [
+    [
+     "aquariums-and-reptiles-keeper",
+     "primary"
+    ],
+    [
+     "aquariums-and-reptiles-checker",
+     "checker"
+    ],
+    [
+     "aquariums-and-reptiles-herp",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "aqrp-aquarium-water-troubleshooter",
+   "aqrp-water-quality",
+   "Aquarium Water Troubleshooter",
+   "Finds why tank water is cloudy, green or smelly from test results and fixes it with water changes and filter care.",
+   "procedural",
+   [
+    [
+     "aquariums-and-reptiles-checker",
+     "primary"
+    ],
+    [
+     "aquariums-and-reptiles-keeper",
+     "checker"
+    ],
+    [
+     "aquariums-and-reptiles-herp",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "aqrp-sick-fish-checker",
+   "aqrp-water-quality",
+   "Sick Fish Checker",
+   "Matches a fish's symptoms to common illnesses and what to do first.",
+   "semantic",
+   [
+    [
+     "aquariums-and-reptiles-checker",
+     "primary"
+    ],
+    [
+     "aquariums-and-reptiles-keeper",
+     "checker"
+    ],
+    [
+     "aquariums-and-reptiles-herp",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "aqrp-reptile-enclosure-planner",
+   "aqrp-reptiles",
+   "Reptile Enclosure Planner",
+   "Plans an enclosure for a reptile: size, heat, UVB lighting, humidity and hides.",
+   "procedural",
+   [
+    [
+     "aquariums-and-reptiles-herp",
+     "primary"
+    ],
+    [
+     "aquariums-and-reptiles-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "aqrp-reptile-feeding-schedule",
+   "aqrp-reptiles",
+   "Reptile Feeding Schedule",
+   "Sets a feeding schedule and portion sizes for a reptile by species and age.",
+   "procedural",
+   [
+    [
+     "aquariums-and-reptiles-herp",
+     "primary"
+    ],
+    [
+     "aquariums-and-reptiles-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "aquariums-and-reptiles-keeper": "Aquarium Keeper Agent",
+  "aquariums-and-reptiles-checker": "Water Quality Checker Agent",
+  "aquariums-and-reptiles-herp": "Reptile Care Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "aqrpfreshwatersetup": "aquarium aquariums tank freshwater fish filter heater gravel substrate cycle cycling stocking tetra guppy betta gallon gallons adding",
+  "aqrpwaterquality": "cloudy algae ammonia nitrite nitrate kit change changes sick ich fin rot gasping dying surface water",
+  "aqrpreptiles": "reptile reptiles gecko leopard bearded dragon snake snakes turtle tortoise frog amphibian enclosure terrarium uvb basking humidity crickets insects"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-006, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "v17",
+   "y24"
+  ],
+  "broadened": false,
+  "proposed_domain": "home-food-living",
+  "alternative_domain": "life-health-mind",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. A sick animal that isn't eating or getting better needs a vet who treats fish or reptiles. Check local rules before buying a reptile, and never release pets into the wild."
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "earth-environment-place",
+ "topic": {
+  "id": "rockhounding-fossils-and-gem-hunting",
+  "label": "Rockhounding, Fossils and Gem Hunting",
+  "desc": "Rockhounding, Fossils and Gem Hunting: Rockhounding Trips, Fossil Hunting and Identifying Rocks, Minerals and Gems."
+ },
+ "concepts": [
+  {
+   "id": "rfgh-fossils",
+   "label": "Fossil Hunting",
+   "desc": "Looking for shark teeth, trilobites and ammonites on beaches, creeks and road cuts, which finds you may keep, and cleaning them.",
+   "keywords": [
+    "fossil",
+    "fossils",
+    "shark",
+    "trilobite",
+    "trilobites",
+    "ammonite",
+    "dinosaur",
+    "creek",
+    "cuts"
+   ],
+   "topic": "rockhounding-fossils-and-gem-hunting",
+   "source": "rockhounding-fossils-and-gem-hunting",
+   "source_topic": "rockhounding-fossils-and-gem-hunting",
+   "related": []
+  },
+  {
+   "id": "rfgh-identification",
+   "label": "Identifying Rocks, Minerals and Gems",
+   "desc": "Telling what a found rock is with streak and hardness tests, spotting a geode, agate or meteorite, and polishing stones in a rock tumbler.",
+   "keywords": [
+    "identify",
+    "mineral",
+    "minerals",
+    "hardness",
+    "streak",
+    "meteorite",
+    "tumbler",
+    "tumbling",
+    "polish",
+    "crystal",
+    "crystals",
+    "geode",
+    "rock"
+   ],
+   "topic": "rockhounding-fossils-and-gem-hunting",
+   "source": "rockhounding-fossils-and-gem-hunting",
+   "source_topic": "rockhounding-fossils-and-gem-hunting",
+   "related": []
+  },
+  {
+   "id": "rfgh-rockhounding",
+   "label": "Rockhounding Trips",
+   "desc": "Where to hunt agates, jasper, quartz and geodes, collecting on public land, fee digs and gem mines, and the tools to bring.",
+   "keywords": [
+    "rockhound",
+    "rockhounding",
+    "agate",
+    "agates",
+    "jasper",
+    "quartz",
+    "geode",
+    "geodes",
+    "gem",
+    "gems",
+    "mine",
+    "dig",
+    "rocks",
+    "chisel",
+    "beach",
+    "beaches",
+    "sea",
+    "glass",
+    "beachcombing",
+    "collecting"
+   ],
+   "topic": "rockhounding-fossils-and-gem-hunting",
+   "source": "rockhounding-fossils-and-gem-hunting",
+   "source_topic": "rockhounding-fossils-and-gem-hunting",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "rfgh-fossil-hunting-guide",
+   "concept": "rfgh-fossils",
+   "label": "Fossil Hunting Guide",
+   "desc": "Where to look for shark teeth, trilobites and other fossils, and which finds you may keep.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2092",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2093",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2094",
+     "role": "support"
+    }
+   ],
+   "source": "rockhounding-fossils-and-gem-hunting"
+  },
+  {
+   "id": "rfgh-rock-identifier",
+   "concept": "rfgh-identification",
+   "label": "Rock and Mineral Identifier",
+   "desc": "Narrows down what a found rock is with simple streak, hardness and look tests, from geodes to meteorites.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2094",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2093",
+     "role": "checker"
+    }
+   ],
+   "source": "rockhounding-fossils-and-gem-hunting"
+  },
+  {
+   "id": "rfgh-rock-tumbler-guide",
+   "concept": "rfgh-identification",
+   "label": "Rock Tumbler Guide",
+   "desc": "Runs a rock tumbler through its grits to polish agates and other stones.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2094",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2093",
+     "role": "checker"
+    }
+   ],
+   "source": "rockhounding-fossils-and-gem-hunting"
+  },
+  {
+   "id": "rfgh-rockhounding-trip-planner",
+   "concept": "rfgh-rockhounding",
+   "label": "Rockhounding Trip Planner",
+   "desc": "Finds places to hunt agates, geodes and gems, and the collecting rules on public land and fee digs.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2092",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2093",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2094",
+     "role": "support"
+    }
+   ],
+   "source": "rockhounding-fossils-and-gem-hunting"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2092",
+   "name": "Rockhound Agent",
+   "legacy_key": "rockhounding-fossils-and-gem-hunting-hound",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2093",
+   "name": "Collecting Rules Checker Agent",
+   "legacy_key": "rockhounding-fossils-and-gem-hunting-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2094",
+   "name": "Rock and Fossil Identifier Agent",
+   "legacy_key": "rockhounding-fossils-and-gem-hunting-identifier",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "rfghrockhounding": "rockhound rockhounding agate agates jasper quartz geode geodes gem gems mine dig rocks chisel beach beaches sea glass beachcombing collecting",
+  "rfghfossils": "fossil fossils shark trilobite trilobites ammonite dinosaur creek cuts",
+  "rfghidentification": "identify mineral minerals hardness streak meteorite tumbler tumbling polish crystal crystals geode rock"
+ },
+ "sources": [
+  "rockhounding-fossils-and-gem-hunting"
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "quitting-smoking-and-vaping",
+ "topic": {
+  "id": "quitting-smoking-and-vaping",
+  "label": "Quitting Smoking and Vaping",
+  "desc": "Quitting cigarettes, vapes and other nicotine: a quit plan and nicotine replacement, handling cravings and withdrawal, and getting back on track after a slip."
+ },
+ "concepts": [
+  [
+   "qsvp-quit-plan",
+   "Making a Quit Plan",
+   "quitting-smoking-and-vaping",
+   "Setting a quit date for cigarettes, vaping, nicotine pouches or chewing tobacco, cutting down or stopping all at once, and nicotine replacement such as patches, gum or lozenges.",
+   [
+    "quit",
+    "quitting",
+    "smoke",
+    "smoking",
+    "cigarette",
+    "cigarettes",
+    "vape",
+    "vaping",
+    "nicotine",
+    "tobacco",
+    "chewing",
+    "pouches",
+    "date",
+    "patch",
+    "patches",
+    "lozenge",
+    "lozenges",
+    "replacement",
+    "stop"
+   ]
+  ],
+  [
+   "qsvp-cravings",
+   "Cravings and Withdrawal",
+   "quitting-smoking-and-vaping",
+   "Handling cravings and withdrawal: irritability, trouble sleeping, weight gain, triggers like coffee or stress, and getting through the first weeks.",
+   [
+    "craving",
+    "cravings",
+    "urge",
+    "urges",
+    "withdrawal",
+    "irritable",
+    "trigger",
+    "triggers",
+    "coffee",
+    "weight",
+    "gain",
+    "weeks",
+    "handle",
+    "cope"
+   ]
+  ],
+  [
+   "qsvp-staying-quit",
+   "Slips and Staying Quit",
+   "quitting-smoking-and-vaping",
+   "Getting back on track after a slip or relapse, staying quit for good, and counting the money and days since quitting.",
+   [
+    "slip",
+    "slipped",
+    "relapse",
+    "relapsed",
+    "staying",
+    "smoke",
+    "free",
+    "milestone",
+    "again",
+    "back",
+    "track"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "qsvp-quit-plan-builder",
+   "qsvp-quit-plan",
+   "Quit Plan Builder",
+   "Builds a quit plan with a quit date, triggers to avoid, nicotine replacement options and who to tell.",
+   "procedural",
+   [
+    [
+     "quitting-smoking-and-vaping-coach",
+     "primary"
+    ],
+    [
+     "quitting-smoking-and-vaping-checker",
+     "checker"
+    ],
+    [
+     "quitting-smoking-and-vaping-support",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "qsvp-nicotine-replacement-guide",
+   "qsvp-quit-plan",
+   "Nicotine Replacement Guide",
+   "Compares nicotine patches, gum and lozenges and how to step down the dose.",
+   "semantic",
+   [
+    [
+     "quitting-smoking-and-vaping-checker",
+     "primary"
+    ],
+    [
+     "quitting-smoking-and-vaping-coach",
+     "checker"
+    ],
+    [
+     "quitting-smoking-and-vaping-support",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "qsvp-craving-response-plan",
+   "qsvp-cravings",
+   "Craving Response Plan",
+   "Plans what to do in the minutes a craving hits, with quick swaps for your usual triggers.",
+   "procedural",
+   [
+    [
+     "quitting-smoking-and-vaping-support",
+     "primary"
+    ],
+    [
+     "quitting-smoking-and-vaping-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "qsvp-slip-recovery-plan",
+   "qsvp-staying-quit",
+   "Slip Recovery Plan",
+   "Helps you restart after a slip without giving up, and plans for the next hard moment.",
+   "procedural",
+   [
+    [
+     "quitting-smoking-and-vaping-checker",
+     "primary"
+    ],
+    [
+     "quitting-smoking-and-vaping-coach",
+     "checker"
+    ],
+    [
+     "quitting-smoking-and-vaping-support",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "quitting-smoking-and-vaping-coach": "Quit Coach Agent",
+  "quitting-smoking-and-vaping-checker": "Slip and Relapse Checker Agent",
+  "quitting-smoking-and-vaping-support": "Cravings Support Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "qsvpquitplan": "quit quitting smoke smoking cigarette cigarettes vape vaping nicotine tobacco chewing pouches date patch patches lozenge lozenges replacement stop",
+  "qsvpcravings": "craving cravings urge urges withdrawal irritable trigger triggers coffee weight gain weeks handle cope",
+  "qsvpstayingquit": "slip slipped relapse relapsed staying smoke free milestone again back track"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-006, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "z32"
+  ],
+  "broadened": false,
+  "proposed_domain": "life-health-mind",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Not medical advice. Ask a doctor or pharmacist about quit medicines and nicotine replacement, especially if pregnant. A free quitline in your country can help."
+ }
+}

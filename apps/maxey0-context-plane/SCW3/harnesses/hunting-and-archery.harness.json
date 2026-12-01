@@ -1,0 +1,272 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "hunting-and-archery",
+  "label": "Hunting and Archery",
+  "desc": "Hunting and Archery: Hunting Licenses, Tags and Seasons, Planning a First Hunt, Archery and Choosing a Bow and Processing Venison and Game Meat."
+ },
+ "concepts": [
+  {
+   "id": "htar-archery",
+   "label": "Archery and Choosing a Bow",
+   "desc": "Learning archery at a range, picking a first recurve or compound bow and arrows, draw weight, form and bowhunting.",
+   "keywords": [
+    "archery",
+    "bow",
+    "bows",
+    "recurve",
+    "compound",
+    "crossbow",
+    "arrows",
+    "arrow",
+    "draw",
+    "weight",
+    "target",
+    "range",
+    "form",
+    "bowhunting"
+   ],
+   "topic": "hunting-and-archery",
+   "source": "hunting-and-archery",
+   "source_topic": "hunting-and-archery",
+   "related": []
+  },
+  {
+   "id": "htar-first-hunt",
+   "label": "Planning a First Hunt",
+   "desc": "Planning a first deer or turkey hunt: scouting, a stand or blind, gear and clothing, a mentor, and field dressing.",
+   "keywords": [
+    "first",
+    "scouting",
+    "scout",
+    "stand",
+    "blind",
+    "tree",
+    "gear",
+    "clothing",
+    "blaze",
+    "orange",
+    "mentor",
+    "field",
+    "dressing",
+    "public",
+    "land"
+   ],
+   "topic": "hunting-and-archery",
+   "source": "hunting-and-archery",
+   "source_topic": "hunting-and-archery",
+   "related": []
+  },
+  {
+   "id": "htar-game-meat",
+   "label": "Processing Venison and Game Meat",
+   "desc": "Butchering and processing a deer or other game, using a processor, and cooking venison.",
+   "keywords": [
+    "venison",
+    "meat",
+    "processing",
+    "processor",
+    "butcher",
+    "butchering",
+    "freezer",
+    "jerky",
+    "cook"
+   ],
+   "topic": "hunting-and-archery",
+   "source": "hunting-and-archery",
+   "source_topic": "hunting-and-archery",
+   "related": []
+  },
+  {
+   "id": "htar-licenses-seasons",
+   "label": "Hunting Licenses, Tags and Seasons",
+   "desc": "Getting a hunting license and tags, passing hunter safety, and the season dates and rules for deer, turkey, duck or elk in your state.",
+   "keywords": [
+    "hunting",
+    "hunt",
+    "hunter",
+    "hunters",
+    "license",
+    "licenses",
+    "tag",
+    "tags",
+    "season",
+    "seasons",
+    "rules",
+    "regulations",
+    "state",
+    "safety",
+    "course",
+    "education",
+    "deer",
+    "turkey",
+    "duck",
+    "elk"
+   ],
+   "topic": "hunting-and-archery",
+   "source": "hunting-and-archery",
+   "source_topic": "hunting-and-archery",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "htar-archery-form-coach",
+   "concept": "htar-archery",
+   "label": "Archery Form Coach",
+   "desc": "Teaches stance, draw, anchor and release with a practice plan for a beginner.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1986",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1987",
+     "role": "checker"
+    }
+   ],
+   "source": "hunting-and-archery"
+  },
+  {
+   "id": "htar-bow-picker",
+   "concept": "htar-archery",
+   "label": "First Bow Picker",
+   "desc": "Picks a first recurve or compound bow, draw weight and arrows for your size and goals.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1986",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1987",
+     "role": "checker"
+    }
+   ],
+   "source": "hunting-and-archery"
+  },
+  {
+   "id": "htar-first-hunt-planner",
+   "concept": "htar-first-hunt",
+   "label": "First Hunt Planner",
+   "desc": "Plans a first hunt with scouting, stand or blind placement, a gear list and a mentor.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1987",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1988",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1986",
+     "role": "support"
+    }
+   ],
+   "source": "hunting-and-archery"
+  },
+  {
+   "id": "htar-game-meat-guide",
+   "concept": "htar-game-meat",
+   "label": "Game Meat Processing Guide",
+   "desc": "Explains cooling, butchering or using a processor, and how to store and cook venison.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1988",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1987",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1986",
+     "role": "support"
+    }
+   ],
+   "source": "hunting-and-archery"
+  },
+  {
+   "id": "htar-hunting-license-planner",
+   "concept": "htar-licenses-seasons",
+   "label": "Hunting License Planner",
+   "desc": "Plans the hunter safety course, license and tags you need and the season dates to check.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1988",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1987",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1986",
+     "role": "support"
+    }
+   ],
+   "source": "hunting-and-archery"
+  },
+  {
+   "id": "htar-season-rules-checker",
+   "concept": "htar-licenses-seasons",
+   "label": "Season Rules Checker",
+   "desc": "Lists what to check in a state's hunting rules: dates, bag limits, shooting times and blaze orange.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1987",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1988",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1986",
+     "role": "support"
+    }
+   ],
+   "source": "hunting-and-archery"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1986",
+   "name": "Archery Coach Agent",
+   "legacy_key": "hunting-and-archery-archer",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1987",
+   "name": "Season and License Checker Agent",
+   "legacy_key": "hunting-and-archery-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1988",
+   "name": "Hunting Mentor Agent",
+   "legacy_key": "hunting-and-archery-guide",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "htarlicensesseasons": "hunting hunt hunter hunters license licenses tag tags season seasons rules regulations state safety course education deer turkey duck elk",
+  "htarfirsthunt": "first scouting scout stand blind tree gear clothing blaze orange mentor field dressing public land",
+  "htararchery": "archery bow bows recurve compound crossbow arrows arrow draw weight target range form bowhunting",
+  "htargamemeat": "venison meat processing processor butcher butchering freezer jerky cook"
+ },
+ "sources": [
+  "hunting-and-archery"
+ ]
+}

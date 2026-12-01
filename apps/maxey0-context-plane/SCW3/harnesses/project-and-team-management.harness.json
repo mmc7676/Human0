@@ -1,0 +1,380 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "business-finance",
+ "topic": {
+  "id": "project-and-team-management",
+  "label": "Project and Team Management",
+  "desc": "Project and Team Management: Project Plans and Schedules, Tasks, Owners and Tracking, Meetings and Retrospectives, Scope, Risk and Status Reports and Agile Sprints."
+ },
+ "concepts": [
+  {
+   "id": "ptmg-agile",
+   "label": "Agile Sprints",
+   "desc": "Scrum and kanban, sprint planning, backlogs, estimates and velocity.",
+   "keywords": [
+    "agile",
+    "scrum",
+    "sprint",
+    "sprints",
+    "backlog",
+    "estimate",
+    "velocity",
+    "points"
+   ],
+   "topic": "project-and-team-management",
+   "source": "project-and-team-management",
+   "source_topic": "project-and-team-management",
+   "related": []
+  },
+  {
+   "id": "ptmg-meetings",
+   "label": "Meetings and Retrospectives",
+   "desc": "Retrospectives, standups, kickoffs, missed deadlines, action items and meeting notes.",
+   "keywords": [
+    "retrospective",
+    "retro",
+    "standup",
+    "kickoff",
+    "meeting",
+    "missed",
+    "action",
+    "items",
+    "agenda",
+    "team",
+    "one",
+    "weekly",
+    "manager",
+    "direct",
+    "reports",
+    "people",
+    "feedback",
+    "check"
+   ],
+   "topic": "project-and-team-management",
+   "source": "project-and-team-management",
+   "source_topic": "project-and-team-management",
+   "related": []
+  },
+  {
+   "id": "ptmg-plans",
+   "label": "Project Plans and Schedules",
+   "desc": "Milestones, Gantt charts, timelines, dependencies, critical paths and launch plans.",
+   "keywords": [
+    "project",
+    "plan",
+    "milestones",
+    "gantt",
+    "timeline",
+    "dependencies",
+    "critical",
+    "path",
+    "launch",
+    "schedule",
+    "deadline"
+   ],
+   "topic": "project-and-team-management",
+   "source": "project-and-team-management",
+   "source_topic": "project-and-team-management",
+   "related": []
+  },
+  {
+   "id": "ptmg-scope-risk",
+   "label": "Scope, Risk and Status Reports",
+   "desc": "Scope creep, risk registers, stakeholder updates and weekly status reports.",
+   "keywords": [
+    "scope",
+    "creep",
+    "risk",
+    "register",
+    "stakeholders",
+    "status",
+    "report",
+    "update",
+    "escalation"
+   ],
+   "topic": "project-and-team-management",
+   "source": "project-and-team-management",
+   "source_topic": "project-and-team-management",
+   "related": []
+  },
+  {
+   "id": "ptmg-tasks",
+   "label": "Tasks, Owners and Tracking",
+   "desc": "Work breakdown, task owners, RACI, kanban boards and status tracking.",
+   "keywords": [
+    "tasks",
+    "owners",
+    "owner",
+    "breakdown",
+    "raci",
+    "kanban",
+    "board",
+    "tracking",
+    "status",
+    "assign"
+   ],
+   "topic": "project-and-team-management",
+   "source": "project-and-team-management",
+   "source_topic": "project-and-team-management",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "ptmg-sprint-planner",
+   "concept": "ptmg-agile",
+   "label": "Sprint Planner",
+   "desc": "Plans a sprint from a backlog with estimates, capacity and a sprint goal.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2075",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2076",
+     "role": "checker"
+    }
+   ],
+   "source": "project-and-team-management"
+  },
+  {
+   "id": "ptmg-meeting-agenda-writer",
+   "concept": "ptmg-meetings",
+   "label": "Meeting Agenda Writer",
+   "desc": "Writes an agenda and notes template for a kickoff, standup or review.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2075",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2076",
+     "role": "checker"
+    }
+   ],
+   "source": "project-and-team-management"
+  },
+  {
+   "id": "ptmg-one-on-one-planner",
+   "concept": "ptmg-meetings",
+   "label": "One-on-One Meeting Planner",
+   "desc": "Plans weekly or biweekly one-on-ones between a manager and each person on the team: a running agenda, questions to ask, feedback and follow-ups.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2075",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2076",
+     "role": "checker"
+    }
+   ],
+   "source": "project-and-team-management"
+  },
+  {
+   "id": "ptmg-retro-facilitator",
+   "concept": "ptmg-meetings",
+   "label": "Retrospective Facilitator",
+   "desc": "Runs a team retrospective after a missed deadline or a release: format, questions and action items with owners.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2075",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2076",
+     "role": "checker"
+    }
+   ],
+   "source": "project-and-team-management"
+  },
+  {
+   "id": "ptmg-critical-path-finder",
+   "concept": "ptmg-plans",
+   "label": "Critical Path Finder",
+   "desc": "Finds the critical path and slack in a project schedule and what to move if a date slips.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2076",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2075",
+     "role": "checker"
+    }
+   ],
+   "source": "project-and-team-management"
+  },
+  {
+   "id": "ptmg-project-plan-builder",
+   "concept": "ptmg-plans",
+   "label": "Project Plan Builder",
+   "desc": "Writes a project plan with milestones, dependencies and a Gantt chart for a launch such as a website or product.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2075",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2076",
+     "role": "checker"
+    }
+   ],
+   "source": "project-and-team-management"
+  },
+  {
+   "id": "ptmg-risk-register-builder",
+   "concept": "ptmg-scope-risk",
+   "label": "Risk Register Builder",
+   "desc": "Builds a risk register with likelihood, impact, owners and mitigations.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2076",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2075",
+     "role": "checker"
+    }
+   ],
+   "source": "project-and-team-management"
+  },
+  {
+   "id": "ptmg-status-report-writer",
+   "concept": "ptmg-scope-risk",
+   "label": "Project Status Report Writer",
+   "desc": "Writes a weekly status report: progress, risks, decisions needed and next steps.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2075",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2076",
+     "role": "checker"
+    }
+   ],
+   "source": "project-and-team-management"
+  },
+  {
+   "id": "ptmg-work-breakdown-builder",
+   "concept": "ptmg-tasks",
+   "label": "Work Breakdown Builder",
+   "desc": "Breaks a project into tasks with owners, estimates and dependencies, ready for a tracker.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2075",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2076",
+     "role": "checker"
+    }
+   ],
+   "source": "project-and-team-management"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2075",
+   "name": "Project Manager Agent",
+   "legacy_key": "project-and-team-management-pm",
+   "mcp": [
+    "41aefcf3-a829-45eb-8cee-d90b93912f57"
+   ]
+  },
+  {
+   "key": "Maxey2076",
+   "name": "Plan Checker Agent",
+   "legacy_key": "project-and-team-management-checker",
+   "mcp": [
+    "41aefcf3-a829-45eb-8cee-d90b93912f57"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "41aefcf3-a829-45eb-8cee-d90b93912f57",
+   "name": "Asana",
+   "desc": "Asana connector: coordinate tasks, projects, portfolios and goals, with status overviews.",
+   "tools": [
+    "create_project_preview",
+    "create_task_preview",
+    "search_tasks_preview",
+    "get_status_overview",
+    "get_project",
+    "get_portfolio"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "id": "41aefcf3-a829-45eb-8cee-d90b93912f57",
+   "origins": [
+    "project-and-team-management"
+   ]
+  },
+  {
+   "uuid": "fa50c30c-9f62-4f94-b851-217868185db6",
+   "name": "Linear",
+   "desc": "Manage issues, projects & team workflows in Linear",
+   "tools": [
+    "list_comments",
+    "create_comment",
+    "list_cycles",
+    "get_document",
+    "list_documents",
+    "get_issue",
+    "list_issues",
+    "create_issue"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "id": "fa50c30c-9f62-4f94-b851-217868185db6",
+   "origins": [
+    "project-and-team-management",
+    "startups"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "41aefcf3-a829-45eb-8cee-d90b93912f57",
+  "fa50c30c-9f62-4f94-b851-217868185db6"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2075",
+   "mcp": "41aefcf3-a829-45eb-8cee-d90b93912f57",
+   "topic": "project-and-team-management",
+   "score": 0.2033,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "project-and-team-management"
+  },
+  {
+   "agent": "Maxey2076",
+   "mcp": "41aefcf3-a829-45eb-8cee-d90b93912f57",
+   "topic": "project-and-team-management",
+   "score": 0.1647,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "project-and-team-management"
+  }
+ ],
+ "lexicon": {
+  "ptmgplans": "project plan milestones gantt timeline dependencies critical path launch schedule deadline",
+  "ptmgtasks": "tasks owners owner breakdown raci kanban board tracking status assign",
+  "ptmgmeetings": "retrospective retro standup kickoff meeting missed action items agenda team one weekly manager direct reports people feedback check",
+  "ptmgscoperisk": "scope creep risk register stakeholders status report update escalation",
+  "ptmgagile": "agile scrum sprint sprints backlog estimate velocity points"
+ },
+ "sources": [
+  "project-and-team-management"
+ ]
+}

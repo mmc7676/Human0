@@ -548,13 +548,17 @@
    "key": "Maxey1033",
    "name": "Archaeological Literature Reviewer",
    "legacy_key": "arch-literature",
-   "mcp": []
+   "mcp": [
+    "f7caef2e-05b9-45f8-b9d5-a43ccc02881e"
+   ]
   },
   {
    "key": "Maxey1034",
    "name": "Heritage Management Advisor",
    "legacy_key": "arch-heritage",
-   "mcp": []
+   "mcp": [
+    "f7caef2e-05b9-45f8-b9d5-a43ccc02881e"
+   ]
   },
   {
    "key": "Maxey1035",
@@ -574,9 +578,7 @@
    "key": "Maxey1037",
    "name": "Excavation Director",
    "legacy_key": "arch-excavator",
-   "mcp": [
-    "f7caef2e-05b9-45f8-b9d5-a43ccc02881e"
-   ]
+   "mcp": []
   }
  ],
  "mcp": [
@@ -641,6 +643,7 @@
     "atmosphere-energy",
     "civil-engineering",
     "earth-systems",
+    "geospatial-file-formats-and-map-exports",
     "global-studies",
     "mapping",
     "political-science",
@@ -671,6 +674,7 @@
     "energy-science-and-engineering",
     "environmental-systems-engineering",
     "geophysics",
+    "geospatial-file-formats-and-map-exports",
     "mapping",
     "urban-studies"
    ]
@@ -743,7 +747,27 @@
    "agent": "Maxey1032",
    "mcp": "f7caef2e-05b9-45f8-b9d5-a43ccc02881e",
    "topic": "archaeology",
-   "score": 0.1208,
+   "score": 0.1242,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "archaeology"
+  },
+  {
+   "agent": "Maxey1033",
+   "mcp": "f7caef2e-05b9-45f8-b9d5-a43ccc02881e",
+   "topic": "archaeology",
+   "score": 0.1217,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1034",
+    "skill": "arch-repatriation-review"
+   },
+   "source_topic": "archaeology"
+  },
+  {
+   "agent": "Maxey1034",
+   "mcp": "f7caef2e-05b9-45f8-b9d5-a43ccc02881e",
+   "topic": "archaeology",
+   "score": 0.1217,
    "basis": "derived:tfidf-cosine",
    "source_topic": "archaeology"
   },
@@ -751,19 +775,11 @@
    "agent": "Maxey1036",
    "mcp": "f7caef2e-05b9-45f8-b9d5-a43ccc02881e",
    "topic": "archaeology",
-   "score": 0.1186,
-   "basis": "derived:tfidf-cosine",
-   "source_topic": "archaeology"
-  },
-  {
-   "agent": "Maxey1037",
-   "mcp": "f7caef2e-05b9-45f8-b9d5-a43ccc02881e",
-   "topic": "archaeology",
-   "score": 0.1186,
+   "score": 0.1217,
    "basis": "inherited:checker-of-primary",
    "via": {
-    "primary": "Maxey1036",
-    "skill": "arch-lidar-review"
+    "primary": "Maxey1034",
+    "skill": "arch-heritage-assessment"
    },
    "source_topic": "archaeology"
   }

@@ -1,0 +1,300 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "society-governance",
+ "topic": {
+  "id": "government-services-and-personal-paperwork",
+  "label": "Government Services and Personal Paperwork",
+  "desc": "Government Services and Personal Paperwork: Driver's Licenses and Vehicle Registration, Moving to a New State, Passports and Identity Documents and Appointments, Forms and Records."
+ },
+ "concepts": [
+  {
+   "id": "gsvc-appointments",
+   "label": "Appointments, Forms and Records",
+   "desc": "Online services versus office visits, appointments, forms, fees and household records.",
+   "keywords": [
+    "appointment",
+    "form",
+    "office",
+    "online",
+    "records",
+    "fee",
+    "benefits",
+    "apply",
+    "application",
+    "unemployment"
+   ],
+   "topic": "government-services-and-personal-paperwork",
+   "source": "government-services-and-personal-paperwork",
+   "source_topic": "government-services-and-personal-paperwork",
+   "related": []
+  },
+  {
+   "id": "gsvc-ids",
+   "label": "Passports and Identity Documents",
+   "desc": "Passports, REAL ID, state IDs, birth certificates and the documents each office accepts.",
+   "keywords": [
+    "passport",
+    "real",
+    "id",
+    "identity",
+    "birth",
+    "certificate",
+    "name",
+    "marriage",
+    "social",
+    "security"
+   ],
+   "topic": "government-services-and-personal-paperwork",
+   "source": "government-services-and-personal-paperwork",
+   "source_topic": "government-services-and-personal-paperwork",
+   "related": []
+  },
+  {
+   "id": "gsvc-motor-vehicles",
+   "label": "Driver's Licenses and Vehicle Registration",
+   "desc": "Motor vehicle offices, license transfers, knowledge and vision tests, vehicle titles, registration and inspections.",
+   "keywords": [
+    "dmv",
+    "driver",
+    "license",
+    "vehicle",
+    "registration",
+    "title"
+   ],
+   "topic": "government-services-and-personal-paperwork",
+   "source": "government-services-and-personal-paperwork",
+   "source_topic": "government-services-and-personal-paperwork",
+   "related": []
+  },
+  {
+   "id": "gsvc-moving",
+   "label": "Moving to a New State",
+   "desc": "Residency deadlines, address changes, voter registration and the order to do them in.",
+   "keywords": [
+    "move",
+    "residency",
+    "address",
+    "change",
+    "voter",
+    "checklist",
+    "vote",
+    "register",
+    "county",
+    "election"
+   ],
+   "topic": "government-services-and-personal-paperwork",
+   "source": "government-services-and-personal-paperwork",
+   "source_topic": "government-services-and-personal-paperwork",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "gsvc-appointment-planner",
+   "concept": "gsvc-appointments",
+   "label": "Government Appointment Planner",
+   "desc": "Finds whether a task can be done online or needs an office visit, and plans the appointment and paperwork.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1956",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1957",
+     "role": "checker"
+    }
+   ],
+   "source": "government-services-and-personal-paperwork"
+  },
+  {
+   "id": "gsvc-benefits-application-helper",
+   "concept": "gsvc-appointments",
+   "label": "Benefits Application Helper",
+   "desc": "Gathers the documents and steps to apply for government benefits such as unemployment, food assistance or Social Security.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1956",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1957",
+     "role": "checker"
+    }
+   ],
+   "source": "government-services-and-personal-paperwork"
+  },
+  {
+   "id": "gsvc-records-organizer",
+   "concept": "gsvc-appointments",
+   "label": "Personal Records Organizer",
+   "desc": "Organizes the IDs, titles and certificates a household keeps, with their renewal dates.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1956",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1957",
+     "role": "checker"
+    }
+   ],
+   "source": "government-services-and-personal-paperwork"
+  },
+  {
+   "id": "gsvc-id-requirements-finder",
+   "concept": "gsvc-ids",
+   "label": "ID Document Requirements Finder",
+   "desc": "Finds which documents an office accepts for a REAL ID, passport or state ID and checks the list against what the person has.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1957",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1956",
+     "role": "checker"
+    }
+   ],
+   "source": "government-services-and-personal-paperwork"
+  },
+  {
+   "id": "gsvc-name-change-planner",
+   "concept": "gsvc-ids",
+   "label": "Name Change Paperwork Planner",
+   "desc": "Lists the order of agencies and documents for a legal name change, such as after marriage: Social Security, driver's license, passport and bank.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1956",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1957",
+     "role": "checker"
+    }
+   ],
+   "source": "government-services-and-personal-paperwork"
+  },
+  {
+   "id": "gsvc-passport-planner",
+   "concept": "gsvc-ids",
+   "label": "Passport Application Planner",
+   "desc": "Plans a passport renewal or first application, with photos, forms and processing times.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1956",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1957",
+     "role": "checker"
+    }
+   ],
+   "source": "government-services-and-personal-paperwork"
+  },
+  {
+   "id": "gsvc-license-transfer-planner",
+   "concept": "gsvc-motor-vehicles",
+   "label": "Out-of-State License Transfer Planner",
+   "desc": "Plans the transfer of an out-of-state driver's license after moving to a new state such as California: deadline, documents, appointment, tests and fees.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1956",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1957",
+     "role": "checker"
+    }
+   ],
+   "source": "government-services-and-personal-paperwork"
+  },
+  {
+   "id": "gsvc-registration-transfer-planner",
+   "concept": "gsvc-motor-vehicles",
+   "label": "Vehicle Registration Transfer Planner",
+   "desc": "Lists the steps, inspections and fees to register a car in a new state.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1956",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1957",
+     "role": "checker"
+    }
+   ],
+   "source": "government-services-and-personal-paperwork"
+  },
+  {
+   "id": "gsvc-state-move-checklist",
+   "concept": "gsvc-moving",
+   "label": "State Move Checklist Builder",
+   "desc": "Builds the government checklist for a move to a new state: license, registration, voter record, address changes and deadlines.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1956",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1957",
+     "role": "checker"
+    }
+   ],
+   "source": "government-services-and-personal-paperwork"
+  },
+  {
+   "id": "gsvc-voter-registration-helper",
+   "concept": "gsvc-moving",
+   "label": "Voter Registration Helper",
+   "desc": "Registers or updates a voter registration after a move, with the deadlines and ID rules of the state and county.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1956",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1957",
+     "role": "checker"
+    }
+   ],
+   "source": "government-services-and-personal-paperwork"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1956",
+   "name": "Government Services Navigator Agent",
+   "legacy_key": "government-services-and-personal-paperwork-navigator",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1957",
+   "name": "Requirements Checker Agent",
+   "legacy_key": "government-services-and-personal-paperwork-checker",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "gsvcmotorvehicles": "dmv driver license vehicle registration title",
+  "gsvcmoving": "move residency address change voter checklist vote register county election",
+  "gsvcids": "passport real id identity birth certificate name marriage social security",
+  "gsvcappointments": "appointment form office online records fee benefits apply application unemployment"
+ },
+ "sources": [
+  "government-services-and-personal-paperwork"
+ ]
+}

@@ -1,0 +1,313 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "engineering",
+ "topic": {
+  "id": "phones-tvs-and-streaming-setup",
+  "label": "Phones, TVs and Streaming Setup",
+  "desc": "Phones, TVs and Streaming Setup: New Phone Setup and Transfer, Streaming Services and Cutting Cable, Smart TVs and Streaming Devices, Tech Help for Family and Cloud Storage and Accounts."
+ },
+ "concepts": [
+  {
+   "id": "ptss-family-help",
+   "label": "Tech Help for Family",
+   "desc": "Simple guides for parents and grandparents: tablets, FaceTime calls, photos and texting.",
+   "keywords": [
+    "parents",
+    "grandparents",
+    "grandma",
+    "grandpa",
+    "elderly",
+    "older",
+    "tablet",
+    "ipad",
+    "facetime",
+    "texting"
+   ],
+   "topic": "phones-tvs-and-streaming-setup",
+   "source": "phones-tvs-and-streaming-setup",
+   "source_topic": "phones-tvs-and-streaming-setup",
+   "related": []
+  },
+  {
+   "id": "ptss-phone-setup",
+   "label": "New Phone Setup and Transfer",
+   "desc": "Setting up a new iPhone or Android phone and moving photos, contacts, messages and apps from the old one, with a backup first.",
+   "keywords": [
+    "phone",
+    "phones",
+    "iphone",
+    "android",
+    "samsung",
+    "pixel",
+    "setup",
+    "transfer",
+    "photos",
+    "contacts",
+    "messages",
+    "whatsapp",
+    "switch",
+    "switching",
+    "old"
+   ],
+   "topic": "phones-tvs-and-streaming-setup",
+   "source": "phones-tvs-and-streaming-setup",
+   "source_topic": "phones-tvs-and-streaming-setup",
+   "related": []
+  },
+  {
+   "id": "ptss-storage",
+   "label": "Cloud Storage and Accounts",
+   "desc": "Full phone storage, iCloud and Google Photos, backups, and family sharing.",
+   "keywords": [
+    "storage",
+    "full",
+    "cloud",
+    "icloud",
+    "google",
+    "backup",
+    "backups",
+    "family",
+    "sharing"
+   ],
+   "topic": "phones-tvs-and-streaming-setup",
+   "source": "phones-tvs-and-streaming-setup",
+   "source_topic": "phones-tvs-and-streaming-setup",
+   "related": [
+    "phar-backup"
+   ]
+  },
+  {
+   "id": "ptss-streaming",
+   "label": "Streaming Services and Cutting Cable",
+   "desc": "Replacing cable with streaming services and an antenna, live sports and local channels, bundles and subscriptions.",
+   "keywords": [
+    "streaming",
+    "services",
+    "netflix",
+    "hulu",
+    "tv",
+    "cable",
+    "cancel",
+    "cord",
+    "cutting",
+    "live",
+    "channels",
+    "subscriptions",
+    "subscription",
+    "antenna",
+    "bundle",
+    "espn"
+   ],
+   "topic": "phones-tvs-and-streaming-setup",
+   "source": "phones-tvs-and-streaming-setup",
+   "source_topic": "phones-tvs-and-streaming-setup",
+   "related": []
+  },
+  {
+   "id": "ptss-tv-devices",
+   "label": "Smart TVs and Streaming Devices",
+   "desc": "Smart TVs, Roku, Fire TV and Apple TV, remotes that won't pair, buffering, HDMI, soundbars and picture settings.",
+   "keywords": [
+    "smart",
+    "tvs",
+    "roku",
+    "firestick",
+    "chromecast",
+    "remote",
+    "pair",
+    "pairing",
+    "buffering",
+    "hdmi",
+    "soundbar",
+    "picture",
+    "television"
+   ],
+   "topic": "phones-tvs-and-streaming-setup",
+   "source": "phones-tvs-and-streaming-setup",
+   "source_topic": "phones-tvs-and-streaming-setup",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "ptss-family-tech-guide",
+   "concept": "ptss-family-help",
+   "label": "Family Tech Help Guide",
+   "desc": "Writes simple step-by-step guides for parents or grandparents to use a tablet, FaceTime calls and photos.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2064",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2065",
+     "role": "checker"
+    }
+   ],
+   "source": "phones-tvs-and-streaming-setup"
+  },
+  {
+   "id": "ptss-phone-setup-checklist",
+   "concept": "ptss-phone-setup",
+   "label": "New Phone Setup Checklist",
+   "desc": "Sets up a new phone: accounts, security, accessibility, notifications and storage.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2065",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2066",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2064",
+     "role": "support"
+    }
+   ],
+   "source": "phones-tvs-and-streaming-setup"
+  },
+  {
+   "id": "ptss-phone-switch-planner",
+   "concept": "ptss-phone-setup",
+   "label": "Phone Switch Planner",
+   "desc": "Moves photos, contacts, messages and apps from an old Android phone or iPhone to a new phone, with a backup first.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2066",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2065",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2064",
+     "role": "support"
+    }
+   ],
+   "source": "phones-tvs-and-streaming-setup"
+  },
+  {
+   "id": "ptss-phone-storage-cleanup",
+   "concept": "ptss-storage",
+   "label": "Phone Storage Cleanup",
+   "desc": "Frees phone and cloud storage across photos, apps and messages, and sets up family sharing.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2064",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2065",
+     "role": "checker"
+    }
+   ],
+   "source": "phones-tvs-and-streaming-setup"
+  },
+  {
+   "id": "ptss-streaming-lineup-picker",
+   "concept": "ptss-streaming",
+   "label": "Streaming Lineup Picker",
+   "desc": "Picks streaming services and an antenna to replace cable and still get live sports, news and local channels at the lowest monthly cost.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2066",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2065",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2064",
+     "role": "support"
+    }
+   ],
+   "source": "phones-tvs-and-streaming-setup"
+  },
+  {
+   "id": "ptss-subscription-trimmer",
+   "concept": "ptss-streaming",
+   "label": "Subscription Trimmer",
+   "desc": "Lists streaming and app subscriptions and which to drop or rotate.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2066",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2065",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2064",
+     "role": "support"
+    }
+   ],
+   "source": "phones-tvs-and-streaming-setup"
+  },
+  {
+   "id": "ptss-tv-setup-fixer",
+   "concept": "ptss-tv-devices",
+   "label": "Smart TV and Remote Fixer",
+   "desc": "Fixes buffering, remotes that won't pair, HDMI and sound problems, and picture settings on a smart TV or streaming stick.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2066",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2065",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2064",
+     "role": "support"
+    }
+   ],
+   "source": "phones-tvs-and-streaming-setup"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2064",
+   "name": "Family Tech Helper Agent",
+   "legacy_key": "phones-tvs-and-streaming-setup-helper",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2065",
+   "name": "Setup Checker Agent",
+   "legacy_key": "phones-tvs-and-streaming-setup-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2066",
+   "name": "Consumer Tech Agent",
+   "legacy_key": "phones-tvs-and-streaming-setup-tech",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "ptssphonesetup": "phone phones iphone android samsung pixel setup transfer photos contacts messages whatsapp switch switching old",
+  "ptssstreaming": "streaming services netflix hulu tv cable cancel cord cutting live channels subscriptions subscription antenna bundle espn",
+  "ptsstvdevices": "smart tvs roku firestick chromecast remote pair pairing buffering hdmi soundbar picture television",
+  "ptssfamilyhelp": "parents grandparents grandma grandpa elderly older tablet ipad facetime texting",
+  "ptssstorage": "storage full cloud icloud google backup backups family sharing"
+ },
+ "sources": [
+  "phones-tvs-and-streaming-setup"
+ ]
+}

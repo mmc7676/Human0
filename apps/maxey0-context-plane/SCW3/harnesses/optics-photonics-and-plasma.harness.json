@@ -757,6 +757,7 @@
    "origins": [
     "aeronautics-and-astronautics",
     "applied-physics",
+    "astronomy-and-astrophysics",
     "atmosphere-energy",
     "bioengineering",
     "biomechanical-engineering",
@@ -799,6 +800,7 @@
    "origins": [
     "aeronautics-and-astronautics",
     "applied-physics",
+    "astronomy-and-astrophysics",
     "atmosphere-energy",
     "biomechanical-engineering",
     "chemistry",
@@ -823,19 +825,13 @@
   {
    "uuid": null,
    "name": "astro_mcp",
-   "desc": "mcp server for desi and other surveys (astronomical object search, astroquery, spectra, FITS conversion)",
-   "tools": [
-    "search_objects",
-    "astroquery_query",
-    "get_spectrum_by_id",
-    "list_astroquery_services",
-    "preview_data",
-    "convert_to_fits"
-   ],
+   "desc": "Astronomy MCP server: query astronomical survey data and catalogs for objects, positions and spectra.",
+   "tools": [],
    "state": "web-listed",
-   "source": "https://github.com/SandyYuan/astro_mcp",
+   "source": "https://github.com/SandyYuan/astro_mcp (git ls-remote, 2026-11-27)",
    "id": "local:astro-mcp",
    "origins": [
+    "astronomy-and-astrophysics",
     "physics"
    ]
   },
@@ -967,7 +963,7 @@
    "agent": "Maxey1021",
    "mcp": "local:quantum-simulator-mcp",
    "topic": "optics-photonics-and-plasma",
-   "score": 0.1527,
+   "score": 0.1471,
    "basis": "derived:tfidf-cosine",
    "source_topic": "engineering-physics"
   },
@@ -975,7 +971,7 @@
    "agent": "Maxey1028",
    "mcp": "local:quantum-simulator-mcp",
    "topic": "optics-photonics-and-plasma",
-   "score": 0.1511,
+   "score": 0.1456,
    "basis": "derived:tfidf-cosine",
    "source_topic": "engineering-physics"
   },
@@ -983,7 +979,7 @@
    "agent": "Maxey1262",
    "mcp": "local:quantum-simulator-mcp",
    "topic": "optics-photonics-and-plasma",
-   "score": 0.1511,
+   "score": 0.1456,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey1028",
@@ -995,7 +991,7 @@
    "agent": "Maxey1262",
    "mcp": "local:sympy-mcp",
    "topic": "optics-photonics-and-plasma",
-   "score": 0.1776,
+   "score": 0.1789,
    "basis": "derived:tfidf-cosine",
    "source_topic": "engineering-physics"
   }

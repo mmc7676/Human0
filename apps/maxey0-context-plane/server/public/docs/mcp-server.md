@@ -11,7 +11,7 @@ https://maxey0-context-plane-mcp.maxey0.workers.dev
 | Path | Method | Serves |
 |---|---|---|
 | `/mcp` | POST | MCP, every domain |
-| `/mcp/<domain id>` (11, e.g. `/mcp/agentic-systems`, `/mcp/business-finance`) | POST | MCP, one domain each: the same tools over a smaller map |
+| `/mcp/<domain id>` (14, e.g. `/mcp/agentic-systems`, `/mcp/business-finance`) | POST | MCP, one domain each: the same tools over a smaller map |
 | `/app` | GET | The Maxey0 Context Plane Graph web app |
 | `/graph.json` | GET | The whole map as JSON for browser apps (any origin may read it), with every node's field location; `?index=1` adds the TF-IDF index (a vector for every node on all six levels) |
 | `/` | GET | Server info, endpoints, counts and the map's digest |
@@ -31,23 +31,23 @@ All tools are read-only (`readOnlyHint: true`, `destructiveHint: false`, `idempo
 
 | Tool | Arguments | Returns |
 |---|---|---|
-| `list_domains` | — | The five domains with topic counts |
+| `list_domains` | — | The domains with topic counts (14 on `/mcp`) |
 | `list_topics` | `query?`, `domain?` | Topic ids, labels and domains, optionally filtered |
 | `get_topic` | `topic_id` | Domain, priority, concepts with skill counts, related concepts in other topics, listed MCP servers |
 | `get_harness` | `topic_id` | The complete topic: every concept, skill, agent, server and link (about 49 KB) |
 | `get_concept` | `concept_id` | The concept and all its skills with their agents |
-| `get_skill` | `skill_id` | The skill, its path, its agents by role and each agent's servers with score, basis and source |
+| `get_skill` | `skill_id` | The skill, its path, its agents by role and each agent's servers with score, basis and source. A runnable skill also carries `runnable: true` and `skill_md`: the whole `SKILL.md` (path, sha256, name, description, body) |
 | `get_agent` | `agent_key` | One MaxeyN agent: the skills it serves in each role and the servers it holds |
 | `get_mcp_server` | `mcp_id` | One server: description, source, the topics that list it and the agents that hold it |
 | `search` | `query`, `limit?`, `domain?`, `use_priority?` | Matching nodes with their paths and scores |
 | `nearest` | `node_id` or `text`, `level?`, `limit?` | Nearest nodes in the shared six-level embedding field, with scores and field locations |
-| `route_task` | `task`, `limit?`, `domain?`, `use_priority?`, `mode?` (`flat` · `lens`), `domains?` | `matched`, and candidate paths domain → topic → concept → skill → agents → servers. With `mode: "lens"`: the observer chain `lens` (per level: selected nodes, weights, each branch's signed contribution, suppressed candidates) and `remaining_task` |
+| `route_task` | `task`, `limit?`, `domain?`, `use_priority?`, `mode?` (`flat` · `lens`), `domains?` | `matched`, and candidate paths domain → topic → concept → skill → agents → servers; a path whose skill is runnable carries `runnable: true`. With `mode: "lens"`: the observer chain `lens` (per level: selected nodes, weights, each branch's signed contribution, suppressed candidates) and `remaining_task` |
 | `children` | `level`, `parent_id?` | The children of a node at the next level |
 | `trace` | `node_id` | The chain from the domain down to that node |
 | `open_context_plane_graph` | `task?`, `topic_id?` | Opens the graph app (MCP App). Also returns `app_url`, and the best route when a task is given |
 | `validate_topic_pack` | `pack` | `ok`, `problems`, `warnings`, counts and the nearest existing topics for a generated topic pack. Writes nothing. |
 
-`domain` is one of the 11 domain ids: `agentic-systems`, `data-science`, `math-physical-sciences`, `engineering`, `life-health-mind`, `earth-environment-place`, `business-finance`, `society-governance`, `languages-communication`, `area-identity-studies`, `humanities-arts`. `limit` is 1–50.
+`domain` is one of the 14 domain ids: `agentic-systems`, `data-science`, `math-physical-sciences`, `engineering`, `life-health-mind`, `earth-environment-place`, `business-finance`, `society-governance`, `languages-communication`, `area-identity-studies`, `humanities-arts`, `claude`, `home-food-living`, `sports-games-recreation`. `limit` is 1–50.
 
 ### Observer-lens routing (`mode: "lens"`)
 

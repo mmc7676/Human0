@@ -1,0 +1,192 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "home-audio-vinyl-and-headphones",
+  "label": "Home Audio, Vinyl and Headphones",
+  "desc": "Home Audio, Vinyl and Headphones: Turntables and Vinyl Records, Speakers, Amplifiers and Stereo Setup and Headphones and Earbuds."
+ },
+ "concepts": [
+  {
+   "id": "havh-headphones",
+   "label": "Headphones and Earbuds",
+   "desc": "Noise cancelling headphones versus earbuds, wired or wireless, comfort over long wear, and safe listening levels.",
+   "keywords": [
+    "headphones",
+    "headphone",
+    "earbuds",
+    "earbud",
+    "noise",
+    "cancelling",
+    "canceling",
+    "wireless",
+    "airpods",
+    "comfort"
+   ],
+   "topic": "home-audio-vinyl-and-headphones",
+   "source": "home-audio-vinyl-and-headphones",
+   "source_topic": "home-audio-vinyl-and-headphones",
+   "related": []
+  },
+  {
+   "id": "havh-speakers",
+   "label": "Speakers, Amplifiers and Stereo Setup",
+   "desc": "Bookshelf and powered speakers, receivers and amplifiers, subwoofers, speaker wire and placing speakers in a room.",
+   "keywords": [
+    "speaker",
+    "speakers",
+    "bookshelf",
+    "powered",
+    "amplifier",
+    "amp",
+    "receiver",
+    "stereo",
+    "subwoofer",
+    "hifi",
+    "audio"
+   ],
+   "topic": "home-audio-vinyl-and-headphones",
+   "source": "home-audio-vinyl-and-headphones",
+   "source_topic": "home-audio-vinyl-and-headphones",
+   "related": []
+  },
+  {
+   "id": "havh-turntables",
+   "label": "Turntables and Vinyl Records",
+   "desc": "Picking a turntable, styluses and cartridges, phono preamps, starting a vinyl collection, and cleaning and storing records.",
+   "keywords": [
+    "turntable",
+    "turntables",
+    "vinyl",
+    "record",
+    "records",
+    "player",
+    "stylus",
+    "needle",
+    "cartridge",
+    "phono",
+    "preamp",
+    "lp",
+    "albums"
+   ],
+   "topic": "home-audio-vinyl-and-headphones",
+   "source": "home-audio-vinyl-and-headphones",
+   "source_topic": "home-audio-vinyl-and-headphones",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "havh-headphone-picker",
+   "concept": "havh-headphones",
+   "label": "Headphone and Earbud Picker",
+   "desc": "Compares noise cancelling headphones and earbuds for commuting, workouts or calls.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1966",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1967",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1968",
+     "role": "support"
+    }
+   ],
+   "source": "home-audio-vinyl-and-headphones"
+  },
+  {
+   "id": "havh-stereo-setup-planner",
+   "concept": "havh-speakers",
+   "label": "Stereo Setup Planner",
+   "desc": "Matches speakers, an amplifier or receiver and a subwoofer to a room and a budget.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1967",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1966",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1968",
+     "role": "support"
+    }
+   ],
+   "source": "home-audio-vinyl-and-headphones"
+  },
+  {
+   "id": "havh-record-care-guide",
+   "concept": "havh-turntables",
+   "label": "Vinyl Cleaning and Storage Guide",
+   "desc": "Cleans vinyl records and stores them upright, away from heat, so they last.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1968",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1966",
+     "role": "checker"
+    }
+   ],
+   "source": "home-audio-vinyl-and-headphones"
+  },
+  {
+   "id": "havh-turntable-setup-guide",
+   "concept": "havh-turntables",
+   "label": "Turntable Setup Guide",
+   "desc": "Picks a turntable, stylus and phono preamp, and connects a record player to speakers.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1968",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1966",
+     "role": "checker"
+    }
+   ],
+   "source": "home-audio-vinyl-and-headphones"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1966",
+   "name": "Audio Setup Checker Agent",
+   "legacy_key": "home-audio-vinyl-and-headphones-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1967",
+   "name": "Home Audio Agent",
+   "legacy_key": "home-audio-vinyl-and-headphones-audio",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1968",
+   "name": "Vinyl Collector Agent",
+   "legacy_key": "home-audio-vinyl-and-headphones-vinyl",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "havhturntables": "turntable turntables vinyl record records player stylus needle cartridge phono preamp lp albums",
+  "havhspeakers": "speaker speakers bookshelf powered amplifier amp receiver stereo subwoofer hifi audio",
+  "havhheadphones": "headphones headphone earbuds earbud noise cancelling canceling wireless airpods comfort"
+ },
+ "sources": [
+  "home-audio-vinyl-and-headphones"
+ ]
+}

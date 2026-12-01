@@ -1,0 +1,256 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "camping-hiking-and-outdoor-recreation",
+  "label": "Camping, Hiking and Outdoor Recreation",
+  "desc": "Camping, Hiking and Outdoor Recreation: Camping Gear and Campsites, Day Hikes and Trail Safety, Backpacking Trips and Heat, Weather and Wildlife."
+ },
+ "concepts": [
+  {
+   "id": "cmpo-backpacking",
+   "label": "Backpacking Trips",
+   "desc": "Multi-day routes, pack weight, food planning, water filters, permits and leave no trace.",
+   "keywords": [
+    "backpacking",
+    "backpack",
+    "pack",
+    "weight",
+    "permit",
+    "filter",
+    "overnight",
+    "trail",
+    "trace"
+   ],
+   "topic": "camping-hiking-and-outdoor-recreation",
+   "source": "camping-hiking-and-outdoor-recreation",
+   "source_topic": "camping-hiking-and-outdoor-recreation",
+   "related": []
+  },
+  {
+   "id": "cmpo-camping",
+   "label": "Camping Gear and Campsites",
+   "desc": "Tents, sleeping bags and pads, camp kitchens, gear lists, campsite reservations and car camping.",
+   "keywords": [
+    "camping",
+    "camp",
+    "tent",
+    "sleeping",
+    "bag",
+    "pad",
+    "campsite",
+    "gear",
+    "reservation",
+    "stove",
+    "national",
+    "park"
+   ],
+   "topic": "camping-hiking-and-outdoor-recreation",
+   "source": "camping-hiking-and-outdoor-recreation",
+   "source_topic": "camping-hiking-and-outdoor-recreation",
+   "related": []
+  },
+  {
+   "id": "cmpo-conditions",
+   "label": "Heat, Weather and Wildlife",
+   "desc": "Desert heat and dehydration, storms and lightning, cold, and wildlife such as bears, snakes and mountain lions.",
+   "keywords": [
+    "heat",
+    "desert",
+    "dehydration",
+    "weather",
+    "lightning",
+    "storm",
+    "cold",
+    "wildlife",
+    "bears",
+    "snakes",
+    "sun"
+   ],
+   "topic": "camping-hiking-and-outdoor-recreation",
+   "source": "camping-hiking-and-outdoor-recreation",
+   "source_topic": "camping-hiking-and-outdoor-recreation",
+   "related": []
+  },
+  {
+   "id": "cmpo-hiking",
+   "label": "Day Hikes and Trail Safety",
+   "desc": "Trail choice, distance and elevation gain, how much water to carry, the ten essentials and first aid kits.",
+   "keywords": [
+    "hike",
+    "hiking",
+    "trail",
+    "elevation",
+    "gain",
+    "water",
+    "essentials",
+    "first",
+    "aid",
+    "kit",
+    "boots",
+    "map"
+   ],
+   "topic": "camping-hiking-and-outdoor-recreation",
+   "source": "camping-hiking-and-outdoor-recreation",
+   "source_topic": "camping-hiking-and-outdoor-recreation",
+   "related": [
+    "trv-hiking"
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "cmpo-backpacking-trip-planner",
+   "concept": "cmpo-backpacking",
+   "label": "Backpacking Trip Planner",
+   "desc": "Plans a multi-day backpacking trip: route, daily miles, permits, food, water sources and pack weight.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1844",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1845",
+     "role": "checker"
+    }
+   ],
+   "source": "camping-hiking-and-outdoor-recreation"
+  },
+  {
+   "id": "cmpo-camping-gear-list",
+   "concept": "cmpo-camping",
+   "label": "Camping Gear List Builder",
+   "desc": "Builds a gear list for a camping trip by nights, season and place, such as a desert park in spring.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1844",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1845",
+     "role": "checker"
+    }
+   ],
+   "source": "camping-hiking-and-outdoor-recreation"
+  },
+  {
+   "id": "cmpo-campsite-chooser",
+   "concept": "cmpo-camping",
+   "label": "Campsite Chooser",
+   "desc": "Compares campgrounds by amenities, shade, water and reservation rules.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1844",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1845",
+     "role": "checker"
+    }
+   ],
+   "source": "camping-hiking-and-outdoor-recreation"
+  },
+  {
+   "id": "cmpo-heat-safety-guide",
+   "concept": "cmpo-conditions",
+   "label": "Heat and Desert Safety Guide",
+   "desc": "Explains how to hike and camp safely in heat: timing, water per hour, shade and signs of heat illness.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1845",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1844",
+     "role": "checker"
+    }
+   ],
+   "source": "camping-hiking-and-outdoor-recreation"
+  },
+  {
+   "id": "cmpo-wildlife-safety-guide",
+   "concept": "cmpo-conditions",
+   "label": "Wildlife Safety Guide",
+   "desc": "Explains what to do around bears, snakes, mountain lions and other wildlife on trails and at camp.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1845",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1844",
+     "role": "checker"
+    }
+   ],
+   "source": "camping-hiking-and-outdoor-recreation"
+  },
+  {
+   "id": "cmpo-day-hike-planner",
+   "concept": "cmpo-hiking",
+   "label": "Day Hike Planner",
+   "desc": "Plans a day hike with distance, elevation gain, turnaround time, how much water and food to carry, and the ten essentials.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1844",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1845",
+     "role": "checker"
+    }
+   ],
+   "source": "camping-hiking-and-outdoor-recreation"
+  },
+  {
+   "id": "cmpo-first-aid-kit-builder",
+   "concept": "cmpo-hiking",
+   "label": "Outdoor First Aid Kit Builder",
+   "desc": "Builds a first aid kit for a hike, camping trip or backpacking trip.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1845",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1844",
+     "role": "checker"
+    }
+   ],
+   "source": "camping-hiking-and-outdoor-recreation"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1844",
+   "name": "Outdoor Trip Guide Agent",
+   "legacy_key": "camping-hiking-and-outdoor-recreation-guide",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1845",
+   "name": "Trail Safety Checker Agent",
+   "legacy_key": "camping-hiking-and-outdoor-recreation-checker",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "cmpocamping": "camping camp tent sleeping bag pad campsite gear reservation stove national park",
+  "cmpohiking": "hike hiking trail elevation gain water essentials first aid kit boots map",
+  "cmpobackpacking": "backpacking backpack pack weight permit filter overnight trail trace",
+  "cmpoconditions": "heat desert dehydration weather lightning storm cold wildlife bears snakes sun"
+ },
+ "sources": [
+  "camping-hiking-and-outdoor-recreation"
+ ]
+}

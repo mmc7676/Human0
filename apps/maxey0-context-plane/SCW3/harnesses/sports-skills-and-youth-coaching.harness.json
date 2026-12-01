@@ -1,0 +1,336 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "sports-skills-and-youth-coaching",
+  "label": "Sports Skills and Youth Coaching",
+  "desc": "Sports Skills and Youth Coaching: Coaching Youth Teams, Golf, Tennis, Pickleball and Racquet Sports, Skiing and Snowboarding and Skill Drills and Tryouts."
+ },
+ "concepts": [
+  {
+   "id": "sskc-golf",
+   "label": "Golf",
+   "desc": "Golf swing faults such as a slice or hook, driver, irons and putter, chipping and putting, and handicap.",
+   "keywords": [
+    "golf",
+    "golfer",
+    "swing",
+    "slice",
+    "driver",
+    "irons",
+    "putter",
+    "putting",
+    "chipping",
+    "handicap",
+    "tee",
+    "clubs",
+    "fairway"
+   ],
+   "topic": "sports-skills-and-youth-coaching",
+   "source": "sports-skills-and-youth-coaching",
+   "source_topic": "sports-skills-and-youth-coaching",
+   "related": []
+  },
+  {
+   "id": "sskc-racquet",
+   "label": "Tennis, Pickleball and Racquet Sports",
+   "desc": "Tennis, pickleball, badminton and padel: forehand, backhand, serve, volley and court strategy.",
+   "keywords": [
+    "tennis",
+    "pickleball",
+    "racquet",
+    "racket",
+    "badminton",
+    "squash",
+    "padel",
+    "forehand",
+    "backhand",
+    "serve",
+    "volley",
+    "rally"
+   ],
+   "topic": "sports-skills-and-youth-coaching",
+   "source": "sports-skills-and-youth-coaching",
+   "source_topic": "sports-skills-and-youth-coaching",
+   "related": []
+  },
+  {
+   "id": "sskc-skills",
+   "label": "Skill Drills and Tryouts",
+   "desc": "Solo drills for footwork, ball handling, shooting and speed, and getting ready for tryouts.",
+   "keywords": [
+    "skills",
+    "footwork",
+    "agility",
+    "handling",
+    "shooting",
+    "tryouts",
+    "tryout",
+    "position",
+    "sport",
+    "sports"
+   ],
+   "topic": "sports-skills-and-youth-coaching",
+   "source": "sports-skills-and-youth-coaching",
+   "source_topic": "sports-skills-and-youth-coaching",
+   "related": []
+  },
+  {
+   "id": "sskc-snow",
+   "label": "Skiing and Snowboarding",
+   "desc": "A first day on snow: renting skis or a snowboard, boots and bindings, lessons, falling and getting up, lifts and resorts.",
+   "keywords": [
+    "ski",
+    "skiing",
+    "skier",
+    "skis",
+    "snowboard",
+    "snowboarding",
+    "slopes",
+    "lift",
+    "lifts",
+    "rent",
+    "rental",
+    "boots",
+    "bindings",
+    "lessons",
+    "falling",
+    "resort",
+    "snow"
+   ],
+   "topic": "sports-skills-and-youth-coaching",
+   "source": "sports-skills-and-youth-coaching",
+   "source_topic": "sports-skills-and-youth-coaching",
+   "related": []
+  },
+  {
+   "id": "sskc-youth-coaching",
+   "label": "Coaching Youth Teams",
+   "desc": "Coaching kids' soccer, basketball, baseball, softball or volleyball: age-appropriate practices, drills, small-sided games, positions and the season.",
+   "keywords": [
+    "coach",
+    "coaching",
+    "youth",
+    "team",
+    "kids",
+    "practice",
+    "practices",
+    "drills",
+    "drill",
+    "soccer",
+    "basketball",
+    "baseball",
+    "softball",
+    "volleyball",
+    "league",
+    "players",
+    "season",
+    "scrimmage"
+   ],
+   "topic": "sports-skills-and-youth-coaching",
+   "source": "sports-skills-and-youth-coaching",
+   "source_topic": "sports-skills-and-youth-coaching",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "sskc-golf-club-picker",
+   "concept": "sskc-golf",
+   "label": "Golf Club Picker",
+   "desc": "Picks a driver, irons and putter by swing speed, handicap and budget.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2126",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2127",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2128",
+     "role": "support"
+    }
+   ],
+   "source": "sports-skills-and-youth-coaching"
+  },
+  {
+   "id": "sskc-golf-swing-fixer",
+   "concept": "sskc-golf",
+   "label": "Golf Swing Fixer",
+   "desc": "Diagnoses a slice, hook or topped shots from ball flight and gives grip, setup and swing drills.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2126",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2127",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2128",
+     "role": "support"
+    }
+   ],
+   "source": "sports-skills-and-youth-coaching"
+  },
+  {
+   "id": "sskc-racquet-stroke-coach",
+   "concept": "sskc-racquet",
+   "label": "Racquet Stroke Coach",
+   "desc": "Teaches forehand, backhand, serve and volley for tennis or pickleball, with drills for beginners and kids.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2126",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2127",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2128",
+     "role": "support"
+    }
+   ],
+   "source": "sports-skills-and-youth-coaching"
+  },
+  {
+   "id": "sskc-sport-skill-drill-builder",
+   "concept": "sskc-skills",
+   "label": "Sport Skill Drill Builder",
+   "desc": "Builds solo drills to improve footwork, ball handling, shooting or speed before tryouts.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2128",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2127",
+     "role": "checker"
+    }
+   ],
+   "source": "sports-skills-and-youth-coaching"
+  },
+  {
+   "id": "sskc-first-day-snow-planner",
+   "concept": "sskc-snow",
+   "label": "First Day on Snow Planner",
+   "desc": "Plans a first ski or snowboard day: what to rent and wear, lessons, falling and getting up, and lift safety.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2126",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2127",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2128",
+     "role": "support"
+    }
+   ],
+   "source": "sports-skills-and-youth-coaching"
+  },
+  {
+   "id": "sskc-snow-gear-picker",
+   "concept": "sskc-snow",
+   "label": "Ski and Snowboard Gear Picker",
+   "desc": "Picks boards, skis, boots and bindings by level and terrain.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2126",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2127",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2128",
+     "role": "support"
+    }
+   ],
+   "source": "sports-skills-and-youth-coaching"
+  },
+  {
+   "id": "sskc-team-season-planner",
+   "concept": "sskc-youth-coaching",
+   "label": "Team Season and Parent Plan",
+   "desc": "Plans a youth season: playing time, positions, parent communication and game-day roles.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2128",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2127",
+     "role": "checker"
+    }
+   ],
+   "source": "sports-skills-and-youth-coaching"
+  },
+  {
+   "id": "sskc-youth-practice-planner",
+   "concept": "sskc-youth-coaching",
+   "label": "Youth Practice Planner",
+   "desc": "Plans age-appropriate practices with warm-ups, drills and small-sided games for youth soccer, basketball or baseball teams.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2128",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2127",
+     "role": "checker"
+    }
+   ],
+   "source": "sports-skills-and-youth-coaching"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2126",
+   "name": "Sports Coach Agent",
+   "legacy_key": "sports-skills-and-youth-coaching-coach",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2127",
+   "name": "Technique Checker Agent",
+   "legacy_key": "sports-skills-and-youth-coaching-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2128",
+   "name": "Practice Planner Agent",
+   "legacy_key": "sports-skills-and-youth-coaching-planner",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "sskcyouthcoaching": "coach coaching youth team kids practice practices drills drill soccer basketball baseball softball volleyball league players season scrimmage",
+  "sskcgolf": "golf golfer swing slice driver irons putter putting chipping handicap tee clubs fairway",
+  "sskcracquet": "tennis pickleball racquet racket badminton squash padel forehand backhand serve volley rally",
+  "sskcsnow": "ski skiing skier skis snowboard snowboarding slopes lift lifts rent rental boots bindings lessons falling resort snow",
+  "sskcskills": "skills footwork agility handling shooting tryouts tryout position sport sports"
+ },
+ "sources": [
+  "sports-skills-and-youth-coaching"
+ ]
+}

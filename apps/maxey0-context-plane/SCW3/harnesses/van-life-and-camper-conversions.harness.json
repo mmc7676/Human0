@@ -1,0 +1,243 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "van-life-and-camper-conversions",
+  "label": "Van Life and Camper Conversions",
+  "desc": "Van Life and Camper Conversions: Choosing a Van for a Build, Camper Van Build Layout, Solar, Batteries and Van Electrical and Overnight Parking and Life on the Road."
+ },
+ "concepts": [
+  {
+   "id": "vlcc-base-van",
+   "label": "Choosing a Van for a Build",
+   "desc": "Picking a cargo van to convert, such as a Sprinter or ProMaster, by roof height, length, four-wheel drive and budget, or buying a camper van ready-made.",
+   "keywords": [
+    "van",
+    "vans",
+    "cargo",
+    "sprinter",
+    "promaster",
+    "roof",
+    "camper",
+    "campervan",
+    "conversion",
+    "convert"
+   ],
+   "topic": "van-life-and-camper-conversions",
+   "source": "van-life-and-camper-conversions",
+   "source_topic": "van-life-and-camper-conversions",
+   "related": []
+  },
+  {
+   "id": "vlcc-conversion",
+   "label": "Camper Van Build Layout",
+   "desc": "Planning a camper van conversion on a budget: the bed and storage layout, insulation, a small galley kitchen, water tanks and a toilet.",
+   "keywords": [
+    "convert",
+    "conversion",
+    "build",
+    "bed",
+    "insulation",
+    "galley",
+    "sink",
+    "tank",
+    "tanks",
+    "toilet",
+    "camper",
+    "campervan",
+    "van",
+    "cabinets",
+    "budget"
+   ],
+   "topic": "van-life-and-camper-conversions",
+   "source": "van-life-and-camper-conversions",
+   "source_topic": "van-life-and-camper-conversions",
+   "related": []
+  },
+  {
+   "id": "vlcc-power",
+   "label": "Solar, Batteries and Van Electrical",
+   "desc": "Powering a camper van: rooftop solar, a lithium bank and inverter, a charger from the alternator, and enough power for a van fridge and lights.",
+   "keywords": [
+    "lithium",
+    "inverter",
+    "alternator",
+    "charger",
+    "fridge",
+    "van",
+    "camper",
+    "campervan",
+    "electrical",
+    "solar"
+   ],
+   "topic": "van-life-and-camper-conversions",
+   "source": "van-life-and-camper-conversions",
+   "source_topic": "van-life-and-camper-conversions",
+   "related": []
+  },
+  {
+   "id": "vlcc-road-life",
+   "label": "Overnight Parking and Life on the Road",
+   "desc": "Living in a van on the road: free overnight spots and boondocking, public land, campgrounds, showers, mail and staying safe.",
+   "keywords": [
+    "overnight",
+    "boondocking",
+    "dispersed",
+    "public",
+    "land",
+    "blm",
+    "campground",
+    "campgrounds",
+    "showers",
+    "mail",
+    "road",
+    "nomad",
+    "living",
+    "van",
+    "free"
+   ],
+   "topic": "van-life-and-camper-conversions",
+   "source": "van-life-and-camper-conversions",
+   "source_topic": "van-life-and-camper-conversions",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "vlcc-base-van-picker",
+   "concept": "vlcc-base-van",
+   "label": "Base Van Picker",
+   "desc": "Compares cargo vans for a camper conversion by roof height, length, drive and budget.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2167",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2168",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2169",
+     "role": "support"
+    }
+   ],
+   "source": "van-life-and-camper-conversions"
+  },
+  {
+   "id": "vlcc-van-build-layout-planner",
+   "concept": "vlcc-conversion",
+   "label": "Van Build Layout Planner",
+   "desc": "Lays out the bed, storage, galley and water in a camper van conversion, with a parts list and cost.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2168",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2167",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2169",
+     "role": "support"
+    }
+   ],
+   "source": "van-life-and-camper-conversions"
+  },
+  {
+   "id": "vlcc-van-power-planner",
+   "concept": "vlcc-power",
+   "label": "Camper Van Power Planner",
+   "desc": "Plans a camper van's electrical system: a lithium bank, an inverter, alternator charging and power for the fridge.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2168",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2167",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2169",
+     "role": "support"
+    }
+   ],
+   "source": "van-life-and-camper-conversions"
+  },
+  {
+   "id": "vlcc-overnight-spot-finder",
+   "concept": "vlcc-road-life",
+   "label": "Overnight Spot Finder",
+   "desc": "Lists ways to find free or cheap overnight spots for a van, from public land to campgrounds, and the local rules to follow.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2169",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2167",
+     "role": "checker"
+    }
+   ],
+   "source": "van-life-and-camper-conversions"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2167",
+   "name": "Safety and Rules Checker Agent",
+   "legacy_key": "van-life-and-camper-conversions-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2168",
+   "name": "Van Build Agent",
+   "legacy_key": "van-life-and-camper-conversions-builder",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2169",
+   "name": "Road Life Agent",
+   "legacy_key": "van-life-and-camper-conversions-nomad",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "f78c2d49-167a-4299-9b23-94197eb4b649",
+   "name": "CarGurus",
+   "desc": "CarGurus connector: search car listings and read a listing's details to find, buy and research cars.",
+   "tools": [
+    "vehicle-listing-search",
+    "vehicle-listing-detail"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "f78c2d49-167a-4299-9b23-94197eb4b649",
+   "origins": [
+    "car-buying-leasing-and-learning-to-drive",
+    "van-life-and-camper-conversions"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "f78c2d49-167a-4299-9b23-94197eb4b649"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "vlccbasevan": "van vans cargo sprinter promaster roof camper campervan conversion convert",
+  "vlccconversion": "convert conversion build bed insulation galley sink tank tanks toilet camper campervan van cabinets budget",
+  "vlccpower": "lithium inverter alternator charger fridge van camper campervan electrical solar",
+  "vlccroadlife": "overnight boondocking dispersed public land blm campground campgrounds showers mail road nomad living van free"
+ },
+ "sources": [
+  "van-life-and-camper-conversions"
+ ]
+}

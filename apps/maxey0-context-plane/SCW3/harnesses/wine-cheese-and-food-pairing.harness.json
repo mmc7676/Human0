@@ -1,0 +1,538 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "wine-cheese-and-food-pairing",
+  "label": "Wine, Cheese and Food Pairing",
+  "desc": "Wine, Cheese and Food Pairing: Wine Regions, Grapes and Terroir, Wine Styles, Ratings and Labels, Cheese Families and Milks, Pairing Principles and Beer Styles."
+ },
+ "concepts": [
+  {
+   "id": "wcfp-beer",
+   "label": "Beer Styles",
+   "desc": "Ales and lagers, IPAs, stouts and sours: malt, hops, strength and food matches.",
+   "keywords": [
+    "beer",
+    "ale",
+    "lager",
+    "ipa",
+    "stout",
+    "hops"
+   ],
+   "topic": "wine-cheese-and-food-pairing",
+   "source": "wine-cheese-and-food-pairing",
+   "source_topic": "wine-cheese-and-food-pairing",
+   "related": [
+    "cchb-home-brewing"
+   ]
+  },
+  {
+   "id": "wcfp-cheese",
+   "label": "Cheese Families and Milks",
+   "desc": "Cow, goat and sheep milk, fresh, soft, washed-rind, blue, semi-hard and aged cheeses.",
+   "keywords": [
+    "cheese",
+    "milk",
+    "goat",
+    "sheep",
+    "aged",
+    "blue"
+   ],
+   "topic": "wine-cheese-and-food-pairing",
+   "source": "wine-cheese-and-food-pairing",
+   "source_topic": "wine-cheese-and-food-pairing",
+   "related": []
+  },
+  {
+   "id": "wcfp-pairing",
+   "label": "Pairing Principles",
+   "desc": "How acidity, tannin, fat, salt and sweetness match or contrast between drinks and food.",
+   "keywords": [
+    "pairing",
+    "match",
+    "acidity",
+    "tannin",
+    "fat",
+    "sweetness",
+    "dry",
+    "sweet",
+    "board",
+    "party",
+    "serve",
+    "dinner",
+    "steak"
+   ],
+   "topic": "wine-cheese-and-food-pairing",
+   "source": "wine-cheese-and-food-pairing",
+   "source_topic": "wine-cheese-and-food-pairing",
+   "related": []
+  },
+  {
+   "id": "wcfp-regions",
+   "label": "Wine Regions, Grapes and Terroir",
+   "desc": "Wine regions and appellations, grape varieties and how soil and climate shape them.",
+   "keywords": [
+    "wine",
+    "region",
+    "grape",
+    "varietal",
+    "terroir",
+    "appellation",
+    "riesling",
+    "chardonnay",
+    "pinot",
+    "cabernet",
+    "sauvignon",
+    "merlot"
+   ],
+   "topic": "wine-cheese-and-food-pairing",
+   "source": "wine-cheese-and-food-pairing",
+   "source_topic": "wine-cheese-and-food-pairing",
+   "related": []
+  },
+  {
+   "id": "wcfp-styles",
+   "label": "Wine Styles, Ratings and Labels",
+   "desc": "Red, white, rosé and sparkling styles, dryness and sweetness, vintages, ratings and reading a label.",
+   "keywords": [
+    "red",
+    "white",
+    "sparkling",
+    "vintage",
+    "rating",
+    "label"
+   ],
+   "topic": "wine-cheese-and-food-pairing",
+   "source": "wine-cheese-and-food-pairing",
+   "source_topic": "wine-cheese-and-food-pairing",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "wcfp-beer-style-guide",
+   "concept": "wcfp-beer",
+   "label": "Beer Style Guide",
+   "desc": "Describes beer styles by malt, hops and strength and suggests food matches.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2179",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2180",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2181",
+     "role": "support"
+    }
+   ],
+   "source": "wine-cheese-and-food-pairing"
+  },
+  {
+   "id": "wcfp-cheese-board-planner",
+   "concept": "wcfp-cheese",
+   "label": "Cheese Board Planner",
+   "desc": "Plans a cheese board with a range of milks and textures, amounts per guest and accompaniments.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2181",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2180",
+     "role": "checker"
+    }
+   ],
+   "source": "wine-cheese-and-food-pairing"
+  },
+  {
+   "id": "wcfp-cheese-profile",
+   "concept": "wcfp-cheese",
+   "label": "Cheese Profile Builder",
+   "desc": "Describes a cheese's milk, texture, age and flavor family.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2181",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2180",
+     "role": "checker"
+    }
+   ],
+   "source": "wine-cheese-and-food-pairing"
+  },
+  {
+   "id": "wcfp-cheese-board-builder",
+   "concept": "wcfp-pairing",
+   "label": "Cheese Board Builder",
+   "desc": "Builds a cheese board for a party: three to five cheeses across milk types and textures, with crackers, fruit and a wine to serve.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2179",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2180",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2181",
+     "role": "support"
+    }
+   ],
+   "source": "wine-cheese-and-food-pairing"
+  },
+  {
+   "id": "wcfp-cheese-for-wine-picker",
+   "concept": "wcfp-pairing",
+   "label": "Cheese for a Wine Picker",
+   "desc": "Picks cheeses that go with a given wine, such as a dry or sweet Riesling, Chardonnay, Sauvignon Blanc, Pinot Noir or Cabernet, for a dinner or party.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2179",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2180",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2181",
+     "role": "support"
+    }
+   ],
+   "source": "wine-cheese-and-food-pairing"
+  },
+  {
+   "id": "wcfp-pairing-explainer",
+   "concept": "wcfp-pairing",
+   "label": "Food Pairing Explainer",
+   "desc": "Explains why acidity, tannin, fat, salt and sweetness make a pairing work or clash.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2179",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2180",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2181",
+     "role": "support"
+    }
+   ],
+   "source": "wine-cheese-and-food-pairing"
+  },
+  {
+   "id": "wcfp-pairing-recommender",
+   "concept": "wcfp-pairing",
+   "label": "Wine and Cheese Pairing Recommender",
+   "desc": "Recommends a wine and cheese pairing for a customer at a specialty cheese counter, with the reason each match works.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2179",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2180",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2181",
+     "role": "support"
+    }
+   ],
+   "source": "wine-cheese-and-food-pairing"
+  },
+  {
+   "id": "wcfp-grape-guide",
+   "concept": "wcfp-regions",
+   "label": "Grape Variety Guide",
+   "desc": "Describes a grape variety's typical flavors and structure and the regions known for it.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2179",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2180",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2181",
+     "role": "support"
+    }
+   ],
+   "source": "wine-cheese-and-food-pairing"
+  },
+  {
+   "id": "wcfp-terroir-explainer",
+   "concept": "wcfp-regions",
+   "label": "Terroir Explainer",
+   "desc": "Explains how a wine region's soil and climate shape the grapes grown there and the style of its wines.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2179",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2180",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2181",
+     "role": "support"
+    }
+   ],
+   "source": "wine-cheese-and-food-pairing"
+  },
+  {
+   "id": "wcfp-bottle-by-budget-picker",
+   "concept": "wcfp-styles",
+   "label": "Bottle by Budget and Meal Picker",
+   "desc": "Picks a bottle of wine or beer by budget and dish, such as a red under thirty dollars for steak or a crisp white for fish.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2179",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2180",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2181",
+     "role": "support"
+    }
+   ],
+   "source": "wine-cheese-and-food-pairing"
+  },
+  {
+   "id": "wcfp-label-reader",
+   "concept": "wcfp-styles",
+   "label": "Wine Label Reader",
+   "desc": "Reads a wine label: producer, region, grape, vintage and style.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2179",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2180",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2181",
+     "role": "support"
+    }
+   ],
+   "source": "wine-cheese-and-food-pairing"
+  },
+  {
+   "id": "wcfp-wine-shortlist",
+   "concept": "wcfp-styles",
+   "label": "Wine Shortlist Builder",
+   "desc": "Builds a shortlist of wines by style, price and rating for a customer's occasion.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2179",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2180",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2181",
+     "role": "support"
+    }
+   ],
+   "source": "wine-cheese-and-food-pairing"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2179",
+   "name": "Sommelier Agent",
+   "legacy_key": "wine-cheese-and-food-pairing-sommelier",
+   "mcp": [
+    "local:wfm-specialty-beer-mcp",
+    "local:wfm-specialty-wine-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2180",
+   "name": "Pairing Reviewer Agent",
+   "legacy_key": "wine-cheese-and-food-pairing-reviewer",
+   "mcp": [
+    "local:wfm-specialty-beer-mcp",
+    "local:wfm-specialty-cheese-mcp",
+    "local:wfm-specialty-wine-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2181",
+   "name": "Cheesemonger Agent",
+   "legacy_key": "wine-cheese-and-food-pairing-cheesemonger",
+   "mcp": [
+    "local:wfm-specialty-beer-mcp",
+    "local:wfm-specialty-cheese-mcp"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "WFM-Specialty Beer MCP",
+   "desc": "Human0's WFM-Specialty beer server (stdio): search a store's beer list by style, brewery and variant.",
+   "tools": [
+    "search_beers",
+    "get_beer",
+    "list_beers",
+    "get_variants",
+    "dataset_stats"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/mmc7676/human0/tree/main/apps/wfm-specialty/servers/beer (read in a clone of e902719, 2026-11-27)",
+   "id": "local:wfm-specialty-beer-mcp",
+   "origins": [
+    "wine-cheese-and-food-pairing"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "WFM-Specialty Cheese MCP",
+   "desc": "Human0's WFM-Specialty cheese server (stdio): search cut-to-order cheeses by name, style, milk, country and flavor.",
+   "tools": [
+    "search_cheeses",
+    "get_cheese",
+    "list_cheeses",
+    "dataset_stats",
+    "list_excluded"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/mmc7676/human0/tree/main/apps/wfm-specialty/servers/cheese (read in a clone of e902719, 2026-11-27)",
+   "id": "local:wfm-specialty-cheese-mcp",
+   "origins": [
+    "wine-cheese-and-food-pairing"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "WFM-Specialty Wine MCP",
+   "desc": "Human0's WFM-Specialty wine server (stdio): search a store's wine list with tasting notes, pairings, ratings and winery profiles.",
+   "tools": [
+    "search_wines",
+    "get_wine",
+    "list_wines",
+    "wines_by_pairing",
+    "get_vivino",
+    "get_winery",
+    "list_wineries",
+    "wines_by_winery",
+    "winery_stats",
+    "dataset_stats"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/mmc7676/human0/tree/main/apps/wfm-specialty/servers/wine (read in a clone of e902719, 2026-11-27)",
+   "id": "local:wfm-specialty-wine-mcp",
+   "origins": [
+    "wine-cheese-and-food-pairing"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:wfm-specialty-wine-mcp",
+  "local:wfm-specialty-cheese-mcp",
+  "local:wfm-specialty-beer-mcp"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2179",
+   "mcp": "local:wfm-specialty-beer-mcp",
+   "topic": "wine-cheese-and-food-pairing",
+   "score": 0.3428,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "wine-cheese-and-food-pairing"
+  },
+  {
+   "agent": "Maxey2179",
+   "mcp": "local:wfm-specialty-wine-mcp",
+   "topic": "wine-cheese-and-food-pairing",
+   "score": 0.3438,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "wine-cheese-and-food-pairing"
+  },
+  {
+   "agent": "Maxey2180",
+   "mcp": "local:wfm-specialty-beer-mcp",
+   "topic": "wine-cheese-and-food-pairing",
+   "score": 0.3428,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2179",
+    "skill": "wcfp-beer-style-guide"
+   },
+   "source_topic": "wine-cheese-and-food-pairing"
+  },
+  {
+   "agent": "Maxey2180",
+   "mcp": "local:wfm-specialty-cheese-mcp",
+   "topic": "wine-cheese-and-food-pairing",
+   "score": 0.3982,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "wine-cheese-and-food-pairing"
+  },
+  {
+   "agent": "Maxey2180",
+   "mcp": "local:wfm-specialty-wine-mcp",
+   "topic": "wine-cheese-and-food-pairing",
+   "score": 0.3476,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "wine-cheese-and-food-pairing"
+  },
+  {
+   "agent": "Maxey2181",
+   "mcp": "local:wfm-specialty-beer-mcp",
+   "topic": "wine-cheese-and-food-pairing",
+   "score": 0.3428,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "wine-cheese-and-food-pairing"
+  },
+  {
+   "agent": "Maxey2181",
+   "mcp": "local:wfm-specialty-cheese-mcp",
+   "topic": "wine-cheese-and-food-pairing",
+   "score": 0.4286,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "wine-cheese-and-food-pairing"
+  }
+ ],
+ "lexicon": {
+  "wcfpregions": "wine region grape varietal terroir appellation riesling chardonnay pinot cabernet sauvignon merlot",
+  "wcfpstyles": "red white sparkling vintage rating label",
+  "wcfpcheese": "cheese milk goat sheep aged blue",
+  "wcfppairing": "pairing match acidity tannin fat sweetness dry sweet board party serve dinner steak",
+  "wcfpbeer": "beer ale lager ipa stout hops"
+ },
+ "sources": [
+  "wine-cheese-and-food-pairing"
+ ]
+}

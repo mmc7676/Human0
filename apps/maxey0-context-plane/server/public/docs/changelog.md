@@ -1,5 +1,52 @@
 # Changelog
 
+## v1.5.0 - Prefederation — 2026-12-01
+
+- **137 new topics, 14 domains.** 149 → 286 topics, 844 → 1,421 concepts, 2,845 → 3,778 skills (3 runnable), 1,064 → 1,445 agents, 116 → 169 MCP servers, 562 → 699 links.
+  - 135 topic packs from the gap loop (batches 001–009): real everyday requests were routed, the ones with no good route became packs, and each batch was checked on gap tasks, held-out tasks and a regression of every earlier task. Human0 approved every row, including the four overlapping pairs kept on both sides, and tarot as entertainment.
+  - Two new domains for them: **Home, Food and Everyday Living** (28 topics) and **Sports, Games and Recreation** (24 topics). The other new topics join existing domains (for example Astronomy and Astrophysics in Mathematical and Physical Sciences, Tenant Rights and Housing in Society, Governance and Ethics).
+  - **Human0 Skills Library** (Claude domain): Human0's own skills, from the approval digest and ship-and-verify to the SCW modeler and zero-to-one.
+  - **Storytelling and Narrative** (Languages, Literatures and Communication): story arcs, narrator voice, project histories, evidence-labeled narrative and illustrated books.
+  - Every pack is filed with `regroup.pack_domains`; every existing topic, concept and skill is unchanged. TF-IDF weights are shared, so derived scores shift.
+- **Checks (run 2026-12-01, local Worker, TF-IDF only).** 1,003 tasks from the gap-loop evidence plus 8 new ones, routed on v1.4.1, on batches 1–9 alone and on this release:
+  - first route on the 566 tasks with an expected topic: v1.4.1 9, batches 1–9 alone 485, v1.5.0 491;
+  - against batches 1–9 alone, the two extra packs change 6 first routes, all to the right topic, and lose none; against v1.4.1, no first route that was right is lost;
+  - the 8 tasks for the two extra packs were written after the packs, so they are not held out: 6 of 8 first, 7 of 8 in the top three.
+  - One wording change came out of the checks: the approval digest in the Human0 Skills Library says "scheduled runs" where it said "routines", so "set up a routine in Claude Duet" still routes to Claude Duet.
+- The lens fixture (`server/test/lens.fixture.json`) was regenerated on the new map: 3 of its 8 tasks route differently. "Plan a three day hike" now goes to Camping, Hiking and Outdoor Recreation; "detect anomalies in server logs" now starts at Linux, Shell and Server Administration, with Metal Detecting and Treasure Hunting as a weak second topic (the word "detect"); its skills are unchanged.
+- The tests that list the domains now list all 14.
+- The dense (bge-m3) index is per graph digest, so it is rebuilt after deploy; routing is TF-IDF only until it is complete.
+
+## v1.4.1 - Prefederation — 2026-11-27
+
+- **The Context Plane is SCW3.** The Maxey0 workspace numbers the SCWs under SCW0 as SCW1 Space-at-Scale App + Agents, SCW2 Space-at-Scale MCP Server, SCW3 Maxey0 Context Plane Graph + Server and SCW4 WFM-Specialty App. This app used the name SCW1, which belongs to Space at Scale, so every name now says SCW3:
+  - the folder `SCW1/` is now `SCW3/`, with `scw3.graph.json` and `scw3.manifest.json`;
+  - the builder is `tools/build_scw3.py`, and the bundle is `server/src/scw3.bundle.json`;
+  - the graph, harness and manifest records say `"scw": "SCW3"`, and the schemas are `maxey0.scw3-graph/3` and `maxey0.scw3-ontology/3`. The graph app accepts both `scw1-graph` and `scw3-graph`;
+  - the server's instructions, the snapshot resource, the docs, the plugin skills and the tests use the new name.
+- **Line endings.** The repository's `.gitattributes` keeps `SCW3/skills/**/SKILL.md` LF on every checkout. On Windows, Git had checked these files out with CRLF, so their hash no longer matched the bundle and the runnable-skills test failed.
+- No change to the map itself: 12 domains, 149 topics, 844 concepts, 2,845 skills (3 runnable), 1,064 agents, 116 MCP servers, 562 links. The snapshot digest changes because the SCW name is part of the hashed records.
+- `ontology/maxey0-context-plane.owl.ttl` is an older export and keeps the schema name it was built from. `tools/owl/build_owl.py` now reads `SCW3/scw3.graph.json`.
+
+## v1.4.0 - Prefederation — 2026-11-27
+- **Runnable skills.** A skill can now be a real Agent Skill: `SCW1/skills/<id>/SKILL.md`, with frontmatter (`name`, `description`, and `metadata` naming its concept and its MaxeyN agents) and a body of steps, checks and sources. The build checks each file strictly and adds it as a skill of the concept it names; `get_skill` returns the whole file as `skill_md` with `runnable: true`, routes to it are marked `runnable`, and the totals count `runnable_skills`.
+- **First three**, each built from the current docs and reviewed by an independent checker before release:
+  - `ccuse-review-a-pull-request-for-security-bugs`: `/security-review` for a quick pass, the Claude Security plugin for a verified scan, including the `origin/HEAD` fixes.
+  - `cpadm-set-up-single-sign-on`: domain verification, the Console merge, the IdP connection, requiring SSO and provisioning, with the lockout warnings.
+  - `ob-trace-kubernetes-workloads-with-opentelemetry`: cert-manager v1.21.3, OpenTelemetry Operator v0.164.0 and the Kubernetes Collector distribution 0.164.0, with RBAC, Instrumentation resources and inject annotations.
+- Routing: "review this pull request for security bugs", "set up single sign-on for my company" and "kubernetes observability traces" each now route first to their runnable skill, flat and with the lens.
+- 2,842 → 2,845 skills. TF-IDF weights are shared, so derived scores shift slightly; one agent → MCP link is new (Container Platform Agent → Cloudflare, 561 → 562 links).
+
+## v1.3.0 - Prefederation — 2026-11-27
+- **Claude domain.** A 12th domain, `claude`, with 21 topics, 133 concepts, 844 skills and 43 new MaxeyN agents (Maxey1764 to Maxey1806), from Human0's Claude docs map (Claude apps, Claude Code, Claude Platform; 1,383 pages) plus a Claude Duet topic. Served at `/mcp/claude` like every domain.
+  - Built by `tools/claude_domain/build_claude_packs.py` from `claude_domain.csv` into 21 topic packs (`SCW1/sources/packs/`), filed under the domain with `regroup.pack_domains`. Each pack passes the server's `validate_topic_pack`.
+  - 159 CSV concepts became 133 after 34 declared merges (`merges.json`): cross-topic duplicates, and merges to keep every topic at 8 concepts or fewer.
+  - A single-page skill is described by that page's own one-line description where the site publishes one (802 of 1,383 pages; `page_descriptions.json`, from the sites' llms.txt and llms-full.txt, fetched 2026-11-27). The others are described by their titles.
+  - MCP: the Claude Platform Docs server is listed only for the 7 topics whose pages are all on platform.claude.com, because that server covers those docs only. The other 14 topics list no server.
+  - Every existing domain, topic, concept, skill and agent is unchanged. TF-IDF weights are shared, so derived scores shift: 33 agent → MCP links of existing agents changed to 30 others, and Chatbase and JupiterOne, each held only by links just above the 0.1 threshold, have no link now and leave the map (117 → 116 servers).
+  - The lens fixture (`server/test/lens.fixture.json`) was regenerated on the new map: 5 of its 8 tasks route differently, 3 of them through Claude skills.
+- The dense (bge-m3) index is per graph digest, so it is rebuilt after deploy; routing is TF-IDF only until it is complete.
+
 ## v1.2.0 - Prefederation — 2026-11-11
 - **Coverage after every route.** Under the route: which words of the task the chosen path covers, which the map knows but this route skipped (with the concept that fits them), and which are not covered.
 - **Where the hierarchy breaks.** For the uncovered part (with its neighboring word, e.g. "android app") the app walks down the levels with the observer lens: no topic fits (best TF-IDF score below 0.2) → propose a new topic in the best domain; a topic fits but no concept → propose a new concept under it. No model and no network: it runs in the dashboard for everyone.

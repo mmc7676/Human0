@@ -1,0 +1,399 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "earth-environment-place",
+ "topic": {
+  "id": "geospatial-file-formats-and-map-exports",
+  "label": "Geospatial File Formats and Map Exports",
+  "desc": "Geospatial File Formats and Map Exports: KML and KMZ Files, GeoJSON and Shapefiles, CSV Points, GPX Tracks and Geocoded Lists and Export Validation and Viewers."
+ },
+ "concepts": [
+  {
+   "id": "geof-geojson",
+   "label": "GeoJSON and Shapefiles",
+   "desc": "GeoJSON FeatureCollections, Shapefile components, attributes and coordinate reference systems.",
+   "keywords": [
+    "geojson",
+    "shapefile",
+    "feature",
+    "collection",
+    "attribute",
+    "crs",
+    "projection",
+    "reproject",
+    "wgs84",
+    "utm"
+   ],
+   "topic": "geospatial-file-formats-and-map-exports",
+   "source": "geospatial-file-formats-and-map-exports",
+   "source_topic": "geospatial-file-formats-and-map-exports",
+   "related": []
+  },
+  {
+   "id": "geof-kml",
+   "label": "KML and KMZ Files",
+   "desc": "KML placemarks, folders, styles and icons for Google Earth, packed as KMZ.",
+   "keywords": [
+    "kml",
+    "kmz",
+    "placemark",
+    "google",
+    "earth",
+    "icon"
+   ],
+   "topic": "geospatial-file-formats-and-map-exports",
+   "source": "geospatial-file-formats-and-map-exports",
+   "source_topic": "geospatial-file-formats-and-map-exports",
+   "related": []
+  },
+  {
+   "id": "geof-points-tracks",
+   "label": "CSV Points, GPX Tracks and Geocoded Lists",
+   "desc": "Latitude and longitude columns, geocoding address lists, and GPX routes, tracks and waypoints.",
+   "keywords": [
+    "csv",
+    "latitude",
+    "longitude",
+    "gpx",
+    "waypoint",
+    "geocode",
+    "hike",
+    "track",
+    "route",
+    "share"
+   ],
+   "topic": "geospatial-file-formats-and-map-exports",
+   "source": "geospatial-file-formats-and-map-exports",
+   "source_topic": "geospatial-file-formats-and-map-exports",
+   "related": []
+  },
+  {
+   "id": "geof-validation",
+   "label": "Export Validation and Viewers",
+   "desc": "Schema checks and opening an export in a viewer to confirm every point lands in the right place.",
+   "keywords": [
+    "validate",
+    "schema",
+    "viewer",
+    "check",
+    "export",
+    "points"
+   ],
+   "topic": "geospatial-file-formats-and-map-exports",
+   "source": "geospatial-file-formats-and-map-exports",
+   "source_topic": "geospatial-file-formats-and-map-exports",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "geof-crs-reprojector",
+   "concept": "geof-geojson",
+   "label": "Coordinate System Reprojector",
+   "desc": "Reprojects a layer between coordinate reference systems such as WGS84, Web Mercator, UTM or a state plane zone.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1954",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1955",
+     "role": "checker"
+    }
+   ],
+   "source": "geospatial-file-formats-and-map-exports"
+  },
+  {
+   "id": "geof-format-converter",
+   "concept": "geof-geojson",
+   "label": "Shapefile, GeoJSON and KML Converter",
+   "desc": "Converts between Shapefile, GeoJSON and KML, keeping attributes and the coordinate reference system.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1954",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1955",
+     "role": "checker"
+    }
+   ],
+   "source": "geospatial-file-formats-and-map-exports"
+  },
+  {
+   "id": "geof-geojson-builder",
+   "concept": "geof-geojson",
+   "label": "GeoJSON Feature Builder",
+   "desc": "Builds a valid GeoJSON FeatureCollection from rows with coordinates and properties.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1954",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1955",
+     "role": "checker"
+    }
+   ],
+   "source": "geospatial-file-formats-and-map-exports"
+  },
+  {
+   "id": "geof-kml-placemark-exporter",
+   "concept": "geof-kml",
+   "label": "KML Placemark Exporter",
+   "desc": "Exports a set of store or site locations as a KML file with names, descriptions and custom placemark icons.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1954",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1955",
+     "role": "checker"
+    }
+   ],
+   "source": "geospatial-file-formats-and-map-exports"
+  },
+  {
+   "id": "geof-kml-style-builder",
+   "concept": "geof-kml",
+   "label": "KML Style Builder",
+   "desc": "Builds shared KML styles and icon references and packs the icons into a KMZ.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1954",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1955",
+     "role": "checker"
+    }
+   ],
+   "source": "geospatial-file-formats-and-map-exports"
+  },
+  {
+   "id": "geof-address-geocoder",
+   "concept": "geof-points-tracks",
+   "label": "Address List Geocoder",
+   "desc": "Turns a list of addresses into latitude and longitude points ready for export.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1954",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1955",
+     "role": "checker"
+    }
+   ],
+   "source": "geospatial-file-formats-and-map-exports"
+  },
+  {
+   "id": "geof-gpx-writer",
+   "concept": "geof-points-tracks",
+   "label": "GPX Track Writer",
+   "desc": "Writes routes, tracks and waypoints as GPX for GPS devices and apps.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1954",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1955",
+     "role": "checker"
+    }
+   ],
+   "source": "geospatial-file-formats-and-map-exports"
+  },
+  {
+   "id": "geof-track-map-sharer",
+   "concept": "geof-points-tracks",
+   "label": "Track to Shareable Map",
+   "desc": "Turns a GPX or KML track from a hike, run or ride into a map that friends can open from a link.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1954",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1955",
+     "role": "checker"
+    }
+   ],
+   "source": "geospatial-file-formats-and-map-exports"
+  },
+  {
+   "id": "geof-export-validator",
+   "concept": "geof-validation",
+   "label": "Map Export Validator",
+   "desc": "Checks a KML, GeoJSON or GPX file against its schema and opens it in a viewer to confirm every point lands in the right place.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1955",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1954",
+     "role": "checker"
+    }
+   ],
+   "source": "geospatial-file-formats-and-map-exports"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1954",
+   "name": "GIS Data Agent",
+   "legacy_key": "geospatial-file-formats-and-map-exports-gis",
+   "mcp": [
+    "9133bf4a-0a23-402b-8b04-bd0a400fd5f9",
+    "f7caef2e-05b9-45f8-b9d5-a43ccc02881e"
+   ]
+  },
+  {
+   "key": "Maxey1955",
+   "name": "Map Export Checker Agent",
+   "legacy_key": "geospatial-file-formats-and-map-exports-checker",
+   "mcp": [
+    "9133bf4a-0a23-402b-8b04-bd0a400fd5f9",
+    "f7caef2e-05b9-45f8-b9d5-a43ccc02881e"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "9133bf4a-0a23-402b-8b04-bd0a400fd5f9",
+   "name": "Felt Maps",
+   "desc": "Map and analyze your geospatial data",
+   "tools": [
+    "who_am_i",
+    "create_map",
+    "get_map",
+    "update_map",
+    "delete_map",
+    "list_maps",
+    "share_map",
+    "get_map_layers"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-10-22)",
+   "id": "9133bf4a-0a23-402b-8b04-bd0a400fd5f9",
+   "origins": [
+    "african-studies",
+    "anthropology",
+    "archaeology",
+    "atmosphere-energy",
+    "civil-engineering",
+    "earth-systems",
+    "geospatial-file-formats-and-map-exports",
+    "global-studies",
+    "mapping",
+    "political-science",
+    "urban-studies"
+   ]
+  },
+  {
+   "uuid": "f7caef2e-05b9-45f8-b9d5-a43ccc02881e",
+   "name": "GIS Cloud",
+   "desc": "Run your entire GIS workflow in plain language: maps, data, analysis, field apps, and reports",
+   "tools": [
+    "add_table_columns",
+    "bind_form_to_layer",
+    "bulk_update_features",
+    "create_bookmark",
+    "create_feature",
+    "create_form",
+    "create_layer",
+    "create_map"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-10-22)",
+   "id": "f7caef2e-05b9-45f8-b9d5-a43ccc02881e",
+   "origins": [
+    "archaeology",
+    "civil-engineering",
+    "earth-systems",
+    "energy-science-and-engineering",
+    "environmental-systems-engineering",
+    "geophysics",
+    "geospatial-file-formats-and-map-exports",
+    "mapping",
+    "urban-studies"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Mapbox MCP Server",
+   "desc": "Mapbox location MCP server: forward and reverse geocoding, points of interest search, directions and isochrones.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/mapbox/mcp-server (git ls-remote, 2026-11-27)",
+   "id": "local:mapbox-mcp-server",
+   "origins": [
+    "geospatial-file-formats-and-map-exports",
+    "location"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "9133bf4a-0a23-402b-8b04-bd0a400fd5f9",
+  "f7caef2e-05b9-45f8-b9d5-a43ccc02881e",
+  "local:mapbox-mcp-server"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1954",
+   "mcp": "9133bf4a-0a23-402b-8b04-bd0a400fd5f9",
+   "topic": "geospatial-file-formats-and-map-exports",
+   "score": 0.1567,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1955",
+    "skill": "geof-export-validator"
+   },
+   "source_topic": "geospatial-file-formats-and-map-exports"
+  },
+  {
+   "agent": "Maxey1954",
+   "mcp": "f7caef2e-05b9-45f8-b9d5-a43ccc02881e",
+   "topic": "geospatial-file-formats-and-map-exports",
+   "score": 0.1783,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "geospatial-file-formats-and-map-exports"
+  },
+  {
+   "agent": "Maxey1955",
+   "mcp": "9133bf4a-0a23-402b-8b04-bd0a400fd5f9",
+   "topic": "geospatial-file-formats-and-map-exports",
+   "score": 0.1567,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "geospatial-file-formats-and-map-exports"
+  },
+  {
+   "agent": "Maxey1955",
+   "mcp": "f7caef2e-05b9-45f8-b9d5-a43ccc02881e",
+   "topic": "geospatial-file-formats-and-map-exports",
+   "score": 0.1041,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "geospatial-file-formats-and-map-exports"
+  }
+ ],
+ "lexicon": {
+  "geofkml": "kml kmz placemark google earth icon",
+  "geofgeojson": "geojson shapefile feature collection attribute crs projection reproject wgs84 utm",
+  "geofpointstracks": "csv latitude longitude gpx waypoint geocode hike track route share",
+  "geofvalidation": "validate schema viewer check export points"
+ },
+ "sources": [
+  "geospatial-file-formats-and-map-exports"
+ ]
+}

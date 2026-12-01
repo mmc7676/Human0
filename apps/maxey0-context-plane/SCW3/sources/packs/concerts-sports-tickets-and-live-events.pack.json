@@ -1,0 +1,281 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "concerts-sports-tickets-and-live-events",
+ "topic": {
+  "id": "concerts-sports-tickets-and-live-events",
+  "label": "Concerts, Sports Tickets and Live Events",
+  "desc": "Going to live events: buying concert, sports and theater tickets at fair prices, picking seats with a good view, resale sites and scams, refunds for cancelled or postponed shows, and planning a festival or game day."
+ },
+ "concepts": [
+  [
+   "ctle-buying-tickets",
+   "Buying Tickets and Resale",
+   "concerts-sports-tickets-and-live-events",
+   "Getting concert, NBA, NFL or theater tickets: presales and queues, cheap tickets, resale sites such as StubHub, fees, and avoiding fake tickets.",
+   [
+    "tickets",
+    "ticket",
+    "concert",
+    "concerts",
+    "tour",
+    "presale",
+    "queue",
+    "cheap",
+    "fees",
+    "resale",
+    "stubhub",
+    "ticketmaster",
+    "seatgeek",
+    "fake",
+    "scam",
+    "safe",
+    "nba",
+    "nfl",
+    "mlb",
+    "nhl",
+    "theater",
+    "broadway"
+   ]
+  ],
+  [
+   "ctle-seats",
+   "Picking Seats",
+   "concerts-sports-tickets-and-live-events",
+   "Choosing seats at an arena, stadium or theater: best view for the money, sections, rows, floor or lower bowl, and accessible seating.",
+   [
+    "seat",
+    "seats",
+    "seating",
+    "view",
+    "views",
+    "section",
+    "sections",
+    "row",
+    "rows",
+    "floor",
+    "arena",
+    "stadium",
+    "bowl",
+    "best",
+    "accessible"
+   ]
+  ],
+  [
+   "ctle-refunds",
+   "Cancelled Shows and Refunds",
+   "concerts-sports-tickets-and-live-events",
+   "Getting a refund for a cancelled or postponed concert or game, ticket insurance, and transferring or reselling tickets you can't use.",
+   [
+    "refund",
+    "refunds",
+    "cancelled",
+    "canceled",
+    "postponed",
+    "rescheduled",
+    "insurance",
+    "transfer",
+    "sell",
+    "money",
+    "back",
+    "show"
+   ]
+  ],
+  [
+   "ctle-event-day",
+   "Festivals and Game Day Planning",
+   "concerts-sports-tickets-and-live-events",
+   "Planning a music festival or a game day: what to pack, bag rules, parking and transit, tailgating and getting home.",
+   [
+    "festival",
+    "festivals",
+    "game",
+    "bag",
+    "policy",
+    "parking",
+    "tailgate",
+    "tailgating",
+    "pack",
+    "lineup",
+    "weekend",
+    "venue",
+    "find",
+    "events",
+    "near"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "ctle-ticket-buying-planner",
+   "ctle-buying-tickets",
+   "Ticket Buying Planner",
+   "Plans how to get tickets: presale, the official sale or resale, what a fair price is and how to avoid fakes.",
+   "procedural",
+   [
+    [
+     "concerts-sports-tickets-and-live-events-fan",
+     "primary"
+    ],
+    [
+     "concerts-sports-tickets-and-live-events-checker",
+     "checker"
+    ],
+    [
+     "concerts-sports-tickets-and-live-events-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "ctle-ticket-price-checker",
+   "ctle-buying-tickets",
+   "Ticket Price Checker",
+   "Compares ticket prices and fees on resale sites and spots listings that look fake.",
+   "semantic",
+   [
+    [
+     "concerts-sports-tickets-and-live-events-checker",
+     "primary"
+    ],
+    [
+     "concerts-sports-tickets-and-live-events-fan",
+     "checker"
+    ],
+    [
+     "concerts-sports-tickets-and-live-events-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "ctle-seat-picker",
+   "ctle-seats",
+   "Seat Picker",
+   "Compares sections at an arena, stadium or theater by view, sound and price.",
+   "semantic",
+   [
+    [
+     "concerts-sports-tickets-and-live-events-fan",
+     "primary"
+    ],
+    [
+     "concerts-sports-tickets-and-live-events-checker",
+     "checker"
+    ],
+    [
+     "concerts-sports-tickets-and-live-events-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "ctle-event-refund-request-writer",
+   "ctle-refunds",
+   "Event Refund Request Writer",
+   "Writes a refund request for a cancelled or postponed event using the seller's policy.",
+   "procedural",
+   [
+    [
+     "concerts-sports-tickets-and-live-events-checker",
+     "primary"
+    ],
+    [
+     "concerts-sports-tickets-and-live-events-fan",
+     "checker"
+    ],
+    [
+     "concerts-sports-tickets-and-live-events-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "ctle-festival-and-tailgate-planner",
+   "ctle-event-day",
+   "Festival and Tailgate Planner",
+   "Plans a festival or a game: bag rules, what to pack, parking or transit and meeting up.",
+   "procedural",
+   [
+    [
+     "concerts-sports-tickets-and-live-events-planner",
+     "primary"
+    ],
+    [
+     "concerts-sports-tickets-and-live-events-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "concerts-sports-tickets-and-live-events-fan": "Live Events Agent",
+  "concerts-sports-tickets-and-live-events-checker": "Ticket and Refund Checker Agent",
+  "concerts-sports-tickets-and-live-events-planner": "Event Day Planner Agent"
+ },
+ "mcp": [
+  [
+   "Ticketmaster",
+   "2d7bb4a8-769b-4d75-8e02-daf4ba8c1eb1",
+   "Ticketmaster connector: search Ticketmaster for events and view tickets.",
+   [
+    "find_tickets",
+    "unified_search"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ],
+  [
+   "StubHub",
+   "ee04ec30-7005-4dd3-803d-2d0cc7a88289",
+   "StubHub connector: find events and ticket listings on the StubHub ticket marketplace.",
+   [
+    "event_search",
+    "fetch_listings",
+    "highlight_listing"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ],
+  [
+   "Fever Event Discovery",
+   "6e1be2c2-7237-4f8e-bf16-486799ec42a1",
+   "Fever Event Discovery connector: discover live entertainment events by city.",
+   [
+    "search_cities",
+    "search_events"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "ctlebuyingtickets": "tickets ticket concert concerts tour presale queue cheap fees resale stubhub ticketmaster seatgeek fake scam safe nba nfl mlb nhl theater broadway",
+  "ctleseats": "seat seats seating view views section sections row rows floor arena stadium bowl best accessible",
+  "ctlerefunds": "refund refunds cancelled canceled postponed rescheduled insurance transfer sell money back show",
+  "ctleeventday": "festival festivals game bag policy parking tailgate tailgating pack lineup weekend venue find events near"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-007, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "w23",
+   "w24"
+  ],
+  "broadened": false,
+  "proposed_domain": "sports-games-recreation",
+  "alternative_domain": "humanities-arts",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "Ticketmaster": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "StubHub": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "Fever Event Discovery": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Prices and fees change fast and refund rules differ by seller and event. Buy from the official seller or a resale site with a guarantee."
+ }
+}

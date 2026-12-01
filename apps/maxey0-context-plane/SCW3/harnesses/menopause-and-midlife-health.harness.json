@@ -1,0 +1,211 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "life-health-mind",
+ "topic": {
+  "id": "menopause-and-midlife-health",
+  "label": "Menopause and Midlife Health",
+  "desc": "Menopause and Midlife Health: Perimenopause and Menopause Symptoms, Treatment Options and Doctor Visits and Midlife Health Habits."
+ },
+ "concepts": [
+  {
+   "id": "mmlh-midlife",
+   "label": "Midlife Health Habits",
+   "desc": "Strength training for bones, heart health, sleep and the screenings that start in your 40s and 50s.",
+   "keywords": [
+    "midlife",
+    "screening",
+    "screenings",
+    "bones",
+    "heart",
+    "40s",
+    "50s"
+   ],
+   "topic": "menopause-and-midlife-health",
+   "source": "menopause-and-midlife-health",
+   "source_topic": "menopause-and-midlife-health",
+   "related": []
+  },
+  {
+   "id": "mmlh-symptoms",
+   "label": "Perimenopause and Menopause Symptoms",
+   "desc": "Hot flashes and night sweats, irregular periods, trouble sleeping, mood changes and brain fog in perimenopause and menopause.",
+   "keywords": [
+    "menopause",
+    "perimenopause",
+    "menopausal",
+    "hot",
+    "flashes",
+    "flash",
+    "sweats",
+    "periods",
+    "irregular",
+    "fog"
+   ],
+   "topic": "menopause-and-midlife-health",
+   "source": "menopause-and-midlife-health",
+   "source_topic": "menopause-and-midlife-health",
+   "related": []
+  },
+  {
+   "id": "mmlh-treatment",
+   "label": "Treatment Options and Doctor Visits",
+   "desc": "Hormone therapy and non-hormonal options, questions for a gynecologist, and tests like bone density.",
+   "keywords": [
+    "hormone",
+    "hormones",
+    "hrt",
+    "estrogen",
+    "gynecologist",
+    "obgyn",
+    "density"
+   ],
+   "topic": "menopause-and-midlife-health",
+   "source": "menopause-and-midlife-health",
+   "source_topic": "menopause-and-midlife-health",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "mmlh-midlife-health-checklist",
+   "concept": "mmlh-midlife",
+   "label": "Midlife Health Checklist",
+   "desc": "Lists habits and screenings for midlife health, from strength training for bones to sleep.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2016",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2017",
+     "role": "checker"
+    }
+   ],
+   "source": "menopause-and-midlife-health"
+  },
+  {
+   "id": "mmlh-menopause-symptom-guide",
+   "concept": "mmlh-symptoms",
+   "label": "Menopause Symptom Guide",
+   "desc": "Explains perimenopause and menopause symptoms like hot flashes and night sweats, and what eases them.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2018",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2017",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2016",
+     "role": "support"
+    }
+   ],
+   "source": "menopause-and-midlife-health"
+  },
+  {
+   "id": "mmlh-menopause-visit-prep",
+   "concept": "mmlh-treatment",
+   "label": "Menopause Doctor Visit Prep",
+   "desc": "Lists questions about hormone therapy and other options, and tests like bone density, to bring to a doctor.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2017",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2018",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2016",
+     "role": "support"
+    }
+   ],
+   "source": "menopause-and-midlife-health"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2016",
+   "name": "Midlife Habits Agent",
+   "legacy_key": "menopause-and-midlife-health-habits",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2017",
+   "name": "Doctor Visit Checker Agent",
+   "legacy_key": "menopause-and-midlife-health-checker",
+   "mcp": [
+    "68b61b55-7bc5-416e-882b-73341b0cb282"
+   ]
+  },
+  {
+   "key": "Maxey2018",
+   "name": "Midlife Health Guide Agent",
+   "legacy_key": "menopause-and-midlife-health-guide",
+   "mcp": [
+    "68b61b55-7bc5-416e-882b-73341b0cb282"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "name": "Flexpa",
+   "desc": "Flexpa connector: a person's own health records from doctors' offices and health insurance in one place, including recorded allergies.",
+   "tools": [
+    "fhir_read",
+    "find_in_record",
+    "get_allergies",
+    "get_care_team",
+    "get_claims",
+    "get_coverage",
+    "get_document_content",
+    "get_documents"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "origins": [
+    "first-aid-allergies-and-minor-ailments",
+    "health-care-navigation-and-insurance",
+    "menopause-and-midlife-health"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "68b61b55-7bc5-416e-882b-73341b0cb282"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2017",
+   "mcp": "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "topic": "menopause-and-midlife-health",
+   "score": 0.1385,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "menopause-and-midlife-health"
+  },
+  {
+   "agent": "Maxey2018",
+   "mcp": "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "topic": "menopause-and-midlife-health",
+   "score": 0.1219,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "menopause-and-midlife-health"
+  }
+ ],
+ "lexicon": {
+  "mmlhsymptoms": "menopause perimenopause menopausal hot flashes flash sweats periods irregular fog",
+  "mmlhtreatment": "hormone hormones hrt estrogen gynecologist obgyn density",
+  "mmlhmidlife": "midlife screening screenings bones heart 40s 50s"
+ },
+ "sources": [
+  "menopause-and-midlife-health"
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "video-games-and-gaming-setups",
+ "topic": {
+  "id": "video-games-and-gaming-setups",
+  "label": "Video Games and Gaming Setups",
+  "desc": "Video games as a hobby: choosing a console such as a Switch, PlayStation or Xbox, building or buying a gaming PC on a budget, finding games by age and taste, and setting up parental controls and play time for kids."
+ },
+ "concepts": [
+  [
+   "vgms-consoles",
+   "Choosing a Game Console",
+   "video-games-and-gaming-setups",
+   "Picking a video game console such as a Nintendo Switch, PlayStation or Xbox, or a handheld like a Steam Deck, by the games you want, who will play and the budget.",
+   [
+    "console",
+    "consoles",
+    "switch",
+    "nintendo",
+    "playstation",
+    "ps5",
+    "xbox",
+    "handheld",
+    "steam",
+    "deck",
+    "controller",
+    "controllers",
+    "video",
+    "games",
+    "game",
+    "play",
+    "kid",
+    "year",
+    "old"
+   ]
+  ],
+  [
+   "vgms-gaming-pc",
+   "Building a Gaming PC",
+   "video-games-and-gaming-setups",
+   "Building or buying a gaming PC or gaming laptop on a budget: graphics card, processor, memory, storage, monitor and what frame rate to expect.",
+   [
+    "gaming",
+    "pc",
+    "build",
+    "building",
+    "parts",
+    "graphics",
+    "gpu",
+    "cpu",
+    "processor",
+    "ram",
+    "monitor",
+    "laptop",
+    "fps",
+    "budget",
+    "dollars",
+    "prebuilt"
+   ]
+  ],
+  [
+   "vgms-kids-gaming",
+   "Kids, Parental Controls and Screen Time",
+   "video-games-and-gaming-setups",
+   "Setting age ratings, parental controls, spending limits and play time on a console, tablet or PC for a child.",
+   [
+    "parental",
+    "controls",
+    "rating",
+    "ratings",
+    "esrb",
+    "pegi",
+    "screen",
+    "time",
+    "limit",
+    "limits",
+    "spending",
+    "child",
+    "kids",
+    "online",
+    "chat",
+    "safe"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "vgms-console-picker",
+   "vgms-consoles",
+   "Game Console Picker",
+   "Compares the Switch, PlayStation, Xbox and handhelds by the games, the price and who will play, and picks one.",
+   "semantic",
+   [
+    [
+     "video-games-and-gaming-setups-guide",
+     "primary"
+    ],
+    [
+     "video-games-and-gaming-setups-checker",
+     "checker"
+    ],
+    [
+     "video-games-and-gaming-setups-builder",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "vgms-game-finder",
+   "vgms-consoles",
+   "Video Game Finder",
+   "Suggests video games by age, the games someone already likes and whether they play alone or with friends.",
+   "semantic",
+   [
+    [
+     "video-games-and-gaming-setups-guide",
+     "primary"
+    ],
+    [
+     "video-games-and-gaming-setups-checker",
+     "checker"
+    ],
+    [
+     "video-games-and-gaming-setups-builder",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "vgms-gaming-pc-parts-planner",
+   "vgms-gaming-pc",
+   "Gaming PC Parts Planner",
+   "Picks parts for a gaming PC within a budget, from graphics card and processor to power supply and case.",
+   "procedural",
+   [
+    [
+     "video-games-and-gaming-setups-builder",
+     "primary"
+    ],
+    [
+     "video-games-and-gaming-setups-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "vgms-gaming-laptop-or-desktop",
+   "vgms-gaming-pc",
+   "Gaming Laptop or Desktop Chooser",
+   "Compares a gaming laptop, a prebuilt desktop and building your own for the games you play and your budget.",
+   "semantic",
+   [
+    [
+     "video-games-and-gaming-setups-builder",
+     "primary"
+    ],
+    [
+     "video-games-and-gaming-setups-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "vgms-parental-controls-setup",
+   "vgms-kids-gaming",
+   "Parental Controls Setup Guide",
+   "Turns on age limits, spending limits, online chat settings and play time on a console or PC for a child.",
+   "procedural",
+   [
+    [
+     "video-games-and-gaming-setups-checker",
+     "primary"
+    ],
+    [
+     "video-games-and-gaming-setups-guide",
+     "checker"
+    ],
+    [
+     "video-games-and-gaming-setups-builder",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "vgms-age-rating-checker",
+   "vgms-kids-gaming",
+   "Game Age Rating Checker",
+   "Explains a game's age rating and content, so a parent can decide if it fits their child.",
+   "semantic",
+   [
+    [
+     "video-games-and-gaming-setups-checker",
+     "primary"
+    ],
+    [
+     "video-games-and-gaming-setups-guide",
+     "checker"
+    ],
+    [
+     "video-games-and-gaming-setups-builder",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "video-games-and-gaming-setups-guide": "Video Game Guide Agent",
+  "video-games-and-gaming-setups-checker": "Age Rating and Budget Checker Agent",
+  "video-games-and-gaming-setups-builder": "Gaming PC Builder Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "vgmsconsoles": "console consoles switch nintendo playstation ps5 xbox handheld steam deck controller controllers video games game play kid year old",
+  "vgmsgamingpc": "gaming pc build building parts graphics gpu cpu processor ram monitor laptop fps budget dollars prebuilt",
+  "vgmskidsgaming": "parental controls rating ratings esrb pegi screen time limit limits spending child kids online chat safe"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-007, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "w01",
+   "v39"
+  ],
+  "broadened": false,
+  "proposed_domain": "sports-games-recreation",
+  "alternative_domain": "humanities-arts",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Prices, parts and game ratings change, so check them before you buy. Age ratings such as ESRB or PEGI are a guide, not a rule."
+ }
+}

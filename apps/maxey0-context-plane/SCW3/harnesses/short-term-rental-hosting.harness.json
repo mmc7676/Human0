@@ -1,0 +1,279 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "business-finance",
+ "topic": {
+  "id": "short-term-rental-hosting",
+  "label": "Short-Term Rental Hosting",
+  "desc": "Short-Term Rental Hosting: Listing and Pricing a Short-Term Rental, House Rules, Guests and Reviews, Cleaning Between Guests and Local Rules, Permits and Taxes."
+ },
+ "concepts": [
+  {
+   "id": "strh-guests",
+   "label": "House Rules, Guests and Reviews",
+   "desc": "House rules, a welcome guide and check-in steps, messaging guests, problem guests and damage claims, and getting good reviews.",
+   "keywords": [
+    "house",
+    "rules",
+    "welcome",
+    "guide",
+    "checkin",
+    "checkout",
+    "guest",
+    "guests",
+    "message",
+    "messages",
+    "reviews",
+    "damage",
+    "superhost",
+    "host"
+   ],
+   "topic": "short-term-rental-hosting",
+   "source": "short-term-rental-hosting",
+   "source_topic": "short-term-rental-hosting",
+   "related": []
+  },
+  {
+   "id": "strh-listing-pricing",
+   "label": "Listing and Pricing a Short-Term Rental",
+   "desc": "Writing an Airbnb or Vrbo listing and photos, nightly prices, weekend and seasonal rates, minimum stays, cleaning fees and occupancy.",
+   "keywords": [
+    "airbnb",
+    "vrbo",
+    "host",
+    "hosting",
+    "listing",
+    "rental",
+    "vacation",
+    "short",
+    "term",
+    "nightly",
+    "pricing",
+    "weekend",
+    "weekends",
+    "seasonal",
+    "season",
+    "minimum",
+    "stay",
+    "occupancy",
+    "photos"
+   ],
+   "topic": "short-term-rental-hosting",
+   "source": "short-term-rental-hosting",
+   "source_topic": "short-term-rental-hosting",
+   "related": []
+  },
+  {
+   "id": "strh-local-rules",
+   "label": "Local Rules, Permits and Taxes",
+   "desc": "Short-term rental permits and city rules, homeowners association limits, lodging and occupancy taxes, host insurance, and reporting rental income.",
+   "keywords": [
+    "permit",
+    "permits",
+    "city",
+    "ordinance",
+    "hoa",
+    "zoning",
+    "lodging",
+    "occupancy",
+    "tax",
+    "taxes",
+    "insurance",
+    "income",
+    "allowed",
+    "registration",
+    "rental"
+   ],
+   "topic": "short-term-rental-hosting",
+   "source": "short-term-rental-hosting",
+   "source_topic": "short-term-rental-hosting",
+   "related": []
+  },
+  {
+   "id": "strh-turnover-cleaning",
+   "label": "Cleaning Between Guests",
+   "desc": "Cleaning and turnover between stays: a cleaning checklist, linens and supplies, hiring a cleaner or co-host, and scheduling turnovers.",
+   "keywords": [
+    "cleaning",
+    "turnover",
+    "turnovers",
+    "linens",
+    "sheets",
+    "towels",
+    "supplies",
+    "restock",
+    "cleaner",
+    "cohost",
+    "between",
+    "stays",
+    "guests"
+   ],
+   "topic": "short-term-rental-hosting",
+   "source": "short-term-rental-hosting",
+   "source_topic": "short-term-rental-hosting",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "strh-guest-message-templates",
+   "concept": "strh-guests",
+   "label": "Guest Message Templates",
+   "desc": "Writes messages for booking, check-in, checkout and a polite reply to a bad review.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2106",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2107",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2108",
+     "role": "support"
+    }
+   ],
+   "source": "short-term-rental-hosting"
+  },
+  {
+   "id": "strh-house-rules-welcome-guide",
+   "concept": "strh-guests",
+   "label": "House Rules and Welcome Guide Writer",
+   "desc": "Writes house rules, check-in steps and a welcome guide for short-term rental guests.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2106",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2107",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2108",
+     "role": "support"
+    }
+   ],
+   "source": "short-term-rental-hosting"
+  },
+  {
+   "id": "strh-nightly-rate-planner",
+   "concept": "strh-listing-pricing",
+   "label": "Nightly Rate Planner",
+   "desc": "Sets nightly rates for weekdays, weekends, holidays and the slow season, plus minimum stays and fees.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2106",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2107",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2108",
+     "role": "support"
+    }
+   ],
+   "source": "short-term-rental-hosting"
+  },
+  {
+   "id": "strh-rental-listing-writer",
+   "concept": "strh-listing-pricing",
+   "label": "Rental Listing Writer",
+   "desc": "Writes an Airbnb or Vrbo listing title and description that matches what guests search for.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2106",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2107",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2108",
+     "role": "support"
+    }
+   ],
+   "source": "short-term-rental-hosting"
+  },
+  {
+   "id": "strh-str-rules-checker",
+   "concept": "strh-local-rules",
+   "label": "Short-Term Rental Rules Checker",
+   "desc": "Lists what to check before hosting: city permits, HOA rules, lodging taxes and host insurance.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2107",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2106",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2108",
+     "role": "support"
+    }
+   ],
+   "source": "short-term-rental-hosting"
+  },
+  {
+   "id": "strh-turnover-cleaning-checklist",
+   "concept": "strh-turnover-cleaning",
+   "label": "Turnover Cleaning Checklist",
+   "desc": "Builds a room-by-room cleaning and restocking checklist for between guests.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2108",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2107",
+     "role": "checker"
+    }
+   ],
+   "source": "short-term-rental-hosting"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2106",
+   "name": "Rental Host Agent",
+   "legacy_key": "short-term-rental-hosting-host",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2107",
+   "name": "Local Rules Checker Agent",
+   "legacy_key": "short-term-rental-hosting-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2108",
+   "name": "Turnover and Cleaning Agent",
+   "legacy_key": "short-term-rental-hosting-ops",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "strhlistingpricing": "airbnb vrbo host hosting listing rental vacation short term nightly pricing weekend weekends seasonal season minimum stay occupancy photos",
+  "strhguests": "house rules welcome guide checkin checkout guest guests message messages reviews damage superhost host",
+  "strhturnovercleaning": "cleaning turnover turnovers linens sheets towels supplies restock cleaner cohost between stays guests",
+  "strhlocalrules": "permit permits city ordinance hoa zoning lodging occupancy tax taxes insurance income allowed registration rental"
+ },
+ "sources": [
+  "short-term-rental-hosting"
+ ]
+}

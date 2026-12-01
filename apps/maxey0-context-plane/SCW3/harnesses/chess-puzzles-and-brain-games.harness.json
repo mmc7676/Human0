@@ -1,0 +1,221 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "chess-puzzles-and-brain-games",
+  "label": "Chess, Puzzles and Brain Games",
+  "desc": "Chess, Puzzles and Brain Games: Getting Better at Chess, Rubik's Cube and Twisty Puzzles and Sudoku, Crosswords and Logic Puzzles."
+ },
+ "concepts": [
+  {
+   "id": "cpbg-chess-improvement",
+   "label": "Getting Better at Chess",
+   "desc": "Raising a chess rating: openings, tactics puzzles, endgames, reviewing your own games, time controls and a study plan.",
+   "keywords": [
+    "chess",
+    "rating",
+    "elo",
+    "openings",
+    "opening",
+    "tactics",
+    "endgame",
+    "endgames",
+    "blunder",
+    "blunders",
+    "study",
+    "lichess",
+    "blitz",
+    "rapid",
+    "improve",
+    "games"
+   ],
+   "topic": "chess-puzzles-and-brain-games",
+   "source": "chess-puzzles-and-brain-games",
+   "source_topic": "chess-puzzles-and-brain-games",
+   "related": []
+  },
+  {
+   "id": "cpbg-logic-puzzles",
+   "label": "Sudoku, Crosswords and Logic Puzzles",
+   "desc": "Solving sudoku, crosswords, logic grid puzzles and word games such as Wordle, with techniques for harder levels.",
+   "keywords": [
+    "sudoku",
+    "crossword",
+    "crosswords",
+    "logic",
+    "puzzle",
+    "puzzles",
+    "grid",
+    "wordle",
+    "clue",
+    "clues",
+    "harder",
+    "technique",
+    "techniques",
+    "kenken",
+    "nonogram",
+    "solve"
+   ],
+   "topic": "chess-puzzles-and-brain-games",
+   "source": "chess-puzzles-and-brain-games",
+   "source_topic": "chess-puzzles-and-brain-games",
+   "related": []
+  },
+  {
+   "id": "cpbg-rubiks-cube",
+   "label": "Rubik's Cube and Twisty Puzzles",
+   "desc": "Solving a Rubik's cube step by step with the beginner layer-by-layer method, notation and move sequences, and getting faster at speedcubing.",
+   "keywords": [
+    "rubik",
+    "cube",
+    "cubes",
+    "solve",
+    "solving",
+    "layer",
+    "notation",
+    "speedcubing",
+    "speedcube",
+    "twisty",
+    "beginner",
+    "method",
+    "faster"
+   ],
+   "topic": "chess-puzzles-and-brain-games",
+   "source": "chess-puzzles-and-brain-games",
+   "source_topic": "chess-puzzles-and-brain-games",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cpbg-chess-game-reviewer",
+   "concept": "cpbg-chess-improvement",
+   "label": "Chess Game Reviewer",
+   "desc": "Reviews one of your games to find the blunders and missed tactics and what to learn from them.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1854",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1855",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1856",
+     "role": "support"
+    }
+   ],
+   "source": "chess-puzzles-and-brain-games"
+  },
+  {
+   "id": "cpbg-chess-study-plan",
+   "concept": "cpbg-chess-improvement",
+   "label": "Chess Study Plan",
+   "desc": "Builds a weekly chess study plan of tactics, openings, endgames and reviewing your own games to raise your rating.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1855",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1854",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1856",
+     "role": "support"
+    }
+   ],
+   "source": "chess-puzzles-and-brain-games"
+  },
+  {
+   "id": "cpbg-crossword-clue-helper",
+   "concept": "cpbg-logic-puzzles",
+   "label": "Crossword Clue Helper",
+   "desc": "Explains how cryptic and regular crossword clues work and gives hints without spoiling the answer.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1856",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1854",
+     "role": "checker"
+    }
+   ],
+   "source": "chess-puzzles-and-brain-games"
+  },
+  {
+   "id": "cpbg-sudoku-technique-coach",
+   "concept": "cpbg-logic-puzzles",
+   "label": "Sudoku Technique Coach",
+   "desc": "Teaches sudoku solving techniques from singles to X-wings for harder puzzles.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1856",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1854",
+     "role": "checker"
+    }
+   ],
+   "source": "chess-puzzles-and-brain-games"
+  },
+  {
+   "id": "cpbg-rubiks-cube-beginner-coach",
+   "concept": "cpbg-rubiks-cube",
+   "label": "Rubik's Cube Beginner Coach",
+   "desc": "Teaches the beginner layer-by-layer method to solve a Rubik's cube, one step at a time.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1856",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1854",
+     "role": "checker"
+    }
+   ],
+   "source": "chess-puzzles-and-brain-games"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1854",
+   "name": "Puzzle Checker Agent",
+   "legacy_key": "chess-puzzles-and-brain-games-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1855",
+   "name": "Chess Coach Agent",
+   "legacy_key": "chess-puzzles-and-brain-games-coach",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1856",
+   "name": "Puzzle Solver Agent",
+   "legacy_key": "chess-puzzles-and-brain-games-puzzler",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "cpbgchessimprovement": "chess rating elo openings opening tactics endgame endgames blunder blunders study lichess blitz rapid improve games",
+  "cpbgrubikscube": "rubik cube cubes solve solving layer notation speedcubing speedcube twisty beginner method faster",
+  "cpbglogicpuzzles": "sudoku crossword crosswords logic puzzle puzzles grid wordle clue clues harder technique techniques kenken nonogram solve"
+ },
+ "sources": [
+  "chess-puzzles-and-brain-games"
+ ]
+}

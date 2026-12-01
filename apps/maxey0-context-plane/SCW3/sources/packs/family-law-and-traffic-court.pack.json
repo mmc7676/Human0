@@ -1,0 +1,278 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "family-law-and-traffic-court",
+ "topic": {
+  "id": "family-law-and-traffic-court",
+  "label": "Family Law and Traffic Court",
+  "desc": "Everyday court and family legal matters: divorce and separation, child custody and parenting plans, child support, changing your name, and traffic tickets and traffic court."
+ },
+ "concepts": [
+  [
+   "fltc-divorce",
+   "Divorce and Separation",
+   "family-law-and-traffic-court",
+   "How divorce works: filing, waiting periods, uncontested and contested divorce, mediation, splitting property and debts.",
+   [
+    "divorce",
+    "divorced",
+    "separation",
+    "separate",
+    "file",
+    "filing",
+    "uncontested",
+    "contested",
+    "mediation",
+    "mediator",
+    "property",
+    "spouse",
+    "petition",
+    "process"
+   ]
+  ],
+  [
+   "fltc-custody",
+   "Child Custody and Parenting Plans",
+   "family-law-and-traffic-court",
+   "Legal and physical custody, parenting time schedules such as 2-2-3 or week on week off, and co-parenting.",
+   [
+    "custody",
+    "parenting",
+    "plan",
+    "schedule",
+    "visitation",
+    "time",
+    "coparenting",
+    "kids",
+    "children",
+    "child",
+    "week",
+    "holidays"
+   ]
+  ],
+  [
+   "fltc-support",
+   "Child and Spousal Support",
+   "family-law-and-traffic-court",
+   "How child support and alimony are calculated and changed.",
+   [
+    "support",
+    "child",
+    "alimony",
+    "spousal",
+    "payments",
+    "calculator",
+    "modify",
+    "modification"
+   ]
+  ],
+  [
+   "fltc-name-change",
+   "Name Changes and Family Court Paperwork",
+   "family-law-and-traffic-court",
+   "Changing your name after marriage or divorce, and updating Social Security, a license and accounts.",
+   [
+    "name",
+    "change",
+    "last",
+    "maiden",
+    "back",
+    "court",
+    "order",
+    "paperwork",
+    "marriage",
+    "final"
+   ]
+  ],
+  [
+   "fltc-traffic",
+   "Traffic Tickets and Traffic Court",
+   "family-law-and-traffic-court",
+   "Speeding and other tickets: paying, contesting in traffic court, traffic school, points and insurance.",
+   [
+    "traffic",
+    "ticket",
+    "tickets",
+    "speeding",
+    "speed",
+    "citation",
+    "court",
+    "contest",
+    "fight",
+    "points",
+    "school",
+    "judge",
+    "hearing",
+    "plead"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "fltc-divorce-process-map",
+   "fltc-divorce",
+   "Divorce Process Map",
+   "Maps the steps of a divorce in your state, the forms and the decisions to make.",
+   "semantic",
+   [
+    [
+     "family-law-and-traffic-court-navigator",
+     "primary"
+    ],
+    [
+     "family-law-and-traffic-court-checker",
+     "checker"
+    ],
+    [
+     "family-law-and-traffic-court-referral",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "fltc-custody-schedule-builder",
+   "fltc-custody",
+   "Custody Schedule Builder",
+   "Drafts parenting time schedules with holidays and exchanges to discuss with the other parent or a mediator.",
+   "procedural",
+   [
+    [
+     "family-law-and-traffic-court-navigator",
+     "primary"
+    ],
+    [
+     "family-law-and-traffic-court-checker",
+     "checker"
+    ],
+    [
+     "family-law-and-traffic-court-referral",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "fltc-support-basics-explainer",
+   "fltc-support",
+   "Support Basics Explainer",
+   "Explains how child and spousal support are set and changed, and where to find your state's calculator.",
+   "semantic",
+   [
+    [
+     "family-law-and-traffic-court-checker",
+     "primary"
+    ],
+    [
+     "family-law-and-traffic-court-navigator",
+     "checker"
+    ],
+    [
+     "family-law-and-traffic-court-referral",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "fltc-name-change-checklist",
+   "fltc-name-change",
+   "Name Change Checklist",
+   "Lists the order of steps and offices to change your name after a marriage or divorce.",
+   "procedural",
+   [
+    [
+     "family-law-and-traffic-court-navigator",
+     "primary"
+    ],
+    [
+     "family-law-and-traffic-court-checker",
+     "checker"
+    ],
+    [
+     "family-law-and-traffic-court-referral",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "fltc-traffic-ticket-options",
+   "fltc-traffic",
+   "Traffic Ticket Options",
+   "Lays out paying, contesting or traffic school for a ticket, deadlines and how to prepare for the hearing.",
+   "procedural",
+   [
+    [
+     "family-law-and-traffic-court-navigator",
+     "primary"
+    ],
+    [
+     "family-law-and-traffic-court-checker",
+     "checker"
+    ],
+    [
+     "family-law-and-traffic-court-referral",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "family-law-and-traffic-court-navigator": "Legal Process Navigator Agent",
+  "family-law-and-traffic-court-checker": "Deadline and Rules Checker Agent",
+  "family-law-and-traffic-court-referral": "Attorney Referral Agent"
+ },
+ "mcp": [
+  [
+   "Courtroom5",
+   "295eaac1-7469-4c28-8fda-dbd2a0f76219",
+   "Courtroom5 connector: civil legal guidance for self-represented litigants, with case intake, deadlines and next steps.",
+   [
+    "case_intake_assessment",
+    "deadline_calculator",
+    "next_step_guidance"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ],
+  [
+   "LegalZoom",
+   "d87c0d44-2615-4af6-b3ac-ba22264496b2",
+   "LegalZoom connector: attorney guidance and consultations for personal and business legal needs.",
+   [
+    "get_consultation_topics",
+    "get_valid_locations",
+    "get_attorney_availability",
+    "request_attorney_review"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "fltcdivorce": "divorce divorced separation separate file filing uncontested contested mediation mediator property spouse petition process",
+  "fltccustody": "custody parenting plan schedule visitation time coparenting kids children child week holidays",
+  "fltcsupport": "support child alimony spousal payments calculator modify modification",
+  "fltcnamechange": "name change last maiden back court order paperwork marriage final",
+  "fltctraffic": "traffic ticket tickets speeding speed citation court contest fight points school judge hearing plead"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-005, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "z40",
+   "z41"
+  ],
+  "broadened": false,
+  "proposed_domain": "society-governance",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "Courtroom5": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "LegalZoom": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. General information, not legal advice; family and traffic law differ by state and country, so check your court's rules or talk to a lawyer. In danger from a partner or family member, call emergency services."
+ }
+}

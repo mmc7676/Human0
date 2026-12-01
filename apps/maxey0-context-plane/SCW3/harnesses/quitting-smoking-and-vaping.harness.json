@@ -1,0 +1,206 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "life-health-mind",
+ "topic": {
+  "id": "quitting-smoking-and-vaping",
+  "label": "Quitting Smoking and Vaping",
+  "desc": "Quitting Smoking and Vaping: Making a Quit Plan, Cravings and Withdrawal and Slips and Staying Quit."
+ },
+ "concepts": [
+  {
+   "id": "qsvp-cravings",
+   "label": "Cravings and Withdrawal",
+   "desc": "Handling cravings and withdrawal: irritability, trouble sleeping, weight gain, triggers like coffee or stress, and getting through the first weeks.",
+   "keywords": [
+    "craving",
+    "cravings",
+    "urge",
+    "urges",
+    "withdrawal",
+    "irritable",
+    "trigger",
+    "triggers",
+    "coffee",
+    "weight",
+    "gain",
+    "weeks",
+    "handle",
+    "cope"
+   ],
+   "topic": "quitting-smoking-and-vaping",
+   "source": "quitting-smoking-and-vaping",
+   "source_topic": "quitting-smoking-and-vaping",
+   "related": []
+  },
+  {
+   "id": "qsvp-quit-plan",
+   "label": "Making a Quit Plan",
+   "desc": "Setting a quit date for cigarettes, vaping, nicotine pouches or chewing tobacco, cutting down or stopping all at once, and nicotine replacement such as patches, gum or lozenges.",
+   "keywords": [
+    "quit",
+    "quitting",
+    "smoke",
+    "smoking",
+    "cigarette",
+    "cigarettes",
+    "vape",
+    "vaping",
+    "nicotine",
+    "tobacco",
+    "chewing",
+    "pouches",
+    "date",
+    "patch",
+    "patches",
+    "lozenge",
+    "lozenges",
+    "replacement",
+    "stop"
+   ],
+   "topic": "quitting-smoking-and-vaping",
+   "source": "quitting-smoking-and-vaping",
+   "source_topic": "quitting-smoking-and-vaping",
+   "related": []
+  },
+  {
+   "id": "qsvp-staying-quit",
+   "label": "Slips and Staying Quit",
+   "desc": "Getting back on track after a slip or relapse, staying quit for good, and counting the money and days since quitting.",
+   "keywords": [
+    "slip",
+    "slipped",
+    "relapse",
+    "relapsed",
+    "staying",
+    "smoke",
+    "free",
+    "milestone",
+    "again",
+    "back",
+    "track"
+   ],
+   "topic": "quitting-smoking-and-vaping",
+   "source": "quitting-smoking-and-vaping",
+   "source_topic": "quitting-smoking-and-vaping",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "qsvp-craving-response-plan",
+   "concept": "qsvp-cravings",
+   "label": "Craving Response Plan",
+   "desc": "Plans what to do in the minutes a craving hits, with quick swaps for your usual triggers.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2083",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2084",
+     "role": "checker"
+    }
+   ],
+   "source": "quitting-smoking-and-vaping"
+  },
+  {
+   "id": "qsvp-nicotine-replacement-guide",
+   "concept": "qsvp-quit-plan",
+   "label": "Nicotine Replacement Guide",
+   "desc": "Compares nicotine patches, gum and lozenges and how to step down the dose.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2084",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2085",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2083",
+     "role": "support"
+    }
+   ],
+   "source": "quitting-smoking-and-vaping"
+  },
+  {
+   "id": "qsvp-quit-plan-builder",
+   "concept": "qsvp-quit-plan",
+   "label": "Quit Plan Builder",
+   "desc": "Builds a quit plan with a quit date, triggers to avoid, nicotine replacement options and who to tell.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2085",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2084",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2083",
+     "role": "support"
+    }
+   ],
+   "source": "quitting-smoking-and-vaping"
+  },
+  {
+   "id": "qsvp-slip-recovery-plan",
+   "concept": "qsvp-staying-quit",
+   "label": "Slip Recovery Plan",
+   "desc": "Helps you restart after a slip without giving up, and plans for the next hard moment.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2084",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2085",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2083",
+     "role": "support"
+    }
+   ],
+   "source": "quitting-smoking-and-vaping"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2083",
+   "name": "Cravings Support Agent",
+   "legacy_key": "quitting-smoking-and-vaping-support",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2084",
+   "name": "Slip and Relapse Checker Agent",
+   "legacy_key": "quitting-smoking-and-vaping-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2085",
+   "name": "Quit Coach Agent",
+   "legacy_key": "quitting-smoking-and-vaping-coach",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "qsvpquitplan": "quit quitting smoke smoking cigarette cigarettes vape vaping nicotine tobacco chewing pouches date patch patches lozenge lozenges replacement stop",
+  "qsvpcravings": "craving cravings urge urges withdrawal irritable trigger triggers coffee weight gain weeks handle cope",
+  "qsvpstayingquit": "slip slipped relapse relapsed staying smoke free milestone again back track"
+ },
+ "sources": [
+  "quitting-smoking-and-vaping"
+ ]
+}

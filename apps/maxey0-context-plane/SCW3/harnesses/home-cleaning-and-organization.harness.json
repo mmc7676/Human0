@@ -1,0 +1,304 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "home-cleaning-and-organization",
+  "label": "Home Cleaning and Organization",
+  "desc": "Home Cleaning and Organization: Stains on Rugs, Carpet and Upholstery, Cleaning Routines and Chore Charts, Decluttering and Storage, Deep Cleaning and Packing and Moving."
+ },
+ "concepts": [
+  {
+   "id": "hclo-declutter",
+   "label": "Decluttering and Storage",
+   "desc": "Decluttering a garage, closet or kitchen, donating and selling, and storage systems.",
+   "keywords": [
+    "declutter",
+    "decluttering",
+    "garage",
+    "closet",
+    "organize",
+    "organizing",
+    "storage",
+    "donate",
+    "shelves",
+    "bins",
+    "junk",
+    "clutter",
+    "stuff",
+    "sort",
+    "sorting",
+    "start",
+    "mess",
+    "messy",
+    "full",
+    "basement",
+    "attic",
+    "toss",
+    "sell"
+   ],
+   "topic": "home-cleaning-and-organization",
+   "source": "home-cleaning-and-organization",
+   "source_topic": "home-cleaning-and-organization",
+   "related": []
+  },
+  {
+   "id": "hclo-deep-clean",
+   "label": "Deep Cleaning",
+   "desc": "Ovens, bathrooms, grout, mold and mildew, windows, and safe cleaning products.",
+   "keywords": [
+    "deep",
+    "oven",
+    "bathroom",
+    "grout",
+    "mold",
+    "mildew",
+    "windows",
+    "shower",
+    "bleach",
+    "vinegar"
+   ],
+   "topic": "home-cleaning-and-organization",
+   "source": "home-cleaning-and-organization",
+   "source_topic": "home-cleaning-and-organization",
+   "related": []
+  },
+  {
+   "id": "hclo-moving",
+   "label": "Packing and Moving",
+   "desc": "Packing room by room, boxes and supplies, moving day checklists and unpacking.",
+   "keywords": [
+    "packing",
+    "moving",
+    "boxes",
+    "move",
+    "movers",
+    "unpacking",
+    "checklist"
+   ],
+   "topic": "home-cleaning-and-organization",
+   "source": "home-cleaning-and-organization",
+   "source_topic": "home-cleaning-and-organization",
+   "related": []
+  },
+  {
+   "id": "hclo-routines",
+   "label": "Cleaning Routines and Chore Charts",
+   "desc": "Daily and weekly cleaning schedules, family chore charts and splitting chores fairly.",
+   "keywords": [
+    "chore",
+    "chores",
+    "chart",
+    "cleaning",
+    "schedule",
+    "weekly",
+    "family",
+    "routine",
+    "tidy"
+   ],
+   "topic": "home-cleaning-and-organization",
+   "source": "home-cleaning-and-organization",
+   "source_topic": "home-cleaning-and-organization",
+   "related": []
+  },
+  {
+   "id": "hclo-stains",
+   "label": "Stains on Rugs, Carpet and Upholstery",
+   "desc": "Wine, coffee, pet and grease stains on rugs, carpet, couches and mattresses, by material.",
+   "keywords": [
+    "stain",
+    "stains",
+    "rug",
+    "carpet",
+    "upholstery",
+    "couch",
+    "sofa",
+    "mattress",
+    "wine",
+    "coffee",
+    "pet",
+    "spill"
+   ],
+   "topic": "home-cleaning-and-organization",
+   "source": "home-cleaning-and-organization",
+   "source_topic": "home-cleaning-and-organization",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "hclo-declutter-planner",
+   "concept": "hclo-declutter",
+   "label": "Decluttering Weekend Planner",
+   "desc": "Plans decluttering a garage, closet or room over a weekend: zones, keep, donate, sell, toss and storage.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1969",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1970",
+     "role": "checker"
+    }
+   ],
+   "source": "home-cleaning-and-organization"
+  },
+  {
+   "id": "hclo-room-clear-out-planner",
+   "concept": "hclo-declutter",
+   "label": "Garage and Room Clear-Out Planner",
+   "desc": "Plans clearing out a full garage, basement, attic or spare room: where to start, sorting into keep, donate, sell and toss piles, and storing what stays.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1969",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1970",
+     "role": "checker"
+    }
+   ],
+   "source": "home-cleaning-and-organization"
+  },
+  {
+   "id": "hclo-deep-clean-guide",
+   "concept": "hclo-deep-clean",
+   "label": "Deep Cleaning Guide",
+   "desc": "Deep cleans an oven, bathroom, grout or shower, with which products are safe together.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1970",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1969",
+     "role": "checker"
+    }
+   ],
+   "source": "home-cleaning-and-organization"
+  },
+  {
+   "id": "hclo-packing-plan-builder",
+   "concept": "hclo-moving",
+   "label": "Packing and Moving Day Planner",
+   "desc": "Plans packing room by room, supplies and a moving day checklist.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1969",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1970",
+     "role": "checker"
+    }
+   ],
+   "source": "home-cleaning-and-organization"
+  },
+  {
+   "id": "hclo-chore-chart-builder",
+   "concept": "hclo-routines",
+   "label": "Family Chore Chart Builder",
+   "desc": "Builds a weekly chore chart for a household, split by age and time.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1969",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1970",
+     "role": "checker"
+    }
+   ],
+   "source": "home-cleaning-and-organization"
+  },
+  {
+   "id": "hclo-cleaning-schedule-builder",
+   "concept": "hclo-routines",
+   "label": "Cleaning Schedule Builder",
+   "desc": "Builds a daily, weekly and monthly cleaning schedule for a home.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1969",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1970",
+     "role": "checker"
+    }
+   ],
+   "source": "home-cleaning-and-organization"
+  },
+  {
+   "id": "hclo-rug-stain-remover",
+   "concept": "hclo-stains",
+   "label": "Rug and Carpet Stain Remover",
+   "desc": "Removes a red wine, coffee, pet or grease stain from a wool or synthetic rug, carpet or couch, step by step.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1969",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1970",
+     "role": "checker"
+    }
+   ],
+   "source": "home-cleaning-and-organization"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1969",
+   "name": "Home Organizer Agent",
+   "legacy_key": "home-cleaning-and-organization-organizer",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1970",
+   "name": "Cleaning Safety Checker Agent",
+   "legacy_key": "home-cleaning-and-organization-checker",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "d1bac76b-5673-4d98-b275-41451f3dd847",
+   "name": "Todoist",
+   "desc": "Todoist connector: search, add, complete and manage tasks and projects, such as chore lists and checklists.",
+   "tools": [
+    "add-tasks",
+    "complete-tasks",
+    "add-projects",
+    "add-sections",
+    "fetch"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "id": "d1bac76b-5673-4d98-b275-41451f3dd847",
+   "origins": [
+    "home-cleaning-and-organization"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "d1bac76b-5673-4d98-b275-41451f3dd847"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "hclostains": "stain stains rug carpet upholstery couch sofa mattress wine coffee pet spill",
+  "hcloroutines": "chore chores chart cleaning schedule weekly family routine tidy",
+  "hclodeclutter": "declutter decluttering garage closet organize organizing storage donate shelves bins junk clutter stuff sort sorting start mess messy full basement attic toss sell",
+  "hclodeepclean": "deep oven bathroom grout mold mildew windows shower bleach vinegar",
+  "hclomoving": "packing moving boxes move movers unpacking checklist"
+ },
+ "sources": [
+  "home-cleaning-and-organization"
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "coffee-cocktails-and-home-brewing",
+  "label": "Coffee, Cocktails and Home Brewing",
+  "desc": "Coffee, Cocktails and Home Brewing: Coffee and Espresso, Tea and Alcohol-Free Drinks, Cocktails and the Home Bar and Home Brewing Beer, Cider and Mead."
+ },
+ "concepts": [
+  {
+   "id": "cchb-cocktails",
+   "label": "Cocktails and the Home Bar",
+   "desc": "Stocking a home bar on a budget, spirits, mixers, bitters and tools, and classic cocktails such as the margarita, martini, daiquiri and old fashioned.",
+   "keywords": [
+    "cocktail",
+    "cocktails",
+    "bar",
+    "stock",
+    "stocking",
+    "bottles",
+    "spirits",
+    "gin",
+    "vodka",
+    "rum",
+    "tequila",
+    "whiskey",
+    "bourbon",
+    "margarita",
+    "martini",
+    "daiquiri",
+    "mixer",
+    "mixers",
+    "shaker",
+    "jigger",
+    "bitters",
+    "syrup",
+    "garnish",
+    "classic"
+   ],
+   "topic": "coffee-cocktails-and-home-brewing",
+   "source": "coffee-cocktails-and-home-brewing",
+   "source_topic": "coffee-cocktails-and-home-brewing",
+   "related": []
+  },
+  {
+   "id": "cchb-coffee",
+   "label": "Coffee and Espresso",
+   "desc": "Brewing coffee at home: espresso grind, dose, yield and shot time, pour-over, French press, drip and cold brew, beans, roast levels, grinders and machines.",
+   "keywords": [
+    "coffee",
+    "espresso",
+    "shot",
+    "shots",
+    "grind",
+    "grinder",
+    "dose",
+    "extraction",
+    "sour",
+    "bitter",
+    "pour",
+    "pourover",
+    "french",
+    "press",
+    "cold",
+    "drip",
+    "beans",
+    "roast",
+    "latte",
+    "milk",
+    "barista",
+    "aeropress"
+   ],
+   "topic": "coffee-cocktails-and-home-brewing",
+   "source": "coffee-cocktails-and-home-brewing",
+   "source_topic": "coffee-cocktails-and-home-brewing",
+   "related": []
+  },
+  {
+   "id": "cchb-home-brewing",
+   "label": "Home Brewing Beer, Cider and Mead",
+   "desc": "Brewing beer at home from an extract kit or all grain, hops, malt and yeast, fermentation, gravity readings, bottling and kegging, and cider and mead.",
+   "keywords": [
+    "brew",
+    "brewing",
+    "homebrew",
+    "homebrewing",
+    "beer",
+    "ipa",
+    "ale",
+    "lager",
+    "stout",
+    "extract",
+    "grain",
+    "kit",
+    "hops",
+    "malt",
+    "yeast",
+    "fermentation",
+    "ferment",
+    "fermenter",
+    "gallon",
+    "batch",
+    "gravity",
+    "carbonation",
+    "bottling",
+    "kegging",
+    "cider",
+    "mead"
+   ],
+   "topic": "coffee-cocktails-and-home-brewing",
+   "source": "coffee-cocktails-and-home-brewing",
+   "source_topic": "coffee-cocktails-and-home-brewing",
+   "related": [
+    "wcfp-beer"
+   ]
+  },
+  {
+   "id": "cchb-tea-and-zero-proof",
+   "label": "Tea and Alcohol-Free Drinks",
+   "desc": "Steeping tea, matcha and chai, kombucha, mocktails, shrubs, syrups and homemade sodas.",
+   "keywords": [
+    "tea",
+    "teas",
+    "steep",
+    "steeping",
+    "green",
+    "oolong",
+    "matcha",
+    "chai",
+    "kombucha",
+    "mocktail",
+    "mocktails",
+    "shrub",
+    "soda",
+    "sodas",
+    "zero",
+    "proof",
+    "nonalcoholic"
+   ],
+   "topic": "coffee-cocktails-and-home-brewing",
+   "source": "coffee-cocktails-and-home-brewing",
+   "source_topic": "coffee-cocktails-and-home-brewing",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cchb-classic-cocktail-coach",
+   "concept": "cchb-cocktails",
+   "label": "Classic Cocktail Coach",
+   "desc": "Teaches classic cocktails such as the margarita, old fashioned, daiquiri and martini, with ratios, shaking and stirring, and garnish.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1860",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1861",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1862",
+     "role": "support"
+    }
+   ],
+   "source": "coffee-cocktails-and-home-brewing"
+  },
+  {
+   "id": "cchb-home-bar-stocker",
+   "concept": "cchb-cocktails",
+   "label": "Home Bar Stocker",
+   "desc": "Picks the bottles, mixers and tools to stock a home bar on a budget, and which classic cocktails each bottle unlocks.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1860",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1861",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1862",
+     "role": "support"
+    }
+   ],
+   "source": "coffee-cocktails-and-home-brewing"
+  },
+  {
+   "id": "cchb-coffee-brew-method-picker",
+   "concept": "cchb-coffee",
+   "label": "Coffee Brew Method and Bean Picker",
+   "desc": "Compares pour-over, French press, drip, AeroPress and cold brew, and picks beans and roast levels for each.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1860",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1861",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1862",
+     "role": "support"
+    }
+   ],
+   "source": "coffee-cocktails-and-home-brewing"
+  },
+  {
+   "id": "cchb-espresso-dial-in-coach",
+   "concept": "cchb-coffee",
+   "label": "Espresso Dial-In Coach",
+   "desc": "Dials in espresso: grind size, dose, yield and shot time, fixing shots that pull fast and taste sour or pull slow and taste bitter.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1860",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1861",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1862",
+     "role": "support"
+    }
+   ],
+   "source": "coffee-cocktails-and-home-brewing"
+  },
+  {
+   "id": "cchb-brew-troubleshooter",
+   "concept": "cchb-home-brewing",
+   "label": "Fermentation Troubleshooter",
+   "desc": "Fixes stuck fermentation, off flavors, signs of infection, and flat or overcarbonated bottles.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1862",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1861",
+     "role": "checker"
+    }
+   ],
+   "source": "coffee-cocktails-and-home-brewing"
+  },
+  {
+   "id": "cchb-first-batch-brew-planner",
+   "concept": "cchb-home-brewing",
+   "label": "First Batch Brew Planner",
+   "desc": "Plans a first extract or all-grain batch of beer: equipment, sanitizing, brew day, fermentation temperature, and bottling or kegging.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1862",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1861",
+     "role": "checker"
+    }
+   ],
+   "source": "coffee-cocktails-and-home-brewing"
+  },
+  {
+   "id": "cchb-mocktail-builder",
+   "concept": "cchb-tea-and-zero-proof",
+   "label": "Mocktail and Soda Builder",
+   "desc": "Builds alcohol-free drinks such as mocktails, shrubs, syrups and homemade sodas.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1860",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1861",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1862",
+     "role": "support"
+    }
+   ],
+   "source": "coffee-cocktails-and-home-brewing"
+  },
+  {
+   "id": "cchb-tea-steeping-guide",
+   "concept": "cchb-tea-and-zero-proof",
+   "label": "Tea Steeping Guide",
+   "desc": "Water temperature, steeping time and leaf amounts for green, black, oolong and herbal teas, plus matcha and chai.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1860",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1861",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1862",
+     "role": "support"
+    }
+   ],
+   "source": "coffee-cocktails-and-home-brewing"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1860",
+   "name": "Home Beverage Guide Agent",
+   "legacy_key": "coffee-cocktails-and-home-brewing-guide",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1861",
+   "name": "Recipe and Safety Checker Agent",
+   "legacy_key": "coffee-cocktails-and-home-brewing-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1862",
+   "name": "Home Brewing Agent",
+   "legacy_key": "coffee-cocktails-and-home-brewing-brewer",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "cchbcoffee": "coffee espresso shot shots grind grinder dose extraction sour bitter pour pourover french press cold drip beans roast latte milk barista aeropress",
+  "cchbteaandzeroproof": "tea teas steep steeping green oolong matcha chai kombucha mocktail mocktails shrub soda sodas zero proof nonalcoholic",
+  "cchbcocktails": "cocktail cocktails bar stock stocking bottles spirits gin vodka rum tequila whiskey bourbon margarita martini daiquiri mixer mixers shaker jigger bitters syrup garnish classic",
+  "cchbhomebrewing": "brew brewing homebrew homebrewing beer ipa ale lager stout extract grain kit hops malt yeast fermentation ferment fermenter gallon batch gravity carbonation bottling kegging cider mead"
+ },
+ "sources": [
+  "coffee-cocktails-and-home-brewing"
+ ]
+}

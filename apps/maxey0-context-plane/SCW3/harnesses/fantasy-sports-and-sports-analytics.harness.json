@@ -1,0 +1,355 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "fantasy-sports-and-sports-analytics",
+  "label": "Fantasy Sports and Sports Analytics",
+  "desc": "Fantasy Sports and Sports Analytics: Lineup Building Under a Salary Cap, Player Projections and Matchups, Injuries, Rest and Schedules, Sports Statistics and Card-Based Lineup Contests."
+ },
+ "concepts": [
+  {
+   "id": "fsan-card-contests",
+   "label": "Card-Based Lineup Contests",
+   "desc": "Contests played with owned digital player cards in fixed slots with limited substitutions.",
+   "keywords": [
+    "card",
+    "contest",
+    "slots",
+    "substitutions",
+    "digital",
+    "owned"
+   ],
+   "topic": "fantasy-sports-and-sports-analytics",
+   "source": "fantasy-sports-and-sports-analytics",
+   "source_topic": "fantasy-sports-and-sports-analytics",
+   "related": []
+  },
+  {
+   "id": "fsan-injuries",
+   "label": "Injuries, Rest and Schedules",
+   "desc": "Injury reports, rest days, back-to-backs and late news before lineup lock.",
+   "keywords": [
+    "injury",
+    "report",
+    "rest",
+    "schedule",
+    "lock",
+    "status"
+   ],
+   "topic": "fantasy-sports-and-sports-analytics",
+   "source": "fantasy-sports-and-sports-analytics",
+   "source_topic": "fantasy-sports-and-sports-analytics",
+   "related": []
+  },
+  {
+   "id": "fsan-lineups",
+   "label": "Lineup Building Under a Salary Cap",
+   "desc": "Daily fantasy rosters, positions, salary caps, stacks and contest types.",
+   "keywords": [
+    "lineup",
+    "salary",
+    "cap",
+    "fantasy",
+    "roster",
+    "positions",
+    "football",
+    "league",
+    "start",
+    "sit",
+    "draft",
+    "waiver",
+    "trade"
+   ],
+   "topic": "fantasy-sports-and-sports-analytics",
+   "source": "fantasy-sports-and-sports-analytics",
+   "source_topic": "fantasy-sports-and-sports-analytics",
+   "related": []
+  },
+  {
+   "id": "fsan-projections",
+   "label": "Player Projections and Matchups",
+   "desc": "Minutes, usage, pace, matchups and projected fantasy points.",
+   "keywords": [
+    "projection",
+    "minutes",
+    "usage",
+    "pace",
+    "matchup",
+    "player",
+    "value",
+    "slate",
+    "draftkings",
+    "fanduel",
+    "ownership",
+    "nba"
+   ],
+   "topic": "fantasy-sports-and-sports-analytics",
+   "source": "fantasy-sports-and-sports-analytics",
+   "source_topic": "fantasy-sports-and-sports-analytics",
+   "related": []
+  },
+  {
+   "id": "fsan-stats",
+   "label": "Sports Statistics",
+   "desc": "Box scores, advanced basketball metrics and trends.",
+   "keywords": [
+    "statistics",
+    "box",
+    "score",
+    "advanced",
+    "metrics",
+    "efficiency"
+   ],
+   "topic": "fantasy-sports-and-sports-analytics",
+   "source": "fantasy-sports-and-sports-analytics",
+   "source_topic": "fantasy-sports-and-sports-analytics",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "fsan-card-contest-planner",
+   "concept": "fsan-card-contests",
+   "label": "Card Contest Lineup Planner",
+   "desc": "Plans a lineup and substitutions for a contest that uses owned digital player cards in fixed slots.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1921",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1922",
+     "role": "checker"
+    }
+   ],
+   "source": "fantasy-sports-and-sports-analytics"
+  },
+  {
+   "id": "fsan-contest-rules-reader",
+   "concept": "fsan-card-contests",
+   "label": "Contest Rules Reader",
+   "desc": "Reads a contest's scoring and substitution rules and turns them into lineup constraints.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1922",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1921",
+     "role": "checker"
+    }
+   ],
+   "source": "fantasy-sports-and-sports-analytics"
+  },
+  {
+   "id": "fsan-injury-news-checker",
+   "concept": "fsan-injuries",
+   "label": "Injury News Checker",
+   "desc": "Checks injury reports and rest news before lineup lock and flags lineup changes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1922",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1921",
+     "role": "checker"
+    }
+   ],
+   "source": "fantasy-sports-and-sports-analytics"
+  },
+  {
+   "id": "fsan-dfs-lineup-optimizer",
+   "concept": "fsan-lineups",
+   "label": "Daily Fantasy Lineup Optimizer",
+   "desc": "Picks a daily fantasy basketball lineup for tonight's games under a salary cap, with positions and projected points.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1921",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1922",
+     "role": "checker"
+    }
+   ],
+   "source": "fantasy-sports-and-sports-analytics"
+  },
+  {
+   "id": "fsan-draft-strategy-planner",
+   "concept": "fsan-lineups",
+   "label": "Fantasy Draft Strategy Planner",
+   "desc": "Plans a fantasy draft from rankings, tiers, positional scarcity and auction values.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1921",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1922",
+     "role": "checker"
+    }
+   ],
+   "source": "fantasy-sports-and-sports-analytics"
+  },
+  {
+   "id": "fsan-stack-planner",
+   "concept": "fsan-lineups",
+   "label": "Lineup Stack Planner",
+   "desc": "Plans correlated player stacks and contrarian picks for large contests.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1921",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1922",
+     "role": "checker"
+    }
+   ],
+   "source": "fantasy-sports-and-sports-analytics"
+  },
+  {
+   "id": "fsan-start-sit-advisor",
+   "concept": "fsan-lineups",
+   "label": "Start-Sit Advisor",
+   "desc": "Decides who to start or sit each week in a fantasy football, basketball or baseball league from matchups, projections and injuries.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1921",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1922",
+     "role": "checker"
+    }
+   ],
+   "source": "fantasy-sports-and-sports-analytics"
+  },
+  {
+   "id": "fsan-waiver-trade-advisor",
+   "concept": "fsan-lineups",
+   "label": "Waiver Wire and Trade Advisor",
+   "desc": "Ranks waiver wire pickups and judges trade offers in a season-long fantasy league.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1921",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1922",
+     "role": "checker"
+    }
+   ],
+   "source": "fantasy-sports-and-sports-analytics"
+  },
+  {
+   "id": "fsan-dfs-value-finder",
+   "concept": "fsan-projections",
+   "label": "Daily Fantasy Value Finder",
+   "desc": "Finds value plays in a DraftKings or FanDuel slate from salary, projected points and expected ownership.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1921",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1922",
+     "role": "checker"
+    }
+   ],
+   "source": "fantasy-sports-and-sports-analytics"
+  },
+  {
+   "id": "fsan-projection-builder",
+   "concept": "fsan-projections",
+   "label": "Player Projection Builder",
+   "desc": "Projects a player's fantasy points from minutes, usage, pace and matchup.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1921",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1922",
+     "role": "checker"
+    }
+   ],
+   "source": "fantasy-sports-and-sports-analytics"
+  },
+  {
+   "id": "fsan-advanced-stats-explainer",
+   "concept": "fsan-stats",
+   "label": "Advanced Stats Explainer",
+   "desc": "Explains advanced basketball statistics such as usage rate, true shooting and plus-minus.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1921",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1922",
+     "role": "checker"
+    }
+   ],
+   "source": "fantasy-sports-and-sports-analytics"
+  },
+  {
+   "id": "fsan-box-score-analyzer",
+   "concept": "fsan-stats",
+   "label": "Box Score Analyzer",
+   "desc": "Reads box scores across games to find player trends.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1921",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1922",
+     "role": "checker"
+    }
+   ],
+   "source": "fantasy-sports-and-sports-analytics"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1921",
+   "name": "Fantasy Sports Analyst Agent",
+   "legacy_key": "fantasy-sports-and-sports-analytics-analyst",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1922",
+   "name": "Lineup Checker Agent",
+   "legacy_key": "fantasy-sports-and-sports-analytics-checker",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "fsanlineups": "lineup salary cap fantasy roster positions football league start sit draft waiver trade",
+  "fsanprojections": "projection minutes usage pace matchup player value slate draftkings fanduel ownership nba",
+  "fsaninjuries": "injury report rest schedule lock status",
+  "fsanstats": "statistics box score advanced metrics efficiency",
+  "fsancardcontests": "card contest slots substitutions digital owned"
+ },
+ "sources": [
+  "fantasy-sports-and-sports-analytics"
+ ]
+}

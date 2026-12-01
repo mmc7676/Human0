@@ -1,0 +1,181 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "fireplaces-wood-stoves-and-firewood",
+  "label": "Fireplaces, Wood Stoves and Firewood",
+  "desc": "Fireplaces, Wood Stoves and Firewood: Wood Stoves and Fireplaces, Chimney Care and Safety and Buying and Storing Firewood."
+ },
+ "concepts": [
+  {
+   "id": "fwsf-chimney",
+   "label": "Chimney Care and Safety",
+   "desc": "When to sweep and inspect a chimney, creosote buildup, chimney caps and flues, and smoke and carbon monoxide alarms.",
+   "keywords": [
+    "chimney",
+    "chimneys",
+    "sweep",
+    "swept",
+    "creosote",
+    "flue",
+    "cap",
+    "carbon",
+    "monoxide",
+    "inspection",
+    "fireplace",
+    "burn",
+    "burning",
+    "pine",
+    "softwood"
+   ],
+   "topic": "fireplaces-wood-stoves-and-firewood",
+   "source": "fireplaces-wood-stoves-and-firewood",
+   "source_topic": "fireplaces-wood-stoves-and-firewood",
+   "related": []
+  },
+  {
+   "id": "fwsf-firewood",
+   "label": "Buying and Storing Firewood",
+   "desc": "Cords and face cords, seasoned versus unseasoned wood, oak and other hardwoods, splitting, and stacking firewood so it dries.",
+   "keywords": [
+    "firewood",
+    "cord",
+    "cords",
+    "seasoned",
+    "unseasoned",
+    "oak",
+    "hardwood",
+    "splitting",
+    "stack",
+    "stacking",
+    "logs",
+    "pine",
+    "softwood",
+    "burn"
+   ],
+   "topic": "fireplaces-wood-stoves-and-firewood",
+   "source": "fireplaces-wood-stoves-and-firewood",
+   "source_topic": "fireplaces-wood-stoves-and-firewood",
+   "related": []
+  },
+  {
+   "id": "fwsf-wood-stoves",
+   "label": "Wood Stoves and Fireplaces",
+   "desc": "Lighting a fire in a wood stove or fireplace without smoke in the room, kindling and top-down fires, dampers and drafts, inserts, and gas versus wood.",
+   "keywords": [
+    "wood",
+    "stove",
+    "stoves",
+    "fireplace",
+    "fireplaces",
+    "fire",
+    "kindling",
+    "damper",
+    "draft",
+    "smoky",
+    "insert",
+    "hearth"
+   ],
+   "topic": "fireplaces-wood-stoves-and-firewood",
+   "source": "fireplaces-wood-stoves-and-firewood",
+   "source_topic": "fireplaces-wood-stoves-and-firewood",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "fwsf-chimney-care-planner",
+   "concept": "fwsf-chimney",
+   "label": "Chimney Care Planner",
+   "desc": "Says when to sweep and inspect a chimney, how creosote builds up and which alarms to keep.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1923",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1924",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1925",
+     "role": "support"
+    }
+   ],
+   "source": "fireplaces-wood-stoves-and-firewood"
+  },
+  {
+   "id": "fwsf-firewood-buying-guide",
+   "concept": "fwsf-firewood",
+   "label": "Firewood Buying and Stacking Guide",
+   "desc": "Explains cords, seasoned hardwood and how to stack and cover firewood so it dries.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1925",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1923",
+     "role": "checker"
+    }
+   ],
+   "source": "fireplaces-wood-stoves-and-firewood"
+  },
+  {
+   "id": "fwsf-wood-stove-fire-starter",
+   "concept": "fwsf-wood-stoves",
+   "label": "Wood Stove Fire Starter",
+   "desc": "Starts a clean fire in a wood stove or fireplace: kindling, the damper and a draft without smoke in the room.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1924",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1923",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1925",
+     "role": "support"
+    }
+   ],
+   "source": "fireplaces-wood-stoves-and-firewood"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1923",
+   "name": "Chimney Safety Checker Agent",
+   "legacy_key": "fireplaces-wood-stoves-and-firewood-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1924",
+   "name": "Hearth Agent",
+   "legacy_key": "fireplaces-wood-stoves-and-firewood-hearth",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1925",
+   "name": "Firewood Agent",
+   "legacy_key": "fireplaces-wood-stoves-and-firewood-firewood",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "fwsfwoodstoves": "wood stove stoves fireplace fireplaces fire kindling damper draft smoky insert hearth",
+  "fwsfchimney": "chimney chimneys sweep swept creosote flue cap carbon monoxide inspection fireplace burn burning pine softwood",
+  "fwsffirewood": "firewood cord cords seasoned unseasoned oak hardwood splitting stack stacking logs pine softwood burn"
+ },
+ "sources": [
+  "fireplaces-wood-stoves-and-firewood"
+ ]
+}

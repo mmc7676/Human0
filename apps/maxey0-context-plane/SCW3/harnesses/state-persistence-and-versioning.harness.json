@@ -278,9 +278,7 @@
    "key": "Maxey1636",
    "name": "State Checker Agent",
    "legacy_key": "sta-checker",
-   "mcp": [
-    "local:redis-mcp"
-   ]
+   "mcp": []
   },
   {
    "key": "Maxey1637",
@@ -329,12 +327,14 @@
   {
    "uuid": null,
    "name": "Redis MCP",
-   "desc": "Redis official MCP server: store, read and search data in Redis, key value state, streams, hashes and vectors.",
+   "desc": "Redis official MCP server: store, read and search data in Redis, including vector search over embeddings.",
    "tools": [],
    "state": "web-listed",
-   "source": "https://github.com/redis/mcp-redis",
+   "source": "https://github.com/redis/mcp-redis (git ls-remote, 2026-11-27)",
    "id": "local:redis-mcp",
    "origins": [
+    "information-retrieval-and-search-ranking",
+    "job-scheduling-queues-and-retries",
     "state"
    ]
   }
@@ -344,16 +344,7 @@
   "local:git-mcp",
   "local:redis-mcp"
  ],
- "agent_mcp": [
-  {
-   "agent": "Maxey1636",
-   "mcp": "local:redis-mcp",
-   "topic": "state-persistence-and-versioning",
-   "score": 0.116,
-   "basis": "derived:tfidf-cosine",
-   "source_topic": "state"
-  }
- ],
+ "agent_mcp": [],
  "lexicon": {
   "stamachines": "state machine transition statechart guard status lifecycle model",
   "stapersistence": "persistence storage database key value cache durable file save restore",

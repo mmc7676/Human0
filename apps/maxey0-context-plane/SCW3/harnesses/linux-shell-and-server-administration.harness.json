@@ -1,0 +1,294 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "agentic-systems",
+ "topic": {
+  "id": "linux-shell-and-server-administration",
+  "label": "Linux, Shell and Server Administration",
+  "desc": "Linux, Shell and Server Administration: Server Hardening, Users, Sudo and Permissions, Bash Scripts and Backups, Services, Logs and Disk and Packages and the Command Line."
+ },
+ "concepts": [
+  {
+   "id": "lxsa-hardening",
+   "label": "Server Hardening",
+   "desc": "Securing a new Ubuntu or Debian server: a firewall with ufw, SSH key login, turning off root and password login, fail2ban and automatic security updates.",
+   "keywords": [
+    "ubuntu",
+    "debian",
+    "server",
+    "servers",
+    "harden",
+    "hardening",
+    "firewall",
+    "ufw",
+    "ssh",
+    "keys",
+    "fail2ban",
+    "root",
+    "login",
+    "unattended",
+    "upgrades",
+    "vps",
+    "secure"
+   ],
+   "topic": "linux-shell-and-server-administration",
+   "source": "linux-shell-and-server-administration",
+   "source_topic": "linux-shell-and-server-administration",
+   "related": []
+  },
+  {
+   "id": "lxsa-packages",
+   "label": "Packages and the Command Line",
+   "desc": "Installing packages with apt, choosing a distro, terminal basics and WSL on Windows.",
+   "keywords": [
+    "apt",
+    "install",
+    "installing",
+    "package",
+    "packages",
+    "linux",
+    "distro",
+    "command",
+    "terminal",
+    "wsl",
+    "commands"
+   ],
+   "topic": "linux-shell-and-server-administration",
+   "source": "linux-shell-and-server-administration",
+   "source_topic": "linux-shell-and-server-administration",
+   "related": []
+  },
+  {
+   "id": "lxsa-scripting",
+   "label": "Bash Scripts and Backups",
+   "desc": "Bash scripts, cron jobs, rsync backups to an external drive or server, and safe scripting habits.",
+   "keywords": [
+    "bash",
+    "script",
+    "scripts",
+    "scripting",
+    "shell",
+    "cron",
+    "backup",
+    "backups",
+    "rsync",
+    "external",
+    "drive",
+    "home",
+    "folder",
+    "nightly"
+   ],
+   "topic": "linux-shell-and-server-administration",
+   "source": "linux-shell-and-server-administration",
+   "source_topic": "linux-shell-and-server-administration",
+   "related": [
+    "pl-shell"
+   ]
+  },
+  {
+   "id": "lxsa-services-logs",
+   "label": "Services, Logs and Disk",
+   "desc": "systemd services, journalctl logs, restarting nginx or other services, boot problems, disk space and memory.",
+   "keywords": [
+    "systemd",
+    "systemctl",
+    "service",
+    "services",
+    "logs",
+    "journalctl",
+    "nginx",
+    "restart",
+    "boot",
+    "disk",
+    "space",
+    "full",
+    "memory",
+    "processes",
+    "top"
+   ],
+   "topic": "linux-shell-and-server-administration",
+   "source": "linux-shell-and-server-administration",
+   "source_topic": "linux-shell-and-server-administration",
+   "related": []
+  },
+  {
+   "id": "lxsa-users",
+   "label": "Users, Sudo and Permissions",
+   "desc": "Adding users and groups, sudo access, file permissions with chmod and chown, and the sudoers file.",
+   "keywords": [
+    "user",
+    "users",
+    "add",
+    "adding",
+    "sudo",
+    "sudoers",
+    "group",
+    "groups",
+    "permissions",
+    "permission",
+    "chmod",
+    "chown",
+    "denied"
+   ],
+   "topic": "linux-shell-and-server-administration",
+   "source": "linux-shell-and-server-administration",
+   "source_topic": "linux-shell-and-server-administration",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "lxsa-server-hardening-checklist",
+   "concept": "lxsa-hardening",
+   "label": "Server Hardening Checklist",
+   "desc": "Hardens a new Ubuntu or Debian server step by step: updates, a non-root sudo user, SSH keys, no root or password login, ufw firewall rules, fail2ban and automatic security updates.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2011",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2012",
+     "role": "checker"
+    }
+   ],
+   "source": "linux-shell-and-server-administration"
+  },
+  {
+   "id": "lxsa-ssh-config-reviewer",
+   "concept": "lxsa-hardening",
+   "label": "SSH Config Reviewer",
+   "desc": "Reviews sshd_config and firewall rules and flags weak settings.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2012",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2011",
+     "role": "checker"
+    }
+   ],
+   "source": "linux-shell-and-server-administration"
+  },
+  {
+   "id": "lxsa-linux-command-explainer",
+   "concept": "lxsa-packages",
+   "label": "Linux Command Explainer",
+   "desc": "Explains Linux commands, flags and apt package installs in plain words, with safer alternatives.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2011",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2012",
+     "role": "checker"
+    }
+   ],
+   "source": "linux-shell-and-server-administration"
+  },
+  {
+   "id": "lxsa-backup-script-writer",
+   "concept": "lxsa-scripting",
+   "label": "Backup Script Writer",
+   "desc": "Writes a bash backup script with rsync for a home folder or server, schedules it with cron and checks that it ran.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2011",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2012",
+     "role": "checker"
+    }
+   ],
+   "source": "linux-shell-and-server-administration"
+  },
+  {
+   "id": "lxsa-bash-script-reviewer",
+   "concept": "lxsa-scripting",
+   "label": "Bash Script Reviewer",
+   "desc": "Reviews a bash script for quoting, error handling and dangerous commands before it runs.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2012",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2011",
+     "role": "checker"
+    }
+   ],
+   "source": "linux-shell-and-server-administration"
+  },
+  {
+   "id": "lxsa-service-troubleshooter",
+   "concept": "lxsa-services-logs",
+   "label": "Service and Log Troubleshooter",
+   "desc": "Finds why a systemd service fails or a disk fills up, using journalctl, systemctl, df and du.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2011",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2012",
+     "role": "checker"
+    }
+   ],
+   "source": "linux-shell-and-server-administration"
+  },
+  {
+   "id": "lxsa-user-permission-setup",
+   "concept": "lxsa-users",
+   "label": "User and Permission Setup",
+   "desc": "Adds a user with sudo, sets up groups and fixes permission denied errors with chmod and chown.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2011",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2012",
+     "role": "checker"
+    }
+   ],
+   "source": "linux-shell-and-server-administration"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2011",
+   "name": "Linux Admin Agent",
+   "legacy_key": "linux-shell-and-server-administration-admin",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2012",
+   "name": "Server Security Checker Agent",
+   "legacy_key": "linux-shell-and-server-administration-checker",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "lxsahardening": "ubuntu debian server servers harden hardening firewall ufw ssh keys fail2ban root login unattended upgrades vps secure",
+  "lxsausers": "user users add adding sudo sudoers group groups permissions permission chmod chown denied",
+  "lxsascripting": "bash script scripts scripting shell cron backup backups rsync external drive home folder nightly",
+  "lxsaserviceslogs": "systemd systemctl service services logs journalctl nginx restart boot disk space full memory processes top",
+  "lxsapackages": "apt install installing package packages linux distro command terminal wsl commands"
+ },
+ "sources": [
+  "linux-shell-and-server-administration"
+ ]
+}

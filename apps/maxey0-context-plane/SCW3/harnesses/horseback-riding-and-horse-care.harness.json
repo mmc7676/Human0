@@ -1,0 +1,251 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "horseback-riding-and-horse-care",
+  "label": "Horseback Riding and Horse Care",
+  "desc": "Horseback Riding and Horse Care: Riding Lessons, Grooming, Feeding and Hooves and Tack, Leasing and Buying a Horse."
+ },
+ "concepts": [
+  {
+   "id": "hrhc-horse-care",
+   "label": "Grooming, Feeding and Hooves",
+   "desc": "Daily horse care: grooming, hay and feed, water, hooves and the farrier, and signs a horse needs a vet.",
+   "keywords": [
+    "care",
+    "grooming",
+    "groom",
+    "brush",
+    "feed",
+    "feeding",
+    "hay",
+    "grain",
+    "water",
+    "hoof",
+    "hooves",
+    "farrier",
+    "shoes",
+    "colic",
+    "lame",
+    "vet"
+   ],
+   "topic": "horseback-riding-and-horse-care",
+   "source": "horseback-riding-and-horse-care",
+   "source_topic": "horseback-riding-and-horse-care",
+   "related": []
+  },
+  {
+   "id": "hrhc-lessons",
+   "label": "Riding Lessons",
+   "desc": "Starting horseback riding lessons as an adult or child: finding a barn, English or Western, what to wear, and the first lessons at walk, trot and canter.",
+   "keywords": [
+    "horseback",
+    "riding",
+    "ride",
+    "horse",
+    "horses",
+    "lesson",
+    "lessons",
+    "barn",
+    "stable",
+    "instructor",
+    "english",
+    "western",
+    "helmet",
+    "boots",
+    "trot",
+    "canter",
+    "adult",
+    "beginner",
+    "start"
+   ],
+   "topic": "horseback-riding-and-horse-care",
+   "source": "horseback-riding-and-horse-care",
+   "source_topic": "horseback-riding-and-horse-care",
+   "related": []
+  },
+  {
+   "id": "hrhc-tack-ownership",
+   "label": "Tack, Leasing and Buying a Horse",
+   "desc": "Choosing a saddle, bridle and other tack, and what it costs to lease, board or buy a horse.",
+   "keywords": [
+    "tack",
+    "saddle",
+    "bridle",
+    "girth",
+    "lease",
+    "leasing",
+    "board",
+    "boarding",
+    "buy",
+    "buying",
+    "own",
+    "cost",
+    "costs",
+    "pony"
+   ],
+   "topic": "horseback-riding-and-horse-care",
+   "source": "horseback-riding-and-horse-care",
+   "source_topic": "horseback-riding-and-horse-care",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "hrhc-horse-care-schedule",
+   "concept": "hrhc-horse-care",
+   "label": "Horse Care Schedule Builder",
+   "desc": "Builds a daily and weekly care schedule for grooming, feeding, hooves and signs of health.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1978",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1979",
+     "role": "checker"
+    }
+   ],
+   "source": "horseback-riding-and-horse-care"
+  },
+  {
+   "id": "hrhc-horse-health-checker",
+   "concept": "hrhc-horse-care",
+   "label": "Horse Health Checker",
+   "desc": "Compares signs such as not eating or limping against when to call the vet.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1979",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1980",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1978",
+     "role": "support"
+    }
+   ],
+   "source": "horseback-riding-and-horse-care"
+  },
+  {
+   "id": "hrhc-riding-lesson-starter",
+   "concept": "hrhc-lessons",
+   "label": "Riding Lesson Starter",
+   "desc": "Plans how to find a riding barn, what to wear and what happens in the first lessons.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1980",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1979",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1978",
+     "role": "support"
+    }
+   ],
+   "source": "horseback-riding-and-horse-care"
+  },
+  {
+   "id": "hrhc-trail-ride-planner",
+   "concept": "hrhc-lessons",
+   "label": "Trail Ride Planner",
+   "desc": "Plans a guided or own trail ride: the trail, pace, gear and safety points.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1979",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1980",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1978",
+     "role": "support"
+    }
+   ],
+   "source": "horseback-riding-and-horse-care"
+  },
+  {
+   "id": "hrhc-horse-cost-planner",
+   "concept": "hrhc-tack-ownership",
+   "label": "Horse Lease or Buy Cost Planner",
+   "desc": "Compares the monthly cost of lessons, a half lease, a full lease and owning a horse with board.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1978",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1979",
+     "role": "checker"
+    }
+   ],
+   "source": "horseback-riding-and-horse-care"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1978",
+   "name": "Horse Care Agent",
+   "legacy_key": "horseback-riding-and-horse-care-barn",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1979",
+   "name": "Horse Safety Checker Agent",
+   "legacy_key": "horseback-riding-and-horse-care-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1980",
+   "name": "Riding Coach Agent",
+   "legacy_key": "horseback-riding-and-horse-care-coach",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "2aab1516-4acf-49b3-a85f-ff16c5d8fbb0",
+   "name": "AllTrails",
+   "desc": "AllTrails connector: find trails near a place, with trail details and weather, for a bushcraft, orienteering or geocaching outing.",
+   "tools": [
+    "find_trails_near_location",
+    "get_trail_weather_overview",
+    "find_trails_within_bounds",
+    "search_trails_by_name",
+    "get_trail_details"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "2aab1516-4acf-49b3-a85f-ff16c5d8fbb0",
+   "origins": [
+    "bushcraft-orienteering-and-geocaching",
+    "horseback-riding-and-horse-care"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "2aab1516-4acf-49b3-a85f-ff16c5d8fbb0"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "hrhclessons": "horseback riding ride horse horses lesson lessons barn stable instructor english western helmet boots trot canter adult beginner start",
+  "hrhchorsecare": "care grooming groom brush feed feeding hay grain water hoof hooves farrier shoes colic lame vet",
+  "hrhctackownership": "tack saddle bridle girth lease leasing board boarding buy buying own cost costs pony"
+ },
+ "sources": [
+  "horseback-riding-and-horse-care"
+ ]
+}

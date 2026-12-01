@@ -1,0 +1,249 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "business-finance",
+ "topic": {
+  "id": "social-security-medicare-and-retirement-benefits",
+  "label": "Social Security, Medicare and Retirement Benefits",
+  "desc": "Social Security, Medicare and Retirement Benefits: When to Start Social Security, Medicare Enrollment and Plans and Spousal and Survivor Benefits."
+ },
+ "concepts": [
+  {
+   "id": "ssmr-medicare",
+   "label": "Medicare Enrollment and Plans",
+   "desc": "Signing up for Medicare at 65: Parts A, B and D, Medicare Advantage or a Medigap supplement, late enrollment penalties, and picking a Part D drug plan.",
+   "keywords": [
+    "medicare",
+    "enroll",
+    "enrollment",
+    "enrolling",
+    "sign",
+    "part",
+    "advantage",
+    "medigap",
+    "supplement",
+    "drug",
+    "plan",
+    "plans",
+    "prescriptions",
+    "penalty",
+    "late",
+    "premium",
+    "window",
+    "time"
+   ],
+   "topic": "social-security-medicare-and-retirement-benefits",
+   "source": "social-security-medicare-and-retirement-benefits",
+   "source_topic": "social-security-medicare-and-retirement-benefits",
+   "related": []
+  },
+  {
+   "id": "ssmr-social-security",
+   "label": "When to Start Social Security",
+   "desc": "When to start collecting Social Security retirement benefits, how claiming early, at full retirement age or at 70 changes the monthly check, and working while collecting.",
+   "keywords": [
+    "social",
+    "security",
+    "ssa",
+    "benefit",
+    "benefits",
+    "claim",
+    "claiming",
+    "collect",
+    "collecting",
+    "start",
+    "full",
+    "retirement",
+    "age",
+    "early",
+    "delay",
+    "monthly",
+    "statement",
+    "earnings",
+    "working"
+   ],
+   "topic": "social-security-medicare-and-retirement-benefits",
+   "source": "social-security-medicare-and-retirement-benefits",
+   "source_topic": "social-security-medicare-and-retirement-benefits",
+   "related": []
+  },
+  {
+   "id": "ssmr-spousal-survivor",
+   "label": "Spousal and Survivor Benefits",
+   "desc": "Benefits for a spouse, a widow or widower, or a divorced spouse after a long marriage, and what to do with benefits when a spouse dies.",
+   "keywords": [
+    "spousal",
+    "spouse",
+    "survivor",
+    "survivors",
+    "widow",
+    "widower",
+    "widowed",
+    "divorced",
+    "ex",
+    "husband",
+    "wife",
+    "dies",
+    "died",
+    "remarry"
+   ],
+   "topic": "social-security-medicare-and-retirement-benefits",
+   "source": "social-security-medicare-and-retirement-benefits",
+   "source_topic": "social-security-medicare-and-retirement-benefits",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "ssmr-medicare-enrollment-guide",
+   "concept": "ssmr-medicare",
+   "label": "Medicare Enrollment Guide",
+   "desc": "Explains when and how to sign up for Medicare Parts A and B, enrollment windows and late penalties.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2120",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2121",
+     "role": "checker"
+    }
+   ],
+   "source": "social-security-medicare-and-retirement-benefits"
+  },
+  {
+   "id": "ssmr-medigap-or-advantage-helper",
+   "concept": "ssmr-medicare",
+   "label": "Medigap or Medicare Advantage Helper",
+   "desc": "Compares a Medigap supplement with a Medicare Advantage plan on doctors, costs and travel.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2120",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2121",
+     "role": "checker"
+    }
+   ],
+   "source": "social-security-medicare-and-retirement-benefits"
+  },
+  {
+   "id": "ssmr-part-d-plan-picker",
+   "concept": "ssmr-medicare",
+   "label": "Medicare Part D Plan Picker",
+   "desc": "Compares Part D drug plans by your prescriptions, pharmacy, premium and yearly cost.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2120",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2121",
+     "role": "checker"
+    }
+   ],
+   "source": "social-security-medicare-and-retirement-benefits"
+  },
+  {
+   "id": "ssmr-claiming-age-planner",
+   "concept": "ssmr-social-security",
+   "label": "Social Security Claiming Age Planner",
+   "desc": "Compares starting Social Security early, at full retirement age or at 70 by monthly check, lifetime total and a spouse's benefits.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2122",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2121",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2120",
+     "role": "support"
+    }
+   ],
+   "source": "social-security-medicare-and-retirement-benefits"
+  },
+  {
+   "id": "ssmr-earnings-record-checker",
+   "concept": "ssmr-social-security",
+   "label": "Social Security Earnings Record Checker",
+   "desc": "Explains how to review your Social Security statement for missing earnings and get them fixed.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2121",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2122",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2120",
+     "role": "support"
+    }
+   ],
+   "source": "social-security-medicare-and-retirement-benefits"
+  },
+  {
+   "id": "ssmr-spousal-survivor-benefit-explainer",
+   "concept": "ssmr-spousal-survivor",
+   "label": "Spousal and Survivor Benefit Explainer",
+   "desc": "Explains what a spouse, widow, widower or divorced spouse can claim and when to switch to the larger benefit.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2121",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2122",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2120",
+     "role": "support"
+    }
+   ],
+   "source": "social-security-medicare-and-retirement-benefits"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2120",
+   "name": "Medicare Plan Agent",
+   "legacy_key": "social-security-medicare-and-retirement-benefits-medicare",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2121",
+   "name": "Enrollment Deadline Checker Agent",
+   "legacy_key": "social-security-medicare-and-retirement-benefits-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2122",
+   "name": "Retirement Benefits Agent",
+   "legacy_key": "social-security-medicare-and-retirement-benefits-benefits",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "ssmrsocialsecurity": "social security ssa benefit benefits claim claiming collect collecting start full retirement age early delay monthly statement earnings working",
+  "ssmrmedicare": "medicare enroll enrollment enrolling sign part advantage medigap supplement drug plan plans prescriptions penalty late premium window time",
+  "ssmrspousalsurvivor": "spousal spouse survivor survivors widow widower widowed divorced ex husband wife dies died remarry"
+ },
+ "sources": [
+  "social-security-medicare-and-retirement-benefits"
+ ]
+}

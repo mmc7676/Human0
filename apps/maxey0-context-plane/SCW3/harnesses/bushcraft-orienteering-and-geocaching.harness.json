@@ -1,0 +1,205 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "bushcraft-orienteering-and-geocaching",
+  "label": "Bushcraft, Orienteering and Geocaching",
+  "desc": "Bushcraft, Orienteering and Geocaching: Bushcraft and Wilderness Skills, Map, Compass and Orienteering and Geocaching."
+ },
+ "concepts": [
+  {
+   "id": "bocg-bushcraft",
+   "label": "Bushcraft and Wilderness Skills",
+   "desc": "Building a lean-to or tarp shelter in the woods, starting a fire with a ferro rod, useful knots, finding water and a small survival kit.",
+   "keywords": [
+    "bushcraft",
+    "survival",
+    "wilderness",
+    "shelter",
+    "lean",
+    "tarp",
+    "ferro",
+    "rod",
+    "knots",
+    "knot",
+    "woods",
+    "matches"
+   ],
+   "topic": "bushcraft-orienteering-and-geocaching",
+   "source": "bushcraft-orienteering-and-geocaching",
+   "source_topic": "bushcraft-orienteering-and-geocaching",
+   "related": []
+  },
+  {
+   "id": "bocg-geocaching",
+   "label": "Geocaching",
+   "desc": "Getting started geocaching: the app, container sizes and difficulty ratings, trading swag, signing the logbook and geocaching with kids.",
+   "keywords": [
+    "geocaching",
+    "geocache",
+    "geocaches",
+    "geocacher",
+    "swag",
+    "logbook"
+   ],
+   "topic": "bushcraft-orienteering-and-geocaching",
+   "source": "bushcraft-orienteering-and-geocaching",
+   "source_topic": "bushcraft-orienteering-and-geocaching",
+   "related": []
+  },
+  {
+   "id": "bocg-orienteering",
+   "label": "Map, Compass and Orienteering",
+   "desc": "Reading a topo map, taking a bearing with a compass, declination, and orienteering courses and meets.",
+   "keywords": [
+    "compass",
+    "orienteering",
+    "topo",
+    "topographic",
+    "bearing",
+    "declination",
+    "contour",
+    "contours"
+   ],
+   "topic": "bushcraft-orienteering-and-geocaching",
+   "source": "bushcraft-orienteering-and-geocaching",
+   "source_topic": "bushcraft-orienteering-and-geocaching",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "bocg-shelter-and-fire-guide",
+   "concept": "bocg-bushcraft",
+   "label": "Shelter and Fire Guide",
+   "desc": "Teaches building a simple shelter in the woods and starting a fire with a ferro rod, and the knots that hold a tarp.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1841",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1842",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1843",
+     "role": "support"
+    }
+   ],
+   "source": "bushcraft-orienteering-and-geocaching"
+  },
+  {
+   "id": "bocg-geocaching-starter",
+   "concept": "bocg-geocaching",
+   "label": "Geocaching Starter",
+   "desc": "Gets a family started geocaching: the app, container sizes, what to trade and how to log a find.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1843",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1842",
+     "role": "checker"
+    }
+   ],
+   "source": "bushcraft-orienteering-and-geocaching"
+  },
+  {
+   "id": "bocg-map-and-compass-coach",
+   "concept": "bocg-orienteering",
+   "label": "Map and Compass Coach",
+   "desc": "Teaches reading a topo map, taking a bearing with a compass and finding an orienteering course.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1843",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1842",
+     "role": "checker"
+    }
+   ],
+   "source": "bushcraft-orienteering-and-geocaching"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1841",
+   "name": "Bushcraft Guide Agent",
+   "legacy_key": "bushcraft-orienteering-and-geocaching-guide",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1842",
+   "name": "Wilderness Safety Checker Agent",
+   "legacy_key": "bushcraft-orienteering-and-geocaching-checker",
+   "mcp": [
+    "2aab1516-4acf-49b3-a85f-ff16c5d8fbb0"
+   ]
+  },
+  {
+   "key": "Maxey1843",
+   "name": "Map and Compass Agent",
+   "legacy_key": "bushcraft-orienteering-and-geocaching-navigator",
+   "mcp": [
+    "2aab1516-4acf-49b3-a85f-ff16c5d8fbb0"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "2aab1516-4acf-49b3-a85f-ff16c5d8fbb0",
+   "name": "AllTrails",
+   "desc": "AllTrails connector: find trails near a place, with trail details and weather, for a bushcraft, orienteering or geocaching outing.",
+   "tools": [
+    "find_trails_near_location",
+    "get_trail_weather_overview",
+    "find_trails_within_bounds",
+    "search_trails_by_name",
+    "get_trail_details"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "2aab1516-4acf-49b3-a85f-ff16c5d8fbb0",
+   "origins": [
+    "bushcraft-orienteering-and-geocaching",
+    "horseback-riding-and-horse-care"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "2aab1516-4acf-49b3-a85f-ff16c5d8fbb0"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1842",
+   "mcp": "2aab1516-4acf-49b3-a85f-ff16c5d8fbb0",
+   "topic": "bushcraft-orienteering-and-geocaching",
+   "score": 0.1742,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "bushcraft-orienteering-and-geocaching"
+  },
+  {
+   "agent": "Maxey1843",
+   "mcp": "2aab1516-4acf-49b3-a85f-ff16c5d8fbb0",
+   "topic": "bushcraft-orienteering-and-geocaching",
+   "score": 0.1801,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "bushcraft-orienteering-and-geocaching"
+  }
+ ],
+ "lexicon": {
+  "bocgbushcraft": "bushcraft survival wilderness shelter lean tarp ferro rod knots knot woods matches",
+  "bocgorienteering": "compass orienteering topo topographic bearing declination contour contours",
+  "bocggeocaching": "geocaching geocache geocaches geocacher swag logbook"
+ },
+ "sources": [
+  "bushcraft-orienteering-and-geocaching"
+ ]
+}

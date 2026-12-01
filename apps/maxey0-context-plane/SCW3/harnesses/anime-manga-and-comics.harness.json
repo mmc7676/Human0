@@ -1,0 +1,218 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "humanities-arts",
+ "topic": {
+  "id": "anime-manga-and-comics",
+  "label": "Anime, Manga and Comics",
+  "desc": "Anime, Manga and Comics: Anime, Manga and Comics and Graphic Novels."
+ },
+ "concepts": [
+  {
+   "id": "amco-anime",
+   "label": "Anime",
+   "desc": "Finding anime to watch: recommendations from shows you liked, such as Attack on Titan or Studio Ghibli films, genres like shonen and slice of life, and subs or dubs.",
+   "keywords": [
+    "anime",
+    "attack",
+    "titan",
+    "ghibli",
+    "studio",
+    "shonen",
+    "shojo",
+    "seinen",
+    "slice",
+    "subs",
+    "dubs",
+    "dub",
+    "crunchyroll",
+    "episodes",
+    "watch"
+   ],
+   "topic": "anime-manga-and-comics",
+   "source": "anime-manga-and-comics",
+   "source_topic": "anime-manga-and-comics",
+   "related": []
+  },
+  {
+   "id": "amco-comics",
+   "label": "Comics and Graphic Novels",
+   "desc": "Getting into comics and graphic novels: where to start reading Marvel or DC, reading orders, collected editions versus single issues, and indie comics.",
+   "keywords": [
+    "comics",
+    "comic",
+    "marvel",
+    "dc",
+    "graphic",
+    "novels",
+    "superhero",
+    "superheroes",
+    "issues",
+    "batman",
+    "spiderman",
+    "xmen",
+    "indie"
+   ],
+   "topic": "anime-manga-and-comics",
+   "source": "anime-manga-and-comics",
+   "source_topic": "anime-manga-and-comics",
+   "related": []
+  },
+  {
+   "id": "amco-manga",
+   "label": "Manga",
+   "desc": "Reading manga: right to left, volumes and chapters, beginner-friendly series and webtoons.",
+   "keywords": [
+    "manga",
+    "volumes",
+    "chapter",
+    "chapters",
+    "right",
+    "left",
+    "beginner",
+    "webtoon",
+    "webtoons",
+    "manhwa"
+   ],
+   "topic": "anime-manga-and-comics",
+   "source": "anime-manga-and-comics",
+   "source_topic": "anime-manga-and-comics",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "amco-anime-recommender",
+   "concept": "amco-anime",
+   "label": "Anime Recommender",
+   "desc": "Suggests anime from the shows someone already liked, by genre, length and tone.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1814",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1815",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1816",
+     "role": "support"
+    }
+   ],
+   "source": "anime-manga-and-comics"
+  },
+  {
+   "id": "amco-anime-watch-order",
+   "concept": "amco-anime",
+   "label": "Anime Watch Order Guide",
+   "desc": "Puts an anime's seasons, films and specials in the order to watch them.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1815",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1814",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1816",
+     "role": "support"
+    }
+   ],
+   "source": "anime-manga-and-comics"
+  },
+  {
+   "id": "amco-comics-reading-order-guide",
+   "concept": "amco-comics",
+   "label": "Comics Reading Order Guide",
+   "desc": "Picks a place to start and a reading order for Marvel, DC or another comics universe.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1816",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1815",
+     "role": "checker"
+    }
+   ],
+   "source": "anime-manga-and-comics"
+  },
+  {
+   "id": "amco-graphic-novel-recommender",
+   "concept": "amco-comics",
+   "label": "Graphic Novel Recommender",
+   "desc": "Suggests graphic novels by age and taste, from superheroes to memoirs.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1814",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1815",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1816",
+     "role": "support"
+    }
+   ],
+   "source": "anime-manga-and-comics"
+  },
+  {
+   "id": "amco-manga-starter-guide",
+   "concept": "amco-manga",
+   "label": "Manga Starter Guide",
+   "desc": "Explains how to read manga and picks beginner series by genre.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1816",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1815",
+     "role": "checker"
+    }
+   ],
+   "source": "anime-manga-and-comics"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1814",
+   "name": "Anime and Comics Guide Agent",
+   "legacy_key": "anime-manga-and-comics-fan",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1815",
+   "name": "Age and Content Checker Agent",
+   "legacy_key": "anime-manga-and-comics-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1816",
+   "name": "Reading Order Agent",
+   "legacy_key": "anime-manga-and-comics-reader",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "amcoanime": "anime attack titan ghibli studio shonen shojo seinen slice subs dubs dub crunchyroll episodes watch",
+  "amcomanga": "manga volumes chapter chapters right left beginner webtoon webtoons manhwa",
+  "amcocomics": "comics comic marvel dc graphic novels superhero superheroes issues batman spiderman xmen indie"
+ },
+ "sources": [
+  "anime-manga-and-comics"
+ ]
+}

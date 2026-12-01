@@ -1,0 +1,372 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "society-governance",
+ "topic": {
+  "id": "ai-law-regulation-and-workplace-policy",
+  "label": "AI Law, Regulation and Workplace AI Policy",
+  "desc": "AI Law, Regulation and Workplace AI Policy: EU AI Act, US Federal and State AI Laws, AI Risk Management Frameworks, Workplace Generative AI Policy and AI in Hiring and Personal Data."
+ },
+ "concepts": [
+  {
+   "id": "ailr-ai-hiring-privacy",
+   "label": "AI in Hiring and Personal Data",
+   "desc": "Laws on AI that screens job applicants or uses personal data: notices, bias audits, candidate rights, GDPR and automated decisions.",
+   "keywords": [
+    "hiring",
+    "applicants",
+    "resume",
+    "screening",
+    "bias",
+    "audit",
+    "gdpr",
+    "personal"
+   ],
+   "topic": "ai-law-regulation-and-workplace-policy",
+   "source": "ai-law-regulation-and-workplace-policy",
+   "source_topic": "ai-law-regulation-and-workplace-policy",
+   "related": []
+  },
+  {
+   "id": "ailr-eu-ai-act",
+   "label": "EU AI Act",
+   "desc": "Prohibited practices, high-risk systems, transparency duties, general-purpose AI models and timelines.",
+   "keywords": [
+    "eu",
+    "act",
+    "high",
+    "risk",
+    "prohibited",
+    "obligations",
+    "applies",
+    "chatbot",
+    "provider",
+    "deployer",
+    "transparency",
+    "europe",
+    "european"
+   ],
+   "topic": "ai-law-regulation-and-workplace-policy",
+   "source": "ai-law-regulation-and-workplace-policy",
+   "source_topic": "ai-law-regulation-and-workplace-policy",
+   "related": []
+  },
+  {
+   "id": "ailr-frameworks",
+   "label": "AI Risk Management Frameworks",
+   "desc": "NIST AI RMF, ISO/IEC 42001, AI risk assessments and controls.",
+   "keywords": [
+    "nist",
+    "rmf",
+    "iso",
+    "42001",
+    "controls",
+    "assessment"
+   ],
+   "topic": "ai-law-regulation-and-workplace-policy",
+   "source": "ai-law-regulation-and-workplace-policy",
+   "source_topic": "ai-law-regulation-and-workplace-policy",
+   "related": []
+  },
+  {
+   "id": "ailr-us-laws",
+   "label": "US Federal and State AI Laws",
+   "desc": "State AI statutes, federal orders and agency guidance, disclosure and impact-assessment duties.",
+   "keywords": [
+    "state",
+    "law",
+    "federal",
+    "disclosure",
+    "impact",
+    "assessment"
+   ],
+   "topic": "ai-law-regulation-and-workplace-policy",
+   "source": "ai-law-regulation-and-workplace-policy",
+   "source_topic": "ai-law-regulation-and-workplace-policy",
+   "related": []
+  },
+  {
+   "id": "ailr-workplace-policy",
+   "label": "Workplace Generative AI Policy",
+   "desc": "Acceptable-use policies for generative AI at work: approved tools, data rules, human review and disclosure.",
+   "keywords": [
+    "acceptable",
+    "policy",
+    "employees",
+    "generative",
+    "approved",
+    "tools"
+   ],
+   "topic": "ai-law-regulation-and-workplace-policy",
+   "source": "ai-law-regulation-and-workplace-policy",
+   "source_topic": "ai-law-regulation-and-workplace-policy",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "ailr-ai-hiring-law-checker",
+   "concept": "ailr-ai-hiring-privacy",
+   "label": "AI Hiring Law Checker",
+   "desc": "Checks the rules for AI tools that screen resumes or interviews, such as New York City's automated employment decision tool law, Illinois video interview rules and EEOC guidance: notices, bias audits and candidate rights.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1812",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1813",
+     "role": "checker"
+    }
+   ],
+   "source": "ai-law-regulation-and-workplace-policy"
+  },
+  {
+   "id": "ailr-automated-decision-checker",
+   "concept": "ailr-ai-hiring-privacy",
+   "label": "GDPR Automated Decision Checker",
+   "desc": "Checks GDPR and similar privacy duties when an AI system uses personal data or makes automated decisions about people.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1812",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1813",
+     "role": "checker"
+    }
+   ],
+   "source": "ai-law-regulation-and-workplace-policy"
+  },
+  {
+   "id": "ailr-ai-act-applicability",
+   "concept": "ailr-eu-ai-act",
+   "label": "EU AI Act Applicability Checker",
+   "desc": "Checks whether the EU AI Act applies to an AI product or chatbot sold to people in Europe, which risk tier it falls in, and what providers and deployers must do, such as transparency notices.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1812",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1813",
+     "role": "checker"
+    }
+   ],
+   "source": "ai-law-regulation-and-workplace-policy"
+  },
+  {
+   "id": "ailr-gpai-duties",
+   "concept": "ailr-eu-ai-act",
+   "label": "General-Purpose AI Model Duties Explainer",
+   "desc": "Explains the EU AI Act duties for providers of general-purpose AI models.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1812",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1813",
+     "role": "checker"
+    }
+   ],
+   "source": "ai-law-regulation-and-workplace-policy"
+  },
+  {
+   "id": "ailr-risk-classifier",
+   "concept": "ailr-eu-ai-act",
+   "label": "AI Act Risk Classifier",
+   "desc": "Classifies an AI system under the EU AI Act as prohibited, high-risk, limited-risk or minimal-risk and lists the duties for each.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1812",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1813",
+     "role": "checker"
+    }
+   ],
+   "source": "ai-law-regulation-and-workplace-policy"
+  },
+  {
+   "id": "ailr-risk-assessment-builder",
+   "concept": "ailr-frameworks",
+   "label": "AI Risk Assessment Builder",
+   "desc": "Builds an AI risk assessment mapped to the NIST AI RMF or ISO/IEC 42001.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1812",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1813",
+     "role": "checker"
+    }
+   ],
+   "source": "ai-law-regulation-and-workplace-policy"
+  },
+  {
+   "id": "ailr-law-comparator",
+   "concept": "ailr-us-laws",
+   "label": "AI Law Comparator",
+   "desc": "Compares how the EU AI Act and US state laws regulate high-risk AI systems, side by side with effective dates.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1812",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1813",
+     "role": "checker"
+    }
+   ],
+   "source": "ai-law-regulation-and-workplace-policy"
+  },
+  {
+   "id": "ailr-state-law-tracker",
+   "concept": "ailr-us-laws",
+   "label": "State AI Law Tracker",
+   "desc": "Tracks which US state AI laws apply to a use case and when they take effect.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1812",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1813",
+     "role": "checker"
+    }
+   ],
+   "source": "ai-law-regulation-and-workplace-policy"
+  },
+  {
+   "id": "ailr-acceptable-use-writer",
+   "concept": "ailr-workplace-policy",
+   "label": "AI Acceptable-Use Policy Writer",
+   "desc": "Writes an acceptable-use policy for generative AI at a small company: approved tools, data rules, review and disclosure.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1812",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1813",
+     "role": "checker"
+    }
+   ],
+   "source": "ai-law-regulation-and-workplace-policy"
+  },
+  {
+   "id": "ailr-tool-approval-checklist",
+   "concept": "ailr-workplace-policy",
+   "label": "AI Tool Approval Checklist",
+   "desc": "Checks a new AI tool against the company policy before staff use it: data handling, retention, contract terms and access.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1813",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1812",
+     "role": "checker"
+    }
+   ],
+   "source": "ai-law-regulation-and-workplace-policy"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1812",
+   "name": "AI Policy Analyst Agent",
+   "legacy_key": "ai-law-regulation-and-workplace-policy-analyst",
+   "mcp": [
+    "d1e853bb-e524-4771-bb2c-21cef5c67805"
+   ]
+  },
+  {
+   "key": "Maxey1813",
+   "name": "AI Compliance Reviewer Agent",
+   "legacy_key": "ai-law-regulation-and-workplace-policy-reviewer",
+   "mcp": [
+    "d1e853bb-e524-4771-bb2c-21cef5c67805"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "a06a16f0-182d-43c1-a20d-0f95aee6027e",
+   "name": "Vanta",
+   "desc": "Vanta connector: trust management platform for compliance frameworks, controls, tests and evidence.",
+   "tools": [],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "id": "a06a16f0-182d-43c1-a20d-0f95aee6027e",
+   "origins": [
+    "ai-law-regulation-and-workplace-policy",
+    "governance",
+    "maxey0_base"
+   ]
+  },
+  {
+   "uuid": "d1e853bb-e524-4771-bb2c-21cef5c67805",
+   "name": "Sprinto MCP",
+   "desc": "Sprinto connector: trust and compliance workflows, control frameworks, risks and audits.",
+   "tools": [],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "id": "d1e853bb-e524-4771-bb2c-21cef5c67805",
+   "origins": [
+    "ai-law-regulation-and-workplace-policy",
+    "governance",
+    "maxey0_base"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "a06a16f0-182d-43c1-a20d-0f95aee6027e",
+  "d1e853bb-e524-4771-bb2c-21cef5c67805"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1812",
+   "mcp": "d1e853bb-e524-4771-bb2c-21cef5c67805",
+   "topic": "ai-law-regulation-and-workplace-policy",
+   "score": 0.1573,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1813",
+    "skill": "ailr-tool-approval-checklist"
+   },
+   "source_topic": "ai-law-regulation-and-workplace-policy"
+  },
+  {
+   "agent": "Maxey1813",
+   "mcp": "d1e853bb-e524-4771-bb2c-21cef5c67805",
+   "topic": "ai-law-regulation-and-workplace-policy",
+   "score": 0.1573,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "ai-law-regulation-and-workplace-policy"
+  }
+ ],
+ "lexicon": {
+  "ailreuaiact": "eu act high risk prohibited obligations applies chatbot provider deployer transparency europe european",
+  "ailruslaws": "state law federal disclosure impact assessment",
+  "ailrframeworks": "nist rmf iso 42001 controls assessment",
+  "ailrworkplacepolicy": "acceptable policy employees generative approved tools",
+  "ailraihiringprivacy": "hiring applicants resume screening bias audit gdpr personal"
+ },
+ "sources": [
+  "ai-law-regulation-and-workplace-policy"
+ ]
+}

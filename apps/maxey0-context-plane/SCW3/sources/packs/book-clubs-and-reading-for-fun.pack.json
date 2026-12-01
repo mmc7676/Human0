@@ -1,0 +1,215 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "book-clubs-and-reading-for-fun",
+ "topic": {
+  "id": "book-clubs-and-reading-for-fun",
+  "label": "Book Clubs and Reading for Fun",
+  "desc": "Reading for pleasure: starting and running a book club, picking books and writing discussion questions, finding the next book you'll like, and keeping a reading habit with library holds and audiobooks."
+ },
+ "concepts": [
+  [
+   "bcrf-book-club",
+   "Running a Book Club",
+   "book-clubs-and-reading-for-fun",
+   "Starting a book club, inviting members, how often to meet, picking the books for the year and running a good discussion.",
+   [
+    "book",
+    "books",
+    "club",
+    "clubs",
+    "start",
+    "members",
+    "meet",
+    "monthly",
+    "month",
+    "host",
+    "hosting",
+    "pick",
+    "picks",
+    "first",
+    "six",
+    "year",
+    "group"
+   ]
+  ],
+  [
+   "bcrf-discussion",
+   "Discussion Questions",
+   "book-clubs-and-reading-for-fun",
+   "Writing discussion questions for a novel or memoir, a reading guide, and keeping the conversation going at a book club meeting.",
+   [
+    "discussion",
+    "discuss",
+    "discussing",
+    "questions",
+    "question",
+    "novel",
+    "novels",
+    "memoir",
+    "guide",
+    "themes",
+    "characters",
+    "ending",
+    "meeting"
+   ]
+  ],
+  [
+   "bcrf-what-to-read",
+   "What to Read Next and Reading Habits",
+   "book-clubs-and-reading-for-fun",
+   "Finding the next book you'll enjoy from ones you liked, reading more each week, library holds, ebooks and audiobooks, and tracking what you've read.",
+   [
+    "read",
+    "reading",
+    "next",
+    "recommend",
+    "recommendations",
+    "enjoy",
+    "liked",
+    "genre",
+    "mystery",
+    "thriller",
+    "romance",
+    "fantasy",
+    "library",
+    "hold",
+    "holds",
+    "ebook",
+    "audiobook",
+    "audiobooks",
+    "habit",
+    "goal"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "bcrf-book-club-starter",
+   "bcrf-book-club",
+   "Book Club Starter",
+   "Plans a new book club: members, how often to meet, how to pick books and the first meeting.",
+   "procedural",
+   [
+    [
+     "book-clubs-and-reading-for-fun-host",
+     "primary"
+    ],
+    [
+     "book-clubs-and-reading-for-fun-checker",
+     "checker"
+    ],
+    [
+     "book-clubs-and-reading-for-fun-librarian",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "bcrf-book-club-picks-planner",
+   "bcrf-book-club",
+   "Book Club Picks Planner",
+   "Picks a year of book club books that fit the group's tastes, length and how easy they are to find.",
+   "procedural",
+   [
+    [
+     "book-clubs-and-reading-for-fun-librarian",
+     "primary"
+    ],
+    [
+     "book-clubs-and-reading-for-fun-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "bcrf-discussion-question-writer",
+   "bcrf-discussion",
+   "Discussion Question Writer",
+   "Writes discussion questions for a book about its characters, themes and ending, without spoilers before the meeting.",
+   "procedural",
+   [
+    [
+     "book-clubs-and-reading-for-fun-host",
+     "primary"
+    ],
+    [
+     "book-clubs-and-reading-for-fun-checker",
+     "checker"
+    ],
+    [
+     "book-clubs-and-reading-for-fun-librarian",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "bcrf-next-book-recommender",
+   "bcrf-what-to-read",
+   "Next Book Recommender",
+   "Recommends books from ones you liked, by genre, length and mood.",
+   "semantic",
+   [
+    [
+     "book-clubs-and-reading-for-fun-librarian",
+     "primary"
+    ],
+    [
+     "book-clubs-and-reading-for-fun-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "bcrf-reading-habit-planner",
+   "bcrf-what-to-read",
+   "Reading Habit Planner",
+   "Plans a reading goal for the year with time each day, library holds and audiobooks for the commute.",
+   "procedural",
+   [
+    [
+     "book-clubs-and-reading-for-fun-checker",
+     "primary"
+    ],
+    [
+     "book-clubs-and-reading-for-fun-host",
+     "checker"
+    ],
+    [
+     "book-clubs-and-reading-for-fun-librarian",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "book-clubs-and-reading-for-fun-host": "Book Club Host Agent",
+  "book-clubs-and-reading-for-fun-checker": "Book Pick Checker Agent",
+  "book-clubs-and-reading-for-fun-librarian": "Reading Recommendation Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "bcrfbookclub": "book books club clubs start members meet monthly month host hosting pick picks first six year group",
+  "bcrfdiscussion": "discussion discuss discussing questions question novel novels memoir guide themes characters ending meeting",
+  "bcrfwhattoread": "read reading next recommend recommendations enjoy liked genre mystery thriller romance fantasy library hold holds ebook audiobook audiobooks habit goal"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-007, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "w08",
+   "v10"
+  ],
+  "broadened": false,
+  "proposed_domain": "languages-communication",
+  "alternative_domain": "humanities-arts",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action."
+ }
+}

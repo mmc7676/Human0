@@ -1,0 +1,255 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "aquariums-and-reptiles",
+  "label": "Aquariums and Reptiles",
+  "desc": "Aquariums and Reptiles: Setting Up a Freshwater Aquarium, Water Problems and Sick Fish and Reptiles and Amphibians."
+ },
+ "concepts": [
+  {
+   "id": "aqrp-freshwater-setup",
+   "label": "Setting Up a Freshwater Aquarium",
+   "desc": "Setting up a freshwater tank: size, filter, heater, gravel and plants, cycling the tank before adding fish, and stocking fish that get along.",
+   "keywords": [
+    "aquarium",
+    "aquariums",
+    "tank",
+    "freshwater",
+    "fish",
+    "filter",
+    "heater",
+    "gravel",
+    "substrate",
+    "cycle",
+    "cycling",
+    "stocking",
+    "tetra",
+    "guppy",
+    "betta",
+    "gallon",
+    "gallons",
+    "adding"
+   ],
+   "topic": "aquariums-and-reptiles",
+   "source": "aquariums-and-reptiles",
+   "source_topic": "aquariums-and-reptiles",
+   "related": []
+  },
+  {
+   "id": "aqrp-reptiles",
+   "label": "Reptiles and Amphibians",
+   "desc": "Keeping a leopard gecko, bearded dragon, snake, turtle or frog: enclosure setup, heat and UVB lighting, humidity, feeding insects and handling.",
+   "keywords": [
+    "reptile",
+    "reptiles",
+    "gecko",
+    "leopard",
+    "bearded",
+    "dragon",
+    "snake",
+    "snakes",
+    "turtle",
+    "tortoise",
+    "frog",
+    "amphibian",
+    "enclosure",
+    "terrarium",
+    "uvb",
+    "basking",
+    "humidity",
+    "crickets",
+    "insects"
+   ],
+   "topic": "aquariums-and-reptiles",
+   "source": "aquariums-and-reptiles",
+   "source_topic": "aquariums-and-reptiles",
+   "related": []
+  },
+  {
+   "id": "aqrp-water-quality",
+   "label": "Water Problems and Sick Fish",
+   "desc": "Cloudy or green water, algae, ammonia spikes, water changes and test kits, and signs of sick fish such as ich, fin rot or gasping at the surface.",
+   "keywords": [
+    "cloudy",
+    "algae",
+    "ammonia",
+    "nitrite",
+    "nitrate",
+    "kit",
+    "change",
+    "changes",
+    "sick",
+    "ich",
+    "fin",
+    "rot",
+    "gasping",
+    "dying",
+    "surface",
+    "water"
+   ],
+   "topic": "aquariums-and-reptiles",
+   "source": "aquariums-and-reptiles",
+   "source_topic": "aquariums-and-reptiles",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "aqrp-fish-stocking-planner",
+   "concept": "aqrp-freshwater-setup",
+   "label": "Fish Stocking Planner",
+   "desc": "Plans which fish and how many fit a tank by size and temperament.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1817",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1818",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1819",
+     "role": "support"
+    }
+   ],
+   "source": "aquariums-and-reptiles"
+  },
+  {
+   "id": "aqrp-tank-cycling-guide",
+   "concept": "aqrp-freshwater-setup",
+   "label": "Tank Cycling Guide",
+   "desc": "Walks through cycling a new tank and testing ammonia, nitrite and nitrate until it is safe to add fish.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1817",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1818",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1819",
+     "role": "support"
+    }
+   ],
+   "source": "aquariums-and-reptiles"
+  },
+  {
+   "id": "aqrp-reptile-enclosure-planner",
+   "concept": "aqrp-reptiles",
+   "label": "Reptile Enclosure Planner",
+   "desc": "Plans an enclosure for a reptile: size, heat, UVB lighting, humidity and hides.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1819",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1818",
+     "role": "checker"
+    }
+   ],
+   "source": "aquariums-and-reptiles"
+  },
+  {
+   "id": "aqrp-reptile-feeding-schedule",
+   "concept": "aqrp-reptiles",
+   "label": "Reptile Feeding Schedule",
+   "desc": "Sets a feeding schedule and portion sizes for a reptile by species and age.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1819",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1818",
+     "role": "checker"
+    }
+   ],
+   "source": "aquariums-and-reptiles"
+  },
+  {
+   "id": "aqrp-aquarium-water-troubleshooter",
+   "concept": "aqrp-water-quality",
+   "label": "Aquarium Water Troubleshooter",
+   "desc": "Finds why tank water is cloudy, green or smelly from test results and fixes it with water changes and filter care.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1818",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1817",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1819",
+     "role": "support"
+    }
+   ],
+   "source": "aquariums-and-reptiles"
+  },
+  {
+   "id": "aqrp-sick-fish-checker",
+   "concept": "aqrp-water-quality",
+   "label": "Sick Fish Checker",
+   "desc": "Matches a fish's symptoms to common illnesses and what to do first.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1818",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1817",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1819",
+     "role": "support"
+    }
+   ],
+   "source": "aquariums-and-reptiles"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1817",
+   "name": "Aquarium Keeper Agent",
+   "legacy_key": "aquariums-and-reptiles-keeper",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1818",
+   "name": "Water Quality Checker Agent",
+   "legacy_key": "aquariums-and-reptiles-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1819",
+   "name": "Reptile Care Agent",
+   "legacy_key": "aquariums-and-reptiles-herp",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "aqrpfreshwatersetup": "aquarium aquariums tank freshwater fish filter heater gravel substrate cycle cycling stocking tetra guppy betta gallon gallons adding",
+  "aqrpwaterquality": "cloudy algae ammonia nitrite nitrate kit change changes sick ich fin rot gasping dying surface water",
+  "aqrpreptiles": "reptile reptiles gecko leopard bearded dragon snake snakes turtle tortoise frog amphibian enclosure terrarium uvb basking humidity crickets insects"
+ },
+ "sources": [
+  "aquariums-and-reptiles"
+ ]
+}

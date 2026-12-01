@@ -11,7 +11,7 @@ https://maxey0-context-plane-mcp.maxey0.workers.dev
 | Path | Method | Serves |
 |---|---|---|
 | `/mcp` | POST | MCP, every domain |
-| `/mcp/<domain id>` (12, e.g. `/mcp/agentic-systems`, `/mcp/business-finance`) | POST | MCP, one domain each: the same tools over a smaller map |
+| `/mcp/<domain id>` (14, e.g. `/mcp/agentic-systems`, `/mcp/business-finance`) | POST | MCP, one domain each: the same tools over a smaller map |
 | `/app` | GET | The Maxey0 Context Plane Graph web app |
 | `/graph.json` | GET | The whole map as JSON for browser apps (any origin may read it), with every node's field location; `?index=1` adds the TF-IDF index (a vector for every node on all six levels) |
 | `/` | GET | Server info, endpoints, counts and the map's digest |
@@ -31,7 +31,7 @@ All tools are read-only (`readOnlyHint: true`, `destructiveHint: false`, `idempo
 
 | Tool | Arguments | Returns |
 |---|---|---|
-| `list_domains` | — | The five domains with topic counts |
+| `list_domains` | — | The domains with topic counts (14 on `/mcp`) |
 | `list_topics` | `query?`, `domain?` | Topic ids, labels and domains, optionally filtered |
 | `get_topic` | `topic_id` | Domain, priority, concepts with skill counts, related concepts in other topics, listed MCP servers |
 | `get_harness` | `topic_id` | The complete topic: every concept, skill, agent, server and link (about 49 KB) |
@@ -47,7 +47,7 @@ All tools are read-only (`readOnlyHint: true`, `destructiveHint: false`, `idempo
 | `open_context_plane_graph` | `task?`, `topic_id?` | Opens the graph app (MCP App). Also returns `app_url`, and the best route when a task is given |
 | `validate_topic_pack` | `pack` | `ok`, `problems`, `warnings`, counts and the nearest existing topics for a generated topic pack. Writes nothing. |
 
-`domain` is one of the 11 domain ids: `agentic-systems`, `data-science`, `math-physical-sciences`, `engineering`, `life-health-mind`, `earth-environment-place`, `business-finance`, `society-governance`, `languages-communication`, `area-identity-studies`, `humanities-arts`. `limit` is 1–50.
+`domain` is one of the 14 domain ids: `agentic-systems`, `data-science`, `math-physical-sciences`, `engineering`, `life-health-mind`, `earth-environment-place`, `business-finance`, `society-governance`, `languages-communication`, `area-identity-studies`, `humanities-arts`, `claude`, `home-food-living`, `sports-games-recreation`. `limit` is 1–50.
 
 ### Observer-lens routing (`mode: "lens"`)
 

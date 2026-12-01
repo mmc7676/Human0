@@ -1,0 +1,352 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "demand-forecasting-and-time-series",
+ "topic": {
+  "id": "demand-forecasting-and-time-series",
+  "label": "Demand Forecasting and Time Series",
+  "desc": "Forecasting values over time: weekly and daily sales, demand and traffic, with trend, seasonality, holidays and promotions, model choice, backtesting and forecast accuracy, and turning forecasts into orders."
+ },
+ "concepts": [
+  [
+   "dfts-seasonality",
+   "Trend, Seasonality and Holiday Effects",
+   "demand-forecasting-and-time-series",
+   "Splitting a series into trend, weekly and yearly seasonality and holiday or promotion effects.",
+   [
+    "seasonality",
+    "seasonal",
+    "trend",
+    "holiday",
+    "decomposition",
+    "weekly"
+   ]
+  ],
+  [
+   "dfts-models",
+   "Forecasting Models",
+   "demand-forecasting-and-time-series",
+   "Naive and seasonal naive baselines, exponential smoothing, ARIMA, regression with regressors and gradient boosted models, and the forecast horizon.",
+   [
+    "forecast",
+    "arima",
+    "exponential",
+    "smoothing",
+    "regression",
+    "horizon",
+    "predict",
+    "prediction",
+    "series",
+    "prophet",
+    "daily",
+    "monthly"
+   ]
+  ],
+  [
+   "dfts-accuracy",
+   "Forecast Accuracy and Backtesting",
+   "demand-forecasting-and-time-series",
+   "Rolling-origin backtests, holdout weeks, error measures such as MAPE, WAPE and bias, and explaining misses.",
+   [
+    "backtest",
+    "accuracy",
+    "mape",
+    "wape",
+    "error",
+    "holdout"
+   ]
+  ],
+  [
+   "dfts-demand-planning",
+   "Demand and Inventory Planning",
+   "demand-forecasting-and-time-series",
+   "Turning forecasts into orders, safety stock and replenishment for perishable and shelf-stable items.",
+   [
+    "demand",
+    "inventory",
+    "replenishment",
+    "order",
+    "stockout",
+    "perishable",
+    "staffing",
+    "volume",
+    "bake"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "dfts-seasonality-decomposer",
+   "dfts-seasonality",
+   "Seasonality Decomposer",
+   "Splits weekly sales into trend, seasonality and holiday effects so each part can be forecast and explained.",
+   "procedural",
+   [
+    [
+     "demand-forecasting-and-time-series-forecaster",
+     "primary"
+    ],
+    [
+     "demand-forecasting-and-time-series-reviewer",
+     "checker"
+    ],
+    [
+     "demand-forecasting-and-time-series-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "dfts-event-calendar-builder",
+   "dfts-seasonality",
+   "Holiday and Promotion Calendar Builder",
+   "Builds the calendar of holidays, promotions and local events that shift demand, ready to use as forecast regressors.",
+   "procedural",
+   [
+    [
+     "demand-forecasting-and-time-series-forecaster",
+     "primary"
+    ],
+    [
+     "demand-forecasting-and-time-series-reviewer",
+     "checker"
+    ],
+    [
+     "demand-forecasting-and-time-series-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "dfts-sales-forecast-builder",
+   "dfts-models",
+   "Sales Forecast Builder",
+   "Forecasts weekly sales for a grocery or retail department with seasonality and holidays, choosing a model and a horizon.",
+   "procedural",
+   [
+    [
+     "demand-forecasting-and-time-series-forecaster",
+     "primary"
+    ],
+    [
+     "demand-forecasting-and-time-series-reviewer",
+     "checker"
+    ],
+    [
+     "demand-forecasting-and-time-series-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "dfts-baseline-picker",
+   "dfts-models",
+   "Baseline Forecast Picker",
+   "Explains when a naive, seasonal naive, exponential smoothing or ARIMA model is the right baseline for a series.",
+   "semantic",
+   [
+    [
+     "demand-forecasting-and-time-series-forecaster",
+     "primary"
+    ],
+    [
+     "demand-forecasting-and-time-series-reviewer",
+     "checker"
+    ],
+    [
+     "demand-forecasting-and-time-series-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "dfts-series-predictor",
+   "dfts-models",
+   "Time Series Predictor",
+   "Predicts future values of any daily, weekly or monthly series, such as call volume, web traffic, energy use or sales, from its history with Prophet, ARIMA or exponential smoothing.",
+   "procedural",
+   [
+    [
+     "demand-forecasting-and-time-series-forecaster",
+     "primary"
+    ],
+    [
+     "demand-forecasting-and-time-series-reviewer",
+     "checker"
+    ],
+    [
+     "demand-forecasting-and-time-series-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "dfts-backtester",
+   "dfts-accuracy",
+   "Forecast Backtester",
+   "Backtests a forecast on rolling holdout weeks and reports MAPE, WAPE and bias by item and week.",
+   "procedural",
+   [
+    [
+     "demand-forecasting-and-time-series-reviewer",
+     "primary"
+    ],
+    [
+     "demand-forecasting-and-time-series-forecaster",
+     "checker"
+    ],
+    [
+     "demand-forecasting-and-time-series-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "dfts-miss-explainer",
+   "dfts-accuracy",
+   "Forecast Miss Explainer",
+   "Explains why a forecast missed, separating level shifts, seasonality and one-off events.",
+   "semantic",
+   [
+    [
+     "demand-forecasting-and-time-series-forecaster",
+     "primary"
+    ],
+    [
+     "demand-forecasting-and-time-series-reviewer",
+     "checker"
+    ],
+    [
+     "demand-forecasting-and-time-series-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "dfts-order-quantity-planner",
+   "dfts-demand-planning",
+   "Order Quantity Planner",
+   "Turns a demand forecast into order quantities and safety stock for perishable grocery items.",
+   "procedural",
+   [
+    [
+     "demand-forecasting-and-time-series-planner",
+     "primary"
+    ],
+    [
+     "demand-forecasting-and-time-series-reviewer",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "dfts-stockout-risk-reviewer",
+   "dfts-demand-planning",
+   "Stockout and Spoilage Risk Reviewer",
+   "Flags items where forecast uncertainty makes a stockout or spoilage likely.",
+   "semantic",
+   [
+    [
+     "demand-forecasting-and-time-series-planner",
+     "primary"
+    ],
+    [
+     "demand-forecasting-and-time-series-reviewer",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "dfts-event-order-estimator",
+   "dfts-demand-planning",
+   "Holiday and Event Order Estimator",
+   "Estimates how much to order, make or bake for a holiday or one-time event from the same period in past years, with a buffer for uncertainty.",
+   "procedural",
+   [
+    [
+     "demand-forecasting-and-time-series-planner",
+     "primary"
+    ],
+    [
+     "demand-forecasting-and-time-series-reviewer",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "dfts-staffing-forecast-planner",
+   "dfts-demand-planning",
+   "Staffing Forecast Planner",
+   "Turns a forecast of calls, orders or visitors into staff needed per shift and day.",
+   "procedural",
+   [
+    [
+     "demand-forecasting-and-time-series-planner",
+     "primary"
+    ],
+    [
+     "demand-forecasting-and-time-series-reviewer",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "demand-forecasting-and-time-series-forecaster": "Demand Forecaster Agent",
+  "demand-forecasting-and-time-series-reviewer": "Forecast Reviewer Agent",
+  "demand-forecasting-and-time-series-planner": "Inventory Planner Agent"
+ },
+ "mcp": [
+  [
+   "Google Cloud BigQuery",
+   "7c316b77-98a0-4dbb-8b54-a96ae26a884f",
+   "BigQuery connector: list datasets and tables, read table schemas and run SQL over sales history and other warehouse tables.",
+   [
+    "list_dataset_ids",
+    "get_dataset_info",
+    "list_table_ids",
+    "get_table_info",
+    "execute_sql"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)"
+  ],
+  [
+   "Snowflake",
+   "ee49809c-50e1-4b24-bc17-17ce8887bfdf",
+   "Snowflake connector: retrieve structured and unstructured data through Cortex Agents and Cortex Search.",
+   [
+    "Cortex Agents",
+    "Cortex Search"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)"
+  ]
+ ],
+ "lexicon": {
+  "dftsseasonality": "seasonality seasonal trend holiday decomposition weekly",
+  "dftsmodels": "forecast arima exponential smoothing regression horizon predict prediction series prophet daily monthly",
+  "dftsaccuracy": "backtest accuracy mape wape error holdout",
+  "dftsdemandplanning": "demand inventory replenishment order stockout perishable staffing volume bake"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-001, 2026-11-27",
+  "broadened": "second pass after held-out routing checks (see gap-log.md)",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "t08"
+  ],
+  "proposed_domain": "data-science",
+  "mcp_checked_at": "2026-11-27",
+  "mcp_notes": {
+   "Google Cloud BigQuery": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "Snowflake": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action."
+ }
+}

@@ -52,23 +52,26 @@ Everything in the map sits on one of six levels, and every thread runs through a
 
 Topics, concepts and skills each have exactly one parent. Agents and MCP servers are shared: one agent can serve skills in several concepts, and one server can be held by several agents.
 
-### The eleven domains
+### The fourteen domains
 
-Domains were written from the concepts up: topics were formed from what their concepts, skills, agents and servers have in common, and domains from what their topics have in common.
+Domains were written from the concepts up: topics were formed from what their concepts, skills, agents and servers have in common, and domains from what their topics have in common. The Claude domain was added later as 21 topic packs, filed under it with `regroup.pack_domains`. v1.5.0 added 137 more topic packs the same way: 135 everyday topics found by routing real requests that had no good route (the gap loop), the Human0 Skills Library and Storytelling and Narrative, and two new domains for them.
 
 | Domain | Topics | Holds |
 |---|---|---|
-| **Agentic Systems and Software Engineering** | 17 | Maxey0, agent harnesses, MCP and protocols, governance, observability, state, time, reasoning, knowledge graphs, code and infrastructure |
-| **Data Science and Quantitative Methods** | 7 | statistics and causal inference, machine learning, data engineering, visualization, optimization, decision and risk analysis, research methods |
-| **Mathematical and Physical Sciences** | 9 | algebra, calculus, linear algebra, classical and quantum physics, optics, condensed matter, materials, chemistry and simulation |
-| **Engineering** | 10 | electrical, chemical, mechanical, civil, aerospace and energy engineering, control, robotics and drones |
-| **Life, Health and Mind Sciences** | 9 | cell and molecular biology, genetics, anatomy, bioengineering, biomedical computation, biomechanics, public health, psychology and cognitive science |
-| **Earth, Environment and Place** | 8 | climate, atmosphere, water, geophysics, environmental engineering, energy and emissions policy, maps, GIS, cities, places and travel |
-| **Business, Finance and Economics** | 21 | accounting, corporate finance, banking, markets and trading, funds, regulation, taxes, crypto, real estate, economics, startups, marketing and careers |
-| **Society, Governance and Ethics** | 11 | politics, international relations, public policy, human rights, development, sociology, anthropology, education and the ethics of technology and data |
-| **Languages, Literatures and Communication** | 11 | language structure, grammar, pronunciation, translation, linguistics, writing, poetry, rhetoric and literature |
+| **Agentic Systems and Software Engineering** | 21 | Maxey0, agent harnesses, MCP and protocols, governance, observability, state, time, reasoning, knowledge graphs, code and infrastructure, job queues, Linux servers, mobile apps and personal cybersecurity |
+| **Data Science and Quantitative Methods** | 10 | statistics and causal inference, machine learning, data engineering, visualization, optimization, decision and risk analysis, research methods, forecasting, search ranking and spreadsheets |
+| **Mathematical and Physical Sciences** | 10 | algebra, calculus, linear algebra, classical and quantum physics, optics, condensed matter, materials, chemistry, simulation and astronomy |
+| **Engineering** | 19 | electrical, chemical, mechanical, civil, aerospace and energy engineering, control, robotics and drones, cars and motorcycles, home networks, PCs, phones and TVs, 3D printing, ham radio and flight training |
+| **Life, Health and Mind Sciences** | 25 | cell and molecular biology, genetics, anatomy, bioengineering, biomedical computation, biomechanics, public health, psychology and cognitive science, everyday health and care, fitness and nutrition, relationships, grooming and wildlife |
+| **Earth, Environment and Place** | 14 | climate, atmosphere, water, geophysics, environmental engineering, energy and emissions policy, maps, GIS, cities, places and travel, emergency preparedness, transit, sustainable living and rockhounding |
+| **Business, Finance and Economics** | 35 | accounting, corporate finance, banking, markets and trading, funds, regulation, taxes, crypto, real estate, economics, startups, marketing and careers, personal credit and benefits, freelancing, small-business operations and productivity |
+| **Society, Governance and Ethics** | 25 | politics, international relations, public policy, human rights, development, sociology, anthropology, education and the ethics of technology and data, everyday law, housing, paperwork and benefits, schooling and civic life |
+| **Languages, Literatures and Communication** | 18 | language structure, grammar, pronunciation, translation, linguistics, writing, poetry, rhetoric and literature, language learning, public speaking, journaling, publishing and storytelling |
 | **Area and Identity Studies** | 13 | European, Slavic, Chinese, African, American, Latin American and Jewish studies, and the study of race, ethnicity, gender and sexuality |
-| **Humanities and Arts** | 12 | philosophy, history, classics, religion, archaeology, art history, studio art, design, music, dance, theater, film and media |
+| **Humanities and Arts** | 22 | philosophy, history, classics, religion, archaeology, art history, studio art, design, music, dance, theater, film and media, crafts, photography and podcasts, comics, comedy, game design, genealogy and tarot as entertainment |
+| **Claude** | 22 | the Claude apps, connectors, skills and plugins, Claude Duet, Claude Code, the Claude Agent SDK, the Claude API, Managed Agents, models and pricing, and Claude Platform administration; each skill is one docs page; plus the Human0 Skills Library |
+| **Home, Food and Everyday Living** | 28 | cooking, baking, preserving and drinks, home repair, cleaning and decor, gardening, homesteading, pets, parenting, events, clothing, etiquette, shopping and moving |
+| **Sports, Games and Recreation** | 24 | board, card, puzzle, party and video games, tabletop RPGs and models, fantasy sports, coaching and live events, camping, fishing, cycling, climbing, hunting and other outdoor pastimes, collectibles and hobby vehicles |
 
 ### Agents: primary, checker, support
 
@@ -391,7 +394,7 @@ Install it from the plugin directory when listed, or from this repository (see t
 ## Part 15 — App 1.5 additions
 - **Edge toggles.** The toolbar has one button per link level: Domain→Topic, Topic→Concept, Concept→Skill, Skill→Agent, Agent→MCP, plus Related (dashed lines between related concepts, off by default). A path that stops at skills means the Skill→Agent or Agent→MCP toggle is off.
 - **Selecting a domain** shows its topics and their concepts. Skills, agents and servers appear when you select a concept or skill, or route a task.
-- **Domains tab** lists all 11 domains; click one to select it.
+- **Domains tab** lists all 14 domains; click one to select it.
 - **Generated topics** get a suggested domain from the nearest existing topic. When you publish a pack, set `pack_domains` so the server files it under that domain.
 - **Saved state** now includes router mode (flat/lens), the field view, the domain filter, every edge toggle and the browse filters.
 

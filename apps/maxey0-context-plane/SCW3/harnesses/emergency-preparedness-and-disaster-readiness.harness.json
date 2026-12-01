@@ -1,0 +1,423 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "earth-environment-place",
+ "topic": {
+  "id": "emergency-preparedness-and-disaster-readiness",
+  "label": "Emergency Preparedness and Disaster Readiness",
+  "desc": "Emergency Preparedness and Disaster Readiness: Family Emergency and Evacuation Plans, Go-Bags and Emergency Kits, Wildfire, Earthquake, Flood and Storm Readiness, Alerts, Air Quality and Severe Weather and After a Disaster."
+ },
+ "concepts": [
+  {
+   "id": "epdr-alerts",
+   "label": "Alerts, Air Quality and Severe Weather",
+   "desc": "Signing up for local emergency alerts, red flag warnings, air quality and severe weather watches and warnings.",
+   "keywords": [
+    "alert",
+    "alerts",
+    "warning",
+    "warnings",
+    "watch",
+    "aqi",
+    "flag",
+    "siren",
+    "severe",
+    "forecast"
+   ],
+   "topic": "emergency-preparedness-and-disaster-readiness",
+   "source": "emergency-preparedness-and-disaster-readiness",
+   "source_topic": "emergency-preparedness-and-disaster-readiness",
+   "related": []
+  },
+  {
+   "id": "epdr-hazards",
+   "label": "Wildfire, Earthquake, Flood and Storm Readiness",
+   "desc": "Defensible space and smoke, securing furniture for earthquakes, flood and storm prep, heat waves and power outages.",
+   "keywords": [
+    "smoke",
+    "defensible",
+    "quake",
+    "shake",
+    "flooding",
+    "storm",
+    "storms",
+    "heat",
+    "wave",
+    "power",
+    "outage",
+    "outages",
+    "generator",
+    "blackout"
+   ],
+   "topic": "emergency-preparedness-and-disaster-readiness",
+   "source": "emergency-preparedness-and-disaster-readiness",
+   "source_topic": "emergency-preparedness-and-disaster-readiness",
+   "related": []
+  },
+  {
+   "id": "epdr-kits",
+   "label": "Go-Bags and Emergency Kits",
+   "desc": "Go-bags and 72-hour home kits: water, food, flashlights, batteries, radio, first aid, medicines and copies of documents.",
+   "keywords": [
+    "kit",
+    "kits",
+    "bag",
+    "bags",
+    "supplies",
+    "water",
+    "flashlight",
+    "batteries",
+    "radio",
+    "medications",
+    "documents",
+    "hour",
+    "hours",
+    "stockpile",
+    "preparedness",
+    "prepper"
+   ],
+   "topic": "emergency-preparedness-and-disaster-readiness",
+   "source": "emergency-preparedness-and-disaster-readiness",
+   "source_topic": "emergency-preparedness-and-disaster-readiness",
+   "related": []
+  },
+  {
+   "id": "epdr-plans",
+   "label": "Family Emergency and Evacuation Plans",
+   "desc": "Evacuation routes, meeting places, out-of-area contacts, pets and when to leave for wildfire, flood, hurricane or earthquake.",
+   "keywords": [
+    "emergency",
+    "evacuation",
+    "evacuate",
+    "plan",
+    "family",
+    "meeting",
+    "routes",
+    "contacts",
+    "pets",
+    "wildfire",
+    "flood",
+    "hurricane",
+    "earthquake",
+    "tornado",
+    "disaster",
+    "disasters"
+   ],
+   "topic": "emergency-preparedness-and-disaster-readiness",
+   "source": "emergency-preparedness-and-disaster-readiness",
+   "source_topic": "emergency-preparedness-and-disaster-readiness",
+   "related": []
+  },
+  {
+   "id": "epdr-recovery",
+   "label": "After a Disaster",
+   "desc": "Safety checks after a disaster, documenting damage, insurance claims, FEMA and other aid, shelters and cleanup.",
+   "keywords": [
+    "recovery",
+    "fema",
+    "assistance",
+    "shelter",
+    "shelters",
+    "cleanup",
+    "damage",
+    "aftermath"
+   ],
+   "topic": "emergency-preparedness-and-disaster-readiness",
+   "source": "emergency-preparedness-and-disaster-readiness",
+   "source_topic": "emergency-preparedness-and-disaster-readiness",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "epdr-alert-setup-guide",
+   "concept": "epdr-alerts",
+   "label": "Emergency Alert Setup Guide",
+   "desc": "Sets up local emergency alerts and watches wildfire risk, air quality and severe weather forecasts.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1910",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1911",
+     "role": "checker"
+    }
+   ],
+   "source": "emergency-preparedness-and-disaster-readiness"
+  },
+  {
+   "id": "epdr-home-hazard-readiness-guide",
+   "concept": "epdr-hazards",
+   "label": "Home Hazard Readiness Guide",
+   "desc": "Readies a home for its local hazards: defensible space for wildfire, securing furniture for earthquakes, and flood and storm prep.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1912",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1911",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1910",
+     "role": "support"
+    }
+   ],
+   "source": "emergency-preparedness-and-disaster-readiness"
+  },
+  {
+   "id": "epdr-power-outage-planner",
+   "concept": "epdr-hazards",
+   "label": "Power Outage Planner",
+   "desc": "Plans for outages: generator safety, food and medicine that needs cold, and staying cool or warm.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1911",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1912",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1910",
+     "role": "support"
+    }
+   ],
+   "source": "emergency-preparedness-and-disaster-readiness"
+  },
+  {
+   "id": "epdr-go-bag-builder",
+   "concept": "epdr-kits",
+   "label": "Go-Bag and 72-Hour Kit Builder",
+   "desc": "Builds a go-bag and a 72-hour home kit sized for the household, with water, food, light, radio, first aid, medicines and copies of documents.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1912",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1911",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1910",
+     "role": "support"
+    }
+   ],
+   "source": "emergency-preparedness-and-disaster-readiness"
+  },
+  {
+   "id": "epdr-communication-plan-builder",
+   "concept": "epdr-plans",
+   "label": "Family Communication Plan",
+   "desc": "Sets out-of-area contacts and how the family checks in when phones are down.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1911",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1912",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1910",
+     "role": "support"
+    }
+   ],
+   "source": "emergency-preparedness-and-disaster-readiness"
+  },
+  {
+   "id": "epdr-evacuation-plan-builder",
+   "concept": "epdr-plans",
+   "label": "Evacuation Plan Builder",
+   "desc": "Builds a family evacuation plan for wildfire, flood or hurricane: routes, meeting places, contacts, pets and when to leave.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1912",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1911",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1910",
+     "role": "support"
+    }
+   ],
+   "source": "emergency-preparedness-and-disaster-readiness"
+  },
+  {
+   "id": "epdr-disaster-recovery-checklist",
+   "concept": "epdr-recovery",
+   "label": "Disaster Recovery Checklist",
+   "desc": "Steps after a disaster: safety checks, documenting damage, insurance claims, aid programs and cleanup.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1911",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1912",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1910",
+     "role": "support"
+    }
+   ],
+   "source": "emergency-preparedness-and-disaster-readiness"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1910",
+   "name": "Hazard Alerts Agent",
+   "legacy_key": "emergency-preparedness-and-disaster-readiness-alerts",
+   "mcp": [
+    "032fc35c-fdc2-42e0-a5c0-372d52ccb605",
+    "111502a6-f2e8-45ee-bcf7-a7d325367723"
+   ]
+  },
+  {
+   "key": "Maxey1911",
+   "name": "Preparedness Checker Agent",
+   "legacy_key": "emergency-preparedness-and-disaster-readiness-checker",
+   "mcp": [
+    "032fc35c-fdc2-42e0-a5c0-372d52ccb605",
+    "111502a6-f2e8-45ee-bcf7-a7d325367723"
+   ]
+  },
+  {
+   "key": "Maxey1912",
+   "name": "Emergency Planning Agent",
+   "legacy_key": "emergency-preparedness-and-disaster-readiness-planner",
+   "mcp": [
+    "032fc35c-fdc2-42e0-a5c0-372d52ccb605",
+    "111502a6-f2e8-45ee-bcf7-a7d325367723"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "032fc35c-fdc2-42e0-a5c0-372d52ccb605",
+   "name": "Tomorrow.io Weather MCP App",
+   "desc": "Tomorrow.io weather connector: forecasts, current conditions, air quality, pollen and wildfire-risk widgets for any location.",
+   "tools": [
+    "tio_mcp_apps_show_fire",
+    "tio_mcp_apps_show_aqi_6",
+    "tio_mcp_apps_show_current_6",
+    "tio_mcp_apps_show_summary"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "032fc35c-fdc2-42e0-a5c0-372d52ccb605",
+   "origins": [
+    "emergency-preparedness-and-disaster-readiness"
+   ]
+  },
+  {
+   "uuid": "111502a6-f2e8-45ee-bcf7-a7d325367723",
+   "name": "AccuWeather®",
+   "desc": "AccuWeather connector: hyper-local forecasts and government weather alerts.",
+   "tools": [
+    "widgets-gov-alert-map-claude",
+    "widgets-hourly-claude",
+    "widgets-daily-claude",
+    "widgets-current-claude"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "111502a6-f2e8-45ee-bcf7-a7d325367723",
+   "origins": [
+    "emergency-preparedness-and-disaster-readiness",
+    "fishing-boating-and-water-sports",
+    "lawn-pool-and-pest-control",
+    "rc-cars-kites-and-hobby-planes"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "032fc35c-fdc2-42e0-a5c0-372d52ccb605",
+  "111502a6-f2e8-45ee-bcf7-a7d325367723"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1910",
+   "mcp": "032fc35c-fdc2-42e0-a5c0-372d52ccb605",
+   "topic": "emergency-preparedness-and-disaster-readiness",
+   "score": 0.209,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "emergency-preparedness-and-disaster-readiness"
+  },
+  {
+   "agent": "Maxey1910",
+   "mcp": "111502a6-f2e8-45ee-bcf7-a7d325367723",
+   "topic": "emergency-preparedness-and-disaster-readiness",
+   "score": 0.2481,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "emergency-preparedness-and-disaster-readiness"
+  },
+  {
+   "agent": "Maxey1911",
+   "mcp": "032fc35c-fdc2-42e0-a5c0-372d52ccb605",
+   "topic": "emergency-preparedness-and-disaster-readiness",
+   "score": 0.2094,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "emergency-preparedness-and-disaster-readiness"
+  },
+  {
+   "agent": "Maxey1911",
+   "mcp": "111502a6-f2e8-45ee-bcf7-a7d325367723",
+   "topic": "emergency-preparedness-and-disaster-readiness",
+   "score": 0.2214,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "emergency-preparedness-and-disaster-readiness"
+  },
+  {
+   "agent": "Maxey1912",
+   "mcp": "032fc35c-fdc2-42e0-a5c0-372d52ccb605",
+   "topic": "emergency-preparedness-and-disaster-readiness",
+   "score": 0.2094,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1911",
+    "skill": "epdr-communication-plan-builder"
+   },
+   "source_topic": "emergency-preparedness-and-disaster-readiness"
+  },
+  {
+   "agent": "Maxey1912",
+   "mcp": "111502a6-f2e8-45ee-bcf7-a7d325367723",
+   "topic": "emergency-preparedness-and-disaster-readiness",
+   "score": 0.2214,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1911",
+    "skill": "epdr-communication-plan-builder"
+   },
+   "source_topic": "emergency-preparedness-and-disaster-readiness"
+  }
+ ],
+ "lexicon": {
+  "epdrplans": "emergency evacuation evacuate plan family meeting routes contacts pets wildfire flood hurricane earthquake tornado disaster disasters",
+  "epdrkits": "kit kits bag bags supplies water flashlight batteries radio medications documents hour hours stockpile preparedness prepper",
+  "epdrhazards": "smoke defensible quake shake flooding storm storms heat wave power outage outages generator blackout",
+  "epdralerts": "alert alerts warning warnings watch aqi flag siren severe forecast",
+  "epdrrecovery": "recovery fema assistance shelter shelters cleanup damage aftermath"
+ },
+ "sources": [
+  "emergency-preparedness-and-disaster-readiness"
+ ]
+}

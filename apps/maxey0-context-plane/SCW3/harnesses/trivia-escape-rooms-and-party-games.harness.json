@@ -1,0 +1,210 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "trivia-escape-rooms-and-party-games",
+  "label": "Trivia, Escape Rooms and Party Games",
+  "desc": "Trivia, Escape Rooms and Party Games: Trivia Nights and Pub Quizzes, Escape Rooms and Party Games, Murder Mysteries and Scavenger Hunts."
+ },
+ "concepts": [
+  {
+   "id": "trep-escape-rooms",
+   "label": "Escape Rooms",
+   "desc": "Doing an escape room with friends or a team: how the puzzles work, splitting up the clues, getting out in time, and making an escape room at home.",
+   "keywords": [
+    "escape",
+    "room",
+    "rooms",
+    "clues",
+    "clue",
+    "locks",
+    "padlock",
+    "out",
+    "minutes",
+    "beat"
+   ],
+   "topic": "trivia-escape-rooms-and-party-games",
+   "source": "trivia-escape-rooms-and-party-games",
+   "source_topic": "trivia-escape-rooms-and-party-games",
+   "related": []
+  },
+  {
+   "id": "trep-party-games",
+   "label": "Party Games, Murder Mysteries and Scavenger Hunts",
+   "desc": "Games for parties and family nights: charades, drawing games, a murder mystery dinner party and scavenger hunts.",
+   "keywords": [
+    "party",
+    "charades",
+    "murder",
+    "mystery",
+    "scavenger",
+    "icebreaker",
+    "icebreakers",
+    "guests",
+    "drawing"
+   ],
+   "topic": "trivia-escape-rooms-and-party-games",
+   "source": "trivia-escape-rooms-and-party-games",
+   "source_topic": "trivia-escape-rooms-and-party-games",
+   "related": []
+  },
+  {
+   "id": "trep-trivia",
+   "label": "Trivia Nights and Pub Quizzes",
+   "desc": "Hosting a trivia night or pub quiz at a bar, school or home: rounds and categories, writing trivia questions, scoring and prizes.",
+   "keywords": [
+    "trivia",
+    "quiz",
+    "pub",
+    "quizzes",
+    "rounds",
+    "round",
+    "categories",
+    "host",
+    "hosting",
+    "prizes",
+    "answers"
+   ],
+   "topic": "trivia-escape-rooms-and-party-games",
+   "source": "trivia-escape-rooms-and-party-games",
+   "source_topic": "trivia-escape-rooms-and-party-games",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "trep-escape-room-strategy-coach",
+   "concept": "trep-escape-rooms",
+   "label": "Escape Room Strategy Coach",
+   "desc": "Shares team tactics for escape rooms, from searching the room to splitting up clues.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2164",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2165",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2166",
+     "role": "support"
+    }
+   ],
+   "source": "trivia-escape-rooms-and-party-games"
+  },
+  {
+   "id": "trep-murder-mystery-party-planner",
+   "concept": "trep-party-games",
+   "label": "Murder Mystery Party Planner",
+   "desc": "Writes characters, clues and a running order for a murder mystery dinner party.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2166",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2165",
+     "role": "checker"
+    }
+   ],
+   "source": "trivia-escape-rooms-and-party-games"
+  },
+  {
+   "id": "trep-party-game-picker",
+   "concept": "trep-party-games",
+   "label": "Party Game Picker",
+   "desc": "Picks party games by group size, ages and setting.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2166",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2165",
+     "role": "checker"
+    }
+   ],
+   "source": "trivia-escape-rooms-and-party-games"
+  },
+  {
+   "id": "trep-trivia-night-planner",
+   "concept": "trep-trivia",
+   "label": "Trivia Night Planner",
+   "desc": "Plans a trivia night: rounds, categories, scoring and pacing.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2164",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2165",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2166",
+     "role": "support"
+    }
+   ],
+   "source": "trivia-escape-rooms-and-party-games"
+  },
+  {
+   "id": "trep-trivia-question-writer",
+   "concept": "trep-trivia",
+   "label": "Trivia Question Writer",
+   "desc": "Writes trivia questions with answers for a theme and a crowd's level.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2165",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2164",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2166",
+     "role": "support"
+    }
+   ],
+   "source": "trivia-escape-rooms-and-party-games"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2164",
+   "name": "Game Night Host Agent",
+   "legacy_key": "trivia-escape-rooms-and-party-games-host",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2165",
+   "name": "Question and Clue Checker Agent",
+   "legacy_key": "trivia-escape-rooms-and-party-games-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2166",
+   "name": "Party Games Agent",
+   "legacy_key": "trivia-escape-rooms-and-party-games-party",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "treptrivia": "trivia quiz pub quizzes rounds round categories host hosting prizes answers",
+  "trepescaperooms": "escape room rooms clues clue locks padlock out minutes beat",
+  "treppartygames": "party charades murder mystery scavenger icebreaker icebreakers guests drawing"
+ },
+ "sources": [
+  "trivia-escape-rooms-and-party-games"
+ ]
+}

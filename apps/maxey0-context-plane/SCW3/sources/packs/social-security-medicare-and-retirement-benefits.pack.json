@@ -1,0 +1,233 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "social-security-medicare-and-retirement-benefits",
+ "topic": {
+  "id": "social-security-medicare-and-retirement-benefits",
+  "label": "Social Security, Medicare and Retirement Benefits",
+  "desc": "Government retirement benefits in the US: when to start Social Security, signing up for Medicare and picking a Part D, Medigap or Medicare Advantage plan, and spousal and survivor benefits."
+ },
+ "concepts": [
+  [
+   "ssmr-social-security",
+   "When to Start Social Security",
+   "social-security-medicare-and-retirement-benefits",
+   "When to start collecting Social Security retirement benefits, how claiming early, at full retirement age or at 70 changes the monthly check, and working while collecting.",
+   [
+    "social",
+    "security",
+    "ssa",
+    "benefit",
+    "benefits",
+    "claim",
+    "claiming",
+    "collect",
+    "collecting",
+    "start",
+    "full",
+    "retirement",
+    "age",
+    "early",
+    "delay",
+    "monthly",
+    "statement",
+    "earnings",
+    "working"
+   ]
+  ],
+  [
+   "ssmr-medicare",
+   "Medicare Enrollment and Plans",
+   "social-security-medicare-and-retirement-benefits",
+   "Signing up for Medicare at 65: Parts A, B and D, Medicare Advantage or a Medigap supplement, late enrollment penalties, and picking a Part D drug plan.",
+   [
+    "medicare",
+    "enroll",
+    "enrollment",
+    "enrolling",
+    "sign",
+    "part",
+    "advantage",
+    "medigap",
+    "supplement",
+    "drug",
+    "plan",
+    "plans",
+    "prescriptions",
+    "penalty",
+    "late",
+    "premium",
+    "window",
+    "time"
+   ]
+  ],
+  [
+   "ssmr-spousal-survivor",
+   "Spousal and Survivor Benefits",
+   "social-security-medicare-and-retirement-benefits",
+   "Benefits for a spouse, a widow or widower, or a divorced spouse after a long marriage, and what to do with benefits when a spouse dies.",
+   [
+    "spousal",
+    "spouse",
+    "survivor",
+    "survivors",
+    "widow",
+    "widower",
+    "widowed",
+    "divorced",
+    "ex",
+    "husband",
+    "wife",
+    "dies",
+    "died",
+    "remarry"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "ssmr-claiming-age-planner",
+   "ssmr-social-security",
+   "Social Security Claiming Age Planner",
+   "Compares starting Social Security early, at full retirement age or at 70 by monthly check, lifetime total and a spouse's benefits.",
+   "semantic",
+   [
+    [
+     "social-security-medicare-and-retirement-benefits-benefits",
+     "primary"
+    ],
+    [
+     "social-security-medicare-and-retirement-benefits-checker",
+     "checker"
+    ],
+    [
+     "social-security-medicare-and-retirement-benefits-medicare",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "ssmr-earnings-record-checker",
+   "ssmr-social-security",
+   "Social Security Earnings Record Checker",
+   "Explains how to review your Social Security statement for missing earnings and get them fixed.",
+   "procedural",
+   [
+    [
+     "social-security-medicare-and-retirement-benefits-checker",
+     "primary"
+    ],
+    [
+     "social-security-medicare-and-retirement-benefits-benefits",
+     "checker"
+    ],
+    [
+     "social-security-medicare-and-retirement-benefits-medicare",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "ssmr-medicare-enrollment-guide",
+   "ssmr-medicare",
+   "Medicare Enrollment Guide",
+   "Explains when and how to sign up for Medicare Parts A and B, enrollment windows and late penalties.",
+   "procedural",
+   [
+    [
+     "social-security-medicare-and-retirement-benefits-medicare",
+     "primary"
+    ],
+    [
+     "social-security-medicare-and-retirement-benefits-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ssmr-part-d-plan-picker",
+   "ssmr-medicare",
+   "Medicare Part D Plan Picker",
+   "Compares Part D drug plans by your prescriptions, pharmacy, premium and yearly cost.",
+   "semantic",
+   [
+    [
+     "social-security-medicare-and-retirement-benefits-medicare",
+     "primary"
+    ],
+    [
+     "social-security-medicare-and-retirement-benefits-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ssmr-medigap-or-advantage-helper",
+   "ssmr-medicare",
+   "Medigap or Medicare Advantage Helper",
+   "Compares a Medigap supplement with a Medicare Advantage plan on doctors, costs and travel.",
+   "semantic",
+   [
+    [
+     "social-security-medicare-and-retirement-benefits-medicare",
+     "primary"
+    ],
+    [
+     "social-security-medicare-and-retirement-benefits-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ssmr-spousal-survivor-benefit-explainer",
+   "ssmr-spousal-survivor",
+   "Spousal and Survivor Benefit Explainer",
+   "Explains what a spouse, widow, widower or divorced spouse can claim and when to switch to the larger benefit.",
+   "semantic",
+   [
+    [
+     "social-security-medicare-and-retirement-benefits-checker",
+     "primary"
+    ],
+    [
+     "social-security-medicare-and-retirement-benefits-benefits",
+     "checker"
+    ],
+    [
+     "social-security-medicare-and-retirement-benefits-medicare",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "social-security-medicare-and-retirement-benefits-benefits": "Retirement Benefits Agent",
+  "social-security-medicare-and-retirement-benefits-checker": "Enrollment Deadline Checker Agent",
+  "social-security-medicare-and-retirement-benefits-medicare": "Medicare Plan Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "ssmrsocialsecurity": "social security ssa benefit benefits claim claiming collect collecting start full retirement age early delay monthly statement earnings working",
+  "ssmrmedicare": "medicare enroll enrollment enrolling sign part advantage medigap supplement drug plan plans prescriptions penalty late premium window time",
+  "ssmrspousalsurvivor": "spousal spouse survivor survivors widow widower widowed divorced ex husband wife dies died remarry"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-006, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "v25",
+   "v26"
+  ],
+  "broadened": false,
+  "proposed_domain": "business-finance",
+  "alternative_domain": "society-governance",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Benefit amounts, ages and enrollment windows depend on your own record: check them with the Social Security Administration and Medicare, or a free State Health Insurance Assistance Program counselor. Not financial advice."
+ }
+}

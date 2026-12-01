@@ -1,0 +1,259 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "sewing-knitting-and-clothing-care",
+  "label": "Sewing, Knitting and Clothing Care",
+  "desc": "Sewing, Knitting and Clothing Care: Sewing and Mending, Knitting and Crochet, Laundry and Fabric Care and Wardrobe and Fit."
+ },
+ "concepts": [
+  {
+   "id": "sewc-knitting",
+   "label": "Knitting and Crochet",
+   "desc": "Yarn weights, needles and hooks, first stitches, reading patterns and beginner projects like scarves and hats.",
+   "keywords": [
+    "knit",
+    "knitting",
+    "crochet",
+    "yarn",
+    "weight",
+    "needles",
+    "hook",
+    "stitch",
+    "stitches",
+    "scarf",
+    "hat",
+    "pattern"
+   ],
+   "topic": "sewing-knitting-and-clothing-care",
+   "source": "sewing-knitting-and-clothing-care",
+   "source_topic": "sewing-knitting-and-clothing-care",
+   "related": []
+  },
+  {
+   "id": "sewc-laundry",
+   "label": "Laundry and Fabric Care",
+   "desc": "Care labels, washing and drying by fabric, shrinking, ironing and stains on clothes.",
+   "keywords": [
+    "laundry",
+    "wash",
+    "washing",
+    "dryer",
+    "care",
+    "label",
+    "fabric",
+    "shrink",
+    "shrinking",
+    "iron",
+    "wool",
+    "cotton"
+   ],
+   "topic": "sewing-knitting-and-clothing-care",
+   "source": "sewing-knitting-and-clothing-care",
+   "source_topic": "sewing-knitting-and-clothing-care",
+   "related": []
+  },
+  {
+   "id": "sewc-sewing",
+   "label": "Sewing and Mending",
+   "desc": "Hemming pants by hand or machine, sewing on buttons, patching holes, fixing seams and simple alterations.",
+   "keywords": [
+    "sew",
+    "sewing",
+    "hem",
+    "hemming",
+    "pants",
+    "button",
+    "patch",
+    "hole",
+    "seam",
+    "mend",
+    "mending",
+    "machine",
+    "needle",
+    "thread"
+   ],
+   "topic": "sewing-knitting-and-clothing-care",
+   "source": "sewing-knitting-and-clothing-care",
+   "source_topic": "sewing-knitting-and-clothing-care",
+   "related": []
+  },
+  {
+   "id": "sewc-wardrobe",
+   "label": "Wardrobe and Fit",
+   "desc": "Capsule wardrobes, outfits for work, budgets, fit and tailoring.",
+   "keywords": [
+    "wardrobe",
+    "capsule",
+    "outfit",
+    "outfits",
+    "style",
+    "clothes",
+    "office",
+    "work",
+    "fit",
+    "tailor",
+    "shopping"
+   ],
+   "topic": "sewing-knitting-and-clothing-care",
+   "source": "sewing-knitting-and-clothing-care",
+   "source_topic": "sewing-knitting-and-clothing-care",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "sewc-beginner-knitting-plan",
+   "concept": "sewc-knitting",
+   "label": "Beginner Knitting Project Planner",
+   "desc": "Plans a first knitting or crochet project such as a scarf: yarn weight, needle or hook size, stitches to learn and a pattern.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2101",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2102",
+     "role": "checker"
+    }
+   ],
+   "source": "sewing-knitting-and-clothing-care"
+  },
+  {
+   "id": "sewc-pattern-reader",
+   "concept": "sewc-knitting",
+   "label": "Knitting Pattern Reader",
+   "desc": "Explains abbreviations and steps in a knitting or crochet pattern.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2101",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2102",
+     "role": "checker"
+    }
+   ],
+   "source": "sewing-knitting-and-clothing-care"
+  },
+  {
+   "id": "sewc-care-label-reader",
+   "concept": "sewc-laundry",
+   "label": "Care Label and Fabric Guide",
+   "desc": "Reads care labels and says how to wash, dry and iron a fabric without shrinking or fading it.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2101",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2102",
+     "role": "checker"
+    }
+   ],
+   "source": "sewing-knitting-and-clothing-care"
+  },
+  {
+   "id": "sewc-clothing-stain-remover",
+   "concept": "sewc-laundry",
+   "label": "Clothing Stain Remover",
+   "desc": "Removes common stains from clothes, such as grease, wine, ink or sweat, by fabric.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2101",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2102",
+     "role": "checker"
+    }
+   ],
+   "source": "sewing-knitting-and-clothing-care"
+  },
+  {
+   "id": "sewc-hand-hem-guide",
+   "concept": "sewc-sewing",
+   "label": "Hemming Guide",
+   "desc": "Hems pants, skirts or sleeves by hand or machine: measuring, pinning, the stitch and pressing.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2101",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2102",
+     "role": "checker"
+    }
+   ],
+   "source": "sewing-knitting-and-clothing-care"
+  },
+  {
+   "id": "sewc-mending-guide",
+   "concept": "sewc-sewing",
+   "label": "Mending Guide",
+   "desc": "Sews a button back on, patches a hole and fixes a split seam.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2101",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2102",
+     "role": "checker"
+    }
+   ],
+   "source": "sewing-knitting-and-clothing-care"
+  },
+  {
+   "id": "sewc-capsule-wardrobe-builder",
+   "concept": "sewc-wardrobe",
+   "label": "Capsule Wardrobe Builder",
+   "desc": "Builds a capsule wardrobe for work or travel on a budget: core pieces, colors and outfits they make.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2101",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2102",
+     "role": "checker"
+    }
+   ],
+   "source": "sewing-knitting-and-clothing-care"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2101",
+   "name": "Sewing and Clothing Agent",
+   "legacy_key": "sewing-knitting-and-clothing-care-tailor",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2102",
+   "name": "Garment Checker Agent",
+   "legacy_key": "sewing-knitting-and-clothing-care-checker",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "sewcsewing": "sew sewing hem hemming pants button patch hole seam mend mending machine needle thread",
+  "sewcknitting": "knit knitting crochet yarn weight needles hook stitch stitches scarf hat pattern",
+  "sewclaundry": "laundry wash washing dryer care label fabric shrink shrinking iron wool cotton",
+  "sewcwardrobe": "wardrobe capsule outfit outfits style clothes office work fit tailor shopping"
+ },
+ "sources": [
+  "sewing-knitting-and-clothing-care"
+ ]
+}

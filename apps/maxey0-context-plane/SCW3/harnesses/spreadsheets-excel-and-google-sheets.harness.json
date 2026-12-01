@@ -1,0 +1,336 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "data-science",
+ "topic": {
+  "id": "spreadsheets-excel-and-google-sheets",
+  "label": "Spreadsheets: Excel and Google Sheets",
+  "desc": "Spreadsheets: Excel and Google Sheets: Formulas and Lookups, Duplicates and Data Cleaning, Pivot Tables and Summaries, Conditional Formatting and Charts and Macros and Apps Script."
+ },
+ "concepts": [
+  {
+   "id": "sprd-automation",
+   "label": "Macros and Apps Script",
+   "desc": "Excel macros and VBA, Google Apps Script, importing data and scheduled refreshes.",
+   "keywords": [
+    "macro",
+    "macros",
+    "vba",
+    "apps",
+    "script",
+    "automate",
+    "automation",
+    "import",
+    "refresh"
+   ],
+   "topic": "spreadsheets-excel-and-google-sheets",
+   "source": "spreadsheets-excel-and-google-sheets",
+   "source_topic": "spreadsheets-excel-and-google-sheets",
+   "related": []
+  },
+  {
+   "id": "sprd-cleaning",
+   "label": "Duplicates and Data Cleaning",
+   "desc": "Flagging and removing duplicates, trimming spaces, splitting text, fixing dates and combining lists.",
+   "keywords": [
+    "duplicates",
+    "duplicate",
+    "flag",
+    "remove",
+    "clean",
+    "trim",
+    "split",
+    "text",
+    "dates",
+    "combine",
+    "unique"
+   ],
+   "topic": "spreadsheets-excel-and-google-sheets",
+   "source": "spreadsheets-excel-and-google-sheets",
+   "source_topic": "spreadsheets-excel-and-google-sheets",
+   "related": []
+  },
+  {
+   "id": "sprd-formatting-charts",
+   "label": "Conditional Formatting and Charts",
+   "desc": "Highlighting overdue dates, color scales, data bars and choosing a chart.",
+   "keywords": [
+    "conditional",
+    "formatting",
+    "highlight",
+    "overdue",
+    "color",
+    "scale",
+    "chart",
+    "charts",
+    "graph",
+    "dashboard"
+   ],
+   "topic": "spreadsheets-excel-and-google-sheets",
+   "source": "spreadsheets-excel-and-google-sheets",
+   "source_topic": "spreadsheets-excel-and-google-sheets",
+   "related": []
+  },
+  {
+   "id": "sprd-formulas",
+   "label": "Formulas and Lookups",
+   "desc": "XLOOKUP, VLOOKUP, INDEX MATCH, IF, SUMIFS and COUNTIFS across sheets and workbooks, and fixing formula errors.",
+   "keywords": [
+    "formula",
+    "formulas",
+    "excel",
+    "sheets",
+    "xlookup",
+    "vlookup",
+    "index",
+    "match",
+    "sumifs",
+    "countifs",
+    "lookup",
+    "error",
+    "ref"
+   ],
+   "topic": "spreadsheets-excel-and-google-sheets",
+   "source": "spreadsheets-excel-and-google-sheets",
+   "source_topic": "spreadsheets-excel-and-google-sheets",
+   "related": []
+  },
+  {
+   "id": "sprd-pivots",
+   "label": "Pivot Tables and Summaries",
+   "desc": "Pivot tables, grouping by region, month or product, totals, filters and slicers.",
+   "keywords": [
+    "pivot",
+    "table",
+    "summary",
+    "summarize",
+    "region",
+    "group",
+    "totals",
+    "slicer",
+    "sales",
+    "report"
+   ],
+   "topic": "spreadsheets-excel-and-google-sheets",
+   "source": "spreadsheets-excel-and-google-sheets",
+   "source_topic": "spreadsheets-excel-and-google-sheets",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "sprd-sheet-automation-writer",
+   "concept": "sprd-automation",
+   "label": "Spreadsheet Automation Writer",
+   "desc": "Writes an Excel macro or Google Apps Script that automates a repeated spreadsheet task.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2129",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2130",
+     "role": "checker"
+    }
+   ],
+   "source": "spreadsheets-excel-and-google-sheets"
+  },
+  {
+   "id": "sprd-data-cleanup-steps",
+   "concept": "sprd-cleaning",
+   "label": "Spreadsheet Data Cleanup",
+   "desc": "Cleans a messy sheet: trims spaces, splits names, fixes dates and standardizes values.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2129",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2130",
+     "role": "checker"
+    }
+   ],
+   "source": "spreadsheets-excel-and-google-sheets"
+  },
+  {
+   "id": "sprd-duplicate-flagger",
+   "concept": "sprd-cleaning",
+   "label": "Duplicate Finder and Flagger",
+   "desc": "Flags or removes duplicate rows in Excel or Google Sheets with formulas, conditional formatting or built-in tools.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2129",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2130",
+     "role": "checker"
+    }
+   ],
+   "source": "spreadsheets-excel-and-google-sheets"
+  },
+  {
+   "id": "sprd-conditional-format-builder",
+   "concept": "sprd-formatting-charts",
+   "label": "Conditional Formatting Builder",
+   "desc": "Writes conditional formatting rules to highlight overdue dates, duplicates, top values or status colors.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2129",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2130",
+     "role": "checker"
+    }
+   ],
+   "source": "spreadsheets-excel-and-google-sheets"
+  },
+  {
+   "id": "sprd-sheet-chart-chooser",
+   "concept": "sprd-formatting-charts",
+   "label": "Spreadsheet Chart Builder",
+   "desc": "Picks and builds the right chart for a sheet's data.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2129",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2130",
+     "role": "checker"
+    }
+   ],
+   "source": "spreadsheets-excel-and-google-sheets"
+  },
+  {
+   "id": "sprd-formula-error-fixer",
+   "concept": "sprd-formulas",
+   "label": "Formula Error Fixer",
+   "desc": "Explains and fixes #N/A, #REF!, #VALUE! and wrong results in Excel or Google Sheets formulas.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2130",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2129",
+     "role": "checker"
+    }
+   ],
+   "source": "spreadsheets-excel-and-google-sheets"
+  },
+  {
+   "id": "sprd-lookup-formula-writer",
+   "concept": "sprd-formulas",
+   "label": "Lookup Formula Writer",
+   "desc": "Writes an XLOOKUP, VLOOKUP or INDEX MATCH formula that pulls values from another sheet, and handles missing matches.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2129",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2130",
+     "role": "checker"
+    }
+   ],
+   "source": "spreadsheets-excel-and-google-sheets"
+  },
+  {
+   "id": "sprd-pivot-table-builder",
+   "concept": "sprd-pivots",
+   "label": "Pivot Table Builder",
+   "desc": "Builds a pivot table that summarizes sales or counts by region, month or product in Excel or Google Sheets.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2129",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2130",
+     "role": "checker"
+    }
+   ],
+   "source": "spreadsheets-excel-and-google-sheets"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2129",
+   "name": "Spreadsheet Analyst Agent",
+   "legacy_key": "spreadsheets-excel-and-google-sheets-analyst",
+   "mcp": [
+    "2002bd7b-2b05-4653-bb9e-401718270906"
+   ]
+  },
+  {
+   "key": "Maxey2130",
+   "name": "Formula Checker Agent",
+   "legacy_key": "spreadsheets-excel-and-google-sheets-checker",
+   "mcp": [
+    "2002bd7b-2b05-4653-bb9e-401718270906"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "2002bd7b-2b05-4653-bb9e-401718270906",
+   "name": "Google Sheets",
+   "desc": "Google Sheets connector: read, analyze and update spreadsheets, values and formulas.",
+   "tools": [
+    "get_spreadsheet",
+    "get_values",
+    "insert_dimension",
+    "update_formulas",
+    "update_spreadsheet",
+    "update_values"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "id": "2002bd7b-2b05-4653-bb9e-401718270906",
+   "origins": [
+    "spreadsheets-excel-and-google-sheets"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "2002bd7b-2b05-4653-bb9e-401718270906"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2129",
+   "mcp": "2002bd7b-2b05-4653-bb9e-401718270906",
+   "topic": "spreadsheets-excel-and-google-sheets",
+   "score": 0.515,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "spreadsheets-excel-and-google-sheets"
+  },
+  {
+   "agent": "Maxey2130",
+   "mcp": "2002bd7b-2b05-4653-bb9e-401718270906",
+   "topic": "spreadsheets-excel-and-google-sheets",
+   "score": 0.4174,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "spreadsheets-excel-and-google-sheets"
+  }
+ ],
+ "lexicon": {
+  "sprdformulas": "formula formulas excel sheets xlookup vlookup index match sumifs countifs lookup error ref",
+  "sprdcleaning": "duplicates duplicate flag remove clean trim split text dates combine unique",
+  "sprdpivots": "pivot table summary summarize region group totals slicer sales report",
+  "sprdformattingcharts": "conditional formatting highlight overdue color scale chart charts graph dashboard",
+  "sprdautomation": "macro macros vba apps script automate automation import refresh"
+ },
+ "sources": [
+  "spreadsheets-excel-and-google-sheets"
+ ]
+}

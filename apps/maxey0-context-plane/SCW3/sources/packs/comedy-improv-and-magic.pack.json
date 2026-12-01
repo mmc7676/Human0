@@ -1,0 +1,212 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "comedy-improv-and-magic",
+ "topic": {
+  "id": "comedy-improv-and-magic",
+  "label": "Comedy, Improv and Magic",
+  "desc": "Performing for an audience for fun: writing and performing stand-up at open mics, improv classes and games, card and close-up magic tricks, and handling stage nerves."
+ },
+ "concepts": [
+  [
+   "cimg-stand-up",
+   "Stand-Up Comedy",
+   "comedy-improv-and-magic",
+   "Writing jokes and a short set, premises and punchlines, open mics, timing and recording sets.",
+   [
+    "stand",
+    "standup",
+    "comedy",
+    "comedian",
+    "joke",
+    "jokes",
+    "set",
+    "open",
+    "mic",
+    "punchline",
+    "premise",
+    "bit",
+    "bits",
+    "laugh",
+    "laughs"
+   ]
+  ],
+  [
+   "cimg-improv",
+   "Improv",
+   "comedy-improv-and-magic",
+   "Improv classes and scenes: yes-and, games, listening, characters and not freezing up.",
+   [
+    "improv",
+    "improvisation",
+    "scene",
+    "scenes",
+    "yes",
+    "class",
+    "classes",
+    "freeze",
+    "freezing",
+    "character",
+    "characters",
+    "troupe"
+   ]
+  ],
+  [
+   "cimg-magic",
+   "Card and Close-Up Magic",
+   "comedy-improv-and-magic",
+   "Learning card tricks and close-up magic: forces, false shuffles, sleight of hand, patter and performing at a party.",
+   [
+    "magic",
+    "magician",
+    "trick",
+    "tricks",
+    "card",
+    "cards",
+    "deck",
+    "sleight",
+    "hand",
+    "shuffle",
+    "force",
+    "coin",
+    "coins",
+    "vanish",
+    "illusion",
+    "party"
+   ]
+  ],
+  [
+   "cimg-stage-presence",
+   "Stage Nerves and Presence",
+   "comedy-improv-and-magic",
+   "Handling stage fright, using the mic, reading the room and recovering when a bit bombs.",
+   [
+    "stage",
+    "nerves",
+    "nervous",
+    "fright",
+    "audience",
+    "crowd",
+    "bomb",
+    "bombing",
+    "confidence",
+    "presence",
+    "perform",
+    "performing"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "cimg-open-mic-set-builder",
+   "cimg-stand-up",
+   "Open Mic Set Builder",
+   "Builds a five-minute set from your jokes: opener, order, tags and closer, and what to do at the open mic.",
+   "procedural",
+   [
+    [
+     "comedy-improv-and-magic-coach",
+     "primary"
+    ],
+    [
+     "comedy-improv-and-magic-checker",
+     "checker"
+    ],
+    [
+     "comedy-improv-and-magic-magician",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cimg-improv-warmup-coach",
+   "cimg-improv",
+   "Improv Warmup Coach",
+   "Gives warmups, exercises and scene rules for a first improv class.",
+   "procedural",
+   [
+    [
+     "comedy-improv-and-magic-coach",
+     "primary"
+    ],
+    [
+     "comedy-improv-and-magic-checker",
+     "checker"
+    ],
+    [
+     "comedy-improv-and-magic-magician",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cimg-card-trick-coach",
+   "cimg-magic",
+   "Card and Coin Trick Coach",
+   "Teaches a few beginner card and coin tricks, such as a coin vanish, the practice steps and the patter to perform them.",
+   "procedural",
+   [
+    [
+     "comedy-improv-and-magic-magician",
+     "primary"
+    ],
+    [
+     "comedy-improv-and-magic-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cimg-stage-nerves-coach",
+   "cimg-stage-presence",
+   "Stage Nerves Coach",
+   "Gives a routine for stage fright before a set and ways to recover when it goes badly.",
+   "procedural",
+   [
+    [
+     "comedy-improv-and-magic-checker",
+     "primary"
+    ],
+    [
+     "comedy-improv-and-magic-coach",
+     "checker"
+    ],
+    [
+     "comedy-improv-and-magic-magician",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "comedy-improv-and-magic-coach": "Performance Coach Agent",
+  "comedy-improv-and-magic-checker": "Set Checker Agent",
+  "comedy-improv-and-magic-magician": "Magic Coach Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "cimgstandup": "stand standup comedy comedian joke jokes set open mic punchline premise bit bits laugh laughs",
+  "cimgimprov": "improv improvisation scene scenes yes class classes freeze freezing character characters troupe",
+  "cimgmagic": "magic magician trick tricks card cards deck sleight hand shuffle force coin coins vanish illusion party",
+  "cimgstagepresence": "stage nerves nervous fright audience crowd bomb bombing confidence presence perform performing"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-005, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "z07",
+   "z44"
+  ],
+  "broadened": false,
+  "proposed_domain": "humanities-arts",
+  "alternative_domain": "sports-games-recreation",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action."
+ }
+}

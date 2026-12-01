@@ -1,0 +1,207 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "humanities-arts",
+ "topic": {
+  "id": "social-and-partner-dancing",
+  "label": "Social and Partner Dancing",
+  "desc": "Social and Partner Dancing: Learning Salsa, Swing and Ballroom, Classes, Socials and Partners and Wedding First Dance."
+ },
+ "concepts": [
+  {
+   "id": "spdn-beginner-steps",
+   "label": "Learning Salsa, Swing and Ballroom",
+   "desc": "Learning the basic steps of salsa, bachata, swing, waltz, tango or line dancing as a beginner, and practicing at home.",
+   "keywords": [
+    "dance",
+    "dancing",
+    "salsa",
+    "bachata",
+    "swing",
+    "ballroom",
+    "waltz",
+    "tango",
+    "foxtrot",
+    "line",
+    "country",
+    "steps",
+    "basic",
+    "beginner",
+    "learn",
+    "rhythm",
+    "count",
+    "wedding"
+   ],
+   "topic": "social-and-partner-dancing",
+   "source": "social-and-partner-dancing",
+   "source_topic": "social-and-partner-dancing",
+   "related": []
+  },
+  {
+   "id": "spdn-classes-socials",
+   "label": "Classes, Socials and Partners",
+   "desc": "Finding a beginner dance class or studio, going to a social without a partner, shoes, leading and following, and floor etiquette.",
+   "keywords": [
+    "class",
+    "classes",
+    "studio",
+    "lessons",
+    "social",
+    "socials",
+    "partner",
+    "partners",
+    "lead",
+    "leading",
+    "follow",
+    "following",
+    "shoes",
+    "etiquette",
+    "night",
+    "club"
+   ],
+   "topic": "social-and-partner-dancing",
+   "source": "social-and-partner-dancing",
+   "source_topic": "social-and-partner-dancing",
+   "related": []
+  },
+  {
+   "id": "spdn-first-dance",
+   "label": "Wedding First Dance",
+   "desc": "Choosing a song and learning a simple first dance for a wedding, or a dance for the wedding party, in the weeks before.",
+   "keywords": [
+    "wedding",
+    "first",
+    "song",
+    "couple",
+    "bride",
+    "groom",
+    "reception",
+    "choreography",
+    "weeks",
+    "before",
+    "friend"
+   ],
+   "topic": "social-and-partner-dancing",
+   "source": "social-and-partner-dancing",
+   "source_topic": "social-and-partner-dancing",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "spdn-dance-basics-coach",
+   "concept": "spdn-beginner-steps",
+   "label": "Dance Basics Coach",
+   "desc": "Teaches the basic step and count for salsa, swing, bachata or ballroom, with a short home practice plan.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2117",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2118",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2119",
+     "role": "support"
+    }
+   ],
+   "source": "social-and-partner-dancing"
+  },
+  {
+   "id": "spdn-dance-style-picker",
+   "concept": "spdn-beginner-steps",
+   "label": "Dance Style Picker",
+   "desc": "Suggests which social dance to learn first by music you like and where you want to dance.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2118",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2117",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2119",
+     "role": "support"
+    }
+   ],
+   "source": "social-and-partner-dancing"
+  },
+  {
+   "id": "spdn-dance-class-finder",
+   "concept": "spdn-classes-socials",
+   "label": "Dance Class Finder",
+   "desc": "Plans how to find a beginner class or social, what to wear and how a first night goes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2118",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2117",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2119",
+     "role": "support"
+    }
+   ],
+   "source": "social-and-partner-dancing"
+  },
+  {
+   "id": "spdn-first-dance-planner",
+   "concept": "spdn-first-dance",
+   "label": "First Dance Planner",
+   "desc": "Plans a simple wedding first dance: the song, a few moves and a practice schedule before the day.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2119",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2118",
+     "role": "checker"
+    }
+   ],
+   "source": "social-and-partner-dancing"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2117",
+   "name": "Dance Instructor Agent",
+   "legacy_key": "social-and-partner-dancing-instructor",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2118",
+   "name": "Practice Plan Checker Agent",
+   "legacy_key": "social-and-partner-dancing-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2119",
+   "name": "First Dance Choreographer Agent",
+   "legacy_key": "social-and-partner-dancing-wedding",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "spdnbeginnersteps": "dance dancing salsa bachata swing ballroom waltz tango foxtrot line country steps basic beginner learn rhythm count wedding",
+  "spdnclassessocials": "class classes studio lessons social socials partner partners lead leading follow following shoes etiquette night club",
+  "spdnfirstdance": "wedding first song couple bride groom reception choreography weeks before friend"
+ },
+ "sources": [
+  "social-and-partner-dancing"
+ ]
+}

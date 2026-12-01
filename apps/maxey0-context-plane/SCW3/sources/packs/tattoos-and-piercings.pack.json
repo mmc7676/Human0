@@ -1,0 +1,216 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "tattoos-and-piercings",
+ "topic": {
+  "id": "tattoos-and-piercings",
+  "label": "Tattoos and Piercings",
+  "desc": "Getting a tattoo or piercing and looking after it: aftercare while a new tattoo heals, piercing care and signs of infection, picking a shop and artist, cost and pain, and covering up or removing a tattoo."
+ },
+ "concepts": [
+  [
+   "ttps-tattoo-aftercare",
+   "New Tattoo Aftercare",
+   "tattoos-and-piercings",
+   "Taking care of a new tattoo while it heals: washing, ointment or lotion, wrap, peeling and itching, sun, swimming and the first two weeks.",
+   [
+    "tattoo",
+    "tattoos",
+    "new",
+    "aftercare",
+    "care",
+    "heal",
+    "heals",
+    "healing",
+    "wash",
+    "ointment",
+    "lotion",
+    "wrap",
+    "peeling",
+    "itching",
+    "itchy",
+    "weeks",
+    "sun",
+    "swimming"
+   ]
+  ],
+  [
+   "ttps-piercing-care",
+   "Piercing Care",
+   "tattoos-and-piercings",
+   "Caring for an ear, nose, belly or other piercing: saline cleaning, swelling and bumps, changing jewelry and how long it takes to heal.",
+   [
+    "piercing",
+    "piercings",
+    "pierced",
+    "ear",
+    "nose",
+    "belly",
+    "cartilage",
+    "septum",
+    "saline",
+    "clean",
+    "cleaning",
+    "swollen",
+    "swelling",
+    "bump",
+    "jewelry",
+    "red",
+    "normal"
+   ]
+  ],
+  [
+   "ttps-getting-tattooed",
+   "Planning a Tattoo, Cover-Ups and Removal",
+   "tattoos-and-piercings",
+   "Planning a first tattoo: placement, size, cost, pain, finding a licensed shop and artist, and later cover-ups or laser removal.",
+   [
+    "first",
+    "placement",
+    "artist",
+    "shop",
+    "parlor",
+    "licensed",
+    "cost",
+    "price",
+    "pain",
+    "hurt",
+    "cover",
+    "coverup",
+    "removal",
+    "laser",
+    "regret",
+    "tip"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "ttps-tattoo-aftercare-plan",
+   "ttps-tattoo-aftercare",
+   "Tattoo Aftercare Plan",
+   "Gives a day-by-day aftercare plan for a new tattoo through the first weeks of healing.",
+   "procedural",
+   [
+    [
+     "tattoos-and-piercings-aftercare",
+     "primary"
+    ],
+    [
+     "tattoos-and-piercings-checker",
+     "checker"
+    ],
+    [
+     "tattoos-and-piercings-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "ttps-healing-problem-checker",
+   "ttps-tattoo-aftercare",
+   "Healing Problem Checker",
+   "Compares signs in a healing tattoo or piercing against what is normal and when to see a doctor.",
+   "semantic",
+   [
+    [
+     "tattoos-and-piercings-checker",
+     "primary"
+    ],
+    [
+     "tattoos-and-piercings-aftercare",
+     "checker"
+    ],
+    [
+     "tattoos-and-piercings-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "ttps-piercing-care-guide",
+   "ttps-piercing-care",
+   "Piercing Care Guide",
+   "Explains cleaning and healing times for a new piercing and when it is safe to change the jewelry.",
+   "semantic",
+   [
+    [
+     "tattoos-and-piercings-aftercare",
+     "primary"
+    ],
+    [
+     "tattoos-and-piercings-checker",
+     "checker"
+    ],
+    [
+     "tattoos-and-piercings-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "ttps-first-tattoo-planner",
+   "ttps-getting-tattooed",
+   "First Tattoo Planner",
+   "Plans a first tattoo: placement, size, budget and tip, and how to vet a licensed shop.",
+   "procedural",
+   [
+    [
+     "tattoos-and-piercings-planner",
+     "primary"
+    ],
+    [
+     "tattoos-and-piercings-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ttps-tattoo-removal-guide",
+   "ttps-getting-tattooed",
+   "Tattoo Cover-Up and Removal Guide",
+   "Compares a cover-up with laser removal by cost, sessions and results.",
+   "semantic",
+   [
+    [
+     "tattoos-and-piercings-planner",
+     "primary"
+    ],
+    [
+     "tattoos-and-piercings-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "tattoos-and-piercings-aftercare": "Tattoo and Piercing Aftercare Agent",
+  "tattoos-and-piercings-checker": "Healing and Infection Checker Agent",
+  "tattoos-and-piercings-planner": "Tattoo Planning Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "ttpstattooaftercare": "tattoo tattoos new aftercare care heal heals healing wash ointment lotion wrap peeling itching itchy weeks sun swimming",
+  "ttpspiercingcare": "piercing piercings pierced ear nose belly cartilage septum saline clean cleaning swollen swelling bump jewelry red normal",
+  "ttpsgettingtattooed": "first placement artist shop parlor licensed cost price pain hurt cover coverup removal laser regret tip"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-007, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "w07",
+   "v35"
+  ],
+  "broadened": false,
+  "proposed_domain": "life-health-mind",
+  "alternative_domain": "humanities-arts",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Not medical advice. Spreading redness, pus, fever or red streaks can be an infection: see a doctor."
+ }
+}

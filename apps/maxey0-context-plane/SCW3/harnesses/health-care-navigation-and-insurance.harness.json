@@ -1,0 +1,386 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "life-health-mind",
+ "topic": {
+  "id": "health-care-navigation-and-insurance",
+  "label": "Health Care Navigation and Insurance",
+  "desc": "Health Care Navigation and Insurance: Finding Doctors and Therapists, Health Insurance Basics, Medical Bills, Claims and Appeals, Medical Records and Patient Rights and Prescription Costs."
+ },
+ "concepts": [
+  {
+   "id": "hcni-bills-and-appeals",
+   "label": "Medical Bills, Claims and Appeals",
+   "desc": "Reading an explanation of benefits and an itemized medical bill, billing errors, surprise bills, denied claims, prior authorization and appeals.",
+   "keywords": [
+    "bill",
+    "bills",
+    "billing",
+    "claim",
+    "claims",
+    "denied",
+    "denial",
+    "appeal",
+    "appeals",
+    "eob",
+    "explanation",
+    "benefits",
+    "prior",
+    "authorization",
+    "itemized",
+    "surprise",
+    "medical"
+   ],
+   "topic": "health-care-navigation-and-insurance",
+   "source": "health-care-navigation-and-insurance",
+   "source_topic": "health-care-navigation-and-insurance",
+   "related": []
+  },
+  {
+   "id": "hcni-finding-care",
+   "label": "Finding Doctors and Therapists",
+   "desc": "Finding a primary care doctor, specialist, therapist, counselor or psychiatrist who takes your insurance, referrals, telehealth and first appointments.",
+   "keywords": [
+    "doctor",
+    "doctors",
+    "therapist",
+    "therapists",
+    "counselor",
+    "psychiatrist",
+    "specialist",
+    "primary",
+    "provider",
+    "providers",
+    "network",
+    "accepts",
+    "appointment",
+    "telehealth",
+    "referral",
+    "session"
+   ],
+   "topic": "health-care-navigation-and-insurance",
+   "source": "health-care-navigation-and-insurance",
+   "source_topic": "health-care-navigation-and-insurance",
+   "related": []
+  },
+  {
+   "id": "hcni-insurance",
+   "label": "Health Insurance Basics",
+   "desc": "Premiums, deductibles, copays, coinsurance and the out-of-pocket maximum, HMO and PPO networks, HSA and FSA, enrollment, the marketplace, Medicare and Medicaid.",
+   "keywords": [
+    "insurance",
+    "deductible",
+    "copay",
+    "coinsurance",
+    "premium",
+    "pocket",
+    "maximum",
+    "hmo",
+    "ppo",
+    "hsa",
+    "fsa",
+    "coverage",
+    "covered",
+    "enrollment",
+    "marketplace",
+    "medicare",
+    "medicaid",
+    "health"
+   ],
+   "topic": "health-care-navigation-and-insurance",
+   "source": "health-care-navigation-and-insurance",
+   "source_topic": "health-care-navigation-and-insurance",
+   "related": []
+  },
+  {
+   "id": "hcni-prescriptions",
+   "label": "Prescription Costs",
+   "desc": "Lowering prescription costs: formularies, generics, mail order and discount programs.",
+   "keywords": [
+    "prescription",
+    "prescriptions",
+    "pharmacy",
+    "generic",
+    "generics",
+    "formulary",
+    "refill",
+    "discount",
+    "drug",
+    "drugs"
+   ],
+   "topic": "health-care-navigation-and-insurance",
+   "source": "health-care-navigation-and-insurance",
+   "source_topic": "health-care-navigation-and-insurance",
+   "related": []
+  },
+  {
+   "id": "hcni-records",
+   "label": "Medical Records and Patient Rights",
+   "desc": "Getting medical records and test results, patient portals, privacy rights and second opinions.",
+   "keywords": [
+    "records",
+    "portal",
+    "results",
+    "rights",
+    "hipaa",
+    "opinion",
+    "patient",
+    "patients"
+   ],
+   "topic": "health-care-navigation-and-insurance",
+   "source": "health-care-navigation-and-insurance",
+   "source_topic": "health-care-navigation-and-insurance",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "hcni-claim-appeal-writer",
+   "concept": "hcni-bills-and-appeals",
+   "label": "Denied Claim Appeal Writer",
+   "desc": "Writes an appeal of a denied claim or prior authorization with the plan's deadline and the records to attach.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1961",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1962",
+     "role": "checker"
+    }
+   ],
+   "source": "health-care-navigation-and-insurance"
+  },
+  {
+   "id": "hcni-eob-explainer",
+   "concept": "hcni-bills-and-appeals",
+   "label": "Explanation of Benefits Explainer",
+   "desc": "Reads an explanation of benefits and a medical bill line by line and finds billing errors.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1961",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1962",
+     "role": "checker"
+    }
+   ],
+   "source": "health-care-navigation-and-insurance"
+  },
+  {
+   "id": "hcni-first-visit-prep",
+   "concept": "hcni-finding-care",
+   "label": "First Visit Prep",
+   "desc": "Prepares for a first appointment or therapy session: questions to ask, history to bring and goals.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1963",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1962",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1961",
+     "role": "support"
+    }
+   ],
+   "source": "health-care-navigation-and-insurance"
+  },
+  {
+   "id": "hcni-in-network-provider-finder",
+   "concept": "hcni-finding-care",
+   "label": "In-Network Provider Finder",
+   "desc": "Plans how to find a doctor, specialist or therapist who takes your insurance, using the plan's directory, and what to ask when calling.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1963",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1962",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1961",
+     "role": "support"
+    }
+   ],
+   "source": "health-care-navigation-and-insurance"
+  },
+  {
+   "id": "hcni-cost-estimator",
+   "concept": "hcni-insurance",
+   "label": "Visit Cost Estimator",
+   "desc": "Estimates what a visit or procedure may cost under a plan, in and out of network.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1962",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1963",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1961",
+     "role": "support"
+    }
+   ],
+   "source": "health-care-navigation-and-insurance"
+  },
+  {
+   "id": "hcni-plan-comparer",
+   "concept": "hcni-insurance",
+   "label": "Health Plan Comparer",
+   "desc": "Compares health plans by premium, deductible, copays, out-of-pocket maximum and network for expected use.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1962",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1963",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1961",
+     "role": "support"
+    }
+   ],
+   "source": "health-care-navigation-and-insurance"
+  },
+  {
+   "id": "hcni-prescription-cost-saver",
+   "concept": "hcni-prescriptions",
+   "label": "Prescription Cost Saver",
+   "desc": "Finds lower prescription prices through the formulary, generics, mail order and discount programs, to ask the prescriber or pharmacist about.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1963",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1962",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1961",
+     "role": "support"
+    }
+   ],
+   "source": "health-care-navigation-and-insurance"
+  },
+  {
+   "id": "hcni-records-request-guide",
+   "concept": "hcni-records",
+   "label": "Medical Records Request Guide",
+   "desc": "Requests medical records, uses patient portals, and gets a second opinion.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1963",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1962",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1961",
+     "role": "support"
+    }
+   ],
+   "source": "health-care-navigation-and-insurance"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1961",
+   "name": "Billing Advocate Agent",
+   "legacy_key": "health-care-navigation-and-insurance-advocate",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1962",
+   "name": "Coverage Checker Agent",
+   "legacy_key": "health-care-navigation-and-insurance-checker",
+   "mcp": [
+    "68b61b55-7bc5-416e-882b-73341b0cb282"
+   ]
+  },
+  {
+   "key": "Maxey1963",
+   "name": "Care Navigation Agent",
+   "legacy_key": "health-care-navigation-and-insurance-navigator",
+   "mcp": [
+    "68b61b55-7bc5-416e-882b-73341b0cb282"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "name": "Flexpa",
+   "desc": "Flexpa connector: a person's own health records from doctors' offices and health insurance in one place, including recorded allergies.",
+   "tools": [
+    "fhir_read",
+    "find_in_record",
+    "get_allergies",
+    "get_care_team",
+    "get_claims",
+    "get_coverage",
+    "get_document_content",
+    "get_documents"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "origins": [
+    "first-aid-allergies-and-minor-ailments",
+    "health-care-navigation-and-insurance",
+    "menopause-and-midlife-health"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "68b61b55-7bc5-416e-882b-73341b0cb282"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1962",
+   "mcp": "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "topic": "health-care-navigation-and-insurance",
+   "score": 0.16,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "health-care-navigation-and-insurance"
+  },
+  {
+   "agent": "Maxey1963",
+   "mcp": "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "topic": "health-care-navigation-and-insurance",
+   "score": 0.1503,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "health-care-navigation-and-insurance"
+  }
+ ],
+ "lexicon": {
+  "hcnifindingcare": "doctor doctors therapist therapists counselor psychiatrist specialist primary provider providers network accepts appointment telehealth referral session",
+  "hcniinsurance": "insurance deductible copay coinsurance premium pocket maximum hmo ppo hsa fsa coverage covered enrollment marketplace medicare medicaid health",
+  "hcnibillsandappeals": "bill bills billing claim claims denied denial appeal appeals eob explanation benefits prior authorization itemized surprise medical",
+  "hcnirecords": "records portal results rights hipaa opinion patient patients",
+  "hcniprescriptions": "prescription prescriptions pharmacy generic generics formulary refill discount drug drugs"
+ },
+ "sources": [
+  "health-care-navigation-and-insurance"
+ ]
+}

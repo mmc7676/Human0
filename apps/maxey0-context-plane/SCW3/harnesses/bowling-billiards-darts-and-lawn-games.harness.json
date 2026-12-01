@@ -1,0 +1,266 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "bowling-billiards-darts-and-lawn-games",
+  "label": "Bowling, Billiards, Darts and Lawn Games",
+  "desc": "Bowling, Billiards, Darts and Lawn Games: Bowling, Pool and Billiards, Darts and Cornhole, Disc Golf and Lawn Games."
+ },
+ "concepts": [
+  {
+   "id": "bbdl-billiards",
+   "label": "Pool and Billiards",
+   "desc": "Playing pool and billiards: eight ball and nine ball rules, aiming, the cue ball, bank shots and picking a cue or a pool table.",
+   "keywords": [
+    "billiards",
+    "billiard",
+    "eight",
+    "nine",
+    "cue",
+    "shots",
+    "aim",
+    "aiming",
+    "bank",
+    "pocket",
+    "rack",
+    "snooker",
+    "pool"
+   ],
+   "topic": "bowling-billiards-darts-and-lawn-games",
+   "source": "bowling-billiards-darts-and-lawn-games",
+   "source_topic": "bowling-billiards-darts-and-lawn-games",
+   "related": []
+  },
+  {
+   "id": "bbdl-bowling",
+   "label": "Bowling",
+   "desc": "Bowling for fun or in a league: picking a ball and shoes, a better hook, spare shooting, scoring and raising your average.",
+   "keywords": [
+    "bowling",
+    "bowl",
+    "bowler",
+    "league",
+    "lane",
+    "lanes",
+    "pins",
+    "strike",
+    "spare",
+    "spares",
+    "hook",
+    "average"
+   ],
+   "topic": "bowling-billiards-darts-and-lawn-games",
+   "source": "bowling-billiards-darts-and-lawn-games",
+   "source_topic": "bowling-billiards-darts-and-lawn-games",
+   "related": []
+  },
+  {
+   "id": "bbdl-darts",
+   "label": "Darts",
+   "desc": "Throwing darts: hanging a dartboard at the right height and distance, games like 501 and cricket, checkouts and grip.",
+   "keywords": [
+    "darts",
+    "dart",
+    "dartboard",
+    "oche",
+    "501",
+    "cricket",
+    "checkout",
+    "checkouts",
+    "throw",
+    "throwing",
+    "grip"
+   ],
+   "topic": "bowling-billiards-darts-and-lawn-games",
+   "source": "bowling-billiards-darts-and-lawn-games",
+   "source_topic": "bowling-billiards-darts-and-lawn-games",
+   "related": []
+  },
+  {
+   "id": "bbdl-lawn-games",
+   "label": "Cornhole, Disc Golf and Lawn Games",
+   "desc": "Backyard and park games: cornhole rules and board distance, disc golf rules and starter discs, ladder toss, bocce and horseshoes.",
+   "keywords": [
+    "cornhole",
+    "disc",
+    "discs",
+    "frisbee",
+    "lawn",
+    "backyard",
+    "bocce",
+    "horseshoes",
+    "ladder",
+    "toss",
+    "putter",
+    "midrange"
+   ],
+   "topic": "bowling-billiards-darts-and-lawn-games",
+   "source": "bowling-billiards-darts-and-lawn-games",
+   "source_topic": "bowling-billiards-darts-and-lawn-games",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "bbdl-pool-rules-and-shots-guide",
+   "concept": "bbdl-billiards",
+   "label": "Pool Rules and Shots Guide",
+   "desc": "Explains eight ball and nine ball rules in billiards and the basic shots, from a stop shot to a bank.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1838",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1839",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1840",
+     "role": "support"
+    }
+   ],
+   "source": "bowling-billiards-darts-and-lawn-games"
+  },
+  {
+   "id": "bbdl-bowling-average-improver",
+   "concept": "bbdl-bowling",
+   "label": "Bowling Average Improver",
+   "desc": "Finds what's costing pins, from spares to the approach, and drills to raise a bowling average.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1838",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1839",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1840",
+     "role": "support"
+    }
+   ],
+   "source": "bowling-billiards-darts-and-lawn-games"
+  },
+  {
+   "id": "bbdl-bowling-ball-picker",
+   "concept": "bbdl-bowling",
+   "label": "Bowling Ball Picker",
+   "desc": "Picks a bowling ball weight, coverstock and drilling for a bowler's style.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1840",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1839",
+     "role": "checker"
+    }
+   ],
+   "source": "bowling-billiards-darts-and-lawn-games"
+  },
+  {
+   "id": "bbdl-darts-game-coach",
+   "concept": "bbdl-darts",
+   "label": "Darts Game Coach",
+   "desc": "Explains how to hang a dartboard, keep score in 501 and cricket, and practice checkouts.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1839",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1838",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1840",
+     "role": "support"
+    }
+   ],
+   "source": "bowling-billiards-darts-and-lawn-games"
+  },
+  {
+   "id": "bbdl-cornhole-rules-guide",
+   "concept": "bbdl-lawn-games",
+   "label": "Cornhole and Lawn Game Rules",
+   "desc": "Gives the rules, scoring and spacing for cornhole, bocce, ladder toss and horseshoes.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1839",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1838",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1840",
+     "role": "support"
+    }
+   ],
+   "source": "bowling-billiards-darts-and-lawn-games"
+  },
+  {
+   "id": "bbdl-disc-golf-starter",
+   "concept": "bbdl-lawn-games",
+   "label": "Disc Golf Starter Guide",
+   "desc": "Explains disc golf rules and picks a starter putter, midrange and driver disc.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1838",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1839",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1840",
+     "role": "support"
+    }
+   ],
+   "source": "bowling-billiards-darts-and-lawn-games"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1838",
+   "name": "Bar and Lawn Games Coach Agent",
+   "legacy_key": "bowling-billiards-darts-and-lawn-games-coach",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1839",
+   "name": "Rules and Scoring Checker Agent",
+   "legacy_key": "bowling-billiards-darts-and-lawn-games-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1840",
+   "name": "Game Gear Agent",
+   "legacy_key": "bowling-billiards-darts-and-lawn-games-gear",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "bbdlbowling": "bowling bowl bowler league lane lanes pins strike spare spares hook average",
+  "bbdlbilliards": "billiards billiard eight nine cue shots aim aiming bank pocket rack snooker pool",
+  "bbdldarts": "darts dart dartboard oche 501 cricket checkout checkouts throw throwing grip",
+  "bbdllawngames": "cornhole disc discs frisbee lawn backyard bocce horseshoes ladder toss putter midrange"
+ },
+ "sources": [
+  "bowling-billiards-darts-and-lawn-games"
+ ]
+}

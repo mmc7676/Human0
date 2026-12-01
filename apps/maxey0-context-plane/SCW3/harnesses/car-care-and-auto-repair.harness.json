@@ -1,0 +1,295 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "engineering",
+ "topic": {
+  "id": "car-care-and-auto-repair",
+  "label": "Car Care and Auto Repair",
+  "desc": "Car Care and Auto Repair: Warning Lights and Diagnostic Codes, Routine Maintenance Schedules, Brakes, Tires and Suspension, Batteries and Electrical and Checking a Used Car."
+ },
+ "concepts": [
+  {
+   "id": "carr-battery-electrical",
+   "label": "Batteries and Electrical",
+   "desc": "Dead batteries, jump starts, alternators, fuses and headlights.",
+   "keywords": [
+    "battery",
+    "dead",
+    "jump",
+    "start",
+    "alternator",
+    "fuse",
+    "headlight",
+    "starter",
+    "clicking"
+   ],
+   "topic": "car-care-and-auto-repair",
+   "source": "car-care-and-auto-repair",
+   "source_topic": "car-care-and-auto-repair",
+   "related": []
+  },
+  {
+   "id": "carr-brakes-tires",
+   "label": "Brakes, Tires and Suspension",
+   "desc": "Squeaky or grinding brakes, pads and rotors, tire pressure and tread, alignment and suspension noises.",
+   "keywords": [
+    "brakes",
+    "brake",
+    "squeal",
+    "squeak",
+    "grinding",
+    "pads",
+    "rotors",
+    "tread",
+    "pressure",
+    "alignment",
+    "suspension",
+    "noise"
+   ],
+   "topic": "car-care-and-auto-repair",
+   "source": "car-care-and-auto-repair",
+   "source_topic": "car-care-and-auto-repair",
+   "related": []
+  },
+  {
+   "id": "carr-buying",
+   "label": "Checking a Used Car",
+   "desc": "Used car inspections, test drives, history reports and fair price checks before buying.",
+   "keywords": [
+    "used",
+    "car",
+    "buy",
+    "buying",
+    "inspection",
+    "test",
+    "drive",
+    "history",
+    "report",
+    "price"
+   ],
+   "topic": "car-care-and-auto-repair",
+   "source": "car-care-and-auto-repair",
+   "source_topic": "car-care-and-auto-repair",
+   "related": []
+  },
+  {
+   "id": "carr-codes",
+   "label": "Warning Lights and Diagnostic Codes",
+   "desc": "Check engine and dashboard warning lights, OBD-II trouble codes such as P0420 or P0300, scanners and what to fix first.",
+   "keywords": [
+    "check",
+    "engine",
+    "light",
+    "code",
+    "obd",
+    "obd2",
+    "scanner",
+    "warning",
+    "dashboard",
+    "p0420",
+    "misfire",
+    "catalytic"
+   ],
+   "topic": "car-care-and-auto-repair",
+   "source": "car-care-and-auto-repair",
+   "source_topic": "car-care-and-auto-repair",
+   "related": []
+  },
+  {
+   "id": "carr-maintenance",
+   "label": "Routine Maintenance Schedules",
+   "desc": "Oil changes, tire rotation, fluids, filters, spark plugs and the maker's maintenance schedule by mileage.",
+   "keywords": [
+    "oil",
+    "change",
+    "rotate",
+    "rotation",
+    "tires",
+    "maintenance",
+    "schedule",
+    "miles",
+    "mileage",
+    "fluid",
+    "filter",
+    "service"
+   ],
+   "topic": "car-care-and-auto-repair",
+   "source": "car-care-and-auto-repair",
+   "source_topic": "car-care-and-auto-repair",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "carr-no-start-troubleshooter",
+   "concept": "carr-battery-electrical",
+   "label": "Car Won't Start Troubleshooter",
+   "desc": "Finds why a car will not start, such as a dead battery, starter, alternator or fuel, and how to jump start it safely.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1852",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1853",
+     "role": "checker"
+    }
+   ],
+   "source": "car-care-and-auto-repair"
+  },
+  {
+   "id": "carr-brake-noise-diagnoser",
+   "concept": "carr-brakes-tires",
+   "label": "Brake Noise Diagnoser",
+   "desc": "Finds why brakes squeal, squeak or grind and whether pads or rotors need replacing now.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1852",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1853",
+     "role": "checker"
+    }
+   ],
+   "source": "car-care-and-auto-repair"
+  },
+  {
+   "id": "carr-tire-check-guide",
+   "concept": "carr-brakes-tires",
+   "label": "Tire Pressure and Tread Check",
+   "desc": "Checks tire pressure, tread depth and wear patterns, and says when to rotate, align or replace.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1852",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1853",
+     "role": "checker"
+    }
+   ],
+   "source": "car-care-and-auto-repair"
+  },
+  {
+   "id": "carr-used-car-inspector",
+   "concept": "carr-buying",
+   "label": "Used Car Inspection Checklist",
+   "desc": "Lists what to check on a used car's body, engine, tires and history report, and on the test drive.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1853",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1852",
+     "role": "checker"
+    }
+   ],
+   "source": "car-care-and-auto-repair"
+  },
+  {
+   "id": "carr-obd-code-explainer",
+   "concept": "carr-codes",
+   "label": "OBD-II Code Explainer",
+   "desc": "Explains what a check engine code such as P0420 or P0300 means, the likely causes from cheapest to costliest, and whether it is safe to drive.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1852",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1853",
+     "role": "checker"
+    }
+   ],
+   "source": "car-care-and-auto-repair"
+  },
+  {
+   "id": "carr-warning-light-guide",
+   "concept": "carr-codes",
+   "label": "Dashboard Warning Light Guide",
+   "desc": "Explains a dashboard warning light and whether to stop now, drive to a shop or book a visit.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1853",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1852",
+     "role": "checker"
+    }
+   ],
+   "source": "car-care-and-auto-repair"
+  },
+  {
+   "id": "carr-diy-oil-change",
+   "concept": "carr-maintenance",
+   "label": "DIY Oil and Filter Change Guide",
+   "desc": "Walks through changing oil and the filter at home, with the oil type and amount to check in the manual.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1852",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1853",
+     "role": "checker"
+    }
+   ],
+   "source": "car-care-and-auto-repair"
+  },
+  {
+   "id": "carr-maintenance-schedule-builder",
+   "concept": "carr-maintenance",
+   "label": "Car Maintenance Schedule Builder",
+   "desc": "Builds a maintenance schedule for a make, model and year: oil changes, tire rotation, fluids and filters by mileage and time.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1852",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1853",
+     "role": "checker"
+    }
+   ],
+   "source": "car-care-and-auto-repair"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1852",
+   "name": "Auto Technician Agent",
+   "legacy_key": "car-care-and-auto-repair-mechanic",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1853",
+   "name": "Vehicle Safety Checker Agent",
+   "legacy_key": "car-care-and-auto-repair-checker",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "carrcodes": "check engine light code obd obd2 scanner warning dashboard p0420 misfire catalytic",
+  "carrmaintenance": "oil change rotate rotation tires maintenance schedule miles mileage fluid filter service",
+  "carrbrakestires": "brakes brake squeal squeak grinding pads rotors tread pressure alignment suspension noise",
+  "carrbatteryelectrical": "battery dead jump start alternator fuse headlight starter clicking",
+  "carrbuying": "used car buy buying inspection test drive history report price"
+ },
+ "sources": [
+  "car-care-and-auto-repair"
+ ]
+}

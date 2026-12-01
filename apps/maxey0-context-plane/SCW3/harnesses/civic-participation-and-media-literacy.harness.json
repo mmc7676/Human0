@@ -1,0 +1,335 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "society-governance",
+ "topic": {
+  "id": "civic-participation-and-media-literacy",
+  "label": "Civic Participation and Media Literacy",
+  "desc": "Civic Participation and Media Literacy: Registering and Voting, Contacting Officials and Public Meetings, Fact-Checking and Media Literacy, Neighborhood Groups and Community Organizing and Jury Duty and Civic Duties."
+ },
+ "concepts": [
+  {
+   "id": "cpml-civic-duties",
+   "label": "Jury Duty and Civic Duties",
+   "desc": "Jury summons, postponing service, what to expect, employer rules, and the census.",
+   "keywords": [
+    "jury",
+    "duty",
+    "summons",
+    "juror",
+    "census",
+    "civic"
+   ],
+   "topic": "civic-participation-and-media-literacy",
+   "source": "civic-participation-and-media-literacy",
+   "source_topic": "civic-participation-and-media-literacy",
+   "related": []
+  },
+  {
+   "id": "cpml-fact-checking",
+   "label": "Fact-Checking and Media Literacy",
+   "desc": "Checking a viral claim before sharing it: finding the original source, lateral reading, reverse image search, misinformation, fake images and deepfakes.",
+   "keywords": [
+    "fact",
+    "checking",
+    "claim",
+    "claims",
+    "viral",
+    "true",
+    "false",
+    "fake",
+    "misinformation",
+    "rumor",
+    "source",
+    "sources",
+    "share",
+    "sharing",
+    "reverse",
+    "deepfake",
+    "hoax"
+   ],
+   "topic": "civic-participation-and-media-literacy",
+   "source": "civic-participation-and-media-literacy",
+   "source_topic": "civic-participation-and-media-literacy",
+   "related": []
+  },
+  {
+   "id": "cpml-officials",
+   "label": "Contacting Officials and Public Meetings",
+   "desc": "Writing or calling a council member, mayor, representative or senator, public comment and testimony, petitions, and following a proposal through city council.",
+   "keywords": [
+    "council",
+    "city",
+    "representative",
+    "representatives",
+    "senator",
+    "congress",
+    "mayor",
+    "official",
+    "officials",
+    "elected",
+    "comment",
+    "meeting",
+    "meetings",
+    "testimony",
+    "petition",
+    "proposed",
+    "proposal"
+   ],
+   "topic": "civic-participation-and-media-literacy",
+   "source": "civic-participation-and-media-literacy",
+   "source_topic": "civic-participation-and-media-literacy",
+   "related": []
+  },
+  {
+   "id": "cpml-organizing",
+   "label": "Neighborhood Groups and Community Organizing",
+   "desc": "Organizing neighbors on a local issue: associations, coalitions, campaigns, outreach and turnout.",
+   "keywords": [
+    "neighborhood",
+    "neighbors",
+    "organize",
+    "organizing",
+    "association",
+    "coalition",
+    "campaign",
+    "residents",
+    "issue",
+    "turnout"
+   ],
+   "topic": "civic-participation-and-media-literacy",
+   "source": "civic-participation-and-media-literacy",
+   "source_topic": "civic-participation-and-media-literacy",
+   "related": []
+  },
+  {
+   "id": "cpml-voting",
+   "label": "Registering and Voting",
+   "desc": "Registering to vote, checking registration, mail and early voting, polling places, voter ID and deadlines, and reading the ballot.",
+   "keywords": [
+    "vote",
+    "voting",
+    "voter",
+    "voters",
+    "register",
+    "registration",
+    "ballot",
+    "ballots",
+    "election",
+    "elections",
+    "polling",
+    "absentee",
+    "measure",
+    "measures",
+    "races"
+   ],
+   "topic": "civic-participation-and-media-literacy",
+   "source": "civic-participation-and-media-literacy",
+   "source_topic": "civic-participation-and-media-literacy",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cpml-jury-duty-guide",
+   "concept": "cpml-civic-duties",
+   "label": "Jury Duty Guide",
+   "desc": "Explains a jury summons, postponing, what to expect and employer rules.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1857",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1858",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1859",
+     "role": "support"
+    }
+   ],
+   "source": "civic-participation-and-media-literacy"
+  },
+  {
+   "id": "cpml-source-reliability-rater",
+   "concept": "cpml-fact-checking",
+   "label": "Source Reliability Rater",
+   "desc": "Judges how reliable a news source or post is from ownership, corrections, evidence and expertise.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1858",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1857",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1859",
+     "role": "support"
+    }
+   ],
+   "source": "civic-participation-and-media-literacy"
+  },
+  {
+   "id": "cpml-viral-claim-checker",
+   "concept": "cpml-fact-checking",
+   "label": "Viral Claim Checker",
+   "desc": "Checks a viral claim, photo or news story before you share it: finding the original source, lateral reading, reverse image search and existing fact-checks.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1858",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1857",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1859",
+     "role": "support"
+    }
+   ],
+   "source": "civic-participation-and-media-literacy"
+  },
+  {
+   "id": "cpml-official-letter-writer",
+   "concept": "cpml-officials",
+   "label": "Letter to an Elected Official Writer",
+   "desc": "Writes a short letter, email or public comment to a council member or representative on a local issue.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1857",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1858",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1859",
+     "role": "support"
+    }
+   ],
+   "source": "civic-participation-and-media-literacy"
+  },
+  {
+   "id": "cpml-public-meeting-guide",
+   "concept": "cpml-officials",
+   "label": "Public Meeting Guide",
+   "desc": "Finds agendas, prepares to speak at public comment and follows a proposal through a city council or school board.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1859",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1858",
+     "role": "checker"
+    }
+   ],
+   "source": "civic-participation-and-media-literacy"
+  },
+  {
+   "id": "cpml-community-campaign-planner",
+   "concept": "cpml-organizing",
+   "label": "Community Campaign Planner",
+   "desc": "Plans a neighborhood campaign on a local issue: goal, decision makers, outreach and turnout.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1857",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1858",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1859",
+     "role": "support"
+    }
+   ],
+   "source": "civic-participation-and-media-literacy"
+  },
+  {
+   "id": "cpml-ballot-measure-explainer",
+   "concept": "cpml-voting",
+   "label": "Ballot Measure Explainer",
+   "desc": "Explains what a ballot measure or local race would do, with arguments for and against from neutral sources.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1859",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1858",
+     "role": "checker"
+    }
+   ],
+   "source": "civic-participation-and-media-literacy"
+  },
+  {
+   "id": "cpml-voter-registration-guide",
+   "concept": "cpml-voting",
+   "label": "Voter Registration and Voting Guide",
+   "desc": "Explains how to register, check registration, vote by mail or early, and what ID to bring, pointing to the official election office.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1857",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1858",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1859",
+     "role": "support"
+    }
+   ],
+   "source": "civic-participation-and-media-literacy"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1857",
+   "name": "Civic Guide Agent",
+   "legacy_key": "civic-participation-and-media-literacy-guide",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1858",
+   "name": "Fact Checker Agent",
+   "legacy_key": "civic-participation-and-media-literacy-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1859",
+   "name": "Public Records Research Agent",
+   "legacy_key": "civic-participation-and-media-literacy-researcher",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "cpmlvoting": "vote voting voter voters register registration ballot ballots election elections polling absentee measure measures races",
+  "cpmlofficials": "council city representative representatives senator congress mayor official officials elected comment meeting meetings testimony petition proposed proposal",
+  "cpmlfactchecking": "fact checking claim claims viral true false fake misinformation rumor source sources share sharing reverse deepfake hoax",
+  "cpmlorganizing": "neighborhood neighbors organize organizing association coalition campaign residents issue turnout",
+  "cpmlcivicduties": "jury duty summons juror census civic"
+ },
+ "sources": [
+  "civic-participation-and-media-literacy"
+ ]
+}

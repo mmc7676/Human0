@@ -1,0 +1,255 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "swimming-climbing-and-martial-arts",
+  "label": "Swimming, Climbing and Martial Arts",
+  "desc": "Swimming, Climbing and Martial Arts: Learning to Swim, Climbing and Bouldering, Martial Arts and Self-Defense and Yoga and Flexibility."
+ },
+ "concepts": [
+  {
+   "id": "scma-climbing",
+   "label": "Climbing and Bouldering",
+   "desc": "Starting at a bouldering or climbing gym: grades, shoes, technique, falling safely, top-rope belaying and avoiding finger injuries.",
+   "keywords": [
+    "climb",
+    "climbing",
+    "climber",
+    "boulder",
+    "bouldering",
+    "gym",
+    "grades",
+    "shoes",
+    "chalk",
+    "belay",
+    "rope",
+    "finger",
+    "fingers",
+    "pulley",
+    "crimp",
+    "wall"
+   ],
+   "topic": "swimming-climbing-and-martial-arts",
+   "source": "swimming-climbing-and-martial-arts",
+   "source_topic": "swimming-climbing-and-martial-arts",
+   "related": []
+  },
+  {
+   "id": "scma-martial-arts",
+   "label": "Martial Arts and Self-Defense",
+   "desc": "Choosing a martial art such as Brazilian jiu-jitsu, Muay Thai, boxing, karate or judo for fitness or self-defense, finding a gym and first classes.",
+   "keywords": [
+    "martial",
+    "arts",
+    "jiu",
+    "jitsu",
+    "bjj",
+    "muay",
+    "thai",
+    "boxing",
+    "karate",
+    "judo",
+    "taekwondo",
+    "kickboxing",
+    "mma",
+    "self",
+    "defense",
+    "dojo",
+    "sparring"
+   ],
+   "topic": "swimming-climbing-and-martial-arts",
+   "source": "swimming-climbing-and-martial-arts",
+   "source_topic": "swimming-climbing-and-martial-arts",
+   "related": []
+  },
+  {
+   "id": "scma-swimming",
+   "label": "Learning to Swim",
+   "desc": "Learning to swim as an adult, getting over fear of the water, breathing, floating, strokes and lap swimming.",
+   "keywords": [
+    "swim",
+    "swimming",
+    "swimmer",
+    "pool",
+    "laps",
+    "stroke",
+    "strokes",
+    "freestyle",
+    "breaststroke",
+    "float",
+    "floating",
+    "breathing",
+    "water",
+    "nervous",
+    "fear",
+    "afraid"
+   ],
+   "topic": "swimming-climbing-and-martial-arts",
+   "source": "swimming-climbing-and-martial-arts",
+   "source_topic": "swimming-climbing-and-martial-arts",
+   "related": []
+  },
+  {
+   "id": "scma-yoga",
+   "label": "Yoga and Flexibility",
+   "desc": "Beginner yoga, stretching routines and mobility for stiffness.",
+   "keywords": [
+    "yoga",
+    "stretch",
+    "stretching",
+    "flexibility",
+    "mobility",
+    "poses",
+    "stiff",
+    "stiffness"
+   ],
+   "topic": "swimming-climbing-and-martial-arts",
+   "source": "swimming-climbing-and-martial-arts",
+   "source_topic": "swimming-climbing-and-martial-arts",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "scma-bouldering-starter-plan",
+   "concept": "scma-climbing",
+   "label": "Bouldering Starter Plan",
+   "desc": "Plans first sessions at a climbing gym: warmup, technique drills, rest and protecting your fingers.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2141",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2142",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2143",
+     "role": "support"
+    }
+   ],
+   "source": "swimming-climbing-and-martial-arts"
+  },
+  {
+   "id": "scma-martial-art-picker",
+   "concept": "scma-martial-arts",
+   "label": "Martial Art Picker",
+   "desc": "Compares martial arts by goal, age and fitness, and what to look for in a gym.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2143",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2141",
+     "role": "checker"
+    }
+   ],
+   "source": "swimming-climbing-and-martial-arts"
+  },
+  {
+   "id": "scma-adult-swim-plan",
+   "concept": "scma-swimming",
+   "label": "Adult Learn-to-Swim Plan",
+   "desc": "Builds a step-by-step plan from water comfort and floating to swimming a lap.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2142",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2141",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2143",
+     "role": "support"
+    }
+   ],
+   "source": "swimming-climbing-and-martial-arts"
+  },
+  {
+   "id": "scma-beginner-yoga-routine",
+   "concept": "scma-yoga",
+   "label": "Beginner Yoga Routine",
+   "desc": "Builds a short beginner yoga and stretching routine.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2142",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2141",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2143",
+     "role": "support"
+    }
+   ],
+   "source": "swimming-climbing-and-martial-arts"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2141",
+   "name": "Injury Safety Checker Agent",
+   "legacy_key": "swimming-climbing-and-martial-arts-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2142",
+   "name": "Sports Coach Agent",
+   "legacy_key": "swimming-climbing-and-martial-arts-coach",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2143",
+   "name": "Martial Arts Instructor Agent",
+   "legacy_key": "swimming-climbing-and-martial-arts-instructor",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+   "name": "Strava",
+   "desc": "Strava connector: analyze, summarize and explore rides and runs, heart-rate zones, activity streams and gear.",
+   "tools": [
+    "get_athlete_profile",
+    "list_activities",
+    "get_athlete_zones",
+    "get_activity_streams",
+    "get_activity_performance",
+    "get_gear"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+   "origins": [
+    "cycling-and-bike-maintenance",
+    "fitness-training-and-healthy-habits",
+    "swimming-climbing-and-martial-arts"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "135cc9eb-d5aa-4e24-81b0-6e78a3cff862"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "scmaswimming": "swim swimming swimmer pool laps stroke strokes freestyle breaststroke float floating breathing water nervous fear afraid",
+  "scmaclimbing": "climb climbing climber boulder bouldering gym grades shoes chalk belay rope finger fingers pulley crimp wall",
+  "scmamartialarts": "martial arts jiu jitsu bjj muay thai boxing karate judo taekwondo kickboxing mma self defense dojo sparring",
+  "scmayoga": "yoga stretch stretching flexibility mobility poses stiff stiffness"
+ },
+ "sources": [
+  "swimming-climbing-and-martial-arts"
+ ]
+}

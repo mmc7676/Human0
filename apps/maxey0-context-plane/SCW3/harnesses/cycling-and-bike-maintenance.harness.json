@@ -1,0 +1,381 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "cycling-and-bike-maintenance",
+  "label": "Cycling and Bike Maintenance",
+  "desc": "Cycling and Bike Maintenance: Choosing a Bike and Fit, Bike Repair and Maintenance, Mountain Biking and Trail Skills and Riding, Training and Commuting."
+ },
+ "concepts": [
+  {
+   "id": "cybm-choosing",
+   "label": "Choosing a Bike and Fit",
+   "desc": "Road, gravel, mountain, hybrid and e-bikes, new or used, frame size, saddle height and fit.",
+   "keywords": [
+    "bike",
+    "bikes",
+    "bicycle",
+    "bicycles",
+    "road",
+    "mountain",
+    "gravel",
+    "hybrid",
+    "ebike",
+    "size",
+    "sizing",
+    "frame",
+    "fit",
+    "fitting",
+    "saddle",
+    "height",
+    "beginner"
+   ],
+   "topic": "cycling-and-bike-maintenance",
+   "source": "cycling-and-bike-maintenance",
+   "source_topic": "cycling-and-bike-maintenance",
+   "related": []
+  },
+  {
+   "id": "cybm-repair",
+   "label": "Bike Repair and Maintenance",
+   "desc": "Fixing a slipping or skipping chain, shifting and derailleurs, squealing or weak brakes, flat tires and tubes, wheels and spokes, and tune-ups.",
+   "keywords": [
+    "chain",
+    "slipping",
+    "skipping",
+    "gears",
+    "shifting",
+    "derailleur",
+    "brakes",
+    "brake",
+    "squeal",
+    "squealing",
+    "squeaky",
+    "pads",
+    "flat",
+    "tire",
+    "tires",
+    "tube",
+    "puncture",
+    "tune",
+    "lube",
+    "cassette",
+    "spokes",
+    "wheel",
+    "wheels"
+   ],
+   "topic": "cycling-and-bike-maintenance",
+   "source": "cycling-and-bike-maintenance",
+   "source_topic": "cycling-and-bike-maintenance",
+   "related": []
+  },
+  {
+   "id": "cybm-riding",
+   "label": "Riding, Training and Commuting",
+   "desc": "Training for a century or faster group rides, cadence and pace, ride data, and commuting by bike with lights, locks and routes.",
+   "keywords": [
+    "ride",
+    "rides",
+    "riding",
+    "cycling",
+    "cyclist",
+    "commute",
+    "commuting",
+    "century",
+    "fondo",
+    "pace",
+    "cadence",
+    "group",
+    "lights",
+    "lock",
+    "locks"
+   ],
+   "topic": "cycling-and-bike-maintenance",
+   "source": "cycling-and-bike-maintenance",
+   "source_topic": "cycling-and-bike-maintenance",
+   "related": []
+  },
+  {
+   "id": "cybm-trail",
+   "label": "Mountain Biking and Trail Skills",
+   "desc": "Beginner mountain bike skills on singletrack: body position, braking, cornering, climbing and descending, roots, rocks and suspension.",
+   "keywords": [
+    "trail",
+    "trails",
+    "singletrack",
+    "mtb",
+    "descending",
+    "climbing",
+    "cornering",
+    "berms",
+    "roots",
+    "rocks",
+    "jumps",
+    "suspension",
+    "dropper"
+   ],
+   "topic": "cycling-and-bike-maintenance",
+   "source": "cycling-and-bike-maintenance",
+   "source_topic": "cycling-and-bike-maintenance",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cybm-bike-fit-guide",
+   "concept": "cybm-choosing",
+   "label": "Bike Size and Fit Guide",
+   "desc": "Picks frame size and sets saddle height, reach and handlebar position.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1893",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1894",
+     "role": "checker"
+    }
+   ],
+   "source": "cycling-and-bike-maintenance"
+  },
+  {
+   "id": "cybm-bike-picker",
+   "concept": "cybm-choosing",
+   "label": "Bike Picker",
+   "desc": "Chooses between road, gravel, mountain, hybrid and e-bikes for how and where you ride, new or used, on a budget.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1895",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1894",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1893",
+     "role": "support"
+    }
+   ],
+   "source": "cycling-and-bike-maintenance"
+  },
+  {
+   "id": "cybm-bike-tune-up-checklist",
+   "concept": "cybm-repair",
+   "label": "Bike Tune-Up Checklist",
+   "desc": "A seasonal tune-up: cleaning, lube, tire pressure, bolts, brakes and gears.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1894",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1895",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1893",
+     "role": "support"
+    }
+   ],
+   "source": "cycling-and-bike-maintenance"
+  },
+  {
+   "id": "cybm-brake-and-flat-fixer",
+   "concept": "cybm-repair",
+   "label": "Bike Brake and Flat Tire Fixer",
+   "desc": "Adjusts squealing or weak rim and disc brakes on a bike or bicycle, and fixes flats and punctures.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1893",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1894",
+     "role": "checker"
+    }
+   ],
+   "source": "cycling-and-bike-maintenance"
+  },
+  {
+   "id": "cybm-drivetrain-fixer",
+   "concept": "cybm-repair",
+   "label": "Chain and Shifting Fixer",
+   "desc": "Fixes a slipping or skipping chain, poor shifting and derailleur adjustment, and says when a chain or cassette is worn out.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1893",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1894",
+     "role": "checker"
+    }
+   ],
+   "source": "cycling-and-bike-maintenance"
+  },
+  {
+   "id": "cybm-bike-commute-planner",
+   "concept": "cybm-riding",
+   "label": "Bike Commute Planner",
+   "desc": "Plans a safe commute route, lights, locks and what to carry.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1895",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1894",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1893",
+     "role": "support"
+    }
+   ],
+   "source": "cycling-and-bike-maintenance"
+  },
+  {
+   "id": "cybm-ride-training-planner",
+   "concept": "cybm-riding",
+   "label": "Ride Training Planner",
+   "desc": "Plans training for a first century, a gran fondo or faster group rides, using ride data such as Strava.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1895",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1894",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1893",
+     "role": "support"
+    }
+   ],
+   "source": "cycling-and-bike-maintenance"
+  },
+  {
+   "id": "cybm-trail-skills-coach",
+   "concept": "cybm-trail",
+   "label": "Trail Skills Coach",
+   "desc": "Teaches beginner mountain bike skills: body position, braking, cornering, climbing and riding roots and rocks.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1895",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1894",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1893",
+     "role": "support"
+    }
+   ],
+   "source": "cycling-and-bike-maintenance"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1893",
+   "name": "Bike Repair Agent",
+   "legacy_key": "cycling-and-bike-maintenance-mechanic",
+   "mcp": [
+    "135cc9eb-d5aa-4e24-81b0-6e78a3cff862"
+   ]
+  },
+  {
+   "key": "Maxey1894",
+   "name": "Bike Mechanic Checker Agent",
+   "legacy_key": "cycling-and-bike-maintenance-checker",
+   "mcp": [
+    "135cc9eb-d5aa-4e24-81b0-6e78a3cff862"
+   ]
+  },
+  {
+   "key": "Maxey1895",
+   "name": "Cycling Agent",
+   "legacy_key": "cycling-and-bike-maintenance-coach",
+   "mcp": [
+    "135cc9eb-d5aa-4e24-81b0-6e78a3cff862"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+   "name": "Strava",
+   "desc": "Strava connector: analyze, summarize and explore rides and runs, heart-rate zones, activity streams and gear.",
+   "tools": [
+    "get_athlete_profile",
+    "list_activities",
+    "get_athlete_zones",
+    "get_activity_streams",
+    "get_activity_performance",
+    "get_gear"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+   "origins": [
+    "cycling-and-bike-maintenance",
+    "fitness-training-and-healthy-habits",
+    "swimming-climbing-and-martial-arts"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "135cc9eb-d5aa-4e24-81b0-6e78a3cff862"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1893",
+   "mcp": "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+   "topic": "cycling-and-bike-maintenance",
+   "score": 0.1888,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "cycling-and-bike-maintenance"
+  },
+  {
+   "agent": "Maxey1894",
+   "mcp": "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+   "topic": "cycling-and-bike-maintenance",
+   "score": 0.1925,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1895",
+    "skill": "cybm-bike-commute-planner"
+   },
+   "source_topic": "cycling-and-bike-maintenance"
+  },
+  {
+   "agent": "Maxey1895",
+   "mcp": "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+   "topic": "cycling-and-bike-maintenance",
+   "score": 0.1925,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "cycling-and-bike-maintenance"
+  }
+ ],
+ "lexicon": {
+  "cybmchoosing": "bike bikes bicycle bicycles road mountain gravel hybrid ebike size sizing frame fit fitting saddle height beginner",
+  "cybmrepair": "chain slipping skipping gears shifting derailleur brakes brake squeal squealing squeaky pads flat tire tires tube puncture tune lube cassette spokes wheel wheels",
+  "cybmtrail": "trail trails singletrack mtb descending climbing cornering berms roots rocks jumps suspension dropper",
+  "cybmriding": "ride rides riding cycling cyclist commute commuting century fondo pace cadence group lights lock locks"
+ },
+ "sources": [
+  "cycling-and-bike-maintenance"
+ ]
+}

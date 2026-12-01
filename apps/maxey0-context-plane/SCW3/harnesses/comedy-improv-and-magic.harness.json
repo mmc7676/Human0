@@ -1,0 +1,229 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "humanities-arts",
+ "topic": {
+  "id": "comedy-improv-and-magic",
+  "label": "Comedy, Improv and Magic",
+  "desc": "Comedy, Improv and Magic: Stand-Up Comedy, Improv, Card and Close-Up Magic and Stage Nerves and Presence."
+ },
+ "concepts": [
+  {
+   "id": "cimg-improv",
+   "label": "Improv",
+   "desc": "Improv classes and scenes: yes-and, games, listening, characters and not freezing up.",
+   "keywords": [
+    "improv",
+    "improvisation",
+    "scene",
+    "scenes",
+    "yes",
+    "class",
+    "classes",
+    "freeze",
+    "freezing",
+    "character",
+    "characters",
+    "troupe"
+   ],
+   "topic": "comedy-improv-and-magic",
+   "source": "comedy-improv-and-magic",
+   "source_topic": "comedy-improv-and-magic",
+   "related": []
+  },
+  {
+   "id": "cimg-magic",
+   "label": "Card and Close-Up Magic",
+   "desc": "Learning card tricks and close-up magic: forces, false shuffles, sleight of hand, patter and performing at a party.",
+   "keywords": [
+    "magic",
+    "magician",
+    "trick",
+    "tricks",
+    "card",
+    "cards",
+    "deck",
+    "sleight",
+    "hand",
+    "shuffle",
+    "force",
+    "coin",
+    "coins",
+    "vanish",
+    "illusion",
+    "party"
+   ],
+   "topic": "comedy-improv-and-magic",
+   "source": "comedy-improv-and-magic",
+   "source_topic": "comedy-improv-and-magic",
+   "related": []
+  },
+  {
+   "id": "cimg-stage-presence",
+   "label": "Stage Nerves and Presence",
+   "desc": "Handling stage fright, using the mic, reading the room and recovering when a bit bombs.",
+   "keywords": [
+    "stage",
+    "nerves",
+    "nervous",
+    "fright",
+    "audience",
+    "crowd",
+    "bomb",
+    "bombing",
+    "confidence",
+    "presence",
+    "perform",
+    "performing"
+   ],
+   "topic": "comedy-improv-and-magic",
+   "source": "comedy-improv-and-magic",
+   "source_topic": "comedy-improv-and-magic",
+   "related": []
+  },
+  {
+   "id": "cimg-stand-up",
+   "label": "Stand-Up Comedy",
+   "desc": "Writing jokes and a short set, premises and punchlines, open mics, timing and recording sets.",
+   "keywords": [
+    "stand",
+    "standup",
+    "comedy",
+    "comedian",
+    "joke",
+    "jokes",
+    "set",
+    "open",
+    "mic",
+    "punchline",
+    "premise",
+    "bit",
+    "bits",
+    "laugh",
+    "laughs"
+   ],
+   "topic": "comedy-improv-and-magic",
+   "source": "comedy-improv-and-magic",
+   "source_topic": "comedy-improv-and-magic",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cimg-improv-warmup-coach",
+   "concept": "cimg-improv",
+   "label": "Improv Warmup Coach",
+   "desc": "Gives warmups, exercises and scene rules for a first improv class.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1865",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1866",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1867",
+     "role": "support"
+    }
+   ],
+   "source": "comedy-improv-and-magic"
+  },
+  {
+   "id": "cimg-card-trick-coach",
+   "concept": "cimg-magic",
+   "label": "Card and Coin Trick Coach",
+   "desc": "Teaches a few beginner card and coin tricks, such as a coin vanish, the practice steps and the patter to perform them.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1867",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1866",
+     "role": "checker"
+    }
+   ],
+   "source": "comedy-improv-and-magic"
+  },
+  {
+   "id": "cimg-stage-nerves-coach",
+   "concept": "cimg-stage-presence",
+   "label": "Stage Nerves Coach",
+   "desc": "Gives a routine for stage fright before a set and ways to recover when it goes badly.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1866",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1865",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1867",
+     "role": "support"
+    }
+   ],
+   "source": "comedy-improv-and-magic"
+  },
+  {
+   "id": "cimg-open-mic-set-builder",
+   "concept": "cimg-stand-up",
+   "label": "Open Mic Set Builder",
+   "desc": "Builds a five-minute set from your jokes: opener, order, tags and closer, and what to do at the open mic.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1865",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1866",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1867",
+     "role": "support"
+    }
+   ],
+   "source": "comedy-improv-and-magic"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1865",
+   "name": "Performance Coach Agent",
+   "legacy_key": "comedy-improv-and-magic-coach",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1866",
+   "name": "Set Checker Agent",
+   "legacy_key": "comedy-improv-and-magic-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1867",
+   "name": "Magic Coach Agent",
+   "legacy_key": "comedy-improv-and-magic-magician",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "cimgstandup": "stand standup comedy comedian joke jokes set open mic punchline premise bit bits laugh laughs",
+  "cimgimprov": "improv improvisation scene scenes yes class classes freeze freezing character characters troupe",
+  "cimgmagic": "magic magician trick tricks card cards deck sleight hand shuffle force coin coins vanish illusion party",
+  "cimgstagepresence": "stage nerves nervous fright audience crowd bomb bombing confidence presence perform performing"
+ },
+ "sources": [
+  "comedy-improv-and-magic"
+ ]
+}

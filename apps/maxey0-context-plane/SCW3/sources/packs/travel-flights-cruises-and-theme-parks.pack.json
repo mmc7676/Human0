@@ -1,0 +1,355 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "travel-flights-cruises-and-theme-parks",
+ "topic": {
+  "id": "travel-flights-cruises-and-theme-parks",
+  "label": "Travel: Flights, Cruises and Theme Parks",
+  "desc": "Planning and taking vacations: booking flights and handling delays, cancellations and lost bags, packing and travel documents, rail passes abroad, cruises, theme park days, and RV and electric car road trips."
+ },
+ "concepts": [
+  [
+   "tfct-air-travel",
+   "Flights, Delays and Lost Bags",
+   "travel-flights-cruises-and-theme-parks",
+   "Booking flights, seats and fares, and what to do when a flight is delayed or cancelled or a checked bag is lost: rebooking, refunds, airline compensation and baggage claims.",
+   [
+    "flight",
+    "flights",
+    "airline",
+    "airlines",
+    "airfare",
+    "fare",
+    "delayed",
+    "delay",
+    "cancelled",
+    "cancellation",
+    "compensation",
+    "refund",
+    "rebook",
+    "baggage",
+    "bag",
+    "luggage",
+    "lost",
+    "checked",
+    "carry",
+    "layover",
+    "airport"
+   ]
+  ],
+  [
+   "tfct-trip-prep",
+   "Packing, Documents and Rail Passes",
+   "travel-flights-cruises-and-theme-parks",
+   "Packing lists, carry-on rules, passports and visas, travel insurance, jet lag, money and phones abroad, and rail passes such as the Japan Rail Pass or Eurail.",
+   [
+    "packing",
+    "pack",
+    "list",
+    "suitcase",
+    "passport",
+    "visa",
+    "insurance",
+    "jet",
+    "lag",
+    "abroad",
+    "international",
+    "rail",
+    "pass",
+    "train",
+    "trains",
+    "japan",
+    "europe",
+    "eurail",
+    "itinerary",
+    "vacation",
+    "trip"
+   ]
+  ],
+  [
+   "tfct-cruises",
+   "Cruises",
+   "travel-flights-cruises-and-theme-parks",
+   "Choosing a cruise line, ship and cabin, what the fare includes, shore excursions, ports, seasickness and packing for a cruise.",
+   [
+    "cruise",
+    "cruises",
+    "ship",
+    "cabin",
+    "balcony",
+    "stateroom",
+    "excursion",
+    "excursions",
+    "shore",
+    "port",
+    "ports",
+    "seasick",
+    "seasickness",
+    "deck",
+    "itinerary"
+   ]
+  ],
+  [
+   "tfct-theme-parks",
+   "Theme Parks",
+   "travel-flights-cruises-and-theme-parks",
+   "Planning days at Disney World, Disneyland, Universal and other parks: tickets, park days, ride reservations and skip-the-line passes, crowd calendars, and kids' height limits.",
+   [
+    "disney",
+    "disneyland",
+    "universal",
+    "theme",
+    "park",
+    "parks",
+    "ride",
+    "rides",
+    "reservation",
+    "reservations",
+    "lightning",
+    "lane",
+    "crowd",
+    "crowds",
+    "tickets",
+    "character",
+    "kids"
+   ]
+  ],
+  [
+   "tfct-road-trips",
+   "RV Trips and EV Charging",
+   "travel-flights-cruises-and-theme-parks",
+   "Renting an RV, campgrounds with hookups and dump stations, and charging stops and range for an electric car.",
+   [
+    "rv",
+    "motorhome",
+    "camper",
+    "campground",
+    "campgrounds",
+    "hookup",
+    "hookups",
+    "electric",
+    "ev",
+    "charging",
+    "charger",
+    "range"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "tfct-flight-disruption-claim-writer",
+   "tfct-air-travel",
+   "Flight Delay and Lost Bag Claim Writer",
+   "Writes a claim to the airline for compensation, a refund or a lost or delayed checked bag, with the receipts and deadlines to include.",
+   "procedural",
+   [
+    [
+     "travel-flights-cruises-and-theme-parks-advocate",
+     "primary"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "tfct-flight-booking-planner",
+   "tfct-air-travel",
+   "Flight Booking Planner",
+   "Compares flight times, fares, layovers and baggage fees to pick a flight.",
+   "semantic",
+   [
+    [
+     "travel-flights-cruises-and-theme-parks-planner",
+     "primary"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-checker",
+     "checker"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-advocate",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "tfct-packing-list-builder",
+   "tfct-trip-prep",
+   "Packing List Builder",
+   "Builds a packing list for a trip by length, weather and activities, and checks what a carry-on may hold at airport security.",
+   "procedural",
+   [
+    [
+     "travel-flights-cruises-and-theme-parks-planner",
+     "primary"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-checker",
+     "checker"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-advocate",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "tfct-rail-pass-trip-planner",
+   "tfct-trip-prep",
+   "Rail Pass Trip Planner",
+   "Plans a multi-city trip abroad by train, and whether a rail pass such as the Japan Rail Pass pays off.",
+   "procedural",
+   [
+    [
+     "travel-flights-cruises-and-theme-parks-planner",
+     "primary"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-checker",
+     "checker"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-advocate",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "tfct-cruise-cabin-and-excursion-picker",
+   "tfct-cruises",
+   "Cruise Cabin and Shore Excursion Picker",
+   "Picks a cruise cabin type and location and the shore excursions worth booking at each port.",
+   "semantic",
+   [
+    [
+     "travel-flights-cruises-and-theme-parks-planner",
+     "primary"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-checker",
+     "checker"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-advocate",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "tfct-park-day-planner",
+   "tfct-theme-parks",
+   "Theme Park Day Planner",
+   "Plans park days, ride reservations and skip-the-line passes for a family, around crowds and kids' height limits.",
+   "procedural",
+   [
+    [
+     "travel-flights-cruises-and-theme-parks-planner",
+     "primary"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-checker",
+     "checker"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-advocate",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "tfct-rv-trip-planner",
+   "tfct-road-trips",
+   "RV Trip Planner",
+   "Plans an RV trip: rental, campgrounds with full hookups, dump stations and driving days.",
+   "procedural",
+   [
+    [
+     "travel-flights-cruises-and-theme-parks-planner",
+     "primary"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-checker",
+     "checker"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-advocate",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "tfct-ev-charging-trip-planner",
+   "tfct-road-trips",
+   "Electric Car Charging Planner",
+   "Plans charging stops, range and charging time for a trip in an electric car.",
+   "procedural",
+   [
+    [
+     "travel-flights-cruises-and-theme-parks-planner",
+     "primary"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-checker",
+     "checker"
+    ],
+    [
+     "travel-flights-cruises-and-theme-parks-advocate",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "travel-flights-cruises-and-theme-parks-planner": "Vacation Planner Agent",
+  "travel-flights-cruises-and-theme-parks-checker": "Travel Rules Checker Agent",
+  "travel-flights-cruises-and-theme-parks-advocate": "Traveler Rights Agent"
+ },
+ "mcp": [
+  [
+   "Expedia",
+   "21506a18-96ae-40d0-9a9d-1433e08a8bc4",
+   "Expedia connector: search flights and hotels with real-time prices and maps.",
+   [
+    "search_flights",
+    "search_hotels",
+    "get_hotel_pdp_offers"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "tfctairtravel": "flight flights airline airlines airfare fare delayed delay cancelled cancellation compensation refund rebook baggage bag luggage lost checked carry layover airport",
+  "tfcttripprep": "packing pack list suitcase passport visa insurance jet lag abroad international rail pass train trains japan europe eurail itinerary vacation trip",
+  "tfctcruises": "cruise cruises ship cabin balcony stateroom excursion excursions shore port ports seasick seasickness deck itinerary",
+  "tfctthemeparks": "disney disneyland universal theme park parks ride rides reservation reservations lightning lane crowd crowds tickets character kids",
+  "tfctroadtrips": "rv motorhome camper campground campgrounds hookup hookups electric ev charging charger range"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-005, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "z01",
+   "z02",
+   "z34",
+   "z35",
+   "z36",
+   "y33"
+  ],
+  "broadened": false,
+  "proposed_domain": "earth-environment-place",
+  "alternative_domain": "sports-games-recreation",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "Expedia": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Airline, cruise and park rules, fees and passenger rights change and differ by country and carrier, so confirm them with the carrier or official source before relying on them. Check passport and visa entry rules with the destination's government."
+ }
+}

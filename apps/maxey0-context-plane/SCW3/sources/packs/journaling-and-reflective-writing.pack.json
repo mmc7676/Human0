@@ -1,0 +1,214 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "journaling-and-reflective-writing",
+ "topic": {
+  "id": "journaling-and-reflective-writing",
+  "label": "Journaling and Reflective Writing",
+  "desc": "Keeping a personal journal: starting a daily journaling or gratitude habit, prompts for reflection, bullet journals and paper planners, and looking back over old entries."
+ },
+ "concepts": [
+  [
+   "jrnl-habit",
+   "Starting a Journaling Habit",
+   "journaling-and-reflective-writing",
+   "Starting and keeping a daily journal or diary: when and where to write, paper or an app, morning pages, writing every night before bed, and getting back to it after skipping days.",
+   [
+    "journal",
+    "journaling",
+    "journals",
+    "diary",
+    "daily",
+    "write",
+    "writing",
+    "entry",
+    "entries",
+    "nightly",
+    "bed",
+    "morning",
+    "pages",
+    "notebook",
+    "habit",
+    "start",
+    "every",
+    "night"
+   ]
+  ],
+  [
+   "jrnl-prompts",
+   "Gratitude and Reflection Prompts",
+   "journaling-and-reflective-writing",
+   "Gratitude journaling and reflection prompts: three good things, questions for a hard day, end-of-year reviews and writing to work through feelings.",
+   [
+    "gratitude",
+    "grateful",
+    "prompts",
+    "prompt",
+    "reflection",
+    "reflect",
+    "reflective",
+    "feelings",
+    "emotions",
+    "thankful",
+    "review",
+    "journal",
+    "journaling"
+   ]
+  ],
+  [
+   "jrnl-bullet-journals",
+   "Bullet Journals and Planners",
+   "journaling-and-reflective-writing",
+   "Bullet journals, habit trackers and paper planners: keys and spreads, monthly logs, mood trackers and doodles.",
+   [
+    "bullet",
+    "bujo",
+    "spreads",
+    "spread",
+    "tracker",
+    "trackers",
+    "planner",
+    "planners",
+    "mood",
+    "doodle",
+    "doodles",
+    "dotted",
+    "monthly",
+    "journal"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "jrnl-journaling-starter",
+   "jrnl-habit",
+   "Journaling Habit Starter",
+   "Picks a format, a place and a few minutes a day to start a journal, and ways to keep going after missed days.",
+   "procedural",
+   [
+    [
+     "journaling-and-reflective-writing-coach",
+     "primary"
+    ],
+    [
+     "journaling-and-reflective-writing-checker",
+     "checker"
+    ],
+    [
+     "journaling-and-reflective-writing-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "jrnl-gratitude-prompt-writer",
+   "jrnl-prompts",
+   "Gratitude Prompt Writer",
+   "Writes gratitude and reflection journal prompts for a day, a week or a hard moment.",
+   "procedural",
+   [
+    [
+     "journaling-and-reflective-writing-coach",
+     "primary"
+    ],
+    [
+     "journaling-and-reflective-writing-checker",
+     "checker"
+    ],
+    [
+     "journaling-and-reflective-writing-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "jrnl-year-in-review-guide",
+   "jrnl-prompts",
+   "Year in Review Journal Guide",
+   "Leads an end-of-year look back with questions on what went well and what to change.",
+   "semantic",
+   [
+    [
+     "journaling-and-reflective-writing-checker",
+     "primary"
+    ],
+    [
+     "journaling-and-reflective-writing-coach",
+     "checker"
+    ],
+    [
+     "journaling-and-reflective-writing-planner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "jrnl-bullet-journal-spread-designer",
+   "jrnl-bullet-journals",
+   "Bullet Journal Spread Designer",
+   "Designs bullet journal spreads: a monthly log, a habit tracker or a mood tracker.",
+   "procedural",
+   [
+    [
+     "journaling-and-reflective-writing-planner",
+     "primary"
+    ],
+    [
+     "journaling-and-reflective-writing-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "journaling-and-reflective-writing-coach": "Journaling Coach Agent",
+  "journaling-and-reflective-writing-checker": "Prompt and Privacy Checker Agent",
+  "journaling-and-reflective-writing-planner": "Bullet Journal Agent"
+ },
+ "mcp": [
+  [
+   "solstone",
+   "6af8b52b-d60e-4b61-8403-d8931590921e",
+   "solstone connector: lets Claude work from a person's solstone journal (people, projects and conversations), kept on their own computer.",
+   [
+    "fetch",
+    "get_activity_sources",
+    "get_entity",
+    "get_transcript",
+    "get_week",
+    "list_activities",
+    "list_entities",
+    "list_facets"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "jrnlhabit": "journal journaling journals diary daily write writing entry entries nightly bed morning pages notebook habit start every night",
+  "jrnlprompts": "gratitude grateful prompts prompt reflection reflect reflective feelings emotions thankful review journal journaling",
+  "jrnlbulletjournals": "bullet bujo spreads spread tracker trackers planner planners mood doodle doodles dotted monthly journal"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-008, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "a06",
+   "w10",
+   "z31"
+  ],
+  "broadened": false,
+  "proposed_domain": "languages-communication",
+  "alternative_domain": "life-health-mind",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "solstone": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. A journal is private: keep it where only you can read it, and share entries only by choice."
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "moving-house-and-relocation",
+  "label": "Moving House and Relocation",
+  "desc": "Moving House and Relocation: Movers, Trucks and Moving Quotes, Long Distance and Cross-Country Moves and Utilities and Internet at the New Place."
+ },
+ "concepts": [
+  {
+   "id": "mvhr-long-distance",
+   "label": "Long Distance and Cross-Country Moves",
+   "desc": "Moving across the country or to another state: portable moving containers such as pods, shipping a car, and timing the drive with pets and kids.",
+   "keywords": [
+    "long",
+    "distance",
+    "cross",
+    "country",
+    "pod",
+    "pods",
+    "container",
+    "containers",
+    "portable",
+    "shipper",
+    "car",
+    "moving",
+    "interstate"
+   ],
+   "topic": "moving-house-and-relocation",
+   "source": "moving-house-and-relocation",
+   "source_topic": "moving-house-and-relocation",
+   "related": []
+  },
+  {
+   "id": "mvhr-movers",
+   "label": "Movers, Trucks and Moving Quotes",
+   "desc": "Getting moving quotes and choosing full-service movers, labor-only help or a rental truck, and avoiding moving scams.",
+   "keywords": [
+    "movers",
+    "mover",
+    "moving",
+    "quote",
+    "quotes",
+    "estimate",
+    "truck",
+    "rent",
+    "rental",
+    "uhaul",
+    "labor",
+    "scam",
+    "scams",
+    "hire",
+    "bedroom",
+    "company"
+   ],
+   "topic": "moving-house-and-relocation",
+   "source": "moving-house-and-relocation",
+   "source_topic": "moving-house-and-relocation",
+   "related": []
+  },
+  {
+   "id": "mvhr-utilities",
+   "label": "Utilities and Internet at the New Place",
+   "desc": "Starting electricity, gas, water and internet at the new home, moving service dates, and stopping them at the old one.",
+   "keywords": [
+    "utilities",
+    "electricity",
+    "electric",
+    "gas",
+    "water",
+    "internet",
+    "stop",
+    "new",
+    "old",
+    "moving",
+    "provider"
+   ],
+   "topic": "moving-house-and-relocation",
+   "source": "moving-house-and-relocation",
+   "source_topic": "moving-house-and-relocation",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "mvhr-cross-country-move-planner",
+   "concept": "mvhr-long-distance",
+   "label": "Cross-Country Move Planner",
+   "desc": "Plans a long distance move by pod, truck or movers, with dates for the car shipper and the drive.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2030",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2031",
+     "role": "checker"
+    }
+   ],
+   "source": "moving-house-and-relocation"
+  },
+  {
+   "id": "mvhr-mover-scam-checker",
+   "concept": "mvhr-movers",
+   "label": "Moving Company Scam Spotter",
+   "desc": "Looks for warning signs in a moving company, from no registration number to a big deposit, before you sign.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2031",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2032",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2030",
+     "role": "support"
+    }
+   ],
+   "source": "moving-house-and-relocation"
+  },
+  {
+   "id": "mvhr-moving-quote-comparer",
+   "concept": "mvhr-movers",
+   "label": "Moving Quote Comparer",
+   "desc": "Compares moving quotes from movers, labor-only crews and a rental truck, with the true cost of each.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2032",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2031",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2030",
+     "role": "support"
+    }
+   ],
+   "source": "moving-house-and-relocation"
+  },
+  {
+   "id": "mvhr-utility-transfer-checklist",
+   "concept": "mvhr-utilities",
+   "label": "Utility Transfer Checklist",
+   "desc": "Lists the utilities and services to start at the new home and stop at the old one, with dates.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2031",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2032",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2030",
+     "role": "support"
+    }
+   ],
+   "source": "moving-house-and-relocation"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2030",
+   "name": "Long Distance Move Agent",
+   "legacy_key": "moving-house-and-relocation-logistics",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2031",
+   "name": "Mover and Quote Checker Agent",
+   "legacy_key": "moving-house-and-relocation-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2032",
+   "name": "Moving Planner Agent",
+   "legacy_key": "moving-house-and-relocation-mover",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "mvhrmovers": "movers mover moving quote quotes estimate truck rent rental uhaul labor scam scams hire bedroom company",
+  "mvhrlongdistance": "long distance cross country pod pods container containers portable shipper car moving interstate",
+  "mvhrutilities": "utilities electricity electric gas water internet stop new old moving provider"
+ },
+ "sources": [
+  "moving-house-and-relocation"
+ ]
+}

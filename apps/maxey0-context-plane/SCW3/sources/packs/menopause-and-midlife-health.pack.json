@@ -1,0 +1,170 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "menopause-and-midlife-health",
+ "topic": {
+  "id": "menopause-and-midlife-health",
+  "label": "Menopause and Midlife Health",
+  "desc": "Health in midlife: perimenopause and menopause symptoms like hot flashes and night sweats, treatment options to discuss with a doctor, and habits and screenings after 40."
+ },
+ "concepts": [
+  [
+   "mmlh-symptoms",
+   "Perimenopause and Menopause Symptoms",
+   "menopause-and-midlife-health",
+   "Hot flashes and night sweats, irregular periods, trouble sleeping, mood changes and brain fog in perimenopause and menopause.",
+   [
+    "menopause",
+    "perimenopause",
+    "menopausal",
+    "hot",
+    "flashes",
+    "flash",
+    "sweats",
+    "periods",
+    "irregular",
+    "fog"
+   ]
+  ],
+  [
+   "mmlh-treatment",
+   "Treatment Options and Doctor Visits",
+   "menopause-and-midlife-health",
+   "Hormone therapy and non-hormonal options, questions for a gynecologist, and tests like bone density.",
+   [
+    "hormone",
+    "hormones",
+    "hrt",
+    "estrogen",
+    "gynecologist",
+    "obgyn",
+    "density"
+   ]
+  ],
+  [
+   "mmlh-midlife",
+   "Midlife Health Habits",
+   "menopause-and-midlife-health",
+   "Strength training for bones, heart health, sleep and the screenings that start in your 40s and 50s.",
+   [
+    "midlife",
+    "screening",
+    "screenings",
+    "bones",
+    "heart",
+    "40s",
+    "50s"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "mmlh-menopause-symptom-guide",
+   "mmlh-symptoms",
+   "Menopause Symptom Guide",
+   "Explains perimenopause and menopause symptoms like hot flashes and night sweats, and what eases them.",
+   "semantic",
+   [
+    [
+     "menopause-and-midlife-health-guide",
+     "primary"
+    ],
+    [
+     "menopause-and-midlife-health-checker",
+     "checker"
+    ],
+    [
+     "menopause-and-midlife-health-habits",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "mmlh-menopause-visit-prep",
+   "mmlh-treatment",
+   "Menopause Doctor Visit Prep",
+   "Lists questions about hormone therapy and other options, and tests like bone density, to bring to a doctor.",
+   "procedural",
+   [
+    [
+     "menopause-and-midlife-health-checker",
+     "primary"
+    ],
+    [
+     "menopause-and-midlife-health-guide",
+     "checker"
+    ],
+    [
+     "menopause-and-midlife-health-habits",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "mmlh-midlife-health-checklist",
+   "mmlh-midlife",
+   "Midlife Health Checklist",
+   "Lists habits and screenings for midlife health, from strength training for bones to sleep.",
+   "procedural",
+   [
+    [
+     "menopause-and-midlife-health-habits",
+     "primary"
+    ],
+    [
+     "menopause-and-midlife-health-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "menopause-and-midlife-health-guide": "Midlife Health Guide Agent",
+  "menopause-and-midlife-health-checker": "Doctor Visit Checker Agent",
+  "menopause-and-midlife-health-habits": "Midlife Habits Agent"
+ },
+ "mcp": [
+  [
+   "Flexpa",
+   "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "Flexpa connector: a person's own health records from doctors' offices and health insurance in one place, to bring to a menopause visit.",
+   [
+    "fhir_read",
+    "find_in_record",
+    "get_allergies",
+    "get_care_team",
+    "get_claims",
+    "get_coverage",
+    "get_document_content",
+    "get_documents"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "mmlhsymptoms": "menopause perimenopause menopausal hot flashes flash sweats periods irregular fog",
+  "mmlhtreatment": "hormone hormones hrt estrogen gynecologist obgyn density",
+  "mmlhmidlife": "midlife screening screenings bones heart 40s 50s"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-009, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "j57"
+  ],
+  "broadened": false,
+  "proposed_domain": "life-health-mind",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "Flexpa": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Not medical advice. Talk with a doctor before starting hormones or supplements, and see one for very heavy bleeding or any bleeding after menopause."
+ }
+}

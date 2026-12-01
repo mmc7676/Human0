@@ -1,0 +1,156 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "off-roading-karting-and-track-days",
+ "topic": {
+  "id": "off-roading-karting-and-track-days",
+  "label": "Off-Roading, Karting and Track Days",
+  "desc": "Driving for sport: first 4x4 trail drives and overlanding, autocross and track days in a street car, and go-kart racing for kids and adults."
+ },
+ "concepts": [
+  [
+   "orkt-off-road",
+   "Off-Roading and Overlanding",
+   "off-roading-karting-and-track-days",
+   "A first off-road trail drive in a 4x4: trail ratings, low range, airing down tires, recovery gear like a winch and traction boards, and overland camping rigs.",
+   [
+    "offroad",
+    "4x4",
+    "4wd",
+    "overland",
+    "overlanding",
+    "jeep",
+    "winch",
+    "traction",
+    "dunes",
+    "mud",
+    "airing",
+    "recovery"
+   ]
+  ],
+  [
+   "orkt-track-days",
+   "Track Days and Autocross",
+   "off-roading-karting-and-track-days",
+   "Autocross events and HPDE track days in a street car: tech inspection, brake fluid and pads, tires, a helmet and run groups.",
+   [
+    "autocross",
+    "hpde",
+    "racetrack",
+    "lap",
+    "laps",
+    "tech",
+    "brake",
+    "brakes",
+    "track"
+   ]
+  ],
+  [
+   "orkt-karting",
+   "Go-Karts and Karting Leagues",
+   "off-roading-karting-and-track-days",
+   "Rental karting, youth and adult karting leagues, arrive-and-drive series, buying a used kart, and karting as a start in racing.",
+   [
+    "kart",
+    "karts",
+    "karting",
+    "gokart",
+    "league",
+    "leagues",
+    "racing"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "orkt-first-trail-drive-planner",
+   "orkt-off-road",
+   "First Off-Road Trail Planner",
+   "Plans a first 4x4 off-road trail drive: trail ratings, airing down, recovery gear and going with a second vehicle.",
+   "procedural",
+   [
+    [
+     "off-roading-karting-and-track-days-driver",
+     "primary"
+    ],
+    [
+     "off-roading-karting-and-track-days-checker",
+     "checker"
+    ],
+    [
+     "off-roading-karting-and-track-days-karting",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "orkt-track-day-prep-guide",
+   "orkt-track-days",
+   "Track Day and Autocross Prep",
+   "Gets a street car and driver ready for a first autocross or track day: tech inspection, brakes, tires and a helmet.",
+   "procedural",
+   [
+    [
+     "off-roading-karting-and-track-days-checker",
+     "primary"
+    ],
+    [
+     "off-roading-karting-and-track-days-driver",
+     "checker"
+    ],
+    [
+     "off-roading-karting-and-track-days-karting",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "orkt-karting-league-finder",
+   "orkt-karting",
+   "Karting League Finder",
+   "Finds rental karting and youth or adult karting leagues, and what a first season costs.",
+   "procedural",
+   [
+    [
+     "off-roading-karting-and-track-days-karting",
+     "primary"
+    ],
+    [
+     "off-roading-karting-and-track-days-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "off-roading-karting-and-track-days-driver": "Off-Road and Track Agent",
+  "off-roading-karting-and-track-days-checker": "Vehicle Safety Checker Agent",
+  "off-roading-karting-and-track-days-karting": "Karting Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "orktoffroad": "offroad 4x4 4wd overland overlanding jeep winch traction dunes mud airing recovery",
+  "orkttrackdays": "autocross hpde racetrack lap laps tech brake brakes track",
+  "orktkarting": "kart karts karting gokart league leagues racing"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-009, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "j19",
+   "j52",
+   "j53"
+  ],
+  "broadened": false,
+  "proposed_domain": "sports-games-recreation",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Wear an approved helmet where required, drive trails with a second vehicle, and follow each event's tech and safety rules."
+ }
+}

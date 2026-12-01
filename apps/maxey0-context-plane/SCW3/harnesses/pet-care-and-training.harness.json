@@ -1,0 +1,380 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "pet-care-and-training",
+  "label": "Pet Care and Training",
+  "desc": "Pet Care and Training: Dog Training and Behavior, Cat Care and Behavior, Vaccines and Vet Care, Adopting and Bringing Home a Pet and Feeding, Grooming and Daily Care."
+ },
+ "concepts": [
+  {
+   "id": "petc-adoption",
+   "label": "Adopting and Bringing Home a Pet",
+   "desc": "Choosing a breed or rescue, shelter adoption questions, supplies, pet-proofing and the first weeks at home.",
+   "keywords": [
+    "adopt",
+    "adopting",
+    "rescue",
+    "shelter",
+    "breed",
+    "supplies",
+    "first",
+    "new",
+    "pet",
+    "proofing"
+   ],
+   "topic": "pet-care-and-training",
+   "source": "pet-care-and-training",
+   "source_topic": "pet-care-and-training",
+   "related": []
+  },
+  {
+   "id": "petc-cat-care",
+   "label": "Cat Care and Behavior",
+   "desc": "Litter box problems, scratching, introducing cats, play and enrichment, and indoor cat care.",
+   "keywords": [
+    "cat",
+    "kitten",
+    "litter",
+    "box",
+    "scratching",
+    "indoor",
+    "enrichment",
+    "hiding",
+    "spraying"
+   ],
+   "topic": "pet-care-and-training",
+   "source": "pet-care-and-training",
+   "source_topic": "pet-care-and-training",
+   "related": []
+  },
+  {
+   "id": "petc-daily-care",
+   "label": "Feeding, Grooming and Daily Care",
+   "desc": "Food and portions, foods that are toxic to pets, grooming, nail trims, exercise and pet sitters.",
+   "keywords": [
+    "food",
+    "feeding",
+    "portion",
+    "toxic",
+    "grooming",
+    "nails",
+    "bath",
+    "walk",
+    "exercise",
+    "sitter",
+    "boarding"
+   ],
+   "topic": "pet-care-and-training",
+   "source": "pet-care-and-training",
+   "source_topic": "pet-care-and-training",
+   "related": []
+  },
+  {
+   "id": "petc-dog-training",
+   "label": "Dog Training and Behavior",
+   "desc": "House training, crate training, leash pulling, barking, jumping on guests, recall and puppy socialization with positive reinforcement.",
+   "keywords": [
+    "dog",
+    "puppy",
+    "train",
+    "training",
+    "barking",
+    "barks",
+    "leash",
+    "crate",
+    "house",
+    "potty",
+    "recall",
+    "jumping",
+    "guests",
+    "behavior",
+    "treats",
+    "bite",
+    "biting",
+    "bites",
+    "nipping",
+    "chewing",
+    "chew",
+    "play",
+    "hands",
+    "pulling",
+    "alone",
+    "separation",
+    "anxiety"
+   ],
+   "topic": "pet-care-and-training",
+   "source": "pet-care-and-training",
+   "source_topic": "pet-care-and-training",
+   "related": []
+  },
+  {
+   "id": "petc-vet-care",
+   "label": "Vaccines and Vet Care",
+   "desc": "Puppy and kitten vaccine schedules, spay and neuter, flea, tick and heartworm prevention, dental care and when to see a vet.",
+   "keywords": [
+    "vet",
+    "vaccine",
+    "vaccines",
+    "shots",
+    "spay",
+    "neuter",
+    "flea",
+    "tick",
+    "heartworm",
+    "checkup",
+    "sick"
+   ],
+   "topic": "pet-care-and-training",
+   "source": "pet-care-and-training",
+   "source_topic": "pet-care-and-training",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "petc-adoption-checklist",
+   "concept": "petc-adoption",
+   "label": "Rescue Adoption Checklist",
+   "desc": "Lists what to ask and check before adopting a rescue dog or cat, and the supplies and pet-proofing for its first week.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2062",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2063",
+     "role": "checker"
+    }
+   ],
+   "source": "pet-care-and-training"
+  },
+  {
+   "id": "petc-breed-fit-advisor",
+   "concept": "petc-adoption",
+   "label": "Pet and Breed Fit Advisor",
+   "desc": "Matches a pet or breed to a home, schedule, space and activity level.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2062",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2063",
+     "role": "checker"
+    }
+   ],
+   "source": "pet-care-and-training"
+  },
+  {
+   "id": "petc-cat-introduction-planner",
+   "concept": "petc-cat-care",
+   "label": "Cat Introduction Planner",
+   "desc": "Plans introducing a new cat or kitten to a home with other pets, step by step.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2062",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2063",
+     "role": "checker"
+    }
+   ],
+   "source": "pet-care-and-training"
+  },
+  {
+   "id": "petc-litter-box-troubleshooter",
+   "concept": "petc-cat-care",
+   "label": "Litter Box Problem Troubleshooter",
+   "desc": "Finds why a cat stopped using the litter box, such as box, litter, location, stress or a health problem that needs a vet.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2062",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2063",
+     "role": "checker"
+    }
+   ],
+   "source": "pet-care-and-training"
+  },
+  {
+   "id": "petc-feeding-planner",
+   "concept": "petc-daily-care",
+   "label": "Pet Feeding Planner",
+   "desc": "Sets portions and a feeding schedule by age, weight and activity, and lists foods that are toxic to dogs and cats.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2062",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2063",
+     "role": "checker"
+    }
+   ],
+   "source": "pet-care-and-training"
+  },
+  {
+   "id": "petc-grooming-guide",
+   "concept": "petc-daily-care",
+   "label": "Grooming and Nail Trim Guide",
+   "desc": "Explains brushing, bathing and nail trims at home by coat type.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2062",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2063",
+     "role": "checker"
+    }
+   ],
+   "source": "pet-care-and-training"
+  },
+  {
+   "id": "petc-dog-behavior-trainer",
+   "concept": "petc-dog-training",
+   "label": "Dog Behavior Training Planner",
+   "desc": "Plans positive-reinforcement training for a dog that barks at the door, jumps on guests, pulls on the leash or will not come when called.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2062",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2063",
+     "role": "checker"
+    }
+   ],
+   "source": "pet-care-and-training"
+  },
+  {
+   "id": "petc-puppy-biting-fixer",
+   "concept": "petc-dog-training",
+   "label": "Puppy Biting and Chewing Fixer",
+   "desc": "Stops a puppy biting hands and clothes during play, nipping and chewing shoes or furniture, with bite inhibition, chew toys to redirect to and calm play rules.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2062",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2063",
+     "role": "checker"
+    }
+   ],
+   "source": "pet-care-and-training"
+  },
+  {
+   "id": "petc-puppy-starter-plan",
+   "concept": "petc-dog-training",
+   "label": "Puppy House and Crate Training Plan",
+   "desc": "Plans house training, crate training and early socialization for a new puppy, week by week.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2062",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2063",
+     "role": "checker"
+    }
+   ],
+   "source": "pet-care-and-training"
+  },
+  {
+   "id": "petc-separation-anxiety-planner",
+   "concept": "petc-dog-training",
+   "label": "Separation Anxiety Planner",
+   "desc": "Helps a dog that barks, cries or destroys things when left alone, with gradual alone-time training and a calm departure routine.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2062",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2063",
+     "role": "checker"
+    }
+   ],
+   "source": "pet-care-and-training"
+  },
+  {
+   "id": "petc-vaccine-schedule-explainer",
+   "concept": "petc-vet-care",
+   "label": "Puppy and Kitten Vaccine Schedule Explainer",
+   "desc": "Explains the usual vaccines and vet visits in a puppy's or kitten's first year, and what to ask the vet.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2062",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2063",
+     "role": "checker"
+    }
+   ],
+   "source": "pet-care-and-training"
+  },
+  {
+   "id": "petc-vet-visit-triage",
+   "concept": "petc-vet-care",
+   "label": "When to Call the Vet Guide",
+   "desc": "Separates signs that need a vet today from ones that can wait for a regular visit.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2063",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2062",
+     "role": "checker"
+    }
+   ],
+   "source": "pet-care-and-training"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2062",
+   "name": "Pet Care and Training Agent",
+   "legacy_key": "pet-care-and-training-trainer",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2063",
+   "name": "Pet Safety Checker Agent",
+   "legacy_key": "pet-care-and-training-checker",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "petcdogtraining": "dog puppy train training barking barks leash crate house potty recall jumping guests behavior treats bite biting bites nipping chewing chew play hands pulling alone separation anxiety",
+  "petccatcare": "cat kitten litter box scratching indoor enrichment hiding spraying",
+  "petcvetcare": "vet vaccine vaccines shots spay neuter flea tick heartworm checkup sick",
+  "petcadoption": "adopt adopting rescue shelter breed supplies first new pet proofing",
+  "petcdailycare": "food feeding portion toxic grooming nails bath walk exercise sitter boarding"
+ },
+ "sources": [
+  "pet-care-and-training"
+ ]
+}

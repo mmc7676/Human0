@@ -1,0 +1,300 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "geospatial-file-formats-and-map-exports",
+ "topic": {
+  "id": "geospatial-file-formats-and-map-exports",
+  "label": "Geospatial File Formats and Map Exports",
+  "desc": "Moving places between tools: KML and KMZ, GeoJSON, Shapefile, GPX and CSV point files, placemark styles and icons, geocoding address lists, and validating an export in Google Earth or a GIS."
+ },
+ "concepts": [
+  [
+   "geof-kml",
+   "KML and KMZ Files",
+   "geospatial-file-formats-and-map-exports",
+   "KML placemarks, folders, styles and icons for Google Earth, packed as KMZ.",
+   [
+    "kml",
+    "kmz",
+    "placemark",
+    "google",
+    "earth",
+    "icon"
+   ]
+  ],
+  [
+   "geof-geojson",
+   "GeoJSON and Shapefiles",
+   "geospatial-file-formats-and-map-exports",
+   "GeoJSON FeatureCollections, Shapefile components, attributes and coordinate reference systems.",
+   [
+    "geojson",
+    "shapefile",
+    "feature",
+    "collection",
+    "attribute",
+    "crs",
+    "projection",
+    "reproject",
+    "wgs84",
+    "utm"
+   ]
+  ],
+  [
+   "geof-points-tracks",
+   "CSV Points, GPX Tracks and Geocoded Lists",
+   "geospatial-file-formats-and-map-exports",
+   "Latitude and longitude columns, geocoding address lists, and GPX routes, tracks and waypoints.",
+   [
+    "csv",
+    "latitude",
+    "longitude",
+    "gpx",
+    "waypoint",
+    "geocode",
+    "hike",
+    "track",
+    "route",
+    "share"
+   ]
+  ],
+  [
+   "geof-validation",
+   "Export Validation and Viewers",
+   "geospatial-file-formats-and-map-exports",
+   "Schema checks and opening an export in a viewer to confirm every point lands in the right place.",
+   [
+    "validate",
+    "schema",
+    "viewer",
+    "check",
+    "export",
+    "points"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "geof-kml-placemark-exporter",
+   "geof-kml",
+   "KML Placemark Exporter",
+   "Exports a set of store or site locations as a KML file with names, descriptions and custom placemark icons.",
+   "procedural",
+   [
+    [
+     "geospatial-file-formats-and-map-exports-gis",
+     "primary"
+    ],
+    [
+     "geospatial-file-formats-and-map-exports-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "geof-kml-style-builder",
+   "geof-kml",
+   "KML Style Builder",
+   "Builds shared KML styles and icon references and packs the icons into a KMZ.",
+   "procedural",
+   [
+    [
+     "geospatial-file-formats-and-map-exports-gis",
+     "primary"
+    ],
+    [
+     "geospatial-file-formats-and-map-exports-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "geof-geojson-builder",
+   "geof-geojson",
+   "GeoJSON Feature Builder",
+   "Builds a valid GeoJSON FeatureCollection from rows with coordinates and properties.",
+   "procedural",
+   [
+    [
+     "geospatial-file-formats-and-map-exports-gis",
+     "primary"
+    ],
+    [
+     "geospatial-file-formats-and-map-exports-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "geof-format-converter",
+   "geof-geojson",
+   "Shapefile, GeoJSON and KML Converter",
+   "Converts between Shapefile, GeoJSON and KML, keeping attributes and the coordinate reference system.",
+   "procedural",
+   [
+    [
+     "geospatial-file-formats-and-map-exports-gis",
+     "primary"
+    ],
+    [
+     "geospatial-file-formats-and-map-exports-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "geof-crs-reprojector",
+   "geof-geojson",
+   "Coordinate System Reprojector",
+   "Reprojects a layer between coordinate reference systems such as WGS84, Web Mercator, UTM or a state plane zone.",
+   "procedural",
+   [
+    [
+     "geospatial-file-formats-and-map-exports-gis",
+     "primary"
+    ],
+    [
+     "geospatial-file-formats-and-map-exports-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "geof-address-geocoder",
+   "geof-points-tracks",
+   "Address List Geocoder",
+   "Turns a list of addresses into latitude and longitude points ready for export.",
+   "procedural",
+   [
+    [
+     "geospatial-file-formats-and-map-exports-gis",
+     "primary"
+    ],
+    [
+     "geospatial-file-formats-and-map-exports-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "geof-gpx-writer",
+   "geof-points-tracks",
+   "GPX Track Writer",
+   "Writes routes, tracks and waypoints as GPX for GPS devices and apps.",
+   "procedural",
+   [
+    [
+     "geospatial-file-formats-and-map-exports-gis",
+     "primary"
+    ],
+    [
+     "geospatial-file-formats-and-map-exports-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "geof-track-map-sharer",
+   "geof-points-tracks",
+   "Track to Shareable Map",
+   "Turns a GPX or KML track from a hike, run or ride into a map that friends can open from a link.",
+   "procedural",
+   [
+    [
+     "geospatial-file-formats-and-map-exports-gis",
+     "primary"
+    ],
+    [
+     "geospatial-file-formats-and-map-exports-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "geof-export-validator",
+   "geof-validation",
+   "Map Export Validator",
+   "Checks a KML, GeoJSON or GPX file against its schema and opens it in a viewer to confirm every point lands in the right place.",
+   "procedural",
+   [
+    [
+     "geospatial-file-formats-and-map-exports-checker",
+     "primary"
+    ],
+    [
+     "geospatial-file-formats-and-map-exports-gis",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "geospatial-file-formats-and-map-exports-gis": "GIS Data Agent",
+  "geospatial-file-formats-and-map-exports-checker": "Map Export Checker Agent"
+ },
+ "mcp": [
+  [
+   "Felt Maps",
+   "9133bf4a-0a23-402b-8b04-bd0a400fd5f9",
+   "Felt connector: create maps, add and read layers, and analyze geospatial data.",
+   [
+    "create_map",
+    "get_map",
+    "update_map",
+    "list_maps",
+    "get_map_layers"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)"
+  ],
+  [
+   "GIS Cloud",
+   "f7caef2e-05b9-45f8-b9d5-a43ccc02881e",
+   "GIS Cloud connector: maps, layers, features, forms and reports for a GIS workflow.",
+   [
+    "create_map",
+    "create_layer",
+    "create_feature",
+    "bulk_update_features",
+    "add_table_columns"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)"
+  ],
+  [
+   "Mapbox MCP Server",
+   null,
+   "Mapbox location MCP server: forward and reverse geocoding, points of interest search, directions and isochrones.",
+   [],
+   "web-listed",
+   "https://github.com/mapbox/mcp-server (git ls-remote, 2026-11-27)"
+  ]
+ ],
+ "lexicon": {
+  "geofkml": "kml kmz placemark google earth icon",
+  "geofgeojson": "geojson shapefile feature collection attribute crs projection reproject wgs84 utm",
+  "geofpointstracks": "csv latitude longitude gpx waypoint geocode hike track route share",
+  "geofvalidation": "validate schema viewer check export points"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-001, 2026-11-27",
+  "broadened": "second pass after held-out routing checks (see gap-log.md)",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "t18"
+  ],
+  "proposed_domain": "earth-environment-place",
+  "mcp_checked_at": "2026-11-27",
+  "mcp_notes": {
+   "Felt Maps": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "GIS Cloud": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "Mapbox MCP Server": "https://github.com/mapbox/mcp-server (git ls-remote, 2026-11-27)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action."
+ }
+}

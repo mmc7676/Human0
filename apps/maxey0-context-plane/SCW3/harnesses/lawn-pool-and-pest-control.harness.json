@@ -1,0 +1,332 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "lawn-pool-and-pest-control",
+  "label": "Lawn, Pool and Pest Control",
+  "desc": "Lawn, Pool and Pest Control: Lawn Care, Sprinklers and Watering, Pool and Hot Tub Care and Household Pests."
+ },
+ "concepts": [
+  {
+   "id": "lppc-household-pests",
+   "label": "Household Pests",
+   "desc": "Getting rid of ants, cockroaches, mice, rats, fruit flies and bed bugs, with baits, traps, sealing entry points and low-toxicity options, and when to call a pro.",
+   "keywords": [
+    "pest",
+    "pests",
+    "ants",
+    "ant",
+    "roach",
+    "roaches",
+    "cockroach",
+    "mice",
+    "mouse",
+    "rat",
+    "rats",
+    "rodent",
+    "flies",
+    "bed",
+    "bugs",
+    "termites",
+    "trap",
+    "traps",
+    "bait",
+    "exterminator",
+    "chemicals",
+    "kitchen",
+    "garage"
+   ],
+   "topic": "lawn-pool-and-pest-control",
+   "source": "lawn-pool-and-pest-control",
+   "source_topic": "lawn-pool-and-pest-control",
+   "related": []
+  },
+  {
+   "id": "lppc-lawn",
+   "label": "Lawn Care",
+   "desc": "Mowing, fertilizing, overseeding and fixing brown or bare patches, grub and heat damage, and choosing grass for your climate.",
+   "keywords": [
+    "lawn",
+    "lawns",
+    "grass",
+    "mow",
+    "mowing",
+    "fertilize",
+    "fertilizer",
+    "overseed",
+    "seed",
+    "sod",
+    "patch",
+    "patches",
+    "bare",
+    "brown",
+    "yellow",
+    "grub",
+    "grubs",
+    "weeds",
+    "moss",
+    "shade",
+    "shady",
+    "yard",
+    "aerate",
+    "turf"
+   ],
+   "topic": "lawn-pool-and-pest-control",
+   "source": "lawn-pool-and-pest-control",
+   "source_topic": "lawn-pool-and-pest-control",
+   "related": [
+    "gdpc-lawn-yard"
+   ]
+  },
+  {
+   "id": "lppc-pool",
+   "label": "Pool and Hot Tub Care",
+   "desc": "Pool and hot tub water: chlorine, pH and alkalinity, shocking, cloudy or green water, filters and pumps, and opening and closing for the season.",
+   "keywords": [
+    "pool",
+    "pools",
+    "hot",
+    "tub",
+    "spa",
+    "chlorine",
+    "ph",
+    "alkalinity",
+    "shock",
+    "cloudy",
+    "green",
+    "algae",
+    "filter",
+    "pump",
+    "skimmer",
+    "balance",
+    "chemicals"
+   ],
+   "topic": "lawn-pool-and-pest-control",
+   "source": "lawn-pool-and-pest-control",
+   "source_topic": "lawn-pool-and-pest-control",
+   "related": []
+  },
+  {
+   "id": "lppc-watering",
+   "label": "Sprinklers and Watering",
+   "desc": "Watering schedules, sprinkler and drip systems, and watering in summer heat and drought limits.",
+   "keywords": [
+    "water",
+    "watering",
+    "sprinkler",
+    "sprinklers",
+    "irrigation",
+    "drip",
+    "timer",
+    "schedule",
+    "drought",
+    "heat",
+    "summer"
+   ],
+   "topic": "lawn-pool-and-pest-control",
+   "source": "lawn-pool-and-pest-control",
+   "source_topic": "lawn-pool-and-pest-control",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "lppc-pest-pro-finder",
+   "concept": "lppc-household-pests",
+   "label": "Pest Control Pro Finder",
+   "desc": "Lists what to ask and compare when hiring a pest control company.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2008",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2009",
+     "role": "checker"
+    }
+   ],
+   "source": "lawn-pool-and-pest-control"
+  },
+  {
+   "id": "lppc-pest-removal-plan",
+   "concept": "lppc-household-pests",
+   "label": "Pest Removal Plan",
+   "desc": "Identifies the pest, such as ants, mice or roaches in the house or garage, and plans how to get it out and keep it out with traps, baits and sealing entry points, starting with low-toxicity options.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2008",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2009",
+     "role": "checker"
+    }
+   ],
+   "source": "lawn-pool-and-pest-control"
+  },
+  {
+   "id": "lppc-lawn-repair-planner",
+   "concept": "lppc-lawn",
+   "label": "Lawn Repair Planner",
+   "desc": "Finds why a lawn turns brown, bare or full of moss in shady spots and plans the fix: watering, seeding or sod, and the right time of year.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2010",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2009",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2008",
+     "role": "support"
+    }
+   ],
+   "source": "lawn-pool-and-pest-control"
+  },
+  {
+   "id": "lppc-pool-chemistry-balancer",
+   "concept": "lppc-pool",
+   "label": "Pool Chemistry Balancer",
+   "desc": "Reads test strip results and gives the order and amounts to balance chlorine, pH and alkalinity.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2009",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2010",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2008",
+     "role": "support"
+    }
+   ],
+   "source": "lawn-pool-and-pest-control"
+  },
+  {
+   "id": "lppc-pool-filter-cleaning-guide",
+   "concept": "lppc-pool",
+   "label": "Pool Filter Cleaning Guide",
+   "desc": "Cleans or backwashes sand, cartridge and DE filters and checks the pump.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2010",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2009",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2008",
+     "role": "support"
+    }
+   ],
+   "source": "lawn-pool-and-pest-control"
+  },
+  {
+   "id": "lppc-watering-schedule-builder",
+   "concept": "lppc-watering",
+   "label": "Watering Schedule Builder",
+   "desc": "Sets a lawn and garden watering schedule from the weather, the soil and local limits.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2010",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2009",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2008",
+     "role": "support"
+    }
+   ],
+   "source": "lawn-pool-and-pest-control"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2008",
+   "name": "Pest Control Agent",
+   "legacy_key": "lawn-pool-and-pest-control-pest",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2009",
+   "name": "Chemical Safety Checker Agent",
+   "legacy_key": "lawn-pool-and-pest-control-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2010",
+   "name": "Yard Care Agent",
+   "legacy_key": "lawn-pool-and-pest-control-caretaker",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "111502a6-f2e8-45ee-bcf7-a7d325367723",
+   "name": "AccuWeather®",
+   "desc": "AccuWeather connector: hyper-local forecasts and government weather alerts.",
+   "tools": [
+    "widgets-gov-alert-map-claude",
+    "widgets-hourly-claude",
+    "widgets-daily-claude",
+    "widgets-current-claude"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "111502a6-f2e8-45ee-bcf7-a7d325367723",
+   "origins": [
+    "emergency-preparedness-and-disaster-readiness",
+    "fishing-boating-and-water-sports",
+    "lawn-pool-and-pest-control",
+    "rc-cars-kites-and-hobby-planes"
+   ]
+  },
+  {
+   "uuid": "e04f289f-19d6-413c-a3d2-7ff79a4dcb04",
+   "name": "Thumbtack",
+   "desc": "Thumbtack connector: find local home service pros, filter them and read their reviews.",
+   "tools": [
+    "Search_home_service_pros",
+    "filter_home_service_pros",
+    "get_reviews_for_pros",
+    "get_category_recommendations"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "e04f289f-19d6-413c-a3d2-7ff79a4dcb04",
+   "origins": [
+    "lawn-pool-and-pest-control"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "e04f289f-19d6-413c-a3d2-7ff79a4dcb04",
+  "111502a6-f2e8-45ee-bcf7-a7d325367723"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "lppclawn": "lawn lawns grass mow mowing fertilize fertilizer overseed seed sod patch patches bare brown yellow grub grubs weeds moss shade shady yard aerate turf",
+  "lppcwatering": "water watering sprinkler sprinklers irrigation drip timer schedule drought heat summer",
+  "lppcpool": "pool pools hot tub spa chlorine ph alkalinity shock cloudy green algae filter pump skimmer balance chemicals",
+  "lppchouseholdpests": "pest pests ants ant roach roaches cockroach mice mouse rat rats rodent flies bed bugs termites trap traps bait exterminator chemicals kitchen garage"
+ },
+ "sources": [
+  "lawn-pool-and-pest-control"
+ ]
+}

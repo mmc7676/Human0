@@ -1,0 +1,338 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "engineering",
+ "topic": {
+  "id": "3d-printing-and-maker-electronics",
+  "label": "3D Printing and Maker Electronics",
+  "desc": "3D Printing and Maker Electronics: 3D Printer Setup and Calibration, Fixing Print Problems, Filaments and Materials, Modeling and Slicing and Arduino, Raspberry Pi and Hobby Electronics."
+ },
+ "concepts": [
+  {
+   "id": "mk3d-electronics",
+   "label": "Arduino, Raspberry Pi and Hobby Electronics",
+   "desc": "Microcontrollers, sensors, LEDs, breadboards, wiring, soldering and simple sketches and scripts.",
+   "keywords": [
+    "arduino",
+    "raspberry",
+    "pi",
+    "sensor",
+    "led",
+    "breadboard",
+    "wiring",
+    "solder",
+    "soldering",
+    "sketch",
+    "circuit",
+    "esp32",
+    "parts",
+    "project",
+    "moisture",
+    "motor",
+    "servo",
+    "battery",
+    "relay",
+    "kit"
+   ],
+   "topic": "3d-printing-and-maker-electronics",
+   "source": "3d-printing-and-maker-electronics",
+   "source_topic": "3d-printing-and-maker-electronics",
+   "related": []
+  },
+  {
+   "id": "mk3d-filaments",
+   "label": "Filaments and Materials",
+   "desc": "PLA, PETG, ABS, ASA and TPU: strength, heat, outdoor and UV resistance, food safety and storage.",
+   "keywords": [
+    "filament",
+    "pla",
+    "petg",
+    "abs",
+    "asa",
+    "tpu",
+    "material",
+    "outdoor",
+    "uv",
+    "strength",
+    "heat"
+   ],
+   "topic": "3d-printing-and-maker-electronics",
+   "source": "3d-printing-and-maker-electronics",
+   "source_topic": "3d-printing-and-maker-electronics",
+   "related": []
+  },
+  {
+   "id": "mk3d-modeling",
+   "label": "Modeling and Slicing",
+   "desc": "CAD with Tinkercad, Fusion or OpenSCAD, STL files, slicers such as Cura and PrusaSlicer, and replacement parts.",
+   "keywords": [
+    "cad",
+    "tinkercad",
+    "fusion",
+    "openscad",
+    "stl",
+    "slicer",
+    "cura",
+    "prusaslicer",
+    "model",
+    "bracket",
+    "replacement",
+    "part"
+   ],
+   "topic": "3d-printing-and-maker-electronics",
+   "source": "3d-printing-and-maker-electronics",
+   "source_topic": "3d-printing-and-maker-electronics",
+   "related": []
+  },
+  {
+   "id": "mk3d-print-problems",
+   "label": "Fixing Print Problems",
+   "desc": "Stringing, warping, layer shifts, under-extrusion, poor adhesion and failed supports.",
+   "keywords": [
+    "stringing",
+    "warping",
+    "adhesion",
+    "under",
+    "extrusion",
+    "layer",
+    "shift",
+    "supports",
+    "failed",
+    "clog"
+   ],
+   "topic": "3d-printing-and-maker-electronics",
+   "source": "3d-printing-and-maker-electronics",
+   "source_topic": "3d-printing-and-maker-electronics",
+   "related": []
+  },
+  {
+   "id": "mk3d-printer-setup",
+   "label": "3D Printer Setup and Calibration",
+   "desc": "Bed leveling, first layer, nozzle and bed temperature, e-steps and flow calibration.",
+   "keywords": [
+    "3d",
+    "printer",
+    "print",
+    "printing",
+    "bed",
+    "leveling",
+    "first",
+    "layer",
+    "nozzle",
+    "temperature",
+    "calibration"
+   ],
+   "topic": "3d-printing-and-maker-electronics",
+   "source": "3d-printing-and-maker-electronics",
+   "source_topic": "3d-printing-and-maker-electronics",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "mk3d-arduino-sketch-builder",
+   "concept": "mk3d-electronics",
+   "label": "Arduino Sketch Builder",
+   "desc": "Writes an Arduino or ESP32 sketch that reads a sensor such as temperature and drives an LED, buzzer or display, with the wiring.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1807",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1808",
+     "role": "checker"
+    }
+   ],
+   "source": "3d-printing-and-maker-electronics"
+  },
+  {
+   "id": "mk3d-parts-list-builder",
+   "concept": "mk3d-electronics",
+   "label": "Electronics Parts List Builder",
+   "desc": "Lists the board, sensors, wires, resistors, power supply and other parts needed to build an Arduino, ESP32 or Raspberry Pi project, such as a soil moisture sensor or a motion light.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1807",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1808",
+     "role": "checker"
+    }
+   ],
+   "source": "3d-printing-and-maker-electronics"
+  },
+  {
+   "id": "mk3d-pi-project-planner",
+   "concept": "mk3d-electronics",
+   "label": "Raspberry Pi Project Planner",
+   "desc": "Plans a Raspberry Pi project: parts, wiring, setup and the script to run.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1807",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1808",
+     "role": "checker"
+    }
+   ],
+   "source": "3d-printing-and-maker-electronics"
+  },
+  {
+   "id": "mk3d-filament-chooser",
+   "concept": "mk3d-filaments",
+   "label": "Filament Chooser",
+   "desc": "Picks a filament for a part by strength, flexibility, heat, outdoor and UV exposure, and the printer it runs on.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1807",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1808",
+     "role": "checker"
+    }
+   ],
+   "source": "3d-printing-and-maker-electronics"
+  },
+  {
+   "id": "mk3d-replacement-part-modeler",
+   "concept": "mk3d-modeling",
+   "label": "Replacement Part Modeler",
+   "desc": "Measures a broken bracket or part and models a replacement in Tinkercad, Fusion or OpenSCAD.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1807",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1808",
+     "role": "checker"
+    }
+   ],
+   "source": "3d-printing-and-maker-electronics"
+  },
+  {
+   "id": "mk3d-slicer-settings-advisor",
+   "concept": "mk3d-modeling",
+   "label": "Slicer Settings Advisor",
+   "desc": "Sets layer height, infill, walls and speed in Cura or PrusaSlicer for a part's job.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1807",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1808",
+     "role": "checker"
+    }
+   ],
+   "source": "3d-printing-and-maker-electronics"
+  },
+  {
+   "id": "mk3d-print-problem-fixer",
+   "concept": "mk3d-print-problems",
+   "label": "3D Print Problem Fixer",
+   "desc": "Finds and fixes stringing, warping, layer shifts, under-extrusion or poor bed adhesion from the symptoms.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1807",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1808",
+     "role": "checker"
+    }
+   ],
+   "source": "3d-printing-and-maker-electronics"
+  },
+  {
+   "id": "mk3d-support-strategy-planner",
+   "concept": "mk3d-print-problems",
+   "label": "Support and Orientation Planner",
+   "desc": "Picks print orientation and supports so a part prints cleanly and is strong where it needs to be.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1807",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1808",
+     "role": "checker"
+    }
+   ],
+   "source": "3d-printing-and-maker-electronics"
+  },
+  {
+   "id": "mk3d-printer-calibration-guide",
+   "concept": "mk3d-printer-setup",
+   "label": "3D Printer Calibration Guide",
+   "desc": "Walks through bed leveling, first-layer tuning, temperature towers and flow calibration on a home 3D printer.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1807",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1808",
+     "role": "checker"
+    }
+   ],
+   "source": "3d-printing-and-maker-electronics"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1807",
+   "name": "Maker Agent",
+   "legacy_key": "3d-printing-and-maker-electronics-maker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1808",
+   "name": "Build Checker Agent",
+   "legacy_key": "3d-printing-and-maker-electronics-checker",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Blender MCP",
+   "desc": "Blender MCP: control Blender for 3D modeling, scene construction and rendering of models and digital twin scenes.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/ahujasid/blender-mcp (git ls-remote, 2026-11-27)",
+   "id": "local:blender-mcp",
+   "origins": [
+    "3d-printing-and-maker-electronics",
+    "simulation"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:blender-mcp"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "mk3dprintersetup": "3d printer print printing bed leveling first layer nozzle temperature calibration",
+  "mk3dprintproblems": "stringing warping adhesion under extrusion layer shift supports failed clog",
+  "mk3dfilaments": "filament pla petg abs asa tpu material outdoor uv strength heat",
+  "mk3dmodeling": "cad tinkercad fusion openscad stl slicer cura prusaslicer model bracket replacement part",
+  "mk3delectronics": "arduino raspberry pi sensor led breadboard wiring solder soldering sketch circuit esp32 parts project moisture motor servo battery relay kit"
+ },
+ "sources": [
+  "3d-printing-and-maker-electronics"
+ ]
+}

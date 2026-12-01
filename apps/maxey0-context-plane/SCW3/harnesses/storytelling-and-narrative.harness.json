@@ -1,0 +1,267 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "languages-communication",
+ "topic": {
+  "id": "storytelling-and-narrative",
+  "label": "Storytelling and Narrative",
+  "desc": "Storytelling and Narrative: Story Structure and Arc, Narrator Voice and Point of View, System and Project Histories, Evidence-Labeled Narrative and Illustrated and Interactive Books."
+ },
+ "concepts": [
+  {
+   "id": "stn-evidence",
+   "label": "Evidence-Labeled Narrative",
+   "desc": "Keeping a story honest: each claim labeled as seen, derived or guessed, with its source, and the places the record is silent said plainly.",
+   "keywords": [
+    "evidence",
+    "provenance",
+    "citation",
+    "citations",
+    "source",
+    "sources",
+    "fact",
+    "claim",
+    "claims",
+    "derived",
+    "hypothesis",
+    "record",
+    "silent"
+   ],
+   "topic": "storytelling-and-narrative",
+   "source": "storytelling-and-narrative",
+   "source_topic": "storytelling-and-narrative",
+   "related": []
+  },
+  {
+   "id": "stn-structure",
+   "label": "Story Structure and Arc",
+   "desc": "Shaping a true story into an arc: eras, chapters, scenes, turning points, an opening that pulls the reader in and an ending that lands.",
+   "keywords": [
+    "story",
+    "arc",
+    "chapter",
+    "chapters",
+    "scene",
+    "turning",
+    "point",
+    "opening",
+    "ending",
+    "outline",
+    "plot",
+    "storytelling"
+   ],
+   "topic": "storytelling-and-narrative",
+   "source": "storytelling-and-narrative",
+   "source_topic": "storytelling-and-narrative",
+   "related": []
+  },
+  {
+   "id": "stn-system-history",
+   "label": "System and Project Histories",
+   "desc": "The life story of a software system, AI system or project, told era by era from commit history, version tags, changelogs, chats and design notes.",
+   "keywords": [
+    "history",
+    "biography",
+    "life",
+    "system",
+    "software",
+    "project",
+    "repo",
+    "commits",
+    "versions",
+    "changelog",
+    "origin",
+    "evolution",
+    "architecture"
+   ],
+   "topic": "storytelling-and-narrative",
+   "source": "storytelling-and-narrative",
+   "source_topic": "storytelling-and-narrative",
+   "related": []
+  },
+  {
+   "id": "stn-visual",
+   "label": "Illustrated and Interactive Books",
+   "desc": "Picture books and digital books that page like a book: illustrations, page turns, timelines, diagrams of how something grew, and data shown as part of the story.",
+   "keywords": [
+    "illustrated",
+    "picture",
+    "book",
+    "books",
+    "digital",
+    "interactive",
+    "page",
+    "pages",
+    "timeline",
+    "visualization",
+    "illustration",
+    "children"
+   ],
+   "topic": "storytelling-and-narrative",
+   "source": "storytelling-and-narrative",
+   "source_topic": "storytelling-and-narrative",
+   "related": []
+  },
+  {
+   "id": "stn-voice",
+   "label": "Narrator Voice and Point of View",
+   "desc": "Choosing who tells the story and how: first person, a persona or a product speaking for itself, tone, and keeping one voice from start to end.",
+   "keywords": [
+    "narrator",
+    "voice",
+    "first",
+    "person",
+    "persona",
+    "point",
+    "view",
+    "tone",
+    "perspective",
+    "itself",
+    "speaking"
+   ],
+   "topic": "storytelling-and-narrative",
+   "source": "storytelling-and-narrative",
+   "source_topic": "storytelling-and-narrative",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "stn-claim-labeler",
+   "concept": "stn-evidence",
+   "label": "Story Claim Labeler",
+   "desc": "Labels each claim in a true story as seen in a source, derived or a hypothesis, cites its source, and lists what the record does not show.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2131",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2132",
+     "role": "checker"
+    }
+   ],
+   "source": "storytelling-and-narrative"
+  },
+  {
+   "id": "stn-arc-outliner",
+   "concept": "stn-structure",
+   "label": "Story Arc Outliner",
+   "desc": "Turns a pile of events into a story outline: eras, chapters, the turning point of each, and what to leave out.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2133",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2131",
+     "role": "checker"
+    }
+   ],
+   "source": "storytelling-and-narrative"
+  },
+  {
+   "id": "stn-system-biography",
+   "concept": "stn-system-history",
+   "label": "System Biography Writer",
+   "desc": "Writes the dated life story of a software or AI system from its repos, version tags, chats and notes: what it was, what it became and what it almost became.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2132",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2131",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2133",
+     "role": "support"
+    }
+   ],
+   "source": "storytelling-and-narrative"
+  },
+  {
+   "id": "stn-digital-book-builder",
+   "concept": "stn-visual",
+   "label": "Interactive Digital Book Builder",
+   "desc": "Lays out a story as an illustrated digital book: chapter pages with page turns, a timeline and diagrams of how the subject grew.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2134",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2131",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2133",
+     "role": "support"
+    }
+   ],
+   "source": "storytelling-and-narrative"
+  },
+  {
+   "id": "stn-first-person-narrator",
+   "concept": "stn-voice",
+   "label": "First-Person Narrator Drafting",
+   "desc": "Drafts a story in the first-person voice of a person, product or system telling its own life, in a steady voice of its own.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2133",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2131",
+     "role": "checker"
+    }
+   ],
+   "source": "storytelling-and-narrative"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2131",
+   "name": "Story Fact Checker Agent",
+   "legacy_key": "storytelling-and-narrative-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2132",
+   "name": "System Historian Agent",
+   "legacy_key": "storytelling-and-narrative-historian",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2133",
+   "name": "Narrator Agent",
+   "legacy_key": "storytelling-and-narrative-narrator",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2134",
+   "name": "Book Designer Agent",
+   "legacy_key": "storytelling-and-narrative-designer",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "stnstructure": "story stories storytelling arc chapter chapters scene scenes plot outline turning point beginning ending narrative",
+  "stnvoice": "narrator narrate voice first person persona tone point view perspective itself own words memoir",
+  "stnsystemhistory": "history biography life story system software ai agent project repo repos commits versions changelog origin evolution became",
+  "stnevidence": "evidence provenance citation citations source sources fact facts claim claims derived hypothesis labeled record silent honest",
+  "stnvisual": "illustrated picture book books digital interactive page pages turn timeline visualization visualizations diagram children"
+ },
+ "sources": [
+  "storytelling-and-narrative"
+ ]
+}

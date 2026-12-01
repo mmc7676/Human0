@@ -1,0 +1,48 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "storytelling-and-narrative",
+ "topic": {
+  "id": "storytelling-and-narrative",
+  "label": "Storytelling and Narrative",
+  "desc": "Telling true stories well: story arcs and chapters, a narrator's voice and point of view, the life story of a software or AI system told from its repos and records, claims labeled with their evidence, and illustrated or interactive digital books with timelines."
+ },
+ "concepts": [
+  ["stn-structure", "Story Structure and Arc", "storytelling-and-narrative", "Shaping a true story into an arc: eras, chapters, scenes, turning points, an opening that pulls the reader in and an ending that lands.", ["story", "arc", "chapter", "chapters", "scene", "turning", "point", "opening", "ending", "outline", "plot", "storytelling"]],
+  ["stn-voice", "Narrator Voice and Point of View", "storytelling-and-narrative", "Choosing who tells the story and how: first person, a persona or a product speaking for itself, tone, and keeping one voice from start to end.", ["narrator", "voice", "first", "person", "persona", "point", "view", "tone", "perspective", "itself", "speaking"]],
+  ["stn-system-history", "System and Project Histories", "storytelling-and-narrative", "The life story of a software system, AI system or project, told era by era from commit history, version tags, changelogs, chats and design notes.", ["history", "biography", "life", "system", "software", "project", "repo", "commits", "versions", "changelog", "origin", "evolution", "architecture"]],
+  ["stn-evidence", "Evidence-Labeled Narrative", "storytelling-and-narrative", "Keeping a story honest: each claim labeled as seen, derived or guessed, with its source, and the places the record is silent said plainly.", ["evidence", "provenance", "citation", "citations", "source", "sources", "fact", "claim", "claims", "derived", "hypothesis", "record", "silent"]],
+  ["stn-visual", "Illustrated and Interactive Books", "storytelling-and-narrative", "Picture books and digital books that page like a book: illustrations, page turns, timelines, diagrams of how something grew, and data shown as part of the story.", ["illustrated", "picture", "book", "books", "digital", "interactive", "page", "pages", "timeline", "visualization", "illustration", "children"]]
+ ],
+ "skills": [
+  ["stn-arc-outliner", "stn-structure", "Story Arc Outliner", "Turns a pile of events into a story outline: eras, chapters, the turning point of each, and what to leave out.", "procedural", [["storytelling-and-narrative-narrator", "primary"], ["storytelling-and-narrative-checker", "checker"]]],
+  ["stn-first-person-narrator", "stn-voice", "First-Person Narrator Drafting", "Drafts a story in the first-person voice of a person, product or system telling its own life, in a steady voice of its own.", "procedural", [["storytelling-and-narrative-narrator", "primary"], ["storytelling-and-narrative-checker", "checker"]]],
+  ["stn-system-biography", "stn-system-history", "System Biography Writer", "Writes the dated life story of a software or AI system from its repos, version tags, chats and notes: what it was, what it became and what it almost became.", "procedural", [["storytelling-and-narrative-historian", "primary"], ["storytelling-and-narrative-checker", "checker"], ["storytelling-and-narrative-narrator", "support"]]],
+  ["stn-claim-labeler", "stn-evidence", "Story Claim Labeler", "Labels each claim in a true story as seen in a source, derived or a hypothesis, cites its source, and lists what the record does not show.", "procedural", [["storytelling-and-narrative-checker", "primary"], ["storytelling-and-narrative-historian", "checker"]]],
+  ["stn-digital-book-builder", "stn-visual", "Interactive Digital Book Builder", "Lays out a story as an illustrated digital book: chapter pages with page turns, a timeline and diagrams of how the subject grew.", "procedural", [["storytelling-and-narrative-designer", "primary"], ["storytelling-and-narrative-checker", "checker"], ["storytelling-and-narrative-narrator", "support"]]]
+ ],
+ "agents": {
+  "storytelling-and-narrative-narrator": "Narrator Agent",
+  "storytelling-and-narrative-historian": "System Historian Agent",
+  "storytelling-and-narrative-checker": "Story Fact Checker Agent",
+  "storytelling-and-narrative-designer": "Book Designer Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "stnstructure": "story stories storytelling arc chapter chapters scene scenes plot outline turning point beginning ending narrative",
+  "stnvoice": "narrator narrate voice first person persona tone point view perspective itself own words memoir",
+  "stnsystemhistory": "history biography life story system software ai agent project repo repos commits versions changelog origin evolution became",
+  "stnevidence": "evidence provenance citation citations source sources fact facts claim claims derived hypothesis labeled record silent honest",
+  "stnvisual": "illustrated picture book books digital interactive page pages turn timeline visualization visualizations diagram children"
+ },
+ "provenance": {
+  "generated_by": "Claude, a Maxey0 thread session writing Maxey0's life story for SCW7, 2026-11-28",
+  "levels": {"topic": "generated from a routing gap", "concepts": "generated", "skills": "generated", "agents": "generated", "mcp": "none verified"},
+  "gap_tasks": ["book-01", "book-02"],
+  "broadened": false,
+  "proposed_domain": "languages-communication",
+  "alternative_domain": "humanities-arts",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. A true story is only as good as its sources: label what was seen, what was derived and what was guessed, and say where the record is silent."
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "skateboarding-roller-skating-and-ice-skating",
+  "label": "Skateboarding, Roller Skating and Ice Skating",
+  "desc": "Skateboarding, Roller Skating and Ice Skating: Skateboarding, Roller Skating and Inline Skates and Ice Skating and Hockey Basics."
+ },
+ "concepts": [
+  {
+   "id": "skat-ice",
+   "label": "Ice Skating and Hockey Basics",
+   "desc": "Learning to ice skate, renting or buying skates, public sessions, figure skating lessons and learn-to-play hockey.",
+   "keywords": [
+    "ice",
+    "skating",
+    "skate",
+    "skates",
+    "figure",
+    "hockey",
+    "rink",
+    "puck",
+    "glide",
+    "gliding",
+    "blades"
+   ],
+   "topic": "skateboarding-roller-skating-and-ice-skating",
+   "source": "skateboarding-roller-skating-and-ice-skating",
+   "source_topic": "skateboarding-roller-skating-and-ice-skating",
+   "related": []
+  },
+  {
+   "id": "skat-roller",
+   "label": "Roller Skating and Inline Skates",
+   "desc": "Quad roller skates versus inline skates, stopping safely, rinks and trails, and getting back on skates years later.",
+   "keywords": [
+    "roller",
+    "skating",
+    "skates",
+    "inline",
+    "rollerblade",
+    "rollerblades",
+    "rollerblading",
+    "quad",
+    "rink",
+    "stopping"
+   ],
+   "topic": "skateboarding-roller-skating-and-ice-skating",
+   "source": "skateboarding-roller-skating-and-ice-skating",
+   "source_topic": "skateboarding-roller-skating-and-ice-skating",
+   "related": []
+  },
+  {
+   "id": "skat-skateboarding",
+   "label": "Skateboarding",
+   "desc": "Picking a first skateboard, complete or custom, deck sizes and wheels, pushing and turning, a first ollie, skate parks and longboards.",
+   "keywords": [
+    "skateboard",
+    "skateboarding",
+    "skateboards",
+    "skate",
+    "deck",
+    "ollie",
+    "kickflip",
+    "skatepark",
+    "longboard",
+    "board",
+    "wheels",
+    "grip",
+    "skateboarder",
+    "pads",
+    "knee",
+    "elbow",
+    "wrist",
+    "guards",
+    "helmet"
+   ],
+   "topic": "skateboarding-roller-skating-and-ice-skating",
+   "source": "skateboarding-roller-skating-and-ice-skating",
+   "source_topic": "skateboarding-roller-skating-and-ice-skating",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "skat-ice-skating-starter",
+   "concept": "skat-ice",
+   "label": "Ice Skating Starter",
+   "desc": "Plans first ice skating sessions: rentals or skates, gliding, stopping, falling safely and learn-to-play hockey.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2112",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2113",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2114",
+     "role": "support"
+    }
+   ],
+   "source": "skateboarding-roller-skating-and-ice-skating"
+  },
+  {
+   "id": "skat-roller-skating-starter",
+   "concept": "skat-roller",
+   "label": "Roller Skating Starter",
+   "desc": "Gets someone back on roller skates or inline skates: picking skates, stopping safely and finding a rink.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2112",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2113",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2114",
+     "role": "support"
+    }
+   ],
+   "source": "skateboarding-roller-skating-and-ice-skating"
+  },
+  {
+   "id": "skat-first-skateboard-picker",
+   "concept": "skat-skateboarding",
+   "label": "First Skateboard Picker",
+   "desc": "Picks a first skateboard for a kid or grown-up: deck size, wheels and a complete board.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2114",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2113",
+     "role": "checker"
+    }
+   ],
+   "source": "skateboarding-roller-skating-and-ice-skating"
+  },
+  {
+   "id": "skat-skate-safety-gear-picker",
+   "concept": "skat-skateboarding",
+   "label": "Skate Safety Gear Picker",
+   "desc": "Picks a helmet, wrist guards and knee and elbow pads for a beginner skateboarder, roller skater or ice skater.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2114",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2113",
+     "role": "checker"
+    }
+   ],
+   "source": "skateboarding-roller-skating-and-ice-skating"
+  },
+  {
+   "id": "skat-skateboard-basics-coach",
+   "concept": "skat-skateboarding",
+   "label": "Skateboard Basics Coach",
+   "desc": "Teaches pushing, turning, stopping and a first ollie, with pads and a helmet.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2112",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2113",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2114",
+     "role": "support"
+    }
+   ],
+   "source": "skateboarding-roller-skating-and-ice-skating"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2112",
+   "name": "Skating Coach Agent",
+   "legacy_key": "skateboarding-roller-skating-and-ice-skating-coach",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2113",
+   "name": "Pad and Helmet Checker Agent",
+   "legacy_key": "skateboarding-roller-skating-and-ice-skating-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2114",
+   "name": "Board and Skate Gear Agent",
+   "legacy_key": "skateboarding-roller-skating-and-ice-skating-gear",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "skatskateboarding": "skateboard skateboarding skateboards skate deck ollie kickflip skatepark longboard board wheels grip skateboarder pads knee elbow wrist guards helmet",
+  "skatroller": "roller skating skates inline rollerblade rollerblades rollerblading quad rink stopping",
+  "skatice": "ice skating skate skates figure hockey rink puck glide gliding blades"
+ },
+ "sources": [
+  "skateboarding-roller-skating-and-ice-skating"
+ ]
+}

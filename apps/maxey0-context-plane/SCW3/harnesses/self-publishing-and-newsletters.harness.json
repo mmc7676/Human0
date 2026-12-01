@@ -1,0 +1,268 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "languages-communication",
+ "topic": {
+  "id": "self-publishing-and-newsletters",
+  "label": "Self-Publishing and Newsletters",
+  "desc": "Self-Publishing and Newsletters: Self-Publishing Books, Querying Agents and Traditional Publishing, Book Launch and Marketing and Email Newsletters."
+ },
+ "concepts": [
+  {
+   "id": "spnl-book-launch",
+   "label": "Book Launch and Marketing",
+   "desc": "Launching a book: advance readers and reviews, categories and keywords, ads and an author website.",
+   "keywords": [
+    "launch",
+    "marketing",
+    "reviews",
+    "readers",
+    "advance",
+    "arc",
+    "categories",
+    "keywords",
+    "ads",
+    "author",
+    "website",
+    "sales"
+   ],
+   "topic": "self-publishing-and-newsletters",
+   "source": "self-publishing-and-newsletters",
+   "source_topic": "self-publishing-and-newsletters",
+   "related": []
+  },
+  {
+   "id": "spnl-newsletters",
+   "label": "Email Newsletters",
+   "desc": "Starting a newsletter on Substack, beehiiv or similar, choosing a niche, posting schedule, welcome email, growing subscribers and paid tiers.",
+   "keywords": [
+    "newsletter",
+    "newsletters",
+    "substack",
+    "beehiiv",
+    "subscribers",
+    "subscriber",
+    "email",
+    "list",
+    "grow",
+    "growth",
+    "posts",
+    "paid",
+    "readers",
+    "welcome"
+   ],
+   "topic": "self-publishing-and-newsletters",
+   "source": "self-publishing-and-newsletters",
+   "source_topic": "self-publishing-and-newsletters",
+   "related": []
+  },
+  {
+   "id": "spnl-querying",
+   "label": "Querying Agents and Traditional Publishing",
+   "desc": "Query letters, synopses, finding literary agents, submissions and what a publishing deal looks like.",
+   "keywords": [
+    "query",
+    "letter",
+    "letters",
+    "literary",
+    "agent",
+    "agents",
+    "synopsis",
+    "submission",
+    "submissions",
+    "publisher",
+    "deal",
+    "traditional"
+   ],
+   "topic": "self-publishing-and-newsletters",
+   "source": "self-publishing-and-newsletters",
+   "source_topic": "self-publishing-and-newsletters",
+   "related": [
+    "cw-publishing"
+   ]
+  },
+  {
+   "id": "spnl-self-publishing",
+   "label": "Self-Publishing Books",
+   "desc": "Publishing an ebook or paperback yourself through Kindle Direct Publishing and others: formatting, trim size, ISBN, cover, pricing and royalties.",
+   "keywords": [
+    "publish",
+    "publishing",
+    "self",
+    "kindle",
+    "kdp",
+    "ebook",
+    "ebooks",
+    "paperback",
+    "print",
+    "format",
+    "formatting",
+    "isbn",
+    "cover",
+    "royalties",
+    "manuscript",
+    "novel",
+    "book",
+    "amazon"
+   ],
+   "topic": "self-publishing-and-newsletters",
+   "source": "self-publishing-and-newsletters",
+   "source_topic": "self-publishing-and-newsletters",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "spnl-book-launch-plan",
+   "concept": "spnl-book-launch",
+   "label": "Book Launch Plan",
+   "desc": "Plans a book launch: advance readers, reviews, pricing and a launch week schedule.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2098",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2099",
+     "role": "checker"
+    }
+   ],
+   "source": "self-publishing-and-newsletters"
+  },
+  {
+   "id": "spnl-newsletter-growth-plan",
+   "concept": "spnl-newsletters",
+   "label": "Newsletter Growth Plan",
+   "desc": "Plans a niche, posting schedule and the steps to grow a newsletter to its first subscribers.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2098",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2099",
+     "role": "checker"
+    }
+   ],
+   "source": "self-publishing-and-newsletters"
+  },
+  {
+   "id": "spnl-query-letter-writer",
+   "concept": "spnl-querying",
+   "label": "Query Letter Writer",
+   "desc": "Writes a query letter with a hook, a short pitch and comparable titles, and a list of agents to target.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2100",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2099",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2098",
+     "role": "support"
+    }
+   ],
+   "source": "self-publishing-and-newsletters"
+  },
+  {
+   "id": "spnl-self-publishing-checklist",
+   "concept": "spnl-self-publishing",
+   "label": "Self-Publishing Checklist",
+   "desc": "Walks through formatting, cover, ISBN, pricing and upload for an ebook and paperback on Amazon KDP and other stores.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2100",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2099",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2098",
+     "role": "support"
+    }
+   ],
+   "source": "self-publishing-and-newsletters"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2098",
+   "name": "Audience Growth Agent",
+   "legacy_key": "self-publishing-and-newsletters-growth",
+   "mcp": [
+    "1f0aaecc-77d9-4b5f-aad3-935023c0b030"
+   ]
+  },
+  {
+   "key": "Maxey2099",
+   "name": "Manuscript Checker Agent",
+   "legacy_key": "self-publishing-and-newsletters-checker",
+   "mcp": [
+    "1f0aaecc-77d9-4b5f-aad3-935023c0b030"
+   ]
+  },
+  {
+   "key": "Maxey2100",
+   "name": "Publishing Guide Agent",
+   "legacy_key": "self-publishing-and-newsletters-publisher",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "1f0aaecc-77d9-4b5f-aad3-935023c0b030",
+   "name": "beehiiv",
+   "desc": "beehiiv connector: draft, design and analyze newsletters, segments, automations and community in a beehiiv workspace.",
+   "tools": [
+    "add_segment_to_newsletter_list",
+    "add_automation_step",
+    "create_community_invite"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "1f0aaecc-77d9-4b5f-aad3-935023c0b030",
+   "origins": [
+    "self-publishing-and-newsletters"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "1f0aaecc-77d9-4b5f-aad3-935023c0b030"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2098",
+   "mcp": "1f0aaecc-77d9-4b5f-aad3-935023c0b030",
+   "topic": "self-publishing-and-newsletters",
+   "score": 0.2136,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "self-publishing-and-newsletters"
+  },
+  {
+   "agent": "Maxey2099",
+   "mcp": "1f0aaecc-77d9-4b5f-aad3-935023c0b030",
+   "topic": "self-publishing-and-newsletters",
+   "score": 0.2192,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "self-publishing-and-newsletters"
+  }
+ ],
+ "lexicon": {
+  "spnlselfpublishing": "publish publishing self kindle kdp ebook ebooks paperback print format formatting isbn cover royalties manuscript novel book amazon",
+  "spnlquerying": "query letter letters literary agent agents synopsis submission submissions publisher deal traditional",
+  "spnlbooklaunch": "launch marketing reviews readers advance arc categories keywords ads author website sales",
+  "spnlnewsletters": "newsletter newsletters substack beehiiv subscribers subscriber email list grow growth posts paid readers welcome"
+ },
+ "sources": [
+  "self-publishing-and-newsletters"
+ ]
+}

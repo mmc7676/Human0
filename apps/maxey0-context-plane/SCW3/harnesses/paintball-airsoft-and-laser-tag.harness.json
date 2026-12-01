@@ -1,0 +1,197 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "paintball-airsoft-and-laser-tag",
+  "label": "Paintball, Airsoft and Laser Tag",
+  "desc": "Paintball, Airsoft and Laser Tag: Paintball, Airsoft and Fields, Rules and Playing Safe."
+ },
+ "concepts": [
+  {
+   "id": "paal-airsoft",
+   "label": "Airsoft",
+   "desc": "Picking a first airsoft rifle or pistol (electric, gas or spring), BBs, full face protection, velocity limits and milsim games.",
+   "keywords": [
+    "airsoft",
+    "aeg",
+    "bb",
+    "bbs",
+    "gas",
+    "spring",
+    "rifle",
+    "pistol",
+    "milsim",
+    "goggles",
+    "protection"
+   ],
+   "topic": "paintball-airsoft-and-laser-tag",
+   "source": "paintball-airsoft-and-laser-tag",
+   "source_topic": "paintball-airsoft-and-laser-tag",
+   "related": []
+  },
+  {
+   "id": "paal-fields",
+   "label": "Fields, Rules and Playing Safe",
+   "desc": "Indoor and outdoor fields, chronographing for velocity, barrel covers, waivers, game types like capture the flag, and referees.",
+   "keywords": [
+    "field",
+    "fields",
+    "chrono",
+    "chronograph",
+    "velocity",
+    "fps",
+    "barrel",
+    "waiver",
+    "capture",
+    "flag",
+    "referee",
+    "outing",
+    "group",
+    "birthday"
+   ],
+   "topic": "paintball-airsoft-and-laser-tag",
+   "source": "paintball-airsoft-and-laser-tag",
+   "source_topic": "paintball-airsoft-and-laser-tag",
+   "related": []
+  },
+  {
+   "id": "paal-paintball",
+   "label": "Paintball",
+   "desc": "A first paintball game at a field: renting a marker and mask, what to wear, how much hits sting, and the field's rules and age limits.",
+   "keywords": [
+    "paintball",
+    "marker",
+    "markers",
+    "mask",
+    "hopper",
+    "hits",
+    "hurt",
+    "sting",
+    "welts",
+    "wear"
+   ],
+   "topic": "paintball-airsoft-and-laser-tag",
+   "source": "paintball-airsoft-and-laser-tag",
+   "source_topic": "paintball-airsoft-and-laser-tag",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "paal-airsoft-starter-picker",
+   "concept": "paal-airsoft",
+   "label": "Airsoft Starter Picker",
+   "desc": "Picks a first airsoft rifle, BBs and full face protection, and explains velocity limits.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2055",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2056",
+     "role": "checker"
+    }
+   ],
+   "source": "paintball-airsoft-and-laser-tag"
+  },
+  {
+   "id": "paal-field-rules-checker",
+   "concept": "paal-fields",
+   "label": "Field Rules and Safety Checker",
+   "desc": "Reads a field's velocity limits, age rules, waiver and protection rules before a game.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2056",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2057",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2055",
+     "role": "support"
+    }
+   ],
+   "source": "paintball-airsoft-and-laser-tag"
+  },
+  {
+   "id": "paal-group-outing-planner",
+   "concept": "paal-fields",
+   "label": "Group Outing Planner",
+   "desc": "Plans a paintball, airsoft or laser tag outing for a team, a birthday or a group: field, package, age limits and rental gear.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2057",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2056",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2055",
+     "role": "support"
+    }
+   ],
+   "source": "paintball-airsoft-and-laser-tag"
+  },
+  {
+   "id": "paal-first-paintball-game-guide",
+   "concept": "paal-paintball",
+   "label": "First Paintball Game Guide",
+   "desc": "Covers what to wear, renting a marker and mask, how hits feel and the field rules.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2057",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2056",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2055",
+     "role": "support"
+    }
+   ],
+   "source": "paintball-airsoft-and-laser-tag"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2055",
+   "name": "Marker and Airsoft Gear Agent",
+   "legacy_key": "paintball-airsoft-and-laser-tag-gear",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2056",
+   "name": "Field Safety Checker Agent",
+   "legacy_key": "paintball-airsoft-and-laser-tag-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2057",
+   "name": "Field Game Agent",
+   "legacy_key": "paintball-airsoft-and-laser-tag-field",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "paalpaintball": "paintball marker markers mask hopper hits hurt sting welts wear",
+  "paalairsoft": "airsoft aeg bb bbs gas spring rifle pistol milsim goggles protection",
+  "paalfields": "field fields chrono chronograph velocity fps barrel waiver capture flag referee outing group birthday"
+ },
+ "sources": [
+  "paintball-airsoft-and-laser-tag"
+ ]
+}

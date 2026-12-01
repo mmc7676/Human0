@@ -1,0 +1,177 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "summer-camps-and-kids-activities",
+ "topic": {
+  "id": "summer-camps-and-kids-activities",
+  "label": "Summer Camps and Kids' Activities",
+  "desc": "Camps and activities for kids outside school: picking a summer day camp or sleepaway camp, packing for camp and homesickness, after-school clubs and classes, and signing up before spots fill."
+ },
+ "concepts": [
+  [
+   "sckc-day-camps",
+   "Summer Day Camps",
+   "summer-camps-and-kids-activities",
+   "Finding a summer day camp by age, pickup time, cost and theme, such as sports, art, science or coding camps, and covering the weeks between school and camp.",
+   [
+    "summer",
+    "camp",
+    "camps",
+    "theme",
+    "coding",
+    "pickup",
+    "registration",
+    "ages",
+    "weeks",
+    "until"
+   ]
+  ],
+  [
+   "sckc-sleepaway",
+   "Sleepaway Camp",
+   "summer-camps-and-kids-activities",
+   "Sending a child to sleepaway camp: choosing a camp, the packing list, letters and care packages, and homesickness.",
+   [
+    "sleepaway",
+    "camp",
+    "packing",
+    "homesick",
+    "homesickness",
+    "letters",
+    "package",
+    "cabin",
+    "counselor",
+    "daughter",
+    "son"
+   ]
+  ],
+  [
+   "sckc-after-school",
+   "After-School Clubs and Classes",
+   "summer-camps-and-kids-activities",
+   "After-school activities and enrichment: clubs, lessons, scouting and classes, a balanced week and signing up early.",
+   [
+    "after",
+    "clubs",
+    "club",
+    "enrichment",
+    "scouts",
+    "scouting",
+    "extracurricular",
+    "signup",
+    "waitlist"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "sckc-day-camp-finder",
+   "sckc-day-camps",
+   "Summer Day Camp Finder",
+   "Compares summer day camps by age, pickup time, cost and theme, and fills the weeks of summer.",
+   "procedural",
+   [
+    [
+     "summer-camps-and-kids-activities-planner",
+     "primary"
+    ],
+    [
+     "summer-camps-and-kids-activities-checker",
+     "checker"
+    ],
+    [
+     "summer-camps-and-kids-activities-activities",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "sckc-camp-packing-list",
+   "sckc-sleepaway",
+   "Sleepaway Camp Packing List",
+   "Lists what to pack for sleepaway camp, labeled, and what to leave at home.",
+   "procedural",
+   [
+    [
+     "summer-camps-and-kids-activities-checker",
+     "primary"
+    ],
+    [
+     "summer-camps-and-kids-activities-planner",
+     "checker"
+    ],
+    [
+     "summer-camps-and-kids-activities-activities",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "sckc-homesickness-helper",
+   "sckc-sleepaway",
+   "Homesickness Helper",
+   "Helps a parent ready a child for time away at camp and answer homesick letters.",
+   "semantic",
+   [
+    [
+     "summer-camps-and-kids-activities-planner",
+     "primary"
+    ],
+    [
+     "summer-camps-and-kids-activities-checker",
+     "checker"
+    ],
+    [
+     "summer-camps-and-kids-activities-activities",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "sckc-activity-schedule-planner",
+   "sckc-after-school",
+   "After-School Activity Planner",
+   "Picks after-school activities by a child's interests and the family's week, without overbooking.",
+   "semantic",
+   [
+    [
+     "summer-camps-and-kids-activities-activities",
+     "primary"
+    ],
+    [
+     "summer-camps-and-kids-activities-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "summer-camps-and-kids-activities-planner": "Kids Camp Planner Agent",
+  "summer-camps-and-kids-activities-checker": "Camp Safety and Cost Checker Agent",
+  "summer-camps-and-kids-activities-activities": "After-School Activities Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "sckcdaycamps": "summer camp camps theme coding pickup registration ages weeks until",
+  "sckcsleepaway": "sleepaway camp packing homesick homesickness letters package cabin counselor daughter son",
+  "sckcafterschool": "after clubs club enrichment scouts scouting extracurricular signup waitlist"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-008, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "a46"
+  ],
+  "broadened": false,
+  "proposed_domain": "home-food-living",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Check a camp's accreditation, staff screening and medical plan, and the refund policy before paying a deposit."
+ }
+}

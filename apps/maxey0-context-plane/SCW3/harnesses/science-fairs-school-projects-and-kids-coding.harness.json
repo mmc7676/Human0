@@ -1,0 +1,166 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "society-governance",
+ "topic": {
+  "id": "science-fairs-school-projects-and-kids-coding",
+  "label": "Science Fairs, School Projects and Kids' Coding",
+  "desc": "Science Fairs, School Projects and Kids' Coding: Science Fair Projects, Class Projects at Home and Coding for Kids."
+ },
+ "concepts": [
+  {
+   "id": "sfkc-class-projects",
+   "label": "Class Projects at Home",
+   "desc": "A kid's class project: a diorama or poster, a baking soda volcano, a model for class, and a schedule to the due date.",
+   "keywords": [
+    "diorama",
+    "dioramas",
+    "poster",
+    "posters",
+    "volcano",
+    "classroom",
+    "teacher",
+    "assignment"
+   ],
+   "topic": "science-fairs-school-projects-and-kids-coding",
+   "source": "science-fairs-school-projects-and-kids-coding",
+   "source_topic": "science-fairs-school-projects-and-kids-coding",
+   "related": []
+  },
+  {
+   "id": "sfkc-kids-coding",
+   "label": "Coding for Kids",
+   "desc": "Starting kids on Scratch and other block coding, Code.org lessons, robot kits, coding clubs, and moving on to a first typed language.",
+   "keywords": [
+    "coding",
+    "scratch",
+    "block",
+    "blocks",
+    "robot",
+    "robots",
+    "kits",
+    "clubs"
+   ],
+   "topic": "science-fairs-school-projects-and-kids-coding",
+   "source": "science-fairs-school-projects-and-kids-coding",
+   "source_topic": "science-fairs-school-projects-and-kids-coding",
+   "related": []
+  },
+  {
+   "id": "sfkc-science-fair",
+   "label": "Science Fair Projects",
+   "desc": "Picking a testable question for a science fair, the scientific method, variables, a hypothesis, the display and what judges look for.",
+   "keywords": [
+    "science",
+    "fair",
+    "experiment",
+    "hypothesis",
+    "variable",
+    "variables",
+    "trifold",
+    "judges",
+    "judging",
+    "wins"
+   ],
+   "topic": "science-fairs-school-projects-and-kids-coding",
+   "source": "science-fairs-school-projects-and-kids-coding",
+   "source_topic": "science-fairs-school-projects-and-kids-coding",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "sfkc-class-project-planner",
+   "concept": "sfkc-class-projects",
+   "label": "Class Project Planner",
+   "desc": "Plans a kid's class project, from a diorama or poster to a baking soda volcano, with a schedule to the due date.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2095",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2096",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2097",
+     "role": "support"
+    }
+   ],
+   "source": "science-fairs-school-projects-and-kids-coding"
+  },
+  {
+   "id": "sfkc-kids-coding-starter",
+   "concept": "sfkc-kids-coding",
+   "label": "Kids' Coding Starter",
+   "desc": "Starts a child coding with Scratch or other block coding, then moves to a first typed language.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2097",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2096",
+     "role": "checker"
+    }
+   ],
+   "source": "science-fairs-school-projects-and-kids-coding"
+  },
+  {
+   "id": "sfkc-science-fair-project-picker",
+   "concept": "sfkc-science-fair",
+   "label": "Science Fair Project Picker",
+   "desc": "Picks a science fair experiment a kid can test at their grade, with a hypothesis, variables and a display.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2095",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2096",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2097",
+     "role": "support"
+    }
+   ],
+   "source": "science-fairs-school-projects-and-kids-coding"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2095",
+   "name": "School Project Mentor Agent",
+   "legacy_key": "science-fairs-school-projects-and-kids-coding-mentor",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2096",
+   "name": "Project Rules Checker Agent",
+   "legacy_key": "science-fairs-school-projects-and-kids-coding-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2097",
+   "name": "Kids' Coding Agent",
+   "legacy_key": "science-fairs-school-projects-and-kids-coding-coder",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "sfkcsciencefair": "science fair experiment hypothesis variable variables trifold judges judging wins",
+  "sfkcclassprojects": "diorama dioramas poster posters volcano classroom teacher assignment",
+  "sfkckidscoding": "coding scratch block blocks robot robots kits clubs"
+ },
+ "sources": [
+  "science-fairs-school-projects-and-kids-coding"
+ ]
+}

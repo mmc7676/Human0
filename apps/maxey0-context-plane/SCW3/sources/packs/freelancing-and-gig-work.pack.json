@@ -1,0 +1,284 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "freelancing-and-gig-work",
+ "topic": {
+  "id": "freelancing-and-gig-work",
+  "label": "Freelancing and Gig Work",
+  "desc": "Working for yourself: setting freelance rates, writing proposals on Upwork and Fiverr, finding clients, invoicing and getting paid, and gig driving and delivery for apps such as DoorDash and Uber."
+ },
+ "concepts": [
+  [
+   "fgwk-rates-proposals",
+   "Freelance Rates, Proposals and Clients",
+   "freelancing-and-gig-work",
+   "Setting a freelance hourly or project rate, writing proposals and pitches on Upwork or Fiverr, building a portfolio and finding first clients.",
+   [
+    "freelance",
+    "freelancer",
+    "freelancing",
+    "rate",
+    "rates",
+    "hourly",
+    "charge",
+    "charging",
+    "pricing",
+    "proposal",
+    "proposals",
+    "upwork",
+    "fiverr",
+    "client",
+    "clients",
+    "portfolio",
+    "designer",
+    "writer",
+    "winning",
+    "self",
+    "employed"
+   ]
+  ],
+  [
+   "fgwk-invoicing",
+   "Invoices and Getting Paid",
+   "freelancing-and-gig-work",
+   "Sending invoices, payment terms, chasing a client who pays late, and tracking hours and freelance income.",
+   [
+    "invoice",
+    "invoices",
+    "invoicing",
+    "paid",
+    "payment",
+    "late",
+    "overdue",
+    "terms",
+    "hours",
+    "income",
+    "chase",
+    "unpaid"
+   ]
+  ],
+  [
+   "fgwk-gig-driving",
+   "Gig Driving and Delivery Apps",
+   "freelancing-and-gig-work",
+   "Driving or delivering for DoorDash, Uber, Lyft or Instacart: tracking mileage and expenses for taxes, which hours pay best, and what the car costs you.",
+   [
+    "doordash",
+    "uber",
+    "lyft",
+    "instacart",
+    "delivery",
+    "deliveries",
+    "driver",
+    "dasher",
+    "rideshare",
+    "gig",
+    "gigs",
+    "mileage",
+    "miles",
+    "expenses",
+    "tips",
+    "earnings",
+    "taxes"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "fgwk-freelance-rate-calculator",
+   "fgwk-rates-proposals",
+   "Freelance Rate Calculator",
+   "Works out an hourly or project rate from your costs, taxes, time off and what clients in your field pay.",
+   "procedural",
+   [
+    [
+     "freelancing-and-gig-work-checker",
+     "primary"
+    ],
+    [
+     "freelancing-and-gig-work-coach",
+     "checker"
+    ],
+    [
+     "freelancing-and-gig-work-gig",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "fgwk-freelance-proposal-writer",
+   "fgwk-rates-proposals",
+   "Freelance Proposal Writer",
+   "Writes a proposal for a freelance job on Upwork or Fiverr that answers what the client asked.",
+   "procedural",
+   [
+    [
+     "freelancing-and-gig-work-coach",
+     "primary"
+    ],
+    [
+     "freelancing-and-gig-work-checker",
+     "checker"
+    ],
+    [
+     "freelancing-and-gig-work-gig",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "fgwk-first-clients-finder",
+   "fgwk-rates-proposals",
+   "First Clients Finder",
+   "Plans how to find first freelance clients through a portfolio, referrals and job boards.",
+   "procedural",
+   [
+    [
+     "freelancing-and-gig-work-coach",
+     "primary"
+    ],
+    [
+     "freelancing-and-gig-work-checker",
+     "checker"
+    ],
+    [
+     "freelancing-and-gig-work-gig",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "fgwk-freelance-invoice-builder",
+   "fgwk-invoicing",
+   "Freelance Invoice Builder",
+   "Builds an invoice with payment terms and a polite reminder for a client who pays late.",
+   "procedural",
+   [
+    [
+     "freelancing-and-gig-work-coach",
+     "primary"
+    ],
+    [
+     "freelancing-and-gig-work-checker",
+     "checker"
+    ],
+    [
+     "freelancing-and-gig-work-gig",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "fgwk-mileage-expense-log",
+   "fgwk-gig-driving",
+   "Mileage and Expense Log Builder",
+   "Sets up a log of miles, gas and other costs from gig driving so they can be deducted at tax time.",
+   "procedural",
+   [
+    [
+     "freelancing-and-gig-work-gig",
+     "primary"
+    ],
+    [
+     "freelancing-and-gig-work-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "fgwk-gig-earnings-planner",
+   "fgwk-gig-driving",
+   "Gig Earnings Planner",
+   "Compares delivery and rideshare apps, hours and areas by what you take home after gas and car costs.",
+   "semantic",
+   [
+    [
+     "freelancing-and-gig-work-gig",
+     "primary"
+    ],
+    [
+     "freelancing-and-gig-work-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "freelancing-and-gig-work-coach": "Freelance Business Coach Agent",
+  "freelancing-and-gig-work-checker": "Rate and Records Checker Agent",
+  "freelancing-and-gig-work-gig": "Gig Driver Agent"
+ },
+ "mcp": [
+  [
+   "Upwork",
+   "27973c01-c053-413b-997b-a08064f5b444",
+   "Upwork connector: find freelance jobs and freelancers, and manage proposals, offers and contracts on Upwork.",
+   [
+    "upwork__find_jobs",
+    "upwork__find_freelancers",
+    "upwork__find_saved_jobs",
+    "upwork__get_account",
+    "upwork__boost_profile"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ],
+  [
+   "Bonsai",
+   "2dc67572-c7a2-425e-8ccb-423b3cf29ec4",
+   "Bonsai connector: CRM, proposals, contracts, time tracking and invoices for freelancers and consultants.",
+   [
+    "create_contact",
+    "create_deal",
+    "create_doc",
+    "create_invoice",
+    "create_invoice_item",
+    "create_note"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ],
+  [
+   "Fiverr",
+   "bab2230b-9dd2-4781-a247-a333cb2c1066",
+   "Fiverr connector: find and hire freelancers, and read sellers' gigs, profiles and reviews.",
+   [
+    "find_freelancers",
+    "get_seller_profile",
+    "get_seller_reviews_summary",
+    "list_seller_gigs",
+    "list_seller_reviews"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "fgwkratesproposals": "freelance freelancer freelancing rate rates hourly charge charging pricing proposal proposals upwork fiverr client clients portfolio designer writer winning self employed",
+  "fgwkinvoicing": "invoice invoices invoicing paid payment late overdue terms hours income chase unpaid",
+  "fgwkgigdriving": "doordash uber lyft instacart delivery deliveries driver dasher rideshare gig gigs mileage miles expenses tips earnings taxes"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-006, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "v02",
+   "v03"
+  ],
+  "broadened": false,
+  "proposed_domain": "business-finance",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "Upwork": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "Bonsai": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "Fiverr": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Not tax or legal advice: check self-employment tax rules with your tax agency or a tax preparer. Platform fees and rules change."
+ }
+}

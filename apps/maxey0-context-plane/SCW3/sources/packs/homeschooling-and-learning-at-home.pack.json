@@ -1,0 +1,242 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "homeschooling-and-learning-at-home",
+ "topic": {
+  "id": "homeschooling-and-learning-at-home",
+  "label": "Homeschooling and Learning at Home",
+  "desc": "Teaching children at home: starting to homeschool and the state rules, choosing a curriculum, daily schedules and lesson plans by grade, co-ops and socializing, and keeping records."
+ },
+ "concepts": [
+  [
+   "hsla-getting-started",
+   "Starting to Homeschool",
+   "homeschooling-and-learning-at-home",
+   "Deciding to homeschool, the rules where you live, notices and withdrawing a child from school, and homeschool styles.",
+   [
+    "homeschool",
+    "homeschooling",
+    "homeschooled",
+    "start",
+    "starting",
+    "withdraw",
+    "law",
+    "laws",
+    "requirements",
+    "notice",
+    "state",
+    "styles",
+    "unschooling",
+    "classical"
+   ]
+  ],
+  [
+   "hsla-curriculum",
+   "Choosing a Homeschool Curriculum",
+   "homeschooling-and-learning-at-home",
+   "Picking a curriculum for math, reading, science and history by grade and how your child learns.",
+   [
+    "curriculum",
+    "curricula",
+    "math",
+    "reading",
+    "phonics",
+    "science",
+    "history",
+    "grade",
+    "grades",
+    "subjects",
+    "workbooks",
+    "online",
+    "learns"
+   ]
+  ],
+  [
+   "hsla-schedules-lessons",
+   "Schedules and Lesson Plans",
+   "homeschooling-and-learning-at-home",
+   "A daily or weekly homeschool schedule, lesson plans, teaching more than one grade, and field trips.",
+   [
+    "schedule",
+    "daily",
+    "weekly",
+    "lesson",
+    "lessons",
+    "plan",
+    "plans",
+    "siblings",
+    "field",
+    "trips",
+    "year",
+    "old"
+   ]
+  ],
+  [
+   "hsla-community-records",
+   "Co-ops, Socializing and Records",
+   "homeschooling-and-learning-at-home",
+   "Homeschool co-ops, sports and friends, keeping attendance, portfolios and test records, and moving back to school.",
+   [
+    "co",
+    "op",
+    "coop",
+    "coops",
+    "socializing",
+    "friends",
+    "sports",
+    "attendance",
+    "portfolio",
+    "records",
+    "testing",
+    "transcript"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "hsla-homeschool-start-plan",
+   "hsla-getting-started",
+   "Homeschool Start Plan",
+   "Plans the first steps to start homeschooling: the rules to check, notices and a first month.",
+   "procedural",
+   [
+    [
+     "homeschooling-and-learning-at-home-checker",
+     "primary"
+    ],
+    [
+     "homeschooling-and-learning-at-home-teacher",
+     "checker"
+    ],
+    [
+     "homeschooling-and-learning-at-home-curriculum",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "hsla-curriculum-picker",
+   "hsla-curriculum",
+   "Homeschool Curriculum Picker",
+   "Compares curriculum options by grade, subject, cost and teaching style.",
+   "semantic",
+   [
+    [
+     "homeschooling-and-learning-at-home-curriculum",
+     "primary"
+    ],
+    [
+     "homeschooling-and-learning-at-home-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "hsla-homeschool-schedule-builder",
+   "hsla-schedules-lessons",
+   "Homeschool Schedule Builder",
+   "Builds a daily or weekly homeschool schedule by subject and age.",
+   "procedural",
+   [
+    [
+     "homeschooling-and-learning-at-home-teacher",
+     "primary"
+    ],
+    [
+     "homeschooling-and-learning-at-home-checker",
+     "checker"
+    ],
+    [
+     "homeschooling-and-learning-at-home-curriculum",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "hsla-lesson-plan-writer",
+   "hsla-schedules-lessons",
+   "Homeschool Lesson Plan Writer",
+   "Writes a week of lesson plans for a subject and grade with activities.",
+   "procedural",
+   [
+    [
+     "homeschooling-and-learning-at-home-curriculum",
+     "primary"
+    ],
+    [
+     "homeschooling-and-learning-at-home-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "hsla-homeschool-records-keeper",
+   "hsla-community-records",
+   "Homeschool Records Keeper",
+   "Keeps attendance, work samples and test records that meet the rules where you live.",
+   "procedural",
+   [
+    [
+     "homeschooling-and-learning-at-home-checker",
+     "primary"
+    ],
+    [
+     "homeschooling-and-learning-at-home-teacher",
+     "checker"
+    ],
+    [
+     "homeschooling-and-learning-at-home-curriculum",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "homeschooling-and-learning-at-home-teacher": "Homeschool Planner Agent",
+  "homeschooling-and-learning-at-home-checker": "Requirements and Records Checker Agent",
+  "homeschooling-and-learning-at-home-curriculum": "Curriculum Advisor Agent"
+ },
+ "mcp": [
+  [
+   "Oak National Academy",
+   "1399f75f-e240-4046-a3c9-711c6cd5d66a",
+   "Oak National Academy connector: free teaching resources aligned to the national curriculum for England, by key stage, subject and topic.",
+   [
+    "browse-curriculum",
+    "explore-topic",
+    "get-key-stages",
+    "get-curriculum-model",
+    "fetch",
+    "download-asset"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "hslagettingstarted": "homeschool homeschooling homeschooled start starting withdraw law laws requirements notice state styles unschooling classical",
+  "hslacurriculum": "curriculum curricula math reading phonics science history grade grades subjects workbooks online learns",
+  "hslascheduleslessons": "schedule daily weekly lesson lessons plan plans siblings field trips year old",
+  "hslacommunityrecords": "co op coop coops socializing friends sports attendance portfolio records testing transcript"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-007, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "w30"
+  ],
+  "broadened": false,
+  "proposed_domain": "society-governance",
+  "alternative_domain": "home-food-living",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "Oak National Academy": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Homeschool laws differ by state and country, from no notice to tests and portfolios: check your own rules."
+ }
+}

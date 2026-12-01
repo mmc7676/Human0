@@ -1,0 +1,248 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "welding-metalworking-and-blacksmithing",
+  "label": "Welding, Metalworking and Blacksmithing",
+  "desc": "Welding, Metalworking and Blacksmithing: Welding for Beginners, Cutting, Grinding and Metal Fabrication and Blacksmithing and Knife Forging."
+ },
+ "concepts": [
+  {
+   "id": "wmbs-blacksmithing",
+   "label": "Blacksmithing and Knife Forging",
+   "desc": "Setting up a small propane or coal forge, anvils and hammers, forging a first knife, and heat treating and quenching a blade.",
+   "keywords": [
+    "forge",
+    "forging",
+    "forged",
+    "blacksmith",
+    "blacksmithing",
+    "anvil",
+    "propane",
+    "coal",
+    "knife",
+    "blade",
+    "quench",
+    "quenching",
+    "tempering",
+    "backyard"
+   ],
+   "topic": "welding-metalworking-and-blacksmithing",
+   "source": "welding-metalworking-and-blacksmithing",
+   "source_topic": "welding-metalworking-and-blacksmithing",
+   "related": []
+  },
+  {
+   "id": "wmbs-fabrication",
+   "label": "Cutting, Grinding and Metal Fabrication",
+   "desc": "Cutting and grinding steel with an angle grinder or plasma cutter, drilling and tapping, bending sheet metal and working aluminum.",
+   "keywords": [
+    "grinder",
+    "angle",
+    "plasma",
+    "cutter",
+    "sheet",
+    "metal",
+    "tapping",
+    "lathe",
+    "fabrication",
+    "fabricate",
+    "bending",
+    "aluminum"
+   ],
+   "topic": "welding-metalworking-and-blacksmithing",
+   "source": "welding-metalworking-and-blacksmithing",
+   "source_topic": "welding-metalworking-and-blacksmithing",
+   "related": []
+  },
+  {
+   "id": "wmbs-welding",
+   "label": "Welding for Beginners",
+   "desc": "Learning to MIG, flux core, stick or TIG weld, picking a first welder, laying a bead, and first projects like a fire pit or a trailer repair.",
+   "keywords": [
+    "weld",
+    "welding",
+    "welder",
+    "welders",
+    "mig",
+    "tig",
+    "flux",
+    "core",
+    "stick",
+    "arc",
+    "bead",
+    "steel",
+    "pit",
+    "trailer",
+    "helmet",
+    "spatter",
+    "safety",
+    "gear",
+    "garage",
+    "gloves"
+   ],
+   "topic": "welding-metalworking-and-blacksmithing",
+   "source": "welding-metalworking-and-blacksmithing",
+   "source_topic": "welding-metalworking-and-blacksmithing",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "wmbs-forge-setup-planner",
+   "concept": "wmbs-blacksmithing",
+   "label": "Backyard Forge Setup Planner",
+   "desc": "Plans a small propane or coal forge, an anvil and hammers, and a safe place to work.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2176",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2177",
+     "role": "checker"
+    }
+   ],
+   "source": "welding-metalworking-and-blacksmithing"
+  },
+  {
+   "id": "wmbs-knife-forging-guide",
+   "concept": "wmbs-blacksmithing",
+   "label": "First Knife Forging Guide",
+   "desc": "Walks through forging a first knife on a propane forge: heating, hammering, heat treating and quenching.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2176",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2177",
+     "role": "checker"
+    }
+   ],
+   "source": "welding-metalworking-and-blacksmithing"
+  },
+  {
+   "id": "wmbs-metal-fabrication-guide",
+   "concept": "wmbs-fabrication",
+   "label": "Metal Fabrication Guide",
+   "desc": "Explains cutting, grinding, drilling and bending steel and aluminum for small shop projects.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2177",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2178",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2176",
+     "role": "support"
+    }
+   ],
+   "source": "welding-metalworking-and-blacksmithing"
+  },
+  {
+   "id": "wmbs-first-welder-picker",
+   "concept": "wmbs-welding",
+   "label": "First Welder Picker",
+   "desc": "Compares MIG, flux core, stick and TIG welders for a beginner's projects and budget.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2178",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2177",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2176",
+     "role": "support"
+    }
+   ],
+   "source": "welding-metalworking-and-blacksmithing"
+  },
+  {
+   "id": "wmbs-welding-project-planner",
+   "concept": "wmbs-welding",
+   "label": "Welding Project Planner",
+   "desc": "Plans a first welding project, like a metal fire pit or a trailer repair, step by step.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2178",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2177",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2176",
+     "role": "support"
+    }
+   ],
+   "source": "welding-metalworking-and-blacksmithing"
+  },
+  {
+   "id": "wmbs-welding-safety-checklist",
+   "concept": "wmbs-welding",
+   "label": "Welding Safety Gear Checklist",
+   "desc": "Lists the auto-darkening helmet, gloves, jacket, ventilation and fire safety that a garage welding setup needs.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2178",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2177",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2176",
+     "role": "support"
+    }
+   ],
+   "source": "welding-metalworking-and-blacksmithing"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2176",
+   "name": "Blacksmithing Agent",
+   "legacy_key": "welding-metalworking-and-blacksmithing-smith",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2177",
+   "name": "Shop Safety Checker Agent",
+   "legacy_key": "welding-metalworking-and-blacksmithing-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2178",
+   "name": "Welding Coach Agent",
+   "legacy_key": "welding-metalworking-and-blacksmithing-welder",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "wmbswelding": "weld welding welder welders mig tig flux core stick arc bead steel pit trailer helmet spatter safety gear garage gloves",
+  "wmbsfabrication": "grinder angle plasma cutter sheet metal tapping lathe fabrication fabricate bending aluminum",
+  "wmbsblacksmithing": "forge forging forged blacksmith blacksmithing anvil propane coal knife blade quench quenching tempering backyard"
+ },
+ "sources": [
+  "welding-metalworking-and-blacksmithing"
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "car-buying-leasing-and-learning-to-drive",
+ "topic": {
+  "id": "car-buying-leasing-and-learning-to-drive",
+  "label": "Car Buying, Leasing and Learning to Drive",
+  "desc": "Getting a car and learning to drive it: leasing or buying, negotiating the price and financing at a dealership, comparing listings, and a learner's permit, practice drives and the road test."
+ },
+ "concepts": [
+  [
+   "cbld-lease-or-buy",
+   "Leasing or Buying a Car",
+   "car-buying-leasing-and-learning-to-drive",
+   "Deciding whether to lease or buy a new or used car, what a lease costs over its term, money down, mileage caps and what happens at lease end.",
+   [
+    "lease",
+    "leasing",
+    "leased",
+    "finance",
+    "financing",
+    "monthly",
+    "payment",
+    "term",
+    "residual",
+    "down",
+    "cap",
+    "end",
+    "new",
+    "next"
+   ]
+  ],
+  [
+   "cbld-negotiating",
+   "Negotiating the Price and Financing",
+   "car-buying-leasing-and-learning-to-drive",
+   "Negotiating the out-the-door price at a dealership, trade-in value, dealer fees and add-ons, auto loan rates and pre-approval, and comparing listings.",
+   [
+    "negotiate",
+    "negotiating",
+    "dealer",
+    "dealership",
+    "salesperson",
+    "price",
+    "offer",
+    "trade",
+    "fees",
+    "add",
+    "ons",
+    "door",
+    "listing",
+    "listings",
+    "msrp",
+    "auto",
+    "loan",
+    "apr",
+    "approval"
+   ]
+  ],
+  [
+   "cbld-learning-to-drive",
+   "Learning to Drive and the Road Test",
+   "car-buying-leasing-and-learning-to-drive",
+   "A learner's permit, practice hours for a new or teen driver, parallel parking, merging onto highways, and passing the road test.",
+   [
+    "learn",
+    "learning",
+    "permit",
+    "learner",
+    "teen",
+    "teenager",
+    "driver",
+    "driving",
+    "practice",
+    "parallel",
+    "parking",
+    "road",
+    "test",
+    "dmv",
+    "license",
+    "merge",
+    "merging",
+    "highway",
+    "lessons"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "cbld-lease-or-buy-calculator",
+   "cbld-lease-or-buy",
+   "Lease or Buy Calculator",
+   "Compares the total cost of leasing and buying the same car over the years you plan to keep it.",
+   "semantic",
+   [
+    [
+     "car-buying-leasing-and-learning-to-drive-buyer",
+     "primary"
+    ],
+    [
+     "car-buying-leasing-and-learning-to-drive-checker",
+     "checker"
+    ],
+    [
+     "car-buying-leasing-and-learning-to-drive-instructor",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cbld-car-price-negotiation-script",
+   "cbld-negotiating",
+   "Car Price Negotiation Script",
+   "Writes what to say to a dealer to get an out-the-door price, push back on fees and add-ons, and handle a trade-in.",
+   "procedural",
+   [
+    [
+     "car-buying-leasing-and-learning-to-drive-buyer",
+     "primary"
+    ],
+    [
+     "car-buying-leasing-and-learning-to-drive-checker",
+     "checker"
+    ],
+    [
+     "car-buying-leasing-and-learning-to-drive-instructor",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cbld-car-listing-comparator",
+   "cbld-negotiating",
+   "Car Listing Comparator",
+   "Compares car listings by price, miles, history and what similar cars sell for nearby.",
+   "semantic",
+   [
+    [
+     "car-buying-leasing-and-learning-to-drive-checker",
+     "primary"
+    ],
+    [
+     "car-buying-leasing-and-learning-to-drive-buyer",
+     "checker"
+    ],
+    [
+     "car-buying-leasing-and-learning-to-drive-instructor",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cbld-road-test-practice-plan",
+   "cbld-learning-to-drive",
+   "Road Test Practice Plan",
+   "Plans practice drives for a new or teen driver, from empty parking lots to highways, and what the road test checks.",
+   "procedural",
+   [
+    [
+     "car-buying-leasing-and-learning-to-drive-instructor",
+     "primary"
+    ],
+    [
+     "car-buying-leasing-and-learning-to-drive-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cbld-parallel-parking-coach",
+   "cbld-learning-to-drive",
+   "Parallel Parking Coach",
+   "Teaches parallel parking and backing up step by step with reference points.",
+   "procedural",
+   [
+    [
+     "car-buying-leasing-and-learning-to-drive-instructor",
+     "primary"
+    ],
+    [
+     "car-buying-leasing-and-learning-to-drive-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "car-buying-leasing-and-learning-to-drive-buyer": "Car Buying Agent",
+  "car-buying-leasing-and-learning-to-drive-checker": "Car Deal Checker Agent",
+  "car-buying-leasing-and-learning-to-drive-instructor": "Driving Instructor Agent"
+ },
+ "mcp": [
+  [
+   "CarGurus",
+   "f78c2d49-167a-4299-9b23-94197eb4b649",
+   "CarGurus connector: search car listings and read a listing's details to find, buy and research cars.",
+   [
+    "vehicle-listing-search",
+    "vehicle-listing-detail"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "cbldleaseorbuy": "lease leasing leased finance financing monthly payment term residual down cap end new next",
+  "cbldnegotiating": "negotiate negotiating dealer dealership salesperson price offer trade fees add ons door listing listings msrp auto loan apr approval",
+  "cbldlearningtodrive": "learn learning permit learner teen teenager driver driving practice parallel parking road test dmv license merge merging highway lessons"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-006, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "v05",
+   "v06"
+  ],
+  "broadened": false,
+  "proposed_domain": "engineering",
+  "alternative_domain": "business-finance",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "CarGurus": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Learner's permit, practice-hour and road test rules differ by state or country, so check with your licensing office. Get prices, fees and loan rates in writing before you sign."
+ }
+}

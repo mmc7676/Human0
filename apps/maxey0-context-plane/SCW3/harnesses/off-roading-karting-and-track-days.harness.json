@@ -1,0 +1,168 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "off-roading-karting-and-track-days",
+  "label": "Off-Roading, Karting and Track Days",
+  "desc": "Off-Roading, Karting and Track Days: Off-Roading and Overlanding, Track Days and Autocross and Go-Karts and Karting Leagues."
+ },
+ "concepts": [
+  {
+   "id": "orkt-karting",
+   "label": "Go-Karts and Karting Leagues",
+   "desc": "Rental karting, youth and adult karting leagues, arrive-and-drive series, buying a used kart, and karting as a start in racing.",
+   "keywords": [
+    "kart",
+    "karts",
+    "karting",
+    "gokart",
+    "league",
+    "leagues",
+    "racing"
+   ],
+   "topic": "off-roading-karting-and-track-days",
+   "source": "off-roading-karting-and-track-days",
+   "source_topic": "off-roading-karting-and-track-days",
+   "related": []
+  },
+  {
+   "id": "orkt-off-road",
+   "label": "Off-Roading and Overlanding",
+   "desc": "A first off-road trail drive in a 4x4: trail ratings, low range, airing down tires, recovery gear like a winch and traction boards, and overland camping rigs.",
+   "keywords": [
+    "offroad",
+    "4x4",
+    "4wd",
+    "overland",
+    "overlanding",
+    "jeep",
+    "winch",
+    "traction",
+    "dunes",
+    "mud",
+    "airing",
+    "recovery"
+   ],
+   "topic": "off-roading-karting-and-track-days",
+   "source": "off-roading-karting-and-track-days",
+   "source_topic": "off-roading-karting-and-track-days",
+   "related": []
+  },
+  {
+   "id": "orkt-track-days",
+   "label": "Track Days and Autocross",
+   "desc": "Autocross events and HPDE track days in a street car: tech inspection, brake fluid and pads, tires, a helmet and run groups.",
+   "keywords": [
+    "autocross",
+    "hpde",
+    "racetrack",
+    "lap",
+    "laps",
+    "tech",
+    "brake",
+    "brakes",
+    "track"
+   ],
+   "topic": "off-roading-karting-and-track-days",
+   "source": "off-roading-karting-and-track-days",
+   "source_topic": "off-roading-karting-and-track-days",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "orkt-karting-league-finder",
+   "concept": "orkt-karting",
+   "label": "Karting League Finder",
+   "desc": "Finds rental karting and youth or adult karting leagues, and what a first season costs.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2047",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2048",
+     "role": "checker"
+    }
+   ],
+   "source": "off-roading-karting-and-track-days"
+  },
+  {
+   "id": "orkt-first-trail-drive-planner",
+   "concept": "orkt-off-road",
+   "label": "First Off-Road Trail Planner",
+   "desc": "Plans a first 4x4 off-road trail drive: trail ratings, airing down, recovery gear and going with a second vehicle.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2049",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2048",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2047",
+     "role": "support"
+    }
+   ],
+   "source": "off-roading-karting-and-track-days"
+  },
+  {
+   "id": "orkt-track-day-prep-guide",
+   "concept": "orkt-track-days",
+   "label": "Track Day and Autocross Prep",
+   "desc": "Gets a street car and driver ready for a first autocross or track day: tech inspection, brakes, tires and a helmet.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2048",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2049",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2047",
+     "role": "support"
+    }
+   ],
+   "source": "off-roading-karting-and-track-days"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2047",
+   "name": "Karting Agent",
+   "legacy_key": "off-roading-karting-and-track-days-karting",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2048",
+   "name": "Vehicle Safety Checker Agent",
+   "legacy_key": "off-roading-karting-and-track-days-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2049",
+   "name": "Off-Road and Track Agent",
+   "legacy_key": "off-roading-karting-and-track-days-driver",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "orktoffroad": "offroad 4x4 4wd overland overlanding jeep winch traction dunes mud airing recovery",
+  "orkttrackdays": "autocross hpde racetrack lap laps tech brake brakes track",
+  "orktkarting": "kart karts karting gokart league leagues racing"
+ },
+ "sources": [
+  "off-roading-karting-and-track-days"
+ ]
+}

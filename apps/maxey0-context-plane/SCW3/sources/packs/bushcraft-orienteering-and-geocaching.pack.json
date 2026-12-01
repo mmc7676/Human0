@@ -1,0 +1,167 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "bushcraft-orienteering-and-geocaching",
+ "topic": {
+  "id": "bushcraft-orienteering-and-geocaching",
+  "label": "Bushcraft, Orienteering and Geocaching",
+  "desc": "Outdoor skills and games: bushcraft shelters and fire, finding your way with a map and compass, orienteering, and geocaching with kids."
+ },
+ "concepts": [
+  [
+   "bocg-bushcraft",
+   "Bushcraft and Wilderness Skills",
+   "bushcraft-orienteering-and-geocaching",
+   "Building a lean-to or tarp shelter in the woods, starting a fire with a ferro rod, useful knots, finding water and a small survival kit.",
+   [
+    "bushcraft",
+    "survival",
+    "wilderness",
+    "shelter",
+    "lean",
+    "tarp",
+    "ferro",
+    "rod",
+    "knots",
+    "knot",
+    "woods",
+    "matches"
+   ]
+  ],
+  [
+   "bocg-orienteering",
+   "Map, Compass and Orienteering",
+   "bushcraft-orienteering-and-geocaching",
+   "Reading a topo map, taking a bearing with a compass, declination, and orienteering courses and meets.",
+   [
+    "compass",
+    "orienteering",
+    "topo",
+    "topographic",
+    "bearing",
+    "declination",
+    "contour",
+    "contours"
+   ]
+  ],
+  [
+   "bocg-geocaching",
+   "Geocaching",
+   "bushcraft-orienteering-and-geocaching",
+   "Getting started geocaching: the app, container sizes and difficulty ratings, trading swag, signing the logbook and geocaching with kids.",
+   [
+    "geocaching",
+    "geocache",
+    "geocaches",
+    "geocacher",
+    "swag",
+    "logbook"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "bocg-shelter-and-fire-guide",
+   "bocg-bushcraft",
+   "Shelter and Fire Guide",
+   "Teaches building a simple shelter in the woods and starting a fire with a ferro rod, and the knots that hold a tarp.",
+   "procedural",
+   [
+    [
+     "bushcraft-orienteering-and-geocaching-guide",
+     "primary"
+    ],
+    [
+     "bushcraft-orienteering-and-geocaching-checker",
+     "checker"
+    ],
+    [
+     "bushcraft-orienteering-and-geocaching-navigator",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "bocg-map-and-compass-coach",
+   "bocg-orienteering",
+   "Map and Compass Coach",
+   "Teaches reading a topo map, taking a bearing with a compass and finding an orienteering course.",
+   "procedural",
+   [
+    [
+     "bushcraft-orienteering-and-geocaching-navigator",
+     "primary"
+    ],
+    [
+     "bushcraft-orienteering-and-geocaching-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "bocg-geocaching-starter",
+   "bocg-geocaching",
+   "Geocaching Starter",
+   "Gets a family started geocaching: the app, container sizes, what to trade and how to log a find.",
+   "procedural",
+   [
+    [
+     "bushcraft-orienteering-and-geocaching-navigator",
+     "primary"
+    ],
+    [
+     "bushcraft-orienteering-and-geocaching-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "bushcraft-orienteering-and-geocaching-guide": "Bushcraft Guide Agent",
+  "bushcraft-orienteering-and-geocaching-checker": "Wilderness Safety Checker Agent",
+  "bushcraft-orienteering-and-geocaching-navigator": "Map and Compass Agent"
+ },
+ "mcp": [
+  [
+   "AllTrails",
+   "2aab1516-4acf-49b3-a85f-ff16c5d8fbb0",
+   "AllTrails connector: find trails near a place, with trail details and weather, for a bushcraft, orienteering or geocaching outing.",
+   [
+    "find_trails_near_location",
+    "get_trail_weather_overview",
+    "find_trails_within_bounds",
+    "search_trails_by_name",
+    "get_trail_details"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "bocgbushcraft": "bushcraft survival wilderness shelter lean tarp ferro rod knots knot woods matches",
+  "bocgorienteering": "compass orienteering topo topographic bearing declination contour contours",
+  "bocggeocaching": "geocaching geocache geocaches geocacher swag logbook"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-009, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "j44",
+   "j49",
+   "j50"
+  ],
+  "broadened": false,
+  "proposed_domain": "sports-games-recreation",
+  "alternative_domain": "earth-environment-place",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "AllTrails": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Tell someone your route and return time, carry water, a map and a light, and check fire rules before lighting any fire."
+ }
+}

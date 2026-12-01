@@ -1,0 +1,332 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "health-care-navigation-and-insurance",
+ "topic": {
+  "id": "health-care-navigation-and-insurance",
+  "label": "Health Care Navigation and Insurance",
+  "desc": "Getting care and paying for it: finding doctors and therapists in your network, health insurance basics, medical bills, explanations of benefits and claim appeals, records and patient rights, and prescription costs."
+ },
+ "concepts": [
+  [
+   "hcni-finding-care",
+   "Finding Doctors and Therapists",
+   "health-care-navigation-and-insurance",
+   "Finding a primary care doctor, specialist, therapist, counselor or psychiatrist who takes your insurance, referrals, telehealth and first appointments.",
+   [
+    "doctor",
+    "doctors",
+    "therapist",
+    "therapists",
+    "counselor",
+    "psychiatrist",
+    "specialist",
+    "primary",
+    "provider",
+    "providers",
+    "network",
+    "accepts",
+    "appointment",
+    "telehealth",
+    "referral",
+    "session"
+   ]
+  ],
+  [
+   "hcni-insurance",
+   "Health Insurance Basics",
+   "health-care-navigation-and-insurance",
+   "Premiums, deductibles, copays, coinsurance and the out-of-pocket maximum, HMO and PPO networks, HSA and FSA, enrollment, the marketplace, Medicare and Medicaid.",
+   [
+    "insurance",
+    "deductible",
+    "copay",
+    "coinsurance",
+    "premium",
+    "pocket",
+    "maximum",
+    "hmo",
+    "ppo",
+    "hsa",
+    "fsa",
+    "coverage",
+    "covered",
+    "enrollment",
+    "marketplace",
+    "medicare",
+    "medicaid",
+    "health"
+   ]
+  ],
+  [
+   "hcni-bills-and-appeals",
+   "Medical Bills, Claims and Appeals",
+   "health-care-navigation-and-insurance",
+   "Reading an explanation of benefits and an itemized medical bill, billing errors, surprise bills, denied claims, prior authorization and appeals.",
+   [
+    "bill",
+    "bills",
+    "billing",
+    "claim",
+    "claims",
+    "denied",
+    "denial",
+    "appeal",
+    "appeals",
+    "eob",
+    "explanation",
+    "benefits",
+    "prior",
+    "authorization",
+    "itemized",
+    "surprise",
+    "medical"
+   ]
+  ],
+  [
+   "hcni-records",
+   "Medical Records and Patient Rights",
+   "health-care-navigation-and-insurance",
+   "Getting medical records and test results, patient portals, privacy rights and second opinions.",
+   [
+    "records",
+    "portal",
+    "results",
+    "rights",
+    "hipaa",
+    "opinion",
+    "patient",
+    "patients"
+   ]
+  ],
+  [
+   "hcni-prescriptions",
+   "Prescription Costs",
+   "health-care-navigation-and-insurance",
+   "Lowering prescription costs: formularies, generics, mail order and discount programs.",
+   [
+    "prescription",
+    "prescriptions",
+    "pharmacy",
+    "generic",
+    "generics",
+    "formulary",
+    "refill",
+    "discount",
+    "drug",
+    "drugs"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "hcni-in-network-provider-finder",
+   "hcni-finding-care",
+   "In-Network Provider Finder",
+   "Plans how to find a doctor, specialist or therapist who takes your insurance, using the plan's directory, and what to ask when calling.",
+   "procedural",
+   [
+    [
+     "health-care-navigation-and-insurance-navigator",
+     "primary"
+    ],
+    [
+     "health-care-navigation-and-insurance-checker",
+     "checker"
+    ],
+    [
+     "health-care-navigation-and-insurance-advocate",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "hcni-first-visit-prep",
+   "hcni-finding-care",
+   "First Visit Prep",
+   "Prepares for a first appointment or therapy session: questions to ask, history to bring and goals.",
+   "procedural",
+   [
+    [
+     "health-care-navigation-and-insurance-navigator",
+     "primary"
+    ],
+    [
+     "health-care-navigation-and-insurance-checker",
+     "checker"
+    ],
+    [
+     "health-care-navigation-and-insurance-advocate",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "hcni-plan-comparer",
+   "hcni-insurance",
+   "Health Plan Comparer",
+   "Compares health plans by premium, deductible, copays, out-of-pocket maximum and network for expected use.",
+   "semantic",
+   [
+    [
+     "health-care-navigation-and-insurance-checker",
+     "primary"
+    ],
+    [
+     "health-care-navigation-and-insurance-navigator",
+     "checker"
+    ],
+    [
+     "health-care-navigation-and-insurance-advocate",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "hcni-cost-estimator",
+   "hcni-insurance",
+   "Visit Cost Estimator",
+   "Estimates what a visit or procedure may cost under a plan, in and out of network.",
+   "procedural",
+   [
+    [
+     "health-care-navigation-and-insurance-checker",
+     "primary"
+    ],
+    [
+     "health-care-navigation-and-insurance-navigator",
+     "checker"
+    ],
+    [
+     "health-care-navigation-and-insurance-advocate",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "hcni-eob-explainer",
+   "hcni-bills-and-appeals",
+   "Explanation of Benefits Explainer",
+   "Reads an explanation of benefits and a medical bill line by line and finds billing errors.",
+   "semantic",
+   [
+    [
+     "health-care-navigation-and-insurance-advocate",
+     "primary"
+    ],
+    [
+     "health-care-navigation-and-insurance-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "hcni-claim-appeal-writer",
+   "hcni-bills-and-appeals",
+   "Denied Claim Appeal Writer",
+   "Writes an appeal of a denied claim or prior authorization with the plan's deadline and the records to attach.",
+   "procedural",
+   [
+    [
+     "health-care-navigation-and-insurance-advocate",
+     "primary"
+    ],
+    [
+     "health-care-navigation-and-insurance-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "hcni-records-request-guide",
+   "hcni-records",
+   "Medical Records Request Guide",
+   "Requests medical records, uses patient portals, and gets a second opinion.",
+   "procedural",
+   [
+    [
+     "health-care-navigation-and-insurance-navigator",
+     "primary"
+    ],
+    [
+     "health-care-navigation-and-insurance-checker",
+     "checker"
+    ],
+    [
+     "health-care-navigation-and-insurance-advocate",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "hcni-prescription-cost-saver",
+   "hcni-prescriptions",
+   "Prescription Cost Saver",
+   "Finds lower prescription prices through the formulary, generics, mail order and discount programs, to ask the prescriber or pharmacist about.",
+   "procedural",
+   [
+    [
+     "health-care-navigation-and-insurance-navigator",
+     "primary"
+    ],
+    [
+     "health-care-navigation-and-insurance-checker",
+     "checker"
+    ],
+    [
+     "health-care-navigation-and-insurance-advocate",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "health-care-navigation-and-insurance-navigator": "Care Navigation Agent",
+  "health-care-navigation-and-insurance-checker": "Coverage Checker Agent",
+  "health-care-navigation-and-insurance-advocate": "Billing Advocate Agent"
+ },
+ "mcp": [
+  [
+   "Flexpa",
+   "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "Flexpa connector: a person's own health records, from the doctor's office to the health insurer, including coverage and claims.",
+   [
+    "get_coverage",
+    "get_claims",
+    "get_care_team",
+    "find_in_record",
+    "get_documents"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "hcnifindingcare": "doctor doctors therapist therapists counselor psychiatrist specialist primary provider providers network accepts appointment telehealth referral session",
+  "hcniinsurance": "insurance deductible copay coinsurance premium pocket maximum hmo ppo hsa fsa coverage covered enrollment marketplace medicare medicaid health",
+  "hcnibillsandappeals": "bill bills billing claim claims denied denial appeal appeals eob explanation benefits prior authorization itemized surprise medical",
+  "hcnirecords": "records portal results rights hipaa opinion patient patients",
+  "hcniprescriptions": "prescription prescriptions pharmacy generic generics formulary refill discount drug drugs"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-004, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "x44",
+   "y42"
+  ],
+  "broadened": false,
+  "proposed_domain": "life-health-mind",
+  "alternative_domain": "business-finance",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "Flexpa": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. General guidance, not medical, legal or insurance advice: symptoms and treatment go to a clinician, and plan rules come from the plan's own documents. In a mental health crisis in the US, call or text 988."
+ }
+}

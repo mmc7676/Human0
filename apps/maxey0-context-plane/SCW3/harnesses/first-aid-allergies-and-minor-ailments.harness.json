@@ -1,0 +1,338 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "life-health-mind",
+ "topic": {
+  "id": "first-aid-allergies-and-minor-ailments",
+  "label": "First Aid, Allergies and Minor Ailments",
+  "desc": "First Aid, Allergies and Minor Ailments: First Aid for Cuts, Burns and Stings, Seasonal Allergies and Hay Fever, Colds, Flu and Everyday Ailments and Urgent Care or Wait It Out."
+ },
+ "concepts": [
+  {
+   "id": "fama-allergies",
+   "label": "Seasonal Allergies and Hay Fever",
+   "desc": "Managing seasonal allergies, hay fever and pollen: sneezing, itchy eyes and a runny nose, non-drowsy antihistamines, nasal sprays, pollen counts and an allergy-proof bedroom.",
+   "keywords": [
+    "allergy",
+    "allergies",
+    "seasonal",
+    "hay",
+    "fever",
+    "pollen",
+    "sneezing",
+    "sneeze",
+    "itchy",
+    "eyes",
+    "runny",
+    "nose",
+    "antihistamine",
+    "antihistamines",
+    "drowsy",
+    "nasal",
+    "spray",
+    "allergic",
+    "dust",
+    "mites",
+    "pill",
+    "pills",
+    "counter"
+   ],
+   "topic": "first-aid-allergies-and-minor-ailments",
+   "source": "first-aid-allergies-and-minor-ailments",
+   "source_topic": "first-aid-allergies-and-minor-ailments",
+   "related": []
+  },
+  {
+   "id": "fama-colds",
+   "label": "Colds, Flu and Everyday Ailments",
+   "desc": "Telling a cold from the flu, COVID or allergies, and easing a sore or scratchy throat, cough, fever, headache or upset stomach at home.",
+   "keywords": [
+    "cold",
+    "colds",
+    "flu",
+    "covid",
+    "sore",
+    "throat",
+    "scratchy",
+    "cough",
+    "fever",
+    "headache",
+    "stomach",
+    "upset",
+    "congestion",
+    "symptoms",
+    "ailment",
+    "ailments",
+    "sick"
+   ],
+   "topic": "first-aid-allergies-and-minor-ailments",
+   "source": "first-aid-allergies-and-minor-ailments",
+   "source_topic": "first-aid-allergies-and-minor-ailments",
+   "related": []
+  },
+  {
+   "id": "fama-minor-injuries",
+   "label": "First Aid for Cuts, Burns and Stings",
+   "desc": "Treating minor injuries at home: a cut or scrape, a burn from the stove, a bee or wasp sting, a bug bite, a sprained ankle or a nosebleed.",
+   "keywords": [
+    "first",
+    "aid",
+    "cut",
+    "cuts",
+    "scrape",
+    "burn",
+    "burns",
+    "burned",
+    "stove",
+    "sting",
+    "stung",
+    "stings",
+    "bee",
+    "wasp",
+    "bite",
+    "bites",
+    "bug",
+    "sprain",
+    "sprained",
+    "ankle",
+    "nosebleed",
+    "bandage",
+    "swelling",
+    "treat",
+    "minor"
+   ],
+   "topic": "first-aid-allergies-and-minor-ailments",
+   "source": "first-aid-allergies-and-minor-ailments",
+   "source_topic": "first-aid-allergies-and-minor-ailments",
+   "related": []
+  },
+  {
+   "id": "fama-urgent-or-wait",
+   "label": "Urgent Care or Wait It Out",
+   "desc": "Deciding whether a symptom or injury needs the emergency room, urgent care, a telehealth visit or rest at home, and what to tell a nurse line.",
+   "keywords": [
+    "urgent",
+    "emergency",
+    "er",
+    "telehealth",
+    "nurse",
+    "serious",
+    "warning",
+    "signs",
+    "worse",
+    "stitches",
+    "rest",
+    "wait"
+   ],
+   "topic": "first-aid-allergies-and-minor-ailments",
+   "source": "first-aid-allergies-and-minor-ailments",
+   "source_topic": "first-aid-allergies-and-minor-ailments",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "fama-allergy-relief-planner",
+   "concept": "fama-allergies",
+   "label": "Allergy Relief Planner",
+   "desc": "Compares non-drowsy allergy pills, nasal sprays and eye drops, and plans for pollen season.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1926",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1927",
+     "role": "checker"
+    }
+   ],
+   "source": "first-aid-allergies-and-minor-ailments"
+  },
+  {
+   "id": "fama-allergy-trigger-finder",
+   "concept": "fama-allergies",
+   "label": "Allergy Trigger Finder",
+   "desc": "Narrows down what causes sneezing or itchy eyes, from pollen and dust mites to pets and mold.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1927",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1928",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1926",
+     "role": "support"
+    }
+   ],
+   "source": "first-aid-allergies-and-minor-ailments"
+  },
+  {
+   "id": "fama-cold-or-allergy-sorter",
+   "concept": "fama-colds",
+   "label": "Cold, Flu or Allergy Sorter",
+   "desc": "Compares symptoms to tell a cold, the flu, COVID and allergies apart, and lists what eases each.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1926",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1927",
+     "role": "checker"
+    }
+   ],
+   "source": "first-aid-allergies-and-minor-ailments"
+  },
+  {
+   "id": "fama-sore-throat-relief-guide",
+   "concept": "fama-colds",
+   "label": "Sore Throat and Cough Relief Guide",
+   "desc": "Lists home care and over the counter options for a sore throat, cough or fever, with doses to confirm with a pharmacist.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1926",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1927",
+     "role": "checker"
+    }
+   ],
+   "source": "first-aid-allergies-and-minor-ailments"
+  },
+  {
+   "id": "fama-minor-injury-first-aid",
+   "concept": "fama-minor-injuries",
+   "label": "Minor Injury First Aid Guide",
+   "desc": "Says what you should do when stung by a bee, burned, cut, bitten or sprained, how to ease swelling, and the signs that need a doctor.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1928",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1927",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1926",
+     "role": "support"
+    }
+   ],
+   "source": "first-aid-allergies-and-minor-ailments"
+  },
+  {
+   "id": "fama-urgent-care-decider",
+   "concept": "fama-urgent-or-wait",
+   "label": "Urgent Care Decider",
+   "desc": "Sorts a symptom or injury into emergency room, urgent care, telehealth or rest at home, with the warning signs for each.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1927",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1928",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1926",
+     "role": "support"
+    }
+   ],
+   "source": "first-aid-allergies-and-minor-ailments"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1926",
+   "name": "Allergy and Cold Care Agent",
+   "legacy_key": "first-aid-allergies-and-minor-ailments-allergy",
+   "mcp": [
+    "68b61b55-7bc5-416e-882b-73341b0cb282"
+   ]
+  },
+  {
+   "key": "Maxey1927",
+   "name": "Warning Signs Checker Agent",
+   "legacy_key": "first-aid-allergies-and-minor-ailments-checker",
+   "mcp": [
+    "68b61b55-7bc5-416e-882b-73341b0cb282"
+   ]
+  },
+  {
+   "key": "Maxey1928",
+   "name": "First Aid Guide Agent",
+   "legacy_key": "first-aid-allergies-and-minor-ailments-medic",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "name": "Flexpa",
+   "desc": "Flexpa connector: a person's own health records from doctors' offices and health insurance in one place, including recorded allergies.",
+   "tools": [
+    "fhir_read",
+    "find_in_record",
+    "get_allergies",
+    "get_care_team",
+    "get_claims",
+    "get_coverage",
+    "get_document_content",
+    "get_documents"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "origins": [
+    "first-aid-allergies-and-minor-ailments",
+    "health-care-navigation-and-insurance",
+    "menopause-and-midlife-health"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "68b61b55-7bc5-416e-882b-73341b0cb282"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1926",
+   "mcp": "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "topic": "first-aid-allergies-and-minor-ailments",
+   "score": 0.1065,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "first-aid-allergies-and-minor-ailments"
+  },
+  {
+   "agent": "Maxey1927",
+   "mcp": "68b61b55-7bc5-416e-882b-73341b0cb282",
+   "topic": "first-aid-allergies-and-minor-ailments",
+   "score": 0.1065,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1926",
+    "skill": "fama-allergy-relief-planner"
+   },
+   "source_topic": "first-aid-allergies-and-minor-ailments"
+  }
+ ],
+ "lexicon": {
+  "famaminorinjuries": "first aid cut cuts scrape burn burns burned stove sting stung stings bee wasp bite bites bug sprain sprained ankle nosebleed bandage swelling treat minor",
+  "famaallergies": "allergy allergies seasonal hay fever pollen sneezing sneeze itchy eyes runny nose antihistamine antihistamines drowsy nasal spray allergic dust mites pill pills counter",
+  "famacolds": "cold colds flu covid sore throat scratchy cough fever headache stomach upset congestion symptoms ailment ailments sick",
+  "famaurgentorwait": "urgent emergency er telehealth nurse serious warning signs worse stitches rest wait"
+ },
+ "sources": [
+  "first-aid-allergies-and-minor-ailments"
+ ]
+}

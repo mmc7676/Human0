@@ -1,0 +1,271 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "nutrition-and-diet-planning",
+ "topic": {
+  "id": "nutrition-and-diet-planning",
+  "label": "Nutrition and Diet Planning",
+  "desc": "Everyday nutrition: daily protein, fiber, carbs and fat, a balanced plate, vegetarian and vegan nutrition, fueling sports, reading food labels, and gluten-free, dairy-free or heart-healthy eating."
+ },
+ "concepts": [
+  [
+   "ntdp-nutrients",
+   "Protein, Fiber and Daily Targets",
+   "nutrition-and-diet-planning",
+   "How much protein, fiber, carbohydrate and fat to eat a day, calories, grams per meal and what a balanced plate looks like.",
+   [
+    "protein",
+    "fiber",
+    "carbs",
+    "carbohydrates",
+    "fat",
+    "fats",
+    "calories",
+    "grams",
+    "daily",
+    "nutrition",
+    "nutrient",
+    "nutrients",
+    "balanced",
+    "plate",
+    "vitamins",
+    "eat"
+   ]
+  ],
+  [
+   "ntdp-vegetarian",
+   "Vegetarian and Vegan Nutrition",
+   "nutrition-and-diet-planning",
+   "Getting enough protein, iron, B12, calcium and omega-3 on a vegetarian or vegan diet.",
+   [
+    "vegetarian",
+    "vegan",
+    "plant",
+    "based",
+    "meatless",
+    "iron",
+    "b12",
+    "calcium",
+    "legumes",
+    "tofu",
+    "beans",
+    "lentils"
+   ]
+  ],
+  [
+   "ntdp-sports-nutrition",
+   "Sports Nutrition",
+   "nutrition-and-diet-planning",
+   "Fueling training and games: pre- and post-workout food, hydration, protein for recovery, and young athletes.",
+   [
+    "athlete",
+    "athletes",
+    "sports",
+    "fuel",
+    "fueling",
+    "workout",
+    "pre",
+    "post",
+    "hydration",
+    "teenager",
+    "teen",
+    "endurance",
+    "recovery"
+   ]
+  ],
+  [
+   "ntdp-labels",
+   "Food Labels and Healthy Swaps",
+   "nutrition-and-diet-planning",
+   "Reading nutrition labels, added sugar and sodium, ultra-processed foods and healthier snack swaps.",
+   [
+    "label",
+    "labels",
+    "sugar",
+    "sodium",
+    "salt",
+    "processed",
+    "ultra",
+    "ingredients",
+    "snack",
+    "snacks",
+    "swap",
+    "swaps",
+    "healthy",
+    "healthier"
+   ]
+  ],
+  [
+   "ntdp-special-diets",
+   "Special Diets",
+   "nutrition-and-diet-planning",
+   "Gluten-free, dairy-free, low-sodium and heart-healthy eating, food allergies and when to see a doctor or dietitian.",
+   [
+    "gluten",
+    "dairy",
+    "lactose",
+    "allergy",
+    "allergies",
+    "celiac",
+    "low",
+    "cholesterol",
+    "heart",
+    "diabetes",
+    "diabetic",
+    "diet",
+    "diets"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "ntdp-nutrient-target-planner",
+   "ntdp-nutrients",
+   "Daily Nutrient Target Planner",
+   "Sets a daily protein, fiber, carbohydrate and fat range for an adult, teen or older adult and shows everyday foods that reach it.",
+   "procedural",
+   [
+    [
+     "nutrition-and-diet-planning-coach",
+     "primary"
+    ],
+    [
+     "nutrition-and-diet-planning-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ntdp-balanced-plate-guide",
+   "ntdp-nutrients",
+   "Balanced Plate Guide",
+   "Explains a balanced plate: vegetables, protein, whole grains and healthy fats, with portion sizes by hand or cup.",
+   "semantic",
+   [
+    [
+     "nutrition-and-diet-planning-coach",
+     "primary"
+    ],
+    [
+     "nutrition-and-diet-planning-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ntdp-vegetarian-nutrition-planner",
+   "ntdp-vegetarian",
+   "Vegetarian Nutrition Planner",
+   "Plans vegetarian or vegan eating with enough protein, iron, B12, calcium and omega-3, including for teens and athletes.",
+   "procedural",
+   [
+    [
+     "nutrition-and-diet-planning-coach",
+     "primary"
+    ],
+    [
+     "nutrition-and-diet-planning-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ntdp-sports-nutrition-planner",
+   "ntdp-sports-nutrition",
+   "Sports Nutrition Planner",
+   "Plans what to eat and drink before, during and after training or games for teen and adult athletes.",
+   "procedural",
+   [
+    [
+     "nutrition-and-diet-planning-coach",
+     "primary"
+    ],
+    [
+     "nutrition-and-diet-planning-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ntdp-nutrition-label-reader",
+   "ntdp-labels",
+   "Nutrition Label Reader",
+   "Explains a nutrition label: serving size, added sugar, sodium, fiber and the ingredient list.",
+   "semantic",
+   [
+    [
+     "nutrition-and-diet-planning-checker",
+     "primary"
+    ],
+    [
+     "nutrition-and-diet-planning-coach",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ntdp-healthy-swap-finder",
+   "ntdp-labels",
+   "Healthy Swap Finder",
+   "Suggests healthier swaps for snacks, drinks and staples without giving up the foods someone likes.",
+   "procedural",
+   [
+    [
+     "nutrition-and-diet-planning-coach",
+     "primary"
+    ],
+    [
+     "nutrition-and-diet-planning-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ntdp-special-diet-guide",
+   "ntdp-special-diets",
+   "Special Diet Guide",
+   "Explains gluten-free, dairy-free, low-sodium or heart-healthy eating, what to watch on labels, and when to see a doctor or registered dietitian.",
+   "semantic",
+   [
+    [
+     "nutrition-and-diet-planning-checker",
+     "primary"
+    ],
+    [
+     "nutrition-and-diet-planning-coach",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "nutrition-and-diet-planning-coach": "Nutrition Coach Agent",
+  "nutrition-and-diet-planning-checker": "Nutrition Safety Checker Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "ntdpnutrients": "protein fiber carbs carbohydrates fat fats calories grams daily nutrition nutrient nutrients balanced plate vitamins eat",
+  "ntdpvegetarian": "vegetarian vegan plant based meatless iron b12 calcium legumes tofu beans lentils",
+  "ntdpsportsnutrition": "athlete athletes sports fuel fueling workout pre post hydration teenager teen endurance recovery",
+  "ntdplabels": "label labels sugar sodium salt processed ultra ingredients snack snacks swap swaps healthy healthier",
+  "ntdpspecialdiets": "gluten dairy lactose allergy allergies celiac low cholesterol heart diabetes diabetic diet diets"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-003, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "x12"
+  ],
+  "broadened": false,
+  "proposed_domain": "life-health-mind",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. General nutrition information, not medical or dietitian advice: no crash diets or extreme restriction, and a medical condition, pregnancy or any eating disorder concern goes to a doctor or registered dietitian."
+ }
+}

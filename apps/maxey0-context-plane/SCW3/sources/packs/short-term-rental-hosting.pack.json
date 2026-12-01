@@ -1,0 +1,259 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "short-term-rental-hosting",
+ "topic": {
+  "id": "short-term-rental-hosting",
+  "label": "Short-Term Rental Hosting",
+  "desc": "Hosting on Airbnb or Vrbo: writing the listing and setting nightly prices, house rules and guest messages, cleaning between guests, and local permits and lodging taxes."
+ },
+ "concepts": [
+  [
+   "strh-listing-pricing",
+   "Listing and Pricing a Short-Term Rental",
+   "short-term-rental-hosting",
+   "Writing an Airbnb or Vrbo listing and photos, nightly prices, weekend and seasonal rates, minimum stays, cleaning fees and occupancy.",
+   [
+    "airbnb",
+    "vrbo",
+    "host",
+    "hosting",
+    "listing",
+    "rental",
+    "vacation",
+    "short",
+    "term",
+    "nightly",
+    "pricing",
+    "weekend",
+    "weekends",
+    "seasonal",
+    "season",
+    "minimum",
+    "stay",
+    "occupancy",
+    "photos"
+   ]
+  ],
+  [
+   "strh-guests",
+   "House Rules, Guests and Reviews",
+   "short-term-rental-hosting",
+   "House rules, a welcome guide and check-in steps, messaging guests, problem guests and damage claims, and getting good reviews.",
+   [
+    "house",
+    "rules",
+    "welcome",
+    "guide",
+    "checkin",
+    "checkout",
+    "guest",
+    "guests",
+    "message",
+    "messages",
+    "reviews",
+    "damage",
+    "superhost",
+    "host"
+   ]
+  ],
+  [
+   "strh-turnover-cleaning",
+   "Cleaning Between Guests",
+   "short-term-rental-hosting",
+   "Cleaning and turnover between stays: a cleaning checklist, linens and supplies, hiring a cleaner or co-host, and scheduling turnovers.",
+   [
+    "cleaning",
+    "turnover",
+    "turnovers",
+    "linens",
+    "sheets",
+    "towels",
+    "supplies",
+    "restock",
+    "cleaner",
+    "cohost",
+    "between",
+    "stays",
+    "guests"
+   ]
+  ],
+  [
+   "strh-local-rules",
+   "Local Rules, Permits and Taxes",
+   "short-term-rental-hosting",
+   "Short-term rental permits and city rules, homeowners association limits, lodging and occupancy taxes, host insurance, and reporting rental income.",
+   [
+    "permit",
+    "permits",
+    "city",
+    "ordinance",
+    "hoa",
+    "zoning",
+    "lodging",
+    "occupancy",
+    "tax",
+    "taxes",
+    "insurance",
+    "income",
+    "allowed",
+    "registration",
+    "rental"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "strh-rental-listing-writer",
+   "strh-listing-pricing",
+   "Rental Listing Writer",
+   "Writes an Airbnb or Vrbo listing title and description that matches what guests search for.",
+   "procedural",
+   [
+    [
+     "short-term-rental-hosting-host",
+     "primary"
+    ],
+    [
+     "short-term-rental-hosting-checker",
+     "checker"
+    ],
+    [
+     "short-term-rental-hosting-ops",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "strh-nightly-rate-planner",
+   "strh-listing-pricing",
+   "Nightly Rate Planner",
+   "Sets nightly rates for weekdays, weekends, holidays and the slow season, plus minimum stays and fees.",
+   "semantic",
+   [
+    [
+     "short-term-rental-hosting-host",
+     "primary"
+    ],
+    [
+     "short-term-rental-hosting-checker",
+     "checker"
+    ],
+    [
+     "short-term-rental-hosting-ops",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "strh-house-rules-welcome-guide",
+   "strh-guests",
+   "House Rules and Welcome Guide Writer",
+   "Writes house rules, check-in steps and a welcome guide for short-term rental guests.",
+   "procedural",
+   [
+    [
+     "short-term-rental-hosting-host",
+     "primary"
+    ],
+    [
+     "short-term-rental-hosting-checker",
+     "checker"
+    ],
+    [
+     "short-term-rental-hosting-ops",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "strh-guest-message-templates",
+   "strh-guests",
+   "Guest Message Templates",
+   "Writes messages for booking, check-in, checkout and a polite reply to a bad review.",
+   "procedural",
+   [
+    [
+     "short-term-rental-hosting-host",
+     "primary"
+    ],
+    [
+     "short-term-rental-hosting-checker",
+     "checker"
+    ],
+    [
+     "short-term-rental-hosting-ops",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "strh-turnover-cleaning-checklist",
+   "strh-turnover-cleaning",
+   "Turnover Cleaning Checklist",
+   "Builds a room-by-room cleaning and restocking checklist for between guests.",
+   "procedural",
+   [
+    [
+     "short-term-rental-hosting-ops",
+     "primary"
+    ],
+    [
+     "short-term-rental-hosting-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "strh-str-rules-checker",
+   "strh-local-rules",
+   "Short-Term Rental Rules Checker",
+   "Lists what to check before hosting: city permits, HOA rules, lodging taxes and host insurance.",
+   "semantic",
+   [
+    [
+     "short-term-rental-hosting-checker",
+     "primary"
+    ],
+    [
+     "short-term-rental-hosting-host",
+     "checker"
+    ],
+    [
+     "short-term-rental-hosting-ops",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "short-term-rental-hosting-host": "Rental Host Agent",
+  "short-term-rental-hosting-checker": "Local Rules Checker Agent",
+  "short-term-rental-hosting-ops": "Turnover and Cleaning Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "strhlistingpricing": "airbnb vrbo host hosting listing rental vacation short term nightly pricing weekend weekends seasonal season minimum stay occupancy photos",
+  "strhguests": "house rules welcome guide checkin checkout guest guests message messages reviews damage superhost host",
+  "strhturnovercleaning": "cleaning turnover turnovers linens sheets towels supplies restock cleaner cohost between stays guests",
+  "strhlocalrules": "permit permits city ordinance hoa zoning lodging occupancy tax taxes insurance income allowed registration rental"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-006, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "z14"
+  ],
+  "broadened": false,
+  "proposed_domain": "business-finance",
+  "alternative_domain": "home-food-living",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Short-term rental rules, permits and lodging taxes differ by city and homeowners association: check them before you list. Not tax or legal advice."
+ }
+}

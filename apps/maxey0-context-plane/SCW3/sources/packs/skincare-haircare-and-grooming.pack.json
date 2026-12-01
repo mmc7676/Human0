@@ -1,0 +1,265 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "skincare-haircare-and-grooming",
+ "topic": {
+  "id": "skincare-haircare-and-grooming",
+  "label": "Skincare, Haircare and Grooming",
+  "desc": "Everyday personal care: skincare routines for oily, dry or sensitive skin, acne, sunscreen, hair care for curly, thick or thin hair, shaving and beards, and makeup basics."
+ },
+ "concepts": [
+  [
+   "skhg-skin-routine",
+   "Skincare Routines",
+   "skincare-haircare-and-grooming",
+   "Morning and night skincare routines by skin type: cleanser, moisturizer, sunscreen, serums, retinol and exfoliation.",
+   [
+    "skincare",
+    "skin",
+    "routine",
+    "oily",
+    "dry",
+    "combination",
+    "sensitive",
+    "cleanser",
+    "moisturizer",
+    "sunscreen",
+    "spf",
+    "serum",
+    "retinol",
+    "exfoliate",
+    "face"
+   ]
+  ],
+  [
+   "skhg-acne",
+   "Acne and Breakouts",
+   "skincare-haircare-and-grooming",
+   "Acne, pimples, blackheads, salicylic acid, benzoyl peroxide, scarring and when to see a dermatologist.",
+   [
+    "acne",
+    "pimple",
+    "pimples",
+    "breakout",
+    "breakouts",
+    "blackheads",
+    "salicylic",
+    "benzoyl",
+    "peroxide",
+    "scars",
+    "scarring",
+    "prone"
+   ]
+  ],
+  [
+   "skhg-hair",
+   "Hair Care",
+   "skincare-haircare-and-grooming",
+   "Shampoo and conditioner, curly, thick, thin or oily hair, frizz, dandruff, heat styling, haircuts and color care.",
+   [
+    "hair",
+    "shampoo",
+    "conditioner",
+    "curly",
+    "curls",
+    "thick",
+    "thin",
+    "frizz",
+    "dandruff",
+    "haircut",
+    "styling",
+    "color",
+    "dyed",
+    "scalp"
+   ]
+  ],
+  [
+   "skhg-shaving",
+   "Shaving, Beards and Grooming",
+   "skincare-haircare-and-grooming",
+   "Shaving without bumps or irritation, beard care, razors, nails and everyday grooming.",
+   [
+    "shave",
+    "shaving",
+    "beard",
+    "beards",
+    "razor",
+    "razors",
+    "bumps",
+    "ingrown",
+    "grooming",
+    "nails",
+    "deodorant",
+    "trim"
+   ]
+  ],
+  [
+   "skhg-makeup",
+   "Makeup Basics",
+   "skincare-haircare-and-grooming",
+   "Finding a foundation shade, a simple everyday makeup routine and removing makeup gently.",
+   [
+    "makeup",
+    "foundation",
+    "concealer",
+    "shade",
+    "mascara",
+    "lipstick",
+    "natural",
+    "everyday",
+    "remover"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "skhg-skin-routine-builder",
+   "skhg-skin-routine",
+   "Skincare Routine Builder",
+   "Builds a simple morning and night skincare routine for oily, dry, combination or sensitive skin, with sunscreen and how to add one product at a time.",
+   "procedural",
+   [
+    [
+     "skincare-haircare-and-grooming-advisor",
+     "primary"
+    ],
+    [
+     "skincare-haircare-and-grooming-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "skhg-ingredient-explainer",
+   "skhg-skin-routine",
+   "Skincare Ingredient Explainer",
+   "Explains what retinol, niacinamide, vitamin C, AHAs and BHAs do and which ones should not be mixed.",
+   "semantic",
+   [
+    [
+     "skincare-haircare-and-grooming-checker",
+     "primary"
+    ],
+    [
+     "skincare-haircare-and-grooming-advisor",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "skhg-acne-routine-planner",
+   "skhg-acne",
+   "Acne Routine Planner",
+   "Plans an over-the-counter acne routine with salicylic acid or benzoyl peroxide, how long to try it, and signs it is time for a dermatologist.",
+   "procedural",
+   [
+    [
+     "skincare-haircare-and-grooming-advisor",
+     "primary"
+    ],
+    [
+     "skincare-haircare-and-grooming-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "skhg-hair-routine-builder",
+   "skhg-hair",
+   "Hair Care Routine Builder",
+   "Builds a wash, condition and styling routine for curly, thick, thin or oily hair, and suggests a haircut that suits it.",
+   "procedural",
+   [
+    [
+     "skincare-haircare-and-grooming-advisor",
+     "primary"
+    ],
+    [
+     "skincare-haircare-and-grooming-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "skhg-scalp-problem-guide",
+   "skhg-hair",
+   "Scalp Problem Guide",
+   "Explains dandruff, an itchy or oily scalp and product buildup, and when hair loss needs a doctor.",
+   "semantic",
+   [
+    [
+     "skincare-haircare-and-grooming-checker",
+     "primary"
+    ],
+    [
+     "skincare-haircare-and-grooming-advisor",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "skhg-shaving-guide",
+   "skhg-shaving",
+   "Shaving and Beard Care Guide",
+   "Explains shaving without razor bumps or ingrown hairs, beard trimming and beard care.",
+   "semantic",
+   [
+    [
+     "skincare-haircare-and-grooming-advisor",
+     "primary"
+    ],
+    [
+     "skincare-haircare-and-grooming-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "skhg-makeup-routine-builder",
+   "skhg-makeup",
+   "Everyday Makeup Routine Builder",
+   "Builds a quick everyday makeup routine and helps match a foundation shade.",
+   "procedural",
+   [
+    [
+     "skincare-haircare-and-grooming-advisor",
+     "primary"
+    ],
+    [
+     "skincare-haircare-and-grooming-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "skincare-haircare-and-grooming-advisor": "Personal Care Advisor Agent",
+  "skincare-haircare-and-grooming-checker": "Skin Safety Checker Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "skhgskinroutine": "skincare skin routine oily dry combination sensitive cleanser moisturizer sunscreen spf serum retinol exfoliate face",
+  "skhgacne": "acne pimple pimples breakout breakouts blackheads salicylic benzoyl peroxide scars scarring prone",
+  "skhghair": "hair shampoo conditioner curly curls thick thin frizz dandruff haircut styling color dyed scalp",
+  "skhgshaving": "shave shaving beard beards razor razors bumps ingrown grooming nails deodorant trim",
+  "skhgmakeup": "makeup foundation concealer shade mascara lipstick natural everyday remover"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-003, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "x13"
+  ],
+  "broadened": false,
+  "proposed_domain": "life-health-mind",
+  "alternative_domain": "home-food-living",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. General personal care guidance, not dermatology advice: a rash, sudden hair loss, an allergic reaction or a changing mole goes to a doctor."
+ }
+}

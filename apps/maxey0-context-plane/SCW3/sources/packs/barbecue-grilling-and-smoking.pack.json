@@ -1,0 +1,242 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "barbecue-grilling-and-smoking",
+ "topic": {
+  "id": "barbecue-grilling-and-smoking",
+  "label": "Barbecue, Grilling and Smoking",
+  "desc": "Cooking outdoors over fire: smoking brisket, pork shoulder and ribs low and slow, grilling steaks, burgers and chicken, picking a charcoal, gas, pellet or offset smoker, and rubs and sauces."
+ },
+ "concepts": [
+  [
+   "bbqs-smoking-meat",
+   "Smoking Brisket, Pork and Ribs",
+   "barbecue-grilling-and-smoking",
+   "Smoking brisket, pork shoulder or pulled pork, and ribs low and slow: the temperature, how long it takes, wood, wrapping, the stall and when it is done.",
+   [
+    "smoke",
+    "smoked",
+    "smoker",
+    "brisket",
+    "pork",
+    "shoulder",
+    "butt",
+    "pulled",
+    "ribs",
+    "low",
+    "slow",
+    "long",
+    "wood",
+    "hickory",
+    "mesquite",
+    "chips",
+    "pellet",
+    "offset",
+    "wrap",
+    "stall",
+    "temperature",
+    "done"
+   ]
+  ],
+  [
+   "bbqs-grilling",
+   "Grilling Steaks, Burgers and Chicken",
+   "barbecue-grilling-and-smoking",
+   "Grilling on charcoal or gas: direct and indirect heat, steaks, burgers, chicken, vegetables and lighting a charcoal chimney.",
+   [
+    "grill",
+    "grilling",
+    "grilled",
+    "charcoal",
+    "gas",
+    "propane",
+    "chimney",
+    "direct",
+    "indirect",
+    "heat",
+    "steak",
+    "steaks",
+    "burger",
+    "burgers",
+    "chicken",
+    "wings",
+    "cookout",
+    "backyard"
+   ]
+  ],
+  [
+   "bbqs-gear-rubs",
+   "Grills, Smokers, Rubs and Sauces",
+   "barbecue-grilling-and-smoking",
+   "Choosing a charcoal grill, kettle, pellet grill or offset smoker, a meat thermometer, and making dry rubs, marinades and barbecue sauce.",
+   [
+    "kettle",
+    "pellet",
+    "traeger",
+    "offset",
+    "smoker",
+    "thermometer",
+    "rub",
+    "rubs",
+    "dry",
+    "marinade",
+    "sauce",
+    "sauces",
+    "barbecue",
+    "bbq",
+    "buy",
+    "best"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "bbqs-smoke-time-and-temp-planner",
+   "bbqs-smoking-meat",
+   "Smoke Time and Temperature Planner",
+   "Plans a smoke for brisket, pork shoulder or ribs: smoker temperature, cook time, wood, when to wrap and the done temperature.",
+   "procedural",
+   [
+    [
+     "barbecue-grilling-and-smoking-pitmaster",
+     "primary"
+    ],
+    [
+     "barbecue-grilling-and-smoking-checker",
+     "checker"
+    ],
+    [
+     "barbecue-grilling-and-smoking-gear",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "bbqs-bbq-done-checker",
+   "bbqs-smoking-meat",
+   "Barbecue Doneness Checker",
+   "Reads the internal temperature and feel for when smoked or grilled meat is done and safe to eat.",
+   "semantic",
+   [
+    [
+     "barbecue-grilling-and-smoking-checker",
+     "primary"
+    ],
+    [
+     "barbecue-grilling-and-smoking-pitmaster",
+     "checker"
+    ],
+    [
+     "barbecue-grilling-and-smoking-gear",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "bbqs-grilling-guide",
+   "bbqs-grilling",
+   "Grilling Guide",
+   "Explains how to arrange a charcoal or gas grill for direct and indirect heat and grill steaks, burgers and chicken.",
+   "semantic",
+   [
+    [
+     "barbecue-grilling-and-smoking-pitmaster",
+     "primary"
+    ],
+    [
+     "barbecue-grilling-and-smoking-checker",
+     "checker"
+    ],
+    [
+     "barbecue-grilling-and-smoking-gear",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "bbqs-cookout-menu-planner",
+   "bbqs-grilling",
+   "Cookout Menu Planner",
+   "Plans a backyard cookout menu, how much meat to buy per person and the grilling order.",
+   "procedural",
+   [
+    [
+     "barbecue-grilling-and-smoking-pitmaster",
+     "primary"
+    ],
+    [
+     "barbecue-grilling-and-smoking-checker",
+     "checker"
+    ],
+    [
+     "barbecue-grilling-and-smoking-gear",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "bbqs-grill-and-smoker-picker",
+   "bbqs-gear-rubs",
+   "Grill and Smoker Picker",
+   "Compares charcoal, gas, pellet and offset smokers by budget, space and how you like to cook.",
+   "semantic",
+   [
+    [
+     "barbecue-grilling-and-smoking-gear",
+     "primary"
+    ],
+    [
+     "barbecue-grilling-and-smoking-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "bbqs-rub-and-sauce-builder",
+   "bbqs-gear-rubs",
+   "Rub and Sauce Builder",
+   "Writes a dry rub, marinade or barbecue sauce recipe for the meat and style you want.",
+   "procedural",
+   [
+    [
+     "barbecue-grilling-and-smoking-gear",
+     "primary"
+    ],
+    [
+     "barbecue-grilling-and-smoking-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "barbecue-grilling-and-smoking-pitmaster": "Pitmaster Agent",
+  "barbecue-grilling-and-smoking-checker": "Temperature and Food Safety Checker Agent",
+  "barbecue-grilling-and-smoking-gear": "Grill and Smoker Gear Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "bbqssmokingmeat": "smoke smoked smoker brisket pork shoulder butt pulled ribs low slow long wood hickory mesquite chips pellet offset wrap stall temperature done",
+  "bbqsgrilling": "grill grilling grilled charcoal gas propane chimney direct indirect heat steak steaks burger burgers chicken wings cookout backyard",
+  "bbqsgearrubs": "kettle pellet traeger offset smoker thermometer rub rubs dry marinade sauce sauces barbecue bbq buy best"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-007, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "w05",
+   "v18"
+  ],
+  "broadened": false,
+  "proposed_domain": "home-food-living",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Cook meat to safe internal temperatures and check them with a thermometer. Use grills and smokers outdoors only."
+ }
+}

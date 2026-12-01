@@ -1,0 +1,227 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "languages-communication",
+ "topic": {
+  "id": "sign-language-and-deaf-communication",
+  "label": "Sign Language and Deaf Communication",
+  "desc": "Sign Language and Deaf Communication: Basic ASL Signs and Fingerspelling, Practicing Sign Language and Deaf Culture, Interpreters and Captions."
+ },
+ "concepts": [
+  {
+   "id": "sldc-asl-basics",
+   "label": "Basic ASL Signs and Fingerspelling",
+   "desc": "Learning basic American Sign Language signs, greetings, the alphabet and fingerspelling your name, and everyday phrases to talk with a deaf coworker, friend or family member.",
+   "keywords": [
+    "asl",
+    "american",
+    "sign",
+    "signs",
+    "signing",
+    "language",
+    "basic",
+    "basics",
+    "alphabet",
+    "fingerspell",
+    "fingerspelling",
+    "name",
+    "greetings",
+    "phrases",
+    "deaf",
+    "coworker",
+    "talk"
+   ],
+   "topic": "sign-language-and-deaf-communication",
+   "source": "sign-language-and-deaf-communication",
+   "source_topic": "sign-language-and-deaf-communication",
+   "related": []
+  },
+  {
+   "id": "sldc-deaf-culture-access",
+   "label": "Deaf Culture, Interpreters and Captions",
+   "desc": "Deaf culture and etiquette, getting someone's attention, working with an interpreter, and captions and access at work, school and events.",
+   "keywords": [
+    "culture",
+    "etiquette",
+    "attention",
+    "hard",
+    "hearing",
+    "interpreter",
+    "interpreters",
+    "captions",
+    "captioning",
+    "access",
+    "accessible",
+    "meeting",
+    "workplace",
+    "events"
+   ],
+   "topic": "sign-language-and-deaf-communication",
+   "source": "sign-language-and-deaf-communication",
+   "source_topic": "sign-language-and-deaf-communication",
+   "related": []
+  },
+  {
+   "id": "sldc-practice",
+   "label": "Practicing Sign Language",
+   "desc": "Ways to practice and get fluent: classes, apps, video, Deaf events and practice partners.",
+   "keywords": [
+    "practice",
+    "practicing",
+    "class",
+    "classes",
+    "course",
+    "app",
+    "apps",
+    "video",
+    "fluent",
+    "partner",
+    "learn",
+    "learning"
+   ],
+   "topic": "sign-language-and-deaf-communication",
+   "source": "sign-language-and-deaf-communication",
+   "source_topic": "sign-language-and-deaf-communication",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "sldc-asl-starter-plan",
+   "concept": "sldc-asl-basics",
+   "label": "ASL Starter Plan",
+   "desc": "Plans the first signs, the alphabet and everyday phrases to learn, with daily practice.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2109",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2110",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2111",
+     "role": "support"
+    }
+   ],
+   "source": "sign-language-and-deaf-communication"
+  },
+  {
+   "id": "sldc-fingerspelling-coach",
+   "concept": "sldc-asl-basics",
+   "label": "Fingerspelling Coach",
+   "desc": "Teaches the manual alphabet and how to fingerspell names and words clearly.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2109",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2110",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2111",
+     "role": "support"
+    }
+   ],
+   "source": "sign-language-and-deaf-communication"
+  },
+  {
+   "id": "sldc-deaf-etiquette-guide",
+   "concept": "sldc-deaf-culture-access",
+   "label": "Deaf Etiquette Guide",
+   "desc": "Explains Deaf culture basics and etiquette, such as getting attention and talking through an interpreter.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2110",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2109",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2111",
+     "role": "support"
+    }
+   ],
+   "source": "sign-language-and-deaf-communication"
+  },
+  {
+   "id": "sldc-interpreter-and-captions-planner",
+   "concept": "sldc-deaf-culture-access",
+   "label": "Interpreter and Captions Planner",
+   "desc": "Plans an interpreter or live captions for a meeting, class or event, and how to ask for them.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2111",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2110",
+     "role": "checker"
+    }
+   ],
+   "source": "sign-language-and-deaf-communication"
+  },
+  {
+   "id": "sldc-sign-practice-finder",
+   "concept": "sldc-practice",
+   "label": "Sign Language Practice Finder",
+   "desc": "Finds classes, video courses and Deaf community events to practice signing.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2110",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2109",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2111",
+     "role": "support"
+    }
+   ],
+   "source": "sign-language-and-deaf-communication"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2109",
+   "name": "Sign Language Tutor Agent",
+   "legacy_key": "sign-language-and-deaf-communication-teacher",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2110",
+   "name": "Deaf Etiquette Checker Agent",
+   "legacy_key": "sign-language-and-deaf-communication-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2111",
+   "name": "Access and Interpreter Agent",
+   "legacy_key": "sign-language-and-deaf-communication-access",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "sldcaslbasics": "asl american sign signs signing language basic basics alphabet fingerspell fingerspelling name greetings phrases deaf coworker talk",
+  "sldcpractice": "practice practicing class classes course app apps video fluent partner learn learning",
+  "sldcdeafcultureaccess": "culture etiquette attention hard hearing interpreter interpreters captions captioning access accessible meeting workplace events"
+ },
+ "sources": [
+  "sign-language-and-deaf-communication"
+ ]
+}

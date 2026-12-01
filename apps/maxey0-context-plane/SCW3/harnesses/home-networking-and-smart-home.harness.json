@@ -1,0 +1,274 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "engineering",
+ "topic": {
+  "id": "home-networking-and-smart-home",
+  "label": "Home Networking and Smart Home",
+  "desc": "Home Networking and Smart Home: Wi-Fi Coverage and Mesh, Slow Internet Troubleshooting, Smart Home Hubs and Automations, Smart Devices and Home Network Security."
+ },
+ "concepts": [
+  {
+   "id": "hnsh-automations",
+   "label": "Smart Home Hubs and Automations",
+   "desc": "Home Assistant, Alexa, Google Home and Apple Home; Zigbee, Z-Wave and Matter; routines and automations.",
+   "keywords": [
+    "smart",
+    "home",
+    "assistant",
+    "alexa",
+    "google",
+    "apple",
+    "homekit",
+    "automation",
+    "routine",
+    "zigbee",
+    "matter",
+    "hub"
+   ],
+   "topic": "home-networking-and-smart-home",
+   "source": "home-networking-and-smart-home",
+   "source_topic": "home-networking-and-smart-home",
+   "related": []
+  },
+  {
+   "id": "hnsh-devices",
+   "label": "Smart Devices",
+   "desc": "Smart plugs, bulbs, thermostats, doorbells and cameras: setup, pairing and devices that keep dropping offline.",
+   "keywords": [
+    "plug",
+    "plugs",
+    "bulb",
+    "lights",
+    "thermostat",
+    "doorbell",
+    "camera",
+    "pairing",
+    "offline",
+    "device"
+   ],
+   "topic": "home-networking-and-smart-home",
+   "source": "home-networking-and-smart-home",
+   "source_topic": "home-networking-and-smart-home",
+   "related": []
+  },
+  {
+   "id": "hnsh-internet",
+   "label": "Slow Internet Troubleshooting",
+   "desc": "Speed tests, modems, ISP outages, restarts, wired versus wireless and buffering.",
+   "keywords": [
+    "internet",
+    "slow",
+    "speed",
+    "test",
+    "modem",
+    "isp",
+    "outage",
+    "buffering",
+    "ethernet",
+    "drops"
+   ],
+   "topic": "home-networking-and-smart-home",
+   "source": "home-networking-and-smart-home",
+   "source_topic": "home-networking-and-smart-home",
+   "related": []
+  },
+  {
+   "id": "hnsh-security",
+   "label": "Home Network Security",
+   "desc": "Router passwords and updates, guest networks, separating smart devices and parental controls.",
+   "keywords": [
+    "password",
+    "security",
+    "guest",
+    "network",
+    "firmware",
+    "parental",
+    "controls",
+    "separate"
+   ],
+   "topic": "home-networking-and-smart-home",
+   "source": "home-networking-and-smart-home",
+   "source_topic": "home-networking-and-smart-home",
+   "related": []
+  },
+  {
+   "id": "hnsh-wifi",
+   "label": "Wi-Fi Coverage and Mesh",
+   "desc": "Routers, mesh systems and extenders, dead zones, the 2.4 and 5 GHz bands, channels and placement.",
+   "keywords": [
+    "wifi",
+    "wi-fi",
+    "mesh",
+    "router",
+    "extender",
+    "signal",
+    "coverage",
+    "dead",
+    "zone",
+    "backyard",
+    "ghz",
+    "band"
+   ],
+   "topic": "home-networking-and-smart-home",
+   "source": "home-networking-and-smart-home",
+   "source_topic": "home-networking-and-smart-home",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "hnsh-home-automation-builder",
+   "concept": "hnsh-automations",
+   "label": "Smart Home Automation Builder",
+   "desc": "Builds an automation that links smart lights, plugs, a thermostat or sensors in Home Assistant, Alexa or Google Home.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1971",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1972",
+     "role": "checker"
+    }
+   ],
+   "source": "home-networking-and-smart-home"
+  },
+  {
+   "id": "hnsh-hub-chooser",
+   "concept": "hnsh-automations",
+   "label": "Smart Home Hub Chooser",
+   "desc": "Compares Home Assistant, Alexa, Google Home and Apple Home and the Zigbee, Z-Wave and Matter devices each works with.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1971",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1972",
+     "role": "checker"
+    }
+   ],
+   "source": "home-networking-and-smart-home"
+  },
+  {
+   "id": "hnsh-device-pairing-fixer",
+   "concept": "hnsh-devices",
+   "label": "Smart Device Pairing and Dropout Fixer",
+   "desc": "Fixes a smart plug, bulb or camera that will not pair or keeps going offline.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1971",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1972",
+     "role": "checker"
+    }
+   ],
+   "source": "home-networking-and-smart-home"
+  },
+  {
+   "id": "hnsh-slow-internet-troubleshooter",
+   "concept": "hnsh-internet",
+   "label": "Slow Internet Troubleshooter",
+   "desc": "Finds why home internet is slow or drops: speed tests, modem and router restarts, interference and ISP problems.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1971",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1972",
+     "role": "checker"
+    }
+   ],
+   "source": "home-networking-and-smart-home"
+  },
+  {
+   "id": "hnsh-router-security-checklist",
+   "concept": "hnsh-security",
+   "label": "Router Security Checklist",
+   "desc": "Checks router admin password, firmware, encryption, a guest network for smart devices and parental controls.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1972",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1971",
+     "role": "checker"
+    }
+   ],
+   "source": "home-networking-and-smart-home"
+  },
+  {
+   "id": "hnsh-mesh-wifi-planner",
+   "concept": "hnsh-wifi",
+   "label": "Mesh Wi-Fi Planner",
+   "desc": "Plans router and mesh node placement so every room, the garage or the backyard gets a good signal.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1971",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1972",
+     "role": "checker"
+    }
+   ],
+   "source": "home-networking-and-smart-home"
+  },
+  {
+   "id": "hnsh-wifi-band-explainer",
+   "concept": "hnsh-wifi",
+   "label": "Wi-Fi Band and Channel Explainer",
+   "desc": "Explains 2.4 and 5 GHz bands and channels, and why some devices only join 2.4 GHz.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1971",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1972",
+     "role": "checker"
+    }
+   ],
+   "source": "home-networking-and-smart-home"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1971",
+   "name": "Home Network Technician Agent",
+   "legacy_key": "home-networking-and-smart-home-tech",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1972",
+   "name": "Network Security Checker Agent",
+   "legacy_key": "home-networking-and-smart-home-checker",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "hnshwifi": "wifi wi-fi mesh router extender signal coverage dead zone backyard ghz band",
+  "hnshinternet": "internet slow speed test modem isp outage buffering ethernet drops",
+  "hnshautomations": "smart home assistant alexa google apple homekit automation routine zigbee matter hub",
+  "hnshdevices": "plug plugs bulb lights thermostat doorbell camera pairing offline device",
+  "hnshsecurity": "password security guest network firmware parental controls separate"
+ },
+ "sources": [
+  "home-networking-and-smart-home"
+ ]
+}

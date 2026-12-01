@@ -1,0 +1,367 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "job-scheduling-queues-and-retries",
+ "topic": {
+  "id": "job-scheduling-queues-and-retries",
+  "label": "Job Scheduling, Queues and Retries",
+  "desc": "Running background work reliably: job queues and workers, retries with exponential backoff and jitter, dead-letter queues, cron and scheduled jobs with failure alerts, workflow orchestration, and idempotency for duplicate deliveries."
+ },
+ "concepts": [
+  [
+   "jsqr-queues",
+   "Job Queues and Workers",
+   "job-scheduling-queues-and-retries",
+   "Queues, workers, visibility timeouts, at-least-once delivery, concurrency, priorities and dead-letter queues.",
+   [
+    "queue",
+    "queues",
+    "job",
+    "jobs",
+    "worker",
+    "workers",
+    "dead-letter",
+    "dlq",
+    "visibility",
+    "timeout",
+    "concurrency",
+    "background",
+    "sqs",
+    "celery",
+    "sidekiq",
+    "bullmq"
+   ]
+  ],
+  [
+   "jsqr-retries",
+   "Retries and Backoff",
+   "job-scheduling-queues-and-retries",
+   "Retry policies, exponential backoff with jitter, max attempts, retryable versus permanent errors and circuit breakers.",
+   [
+    "retry",
+    "retries",
+    "backoff",
+    "exponential",
+    "jitter",
+    "attempts",
+    "circuit",
+    "breaker",
+    "transient",
+    "permanent"
+   ]
+  ],
+  [
+   "jsqr-cron",
+   "Cron and Scheduled Jobs",
+   "job-scheduling-queues-and-retries",
+   "Cron expressions, nightly batch jobs, time zones and daylight saving, missed runs, overlap locks and alerting when a job fails.",
+   [
+    "cron",
+    "crontab",
+    "scheduled",
+    "schedule",
+    "nightly",
+    "batch",
+    "expression",
+    "missed",
+    "overlap",
+    "alert",
+    "fails",
+    "heartbeat",
+    "recurring",
+    "every",
+    "hours",
+    "periodic",
+    "interval",
+    "runs"
+   ]
+  ],
+  [
+   "jsqr-orchestration",
+   "Workflow Orchestration",
+   "job-scheduling-queues-and-retries",
+   "DAGs and durable workflows with Airflow, Temporal or Step Functions, sagas and compensation.",
+   [
+    "workflow",
+    "orchestration",
+    "airflow",
+    "temporal",
+    "dag",
+    "durable",
+    "saga",
+    "compensation",
+    "step",
+    "functions"
+   ]
+  ],
+  [
+   "jsqr-idempotency",
+   "Idempotency and Duplicate Delivery",
+   "job-scheduling-queues-and-retries",
+   "Idempotency keys, webhook redelivery, deduplication and exactly-once effects on top of at-least-once delivery.",
+   [
+    "idempotent",
+    "idempotency",
+    "key",
+    "duplicate",
+    "duplicates",
+    "dedupe",
+    "webhook",
+    "redelivery",
+    "exactly",
+    "once",
+    "double",
+    "twice",
+    "same",
+    "processed",
+    "processing",
+    "message",
+    "event",
+    "again"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "jsqr-job-queue-designer",
+   "jsqr-queues",
+   "Job Queue Designer",
+   "Designs a job queue with workers, concurrency limits, visibility timeouts and a dead-letter queue for jobs that keep failing.",
+   "procedural",
+   [
+    [
+     "job-scheduling-queues-and-retries-engineer",
+     "primary"
+    ],
+    [
+     "job-scheduling-queues-and-retries-checker",
+     "checker"
+    ],
+    [
+     "job-scheduling-queues-and-retries-ops",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "jsqr-queue-backlog-diagnoser",
+   "jsqr-queues",
+   "Queue Backlog Diagnoser",
+   "Finds why a queue is backing up, from slow workers, poison messages or a downstream outage, and how to drain it.",
+   "procedural",
+   [
+    [
+     "job-scheduling-queues-and-retries-ops",
+     "primary"
+    ],
+    [
+     "job-scheduling-queues-and-retries-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "jsqr-retry-policy-designer",
+   "jsqr-retries",
+   "Retry Policy Designer",
+   "Sets a retry policy with exponential backoff and jitter, max attempts and which errors to retry or send to the dead-letter queue.",
+   "procedural",
+   [
+    [
+     "job-scheduling-queues-and-retries-engineer",
+     "primary"
+    ],
+    [
+     "job-scheduling-queues-and-retries-checker",
+     "checker"
+    ],
+    [
+     "job-scheduling-queues-and-retries-ops",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "jsqr-cron-schedule-builder",
+   "jsqr-cron",
+   "Cron Schedule Builder",
+   "Writes cron expressions for nightly or periodic jobs, handling time zones, daylight saving and overlapping runs.",
+   "procedural",
+   [
+    [
+     "job-scheduling-queues-and-retries-engineer",
+     "primary"
+    ],
+    [
+     "job-scheduling-queues-and-retries-checker",
+     "checker"
+    ],
+    [
+     "job-scheduling-queues-and-retries-ops",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "jsqr-job-failure-alerting",
+   "jsqr-cron",
+   "Scheduled Job Failure Alerting",
+   "Sets heartbeat checks and alerts so a failed or missed scheduled job pages someone.",
+   "procedural",
+   [
+    [
+     "job-scheduling-queues-and-retries-ops",
+     "primary"
+    ],
+    [
+     "job-scheduling-queues-and-retries-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "jsqr-recurring-job-planner",
+   "jsqr-cron",
+   "Recurring Job Planner",
+   "Sets up a recurring job that runs every few minutes, hours or days, with a schedule, retries when a run fails and a check that it actually ran.",
+   "procedural",
+   [
+    [
+     "job-scheduling-queues-and-retries-engineer",
+     "primary"
+    ],
+    [
+     "job-scheduling-queues-and-retries-checker",
+     "checker"
+    ],
+    [
+     "job-scheduling-queues-and-retries-ops",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "jsqr-workflow-orchestrator-chooser",
+   "jsqr-orchestration",
+   "Workflow Orchestrator Chooser",
+   "Compares Airflow, Temporal, Step Functions and plain queues for a multi-step background workflow.",
+   "semantic",
+   [
+    [
+     "job-scheduling-queues-and-retries-engineer",
+     "primary"
+    ],
+    [
+     "job-scheduling-queues-and-retries-checker",
+     "checker"
+    ],
+    [
+     "job-scheduling-queues-and-retries-ops",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "jsqr-idempotency-designer",
+   "jsqr-idempotency",
+   "Idempotency Key Designer",
+   "Makes a job or webhook handler idempotent with keys and a dedupe store so duplicate deliveries do not double-charge or double-send.",
+   "procedural",
+   [
+    [
+     "job-scheduling-queues-and-retries-checker",
+     "primary"
+    ],
+    [
+     "job-scheduling-queues-and-retries-engineer",
+     "checker"
+    ],
+    [
+     "job-scheduling-queues-and-retries-ops",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "jsqr-duplicate-processing-fixer",
+   "jsqr-idempotency",
+   "Duplicate Processing Fixer",
+   "Stops a background worker or consumer from processing the same message, event or webhook twice, with dedupe keys, idempotent handlers and an outbox.",
+   "procedural",
+   [
+    [
+     "job-scheduling-queues-and-retries-engineer",
+     "primary"
+    ],
+    [
+     "job-scheduling-queues-and-retries-checker",
+     "checker"
+    ],
+    [
+     "job-scheduling-queues-and-retries-ops",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "job-scheduling-queues-and-retries-engineer": "Background Jobs Engineer Agent",
+  "job-scheduling-queues-and-retries-checker": "Reliability Checker Agent",
+  "job-scheduling-queues-and-retries-ops": "Job Operations Agent"
+ },
+ "mcp": [
+  [
+   "Render",
+   "045e9791-ed0d-4dfb-8271-a2f1ff62f9f0",
+   "Render connector: create and manage cloud services, cron jobs, Postgres and key value stores, deploys and metrics.",
+   [
+    "create_cron_job",
+    "create_key_value",
+    "create_postgres",
+    "create_web_service",
+    "get_deploy",
+    "get_metrics"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)"
+  ],
+  [
+   "Redis MCP",
+   null,
+   "Redis official MCP server: store, read and search data in Redis, key value state, streams, hashes and vectors.",
+   [],
+   "web-listed",
+   "https://github.com/redis/mcp-redis (git ls-remote, 2026-11-27)"
+  ]
+ ],
+ "lexicon": {
+  "jsqrqueues": "queue queues job jobs worker workers dead-letter dlq visibility timeout concurrency background sqs celery sidekiq bullmq",
+  "jsqrretries": "retry retries backoff exponential jitter attempts circuit breaker transient permanent",
+  "jsqrcron": "cron crontab scheduled schedule nightly batch expression missed overlap alert fails heartbeat recurring every hours periodic interval runs",
+  "jsqrorchestration": "workflow orchestration airflow temporal dag durable saga compensation step functions",
+  "jsqridempotency": "idempotent idempotency key duplicate duplicates dedupe webhook redelivery exactly once double twice same processed processing message event again"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-002, 2026-11-27",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "b29",
+   "b30",
+   "t04"
+  ],
+  "broadened": true,
+  "proposed_domain": "agentic-systems",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-27",
+  "mcp_notes": {
+   "Render": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "Redis MCP": "https://github.com/redis/mcp-redis (git ls-remote, 2026-11-27)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action."
+ }
+}

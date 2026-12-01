@@ -1,0 +1,373 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "business-finance",
+ "topic": {
+  "id": "retail-operations-inventory-and-shipping",
+  "label": "Retail Operations, Inventory and Shipping",
+  "desc": "Retail Operations, Inventory and Shipping: Inventory and Reordering, Merchandising and Displays, Sales Tracking and Promotions, Shipping and Fulfillment and Store Floor and Staff."
+ },
+ "concepts": [
+  {
+   "id": "rois-floor",
+   "label": "Store Floor and Staff",
+   "desc": "Store opening and closing checklists, staff schedules on the floor, sampling and demos, and customer service at the counter.",
+   "keywords": [
+    "opening",
+    "closing",
+    "floor",
+    "staff",
+    "sampling",
+    "samples",
+    "demo",
+    "demos",
+    "service",
+    "specialty",
+    "department"
+   ],
+   "topic": "retail-operations-inventory-and-shipping",
+   "source": "retail-operations-inventory-and-shipping",
+   "source_topic": "retail-operations-inventory-and-shipping",
+   "related": []
+  },
+  {
+   "id": "rois-inventory",
+   "label": "Inventory and Reordering",
+   "desc": "Reorder points, safety stock, par levels, cycle counts, stockouts and overstock for a small store or online shop.",
+   "keywords": [
+    "inventory",
+    "reorder",
+    "reordering",
+    "stock",
+    "safety",
+    "stockout",
+    "stockouts",
+    "overstock",
+    "counts",
+    "count",
+    "sku",
+    "skus",
+    "par",
+    "levels",
+    "ordering",
+    "store"
+   ],
+   "topic": "retail-operations-inventory-and-shipping",
+   "source": "retail-operations-inventory-and-shipping",
+   "source_topic": "retail-operations-inventory-and-shipping",
+   "related": []
+  },
+  {
+   "id": "rois-merchandising",
+   "label": "Merchandising and Displays",
+   "desc": "Displays, end caps, counter and case layouts, signage, cross-selling and upselling for shoppers.",
+   "keywords": [
+    "display",
+    "displays",
+    "end",
+    "cap",
+    "endcap",
+    "merchandising",
+    "planogram",
+    "signage",
+    "shelf",
+    "counter",
+    "case",
+    "layout",
+    "cross",
+    "sell",
+    "upsell",
+    "shoppers"
+   ],
+   "topic": "retail-operations-inventory-and-shipping",
+   "source": "retail-operations-inventory-and-shipping",
+   "source_topic": "retail-operations-inventory-and-shipping",
+   "related": []
+  },
+  {
+   "id": "rois-sales-tracking",
+   "label": "Sales Tracking and Promotions",
+   "desc": "Tracking sales after a promotion, sell-through, weekend results, margin, markdowns and shrink.",
+   "keywords": [
+    "sales",
+    "sell",
+    "through",
+    "weekend",
+    "promotion",
+    "promotions",
+    "promo",
+    "results",
+    "track",
+    "tracking",
+    "margin",
+    "markdown",
+    "markdowns",
+    "shrink",
+    "waste"
+   ],
+   "topic": "retail-operations-inventory-and-shipping",
+   "source": "retail-operations-inventory-and-shipping",
+   "source_topic": "retail-operations-inventory-and-shipping",
+   "related": []
+  },
+  {
+   "id": "rois-shipping",
+   "label": "Shipping and Fulfillment",
+   "desc": "Choosing shipping carriers and rates, box sizes and packaging, labels, fulfillment and returns for an online shop.",
+   "keywords": [
+    "shipping",
+    "ship",
+    "carrier",
+    "carriers",
+    "box",
+    "boxes",
+    "sizes",
+    "labels",
+    "rates",
+    "ups",
+    "usps",
+    "fedex",
+    "packaging",
+    "fulfillment",
+    "returns",
+    "online"
+   ],
+   "topic": "retail-operations-inventory-and-shipping",
+   "source": "retail-operations-inventory-and-shipping",
+   "source_topic": "retail-operations-inventory-and-shipping",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "rois-store-checklist-builder",
+   "concept": "rois-floor",
+   "label": "Store Opening and Closing Checklist Builder",
+   "desc": "Builds opening and closing checklists and a floor plan for staff, sampling and demos.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2089",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2090",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2091",
+     "role": "support"
+    }
+   ],
+   "source": "retail-operations-inventory-and-shipping"
+  },
+  {
+   "id": "rois-cycle-count-planner",
+   "concept": "rois-inventory",
+   "label": "Cycle Count Planner",
+   "desc": "Plans cycle counts to keep inventory accurate without closing the store.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2089",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2090",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2091",
+     "role": "support"
+    }
+   ],
+   "source": "retail-operations-inventory-and-shipping"
+  },
+  {
+   "id": "rois-reorder-point-planner",
+   "concept": "rois-inventory",
+   "label": "Reorder Point Planner",
+   "desc": "Plans inventory reorder points, safety stock and par levels for each item in a retail store from weekly sales and supplier lead time.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2090",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2089",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2091",
+     "role": "support"
+    }
+   ],
+   "source": "retail-operations-inventory-and-shipping"
+  },
+  {
+   "id": "rois-cross-sell-planner",
+   "concept": "rois-merchandising",
+   "label": "Cross-Sell Suggestion Planner",
+   "desc": "Suggests cross-sells and add-ons staff can offer, such as a pairing next to a featured product.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2089",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2090",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2091",
+     "role": "support"
+    }
+   ],
+   "source": "retail-operations-inventory-and-shipping"
+  },
+  {
+   "id": "rois-display-planner",
+   "concept": "rois-merchandising",
+   "label": "Display and End Cap Planner",
+   "desc": "Plans a display, end cap or counter case: what to feature, layout, signage and cross-sell pairings for shoppers.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2089",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2090",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2091",
+     "role": "support"
+    }
+   ],
+   "source": "retail-operations-inventory-and-shipping"
+  },
+  {
+   "id": "rois-promotion-results-tracker",
+   "concept": "rois-sales-tracking",
+   "label": "Promotion Results Tracker",
+   "desc": "Tracks what sold during and after a promotion or weekend display: units, sell-through, margin and waste.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2091",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2090",
+     "role": "checker"
+    }
+   ],
+   "source": "retail-operations-inventory-and-shipping"
+  },
+  {
+   "id": "rois-returns-process-planner",
+   "concept": "rois-shipping",
+   "label": "Returns Process Planner",
+   "desc": "Plans a simple returns and exchanges process with labels, restocking and refunds.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2089",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2090",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2091",
+     "role": "support"
+    }
+   ],
+   "source": "retail-operations-inventory-and-shipping"
+  },
+  {
+   "id": "rois-shipping-cost-cutter",
+   "concept": "rois-shipping",
+   "label": "Shipping Cost Cutter",
+   "desc": "Compares carriers and rates, right-sizes boxes and packaging, and sets shipping prices for an online shop.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2089",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2090",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2091",
+     "role": "support"
+    }
+   ],
+   "source": "retail-operations-inventory-and-shipping"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2089",
+   "name": "Retail Operations Agent",
+   "legacy_key": "retail-operations-inventory-and-shipping-manager",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2090",
+   "name": "Inventory Checker Agent",
+   "legacy_key": "retail-operations-inventory-and-shipping-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2091",
+   "name": "Sales Analyst Agent",
+   "legacy_key": "retail-operations-inventory-and-shipping-analyst",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "80917cb7-3071-4fca-b053-a4262d356c60",
+   "name": "Shopify",
+   "desc": "Shopify connector: build, manage and analyze a Shopify store: products, orders and customers.",
+   "tools": [
+    "search_products",
+    "get-shop-info",
+    "get-product",
+    "create-product",
+    "update-product",
+    "list-orders",
+    "get-order",
+    "list-customers"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "id": "80917cb7-3071-4fca-b053-a4262d356c60",
+   "origins": [
+    "online-selling-and-resale",
+    "retail-operations-inventory-and-shipping"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "80917cb7-3071-4fca-b053-a4262d356c60"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "roisinventory": "inventory reorder reordering stock safety stockout stockouts overstock counts count sku skus par levels ordering store",
+  "roismerchandising": "display displays end cap endcap merchandising planogram signage shelf counter case layout cross sell upsell shoppers",
+  "roissalestracking": "sales sell through weekend promotion promotions promo results track tracking margin markdown markdowns shrink waste",
+  "roisshipping": "shipping ship carrier carriers box boxes sizes labels rates ups usps fedex packaging fulfillment returns online",
+  "roisfloor": "opening closing floor staff sampling samples demo demos service specialty department"
+ },
+ "sources": [
+  "retail-operations-inventory-and-shipping"
+ ]
+}

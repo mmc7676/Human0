@@ -1,0 +1,258 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "barbecue-grilling-and-smoking",
+  "label": "Barbecue, Grilling and Smoking",
+  "desc": "Barbecue, Grilling and Smoking: Smoking Brisket, Pork and Ribs, Grilling Steaks, Burgers and Chicken and Grills, Smokers, Rubs and Sauces."
+ },
+ "concepts": [
+  {
+   "id": "bbqs-gear-rubs",
+   "label": "Grills, Smokers, Rubs and Sauces",
+   "desc": "Choosing a charcoal grill, kettle, pellet grill or offset smoker, a meat thermometer, and making dry rubs, marinades and barbecue sauce.",
+   "keywords": [
+    "kettle",
+    "pellet",
+    "traeger",
+    "offset",
+    "smoker",
+    "thermometer",
+    "rub",
+    "rubs",
+    "dry",
+    "marinade",
+    "sauce",
+    "sauces",
+    "barbecue",
+    "bbq",
+    "buy",
+    "best"
+   ],
+   "topic": "barbecue-grilling-and-smoking",
+   "source": "barbecue-grilling-and-smoking",
+   "source_topic": "barbecue-grilling-and-smoking",
+   "related": []
+  },
+  {
+   "id": "bbqs-grilling",
+   "label": "Grilling Steaks, Burgers and Chicken",
+   "desc": "Grilling on charcoal or gas: direct and indirect heat, steaks, burgers, chicken, vegetables and lighting a charcoal chimney.",
+   "keywords": [
+    "grill",
+    "grilling",
+    "grilled",
+    "charcoal",
+    "gas",
+    "propane",
+    "chimney",
+    "direct",
+    "indirect",
+    "heat",
+    "steak",
+    "steaks",
+    "burger",
+    "burgers",
+    "chicken",
+    "wings",
+    "cookout",
+    "backyard"
+   ],
+   "topic": "barbecue-grilling-and-smoking",
+   "source": "barbecue-grilling-and-smoking",
+   "source_topic": "barbecue-grilling-and-smoking",
+   "related": []
+  },
+  {
+   "id": "bbqs-smoking-meat",
+   "label": "Smoking Brisket, Pork and Ribs",
+   "desc": "Smoking brisket, pork shoulder or pulled pork, and ribs low and slow: the temperature, how long it takes, wood, wrapping, the stall and when it is done.",
+   "keywords": [
+    "smoke",
+    "smoked",
+    "smoker",
+    "brisket",
+    "pork",
+    "shoulder",
+    "butt",
+    "pulled",
+    "ribs",
+    "low",
+    "slow",
+    "long",
+    "wood",
+    "hickory",
+    "mesquite",
+    "chips",
+    "pellet",
+    "offset",
+    "wrap",
+    "stall",
+    "temperature",
+    "done"
+   ],
+   "topic": "barbecue-grilling-and-smoking",
+   "source": "barbecue-grilling-and-smoking",
+   "source_topic": "barbecue-grilling-and-smoking",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "bbqs-grill-and-smoker-picker",
+   "concept": "bbqs-gear-rubs",
+   "label": "Grill and Smoker Picker",
+   "desc": "Compares charcoal, gas, pellet and offset smokers by budget, space and how you like to cook.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1829",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1830",
+     "role": "checker"
+    }
+   ],
+   "source": "barbecue-grilling-and-smoking"
+  },
+  {
+   "id": "bbqs-rub-and-sauce-builder",
+   "concept": "bbqs-gear-rubs",
+   "label": "Rub and Sauce Builder",
+   "desc": "Writes a dry rub, marinade or barbecue sauce recipe for the meat and style you want.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1829",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1830",
+     "role": "checker"
+    }
+   ],
+   "source": "barbecue-grilling-and-smoking"
+  },
+  {
+   "id": "bbqs-cookout-menu-planner",
+   "concept": "bbqs-grilling",
+   "label": "Cookout Menu Planner",
+   "desc": "Plans a backyard cookout menu, how much meat to buy per person and the grilling order.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1831",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1830",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1829",
+     "role": "support"
+    }
+   ],
+   "source": "barbecue-grilling-and-smoking"
+  },
+  {
+   "id": "bbqs-grilling-guide",
+   "concept": "bbqs-grilling",
+   "label": "Grilling Guide",
+   "desc": "Explains how to arrange a charcoal or gas grill for direct and indirect heat and grill steaks, burgers and chicken.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1831",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1830",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1829",
+     "role": "support"
+    }
+   ],
+   "source": "barbecue-grilling-and-smoking"
+  },
+  {
+   "id": "bbqs-bbq-done-checker",
+   "concept": "bbqs-smoking-meat",
+   "label": "Barbecue Doneness Checker",
+   "desc": "Reads the internal temperature and feel for when smoked or grilled meat is done and safe to eat.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1830",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1831",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1829",
+     "role": "support"
+    }
+   ],
+   "source": "barbecue-grilling-and-smoking"
+  },
+  {
+   "id": "bbqs-smoke-time-and-temp-planner",
+   "concept": "bbqs-smoking-meat",
+   "label": "Smoke Time and Temperature Planner",
+   "desc": "Plans a smoke for brisket, pork shoulder or ribs: smoker temperature, cook time, wood, when to wrap and the done temperature.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1831",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1830",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1829",
+     "role": "support"
+    }
+   ],
+   "source": "barbecue-grilling-and-smoking"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1829",
+   "name": "Grill and Smoker Gear Agent",
+   "legacy_key": "barbecue-grilling-and-smoking-gear",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1830",
+   "name": "Temperature and Food Safety Checker Agent",
+   "legacy_key": "barbecue-grilling-and-smoking-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1831",
+   "name": "Pitmaster Agent",
+   "legacy_key": "barbecue-grilling-and-smoking-pitmaster",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "bbqssmokingmeat": "smoke smoked smoker brisket pork shoulder butt pulled ribs low slow long wood hickory mesquite chips pellet offset wrap stall temperature done",
+  "bbqsgrilling": "grill grilling grilled charcoal gas propane chimney direct indirect heat steak steaks burger burgers chicken wings cookout backyard",
+  "bbqsgearrubs": "kettle pellet traeger offset smoker thermometer rub rubs dry marinade sauce sauces barbecue bbq buy best"
+ },
+ "sources": [
+  "barbecue-grilling-and-smoking"
+ ]
+}

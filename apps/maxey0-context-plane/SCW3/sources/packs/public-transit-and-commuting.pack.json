@@ -1,0 +1,163 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "public-transit-and-commuting",
+ "topic": {
+  "id": "public-transit-and-commuting",
+  "label": "Public Transit and Commuting",
+  "desc": "Getting around without driving: planning a bus, train or subway commute, transit passes and fares, park and ride, carpools and vanpools, and bike share or walking to work."
+ },
+ "concepts": [
+  [
+   "ptco-transit-trips",
+   "Bus, Train and Subway Commutes",
+   "public-transit-and-commuting",
+   "Planning a daily commute by bus, light rail, commuter train or subway: routes, transfers, timetables and real-time arrivals downtown.",
+   [
+    "bus",
+    "buses",
+    "subway",
+    "metro",
+    "transit",
+    "transfer",
+    "transfers",
+    "route",
+    "stops",
+    "commute",
+    "commuting",
+    "downtown",
+    "timetable",
+    "light",
+    "commuter"
+   ]
+  ],
+  [
+   "ptco-passes-fares",
+   "Transit Passes and Fares",
+   "public-transit-and-commuting",
+   "Choosing a monthly transit pass or pay-per-ride, reduced fares for students, seniors and riders with disabilities, and pretax commuter programs from an employer.",
+   [
+    "pass",
+    "passes",
+    "monthly",
+    "fare",
+    "fares",
+    "tap",
+    "reduced",
+    "commuter",
+    "pretax",
+    "transit",
+    "ride",
+    "rides"
+   ]
+  ],
+  [
+   "ptco-car-free",
+   "Carpools, Park and Ride and Bike Commuting",
+   "public-transit-and-commuting",
+   "Commuting without a car of your own: carpools and vanpools, park and ride lots, bike share and walking to work.",
+   [
+    "carpool",
+    "carpools",
+    "vanpool",
+    "lot",
+    "share",
+    "walk",
+    "walking",
+    "without",
+    "commute",
+    "commuting"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "ptco-commute-route-planner",
+   "ptco-transit-trips",
+   "Transit Commute Planner",
+   "Plans a bus, train or subway commute with transfers and a backup route.",
+   "procedural",
+   [
+    [
+     "public-transit-and-commuting-navigator",
+     "primary"
+    ],
+    [
+     "public-transit-and-commuting-checker",
+     "checker"
+    ],
+    [
+     "public-transit-and-commuting-commute",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "ptco-transit-pass-calculator",
+   "ptco-passes-fares",
+   "Transit Pass Calculator",
+   "Works out whether a monthly transit pass, a weekly pass or paying per ride costs less for a commute.",
+   "procedural",
+   [
+    [
+     "public-transit-and-commuting-checker",
+     "primary"
+    ],
+    [
+     "public-transit-and-commuting-navigator",
+     "checker"
+    ],
+    [
+     "public-transit-and-commuting-commute",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "ptco-car-free-commute-planner",
+   "ptco-car-free",
+   "Car-Free Commute Planner",
+   "Compares carpools, park and ride, bike share and walking for a commute, by time and cost.",
+   "semantic",
+   [
+    [
+     "public-transit-and-commuting-commute",
+     "primary"
+    ],
+    [
+     "public-transit-and-commuting-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "public-transit-and-commuting-navigator": "Transit Navigator Agent",
+  "public-transit-and-commuting-checker": "Fare and Schedule Checker Agent",
+  "public-transit-and-commuting-commute": "Car-Free Commute Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "ptcotransittrips": "bus buses subway metro transit transfer transfers route stops commute commuting downtown timetable light commuter",
+  "ptcopassesfares": "pass passes monthly fare fares tap reduced commuter pretax transit ride rides",
+  "ptcocarfree": "carpool carpools vanpool lot share walk walking without commute commuting"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-008, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "a32"
+  ],
+  "broadened": false,
+  "proposed_domain": "earth-environment-place",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Schedules, fares and service changes vary by city, so check the transit agency's own app or site before you ride."
+ }
+}

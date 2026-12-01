@@ -1,0 +1,345 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "business-finance",
+ "topic": {
+  "id": "customer-support-and-help-desk-operations",
+  "label": "Customer Support and Help Desk Operations",
+  "desc": "Customer Support and Help Desk Operations: Macros and Canned Replies, Ticket Triage and Routing, Response Times and Satisfaction, Help Center and FAQs and Support Team Operations."
+ },
+ "concepts": [
+  {
+   "id": "csho-help-center",
+   "label": "Help Center and FAQs",
+   "desc": "Help center articles, FAQs and self-service docs that cut repeat tickets.",
+   "keywords": [
+    "knowledge",
+    "articles",
+    "article",
+    "faq",
+    "faqs",
+    "self",
+    "service",
+    "center",
+    "docs",
+    "repeat"
+   ],
+   "topic": "customer-support-and-help-desk-operations",
+   "source": "customer-support-and-help-desk-operations",
+   "source_topic": "customer-support-and-help-desk-operations",
+   "related": []
+  },
+  {
+   "id": "csho-macros",
+   "label": "Macros and Canned Replies",
+   "desc": "Macro libraries and canned replies for refunds, shipping, billing and account questions, with a consistent tone.",
+   "keywords": [
+    "macro",
+    "macros",
+    "canned",
+    "replies",
+    "responses",
+    "templates",
+    "refund",
+    "refunds",
+    "requests",
+    "tone",
+    "apology",
+    "customer",
+    "customers"
+   ],
+   "topic": "customer-support-and-help-desk-operations",
+   "source": "customer-support-and-help-desk-operations",
+   "source_topic": "customer-support-and-help-desk-operations",
+   "related": []
+  },
+  {
+   "id": "csho-metrics",
+   "label": "Response Times and Satisfaction",
+   "desc": "First response and resolution time targets, SLAs, CSAT and NPS surveys, and support dashboards.",
+   "keywords": [
+    "response",
+    "time",
+    "times",
+    "sla",
+    "slas",
+    "csat",
+    "satisfaction",
+    "resolution",
+    "targets",
+    "metrics",
+    "nps",
+    "survey",
+    "dashboard"
+   ],
+   "topic": "customer-support-and-help-desk-operations",
+   "source": "customer-support-and-help-desk-operations",
+   "source_topic": "customer-support-and-help-desk-operations",
+   "related": []
+  },
+  {
+   "id": "csho-team",
+   "label": "Support Team Operations",
+   "desc": "Support shifts and coverage, onboarding support agents, quality reviews and chat support.",
+   "keywords": [
+    "support",
+    "team",
+    "shifts",
+    "coverage",
+    "agents",
+    "quality",
+    "chat",
+    "live",
+    "hours",
+    "staffing"
+   ],
+   "topic": "customer-support-and-help-desk-operations",
+   "source": "customer-support-and-help-desk-operations",
+   "source_topic": "customer-support-and-help-desk-operations",
+   "related": []
+  },
+  {
+   "id": "csho-triage",
+   "label": "Ticket Triage and Routing",
+   "desc": "Ticket triage, priority levels, tags, routing and escalation rules in a help desk.",
+   "keywords": [
+    "triage",
+    "ticket",
+    "tickets",
+    "priority",
+    "routing",
+    "route",
+    "tags",
+    "escalation",
+    "escalate",
+    "queue",
+    "rules",
+    "help",
+    "desk",
+    "helpdesk"
+   ],
+   "topic": "customer-support-and-help-desk-operations",
+   "source": "customer-support-and-help-desk-operations",
+   "source_topic": "customer-support-and-help-desk-operations",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "csho-help-center-writer",
+   "concept": "csho-help-center",
+   "label": "Help Center Article Writer",
+   "desc": "Turns the most common tickets into clear help center articles and FAQs.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1891",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1892",
+     "role": "checker"
+    }
+   ],
+   "source": "customer-support-and-help-desk-operations"
+  },
+  {
+   "id": "csho-macro-library-writer",
+   "concept": "csho-macros",
+   "label": "Support Macro Library Writer",
+   "desc": "Writes a library of support macros and canned replies for refunds, shipping, billing and account questions in one friendly tone.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1891",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1892",
+     "role": "checker"
+    }
+   ],
+   "source": "customer-support-and-help-desk-operations"
+  },
+  {
+   "id": "csho-support-metrics-planner",
+   "concept": "csho-metrics",
+   "label": "Support Metrics Planner",
+   "desc": "Sets first response and resolution time targets and a CSAT survey, and picks the few numbers a support team reviews each week.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1892",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1891",
+     "role": "checker"
+    }
+   ],
+   "source": "customer-support-and-help-desk-operations"
+  },
+  {
+   "id": "csho-quality-review-rubric",
+   "concept": "csho-team",
+   "label": "Support Quality Review Rubric",
+   "desc": "Builds a rubric to review support replies for accuracy, tone and resolution.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1892",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1891",
+     "role": "checker"
+    }
+   ],
+   "source": "customer-support-and-help-desk-operations"
+  },
+  {
+   "id": "csho-support-coverage-planner",
+   "concept": "csho-team",
+   "label": "Support Coverage Planner",
+   "desc": "Plans support shifts and coverage across hours and channels from ticket volume.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1891",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1892",
+     "role": "checker"
+    }
+   ],
+   "source": "customer-support-and-help-desk-operations"
+  },
+  {
+   "id": "csho-escalation-path-planner",
+   "concept": "csho-triage",
+   "label": "Escalation Path Planner",
+   "desc": "Plans escalation paths and handoffs for urgent, technical or angry-customer tickets.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1892",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1891",
+     "role": "checker"
+    }
+   ],
+   "source": "customer-support-and-help-desk-operations"
+  },
+  {
+   "id": "csho-triage-rule-builder",
+   "concept": "csho-triage",
+   "label": "Ticket Triage Rule Builder",
+   "desc": "Builds triage rules: priority levels, tags, routing to the right team and when to escalate.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1891",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1892",
+     "role": "checker"
+    }
+   ],
+   "source": "customer-support-and-help-desk-operations"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1891",
+   "name": "Support Operations Agent",
+   "legacy_key": "customer-support-and-help-desk-operations-lead",
+   "mcp": [
+    "680aa72d-df6e-456f-b3c1-177f04b211c4"
+   ]
+  },
+  {
+   "key": "Maxey1892",
+   "name": "Support Quality Checker Agent",
+   "legacy_key": "customer-support-and-help-desk-operations-checker",
+   "mcp": [
+    "680aa72d-df6e-456f-b3c1-177f04b211c4"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "680aa72d-df6e-456f-b3c1-177f04b211c4",
+   "name": "Zoho Desk",
+   "desc": "Zoho Desk connector: create, update and read support tickets, contacts and accounts.",
+   "tools": [
+    "createTicket",
+    "updateTicket",
+    "getTickets",
+    "getTicket",
+    "getTicketsByContact",
+    "getContact"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "680aa72d-df6e-456f-b3c1-177f04b211c4",
+   "origins": [
+    "customer-support-and-help-desk-operations"
+   ]
+  },
+  {
+   "uuid": "b2def8dc-ae47-4d46-877a-19b6a6ebb771",
+   "name": "Intercom",
+   "desc": "Intercom connector: search conversations and contacts for customer support insight.",
+   "tools": [
+    "search",
+    "fetch",
+    "search_conversations",
+    "get_conversation",
+    "search_contacts",
+    "get_contact"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "b2def8dc-ae47-4d46-877a-19b6a6ebb771",
+   "origins": [
+    "customer-support-and-help-desk-operations"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "b2def8dc-ae47-4d46-877a-19b6a6ebb771",
+  "680aa72d-df6e-456f-b3c1-177f04b211c4"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1891",
+   "mcp": "680aa72d-df6e-456f-b3c1-177f04b211c4",
+   "topic": "customer-support-and-help-desk-operations",
+   "score": 0.131,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "customer-support-and-help-desk-operations"
+  },
+  {
+   "agent": "Maxey1892",
+   "mcp": "680aa72d-df6e-456f-b3c1-177f04b211c4",
+   "topic": "customer-support-and-help-desk-operations",
+   "score": 0.1285,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "customer-support-and-help-desk-operations"
+  }
+ ],
+ "lexicon": {
+  "cshomacros": "macro macros canned replies responses templates refund refunds requests tone apology customer customers",
+  "cshotriage": "triage ticket tickets priority routing route tags escalation escalate queue rules help desk helpdesk",
+  "cshometrics": "response time times sla slas csat satisfaction resolution targets metrics nps survey dashboard",
+  "cshohelpcenter": "knowledge articles article faq faqs self service center docs repeat",
+  "cshoteam": "support team shifts coverage agents quality chat live hours staffing"
+ },
+ "sources": [
+  "customer-support-and-help-desk-operations"
+ ]
+}

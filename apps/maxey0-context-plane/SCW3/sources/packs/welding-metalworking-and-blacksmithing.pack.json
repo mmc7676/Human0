@@ -1,0 +1,232 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "welding-metalworking-and-blacksmithing",
+ "topic": {
+  "id": "welding-metalworking-and-blacksmithing",
+  "label": "Welding, Metalworking and Blacksmithing",
+  "desc": "Working metal at home: learning to weld with MIG, flux core, stick or TIG, cutting and grinding steel, and forging a first knife on a backyard forge."
+ },
+ "concepts": [
+  [
+   "wmbs-welding",
+   "Welding for Beginners",
+   "welding-metalworking-and-blacksmithing",
+   "Learning to MIG, flux core, stick or TIG weld, picking a first welder, laying a bead, and first projects like a fire pit or a trailer repair.",
+   [
+    "weld",
+    "welding",
+    "welder",
+    "welders",
+    "mig",
+    "tig",
+    "flux",
+    "core",
+    "stick",
+    "arc",
+    "bead",
+    "steel",
+    "pit",
+    "trailer",
+    "helmet",
+    "spatter",
+    "safety",
+    "gear",
+    "garage",
+    "gloves"
+   ]
+  ],
+  [
+   "wmbs-fabrication",
+   "Cutting, Grinding and Metal Fabrication",
+   "welding-metalworking-and-blacksmithing",
+   "Cutting and grinding steel with an angle grinder or plasma cutter, drilling and tapping, bending sheet metal and working aluminum.",
+   [
+    "grinder",
+    "angle",
+    "plasma",
+    "cutter",
+    "sheet",
+    "metal",
+    "tapping",
+    "lathe",
+    "fabrication",
+    "fabricate",
+    "bending",
+    "aluminum"
+   ]
+  ],
+  [
+   "wmbs-blacksmithing",
+   "Blacksmithing and Knife Forging",
+   "welding-metalworking-and-blacksmithing",
+   "Setting up a small propane or coal forge, anvils and hammers, forging a first knife, and heat treating and quenching a blade.",
+   [
+    "forge",
+    "forging",
+    "forged",
+    "blacksmith",
+    "blacksmithing",
+    "anvil",
+    "propane",
+    "coal",
+    "knife",
+    "blade",
+    "quench",
+    "quenching",
+    "tempering",
+    "backyard"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "wmbs-first-welder-picker",
+   "wmbs-welding",
+   "First Welder Picker",
+   "Compares MIG, flux core, stick and TIG welders for a beginner's projects and budget.",
+   "semantic",
+   [
+    [
+     "welding-metalworking-and-blacksmithing-welder",
+     "primary"
+    ],
+    [
+     "welding-metalworking-and-blacksmithing-checker",
+     "checker"
+    ],
+    [
+     "welding-metalworking-and-blacksmithing-smith",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "wmbs-welding-project-planner",
+   "wmbs-welding",
+   "Welding Project Planner",
+   "Plans a first welding project, like a metal fire pit or a trailer repair, step by step.",
+   "procedural",
+   [
+    [
+     "welding-metalworking-and-blacksmithing-welder",
+     "primary"
+    ],
+    [
+     "welding-metalworking-and-blacksmithing-checker",
+     "checker"
+    ],
+    [
+     "welding-metalworking-and-blacksmithing-smith",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "wmbs-welding-safety-checklist",
+   "wmbs-welding",
+   "Welding Safety Gear Checklist",
+   "Lists the auto-darkening helmet, gloves, jacket, ventilation and fire safety that a garage welding setup needs.",
+   "procedural",
+   [
+    [
+     "welding-metalworking-and-blacksmithing-welder",
+     "primary"
+    ],
+    [
+     "welding-metalworking-and-blacksmithing-checker",
+     "checker"
+    ],
+    [
+     "welding-metalworking-and-blacksmithing-smith",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "wmbs-metal-fabrication-guide",
+   "wmbs-fabrication",
+   "Metal Fabrication Guide",
+   "Explains cutting, grinding, drilling and bending steel and aluminum for small shop projects.",
+   "semantic",
+   [
+    [
+     "welding-metalworking-and-blacksmithing-checker",
+     "primary"
+    ],
+    [
+     "welding-metalworking-and-blacksmithing-welder",
+     "checker"
+    ],
+    [
+     "welding-metalworking-and-blacksmithing-smith",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "wmbs-knife-forging-guide",
+   "wmbs-blacksmithing",
+   "First Knife Forging Guide",
+   "Walks through forging a first knife on a propane forge: heating, hammering, heat treating and quenching.",
+   "procedural",
+   [
+    [
+     "welding-metalworking-and-blacksmithing-smith",
+     "primary"
+    ],
+    [
+     "welding-metalworking-and-blacksmithing-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "wmbs-forge-setup-planner",
+   "wmbs-blacksmithing",
+   "Backyard Forge Setup Planner",
+   "Plans a small propane or coal forge, an anvil and hammers, and a safe place to work.",
+   "procedural",
+   [
+    [
+     "welding-metalworking-and-blacksmithing-smith",
+     "primary"
+    ],
+    [
+     "welding-metalworking-and-blacksmithing-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "welding-metalworking-and-blacksmithing-welder": "Welding Coach Agent",
+  "welding-metalworking-and-blacksmithing-checker": "Shop Safety Checker Agent",
+  "welding-metalworking-and-blacksmithing-smith": "Blacksmithing Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "wmbswelding": "weld welding welder welders mig tig flux core stick arc bead steel pit trailer helmet spatter safety gear garage gloves",
+  "wmbsfabrication": "grinder angle plasma cutter sheet metal tapping lathe fabrication fabricate bending aluminum",
+  "wmbsblacksmithing": "forge forging forged blacksmith blacksmithing anvil propane coal knife blade quench quenching tempering backyard"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-009, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "j03",
+   "j04"
+  ],
+  "broadened": true,
+  "proposed_domain": "home-food-living",
+  "alternative_domain": "engineering",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Weld only with a helmet, gloves and ventilation, keep a fire extinguisher close, and remove galvanized or painted coatings before welding."
+ }
+}

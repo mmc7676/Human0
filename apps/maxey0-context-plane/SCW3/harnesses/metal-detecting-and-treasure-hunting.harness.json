@@ -1,0 +1,230 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "metal-detecting-and-treasure-hunting",
+  "label": "Metal Detecting and Treasure Hunting",
+  "desc": "Metal Detecting and Treasure Hunting: Choosing a Metal Detector, Where You Can Detect and Getting Permission and Coins, Jewelry and Cleaning Finds."
+ },
+ "concepts": [
+  {
+   "id": "mdth-finds",
+   "label": "Coins, Jewelry and Cleaning Finds",
+   "desc": "Finding coins, rings and relics at the beach or in old yards, identifying and cleaning finds, and what to do with a valuable or historic find.",
+   "keywords": [
+    "finds",
+    "find",
+    "coin",
+    "coins",
+    "ring",
+    "rings",
+    "jewelry",
+    "gold",
+    "silver",
+    "relic",
+    "relics",
+    "old",
+    "identify",
+    "clean",
+    "cleaning",
+    "valuable"
+   ],
+   "topic": "metal-detecting-and-treasure-hunting",
+   "source": "metal-detecting-and-treasure-hunting",
+   "source_topic": "metal-detecting-and-treasure-hunting",
+   "related": []
+  },
+  {
+   "id": "mdth-first-detector",
+   "label": "Choosing a Metal Detector",
+   "desc": "Picking a first metal detector for a beginner, for beach, park or relic hunting, with a pinpointer, digger and headphones.",
+   "keywords": [
+    "metal",
+    "detector",
+    "detectors",
+    "detecting",
+    "beginner",
+    "first",
+    "buy",
+    "best",
+    "pinpointer",
+    "digger",
+    "headphones",
+    "waterproof",
+    "beach",
+    "coins"
+   ],
+   "topic": "metal-detecting-and-treasure-hunting",
+   "source": "metal-detecting-and-treasure-hunting",
+   "source_topic": "metal-detecting-and-treasure-hunting",
+   "related": []
+  },
+  {
+   "id": "mdth-where-permission",
+   "label": "Where You Can Detect and Getting Permission",
+   "desc": "Where metal detecting is allowed, rules for beaches, parks and public land, and asking a landowner for permission.",
+   "keywords": [
+    "where",
+    "allowed",
+    "legal",
+    "rules",
+    "permission",
+    "landowner",
+    "private",
+    "public",
+    "land",
+    "park",
+    "parks",
+    "beach",
+    "beaches",
+    "historic",
+    "permit",
+    "law"
+   ],
+   "topic": "metal-detecting-and-treasure-hunting",
+   "source": "metal-detecting-and-treasure-hunting",
+   "source_topic": "metal-detecting-and-treasure-hunting",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "mdth-finds-identifier",
+   "concept": "mdth-finds",
+   "label": "Finds Identifier",
+   "desc": "Helps identify and date a coin, ring or relic and explains how to clean it without damage.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2019",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2020",
+     "role": "checker"
+    }
+   ],
+   "source": "metal-detecting-and-treasure-hunting"
+  },
+  {
+   "id": "mdth-detecting-starter-plan",
+   "concept": "mdth-first-detector",
+   "label": "Detecting Starter Plan",
+   "desc": "Plans a first outing: settings, a search pattern, how to dig a clean plug and what to bring.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2021",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2020",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2019",
+     "role": "support"
+    }
+   ],
+   "source": "metal-detecting-and-treasure-hunting"
+  },
+  {
+   "id": "mdth-detector-picker",
+   "concept": "mdth-first-detector",
+   "label": "Metal Detector Picker",
+   "desc": "Picks a first metal detector and tools for where you want to search and your budget.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2021",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2020",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2019",
+     "role": "support"
+    }
+   ],
+   "source": "metal-detecting-and-treasure-hunting"
+  },
+  {
+   "id": "mdth-detecting-rules-checker",
+   "concept": "mdth-where-permission",
+   "label": "Detecting Rules Checker",
+   "desc": "Lists the kinds of places where detecting is usually allowed or banned and what to ask before you dig.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2020",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2021",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2019",
+     "role": "support"
+    }
+   ],
+   "source": "metal-detecting-and-treasure-hunting"
+  },
+  {
+   "id": "mdth-permission-letter-writer",
+   "concept": "mdth-where-permission",
+   "label": "Landowner Permission Letter Writer",
+   "desc": "Writes a polite request to a landowner to metal detect on their property.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2020",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2021",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2019",
+     "role": "support"
+    }
+   ],
+   "source": "metal-detecting-and-treasure-hunting"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2019",
+   "name": "Finds Identifier Agent",
+   "legacy_key": "metal-detecting-and-treasure-hunting-finds",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2020",
+   "name": "Permission and Rules Checker Agent",
+   "legacy_key": "metal-detecting-and-treasure-hunting-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2021",
+   "name": "Detectorist Mentor Agent",
+   "legacy_key": "metal-detecting-and-treasure-hunting-detectorist",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "mdthfirstdetector": "metal detector detectors detecting beginner first buy best pinpointer digger headphones waterproof beach coins",
+  "mdthwherepermission": "where allowed legal rules permission landowner private public land park parks beach beaches historic permit law",
+  "mdthfinds": "finds find coin coins ring rings jewelry gold silver relic relics old identify clean cleaning valuable"
+ },
+ "sources": [
+  "metal-detecting-and-treasure-hunting"
+ ]
+}

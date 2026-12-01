@@ -1,0 +1,394 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "society-governance",
+ "topic": {
+  "id": "tenant-rights-and-housing",
+  "label": "Tenant Rights and Housing",
+  "desc": "Tenant Rights and Housing: Rent Increases and Rent Control, Security Deposits and Move-Out, Repairs and Habitability, Eviction Notices and Court and Leases, Roommates and Breaking a Lease."
+ },
+ "concepts": [
+  {
+   "id": "tnrh-deposits",
+   "label": "Security Deposits and Move-Out",
+   "desc": "Security deposit limits, the deadline to return it, itemized deductions, normal wear and tear, move-out walkthroughs and demand letters.",
+   "keywords": [
+    "security",
+    "deposit",
+    "deposits",
+    "return",
+    "returned",
+    "deduction",
+    "deductions",
+    "damage",
+    "wear",
+    "tear",
+    "walkthrough",
+    "demand",
+    "itemized",
+    "move",
+    "moving"
+   ],
+   "topic": "tenant-rights-and-housing",
+   "source": "tenant-rights-and-housing",
+   "source_topic": "tenant-rights-and-housing",
+   "related": []
+  },
+  {
+   "id": "tnrh-eviction",
+   "label": "Eviction Notices and Court",
+   "desc": "Pay-or-quit and other eviction notices, deadlines, court hearings, legal aid and tenant unions.",
+   "keywords": [
+    "eviction",
+    "evict",
+    "evicted",
+    "evicting",
+    "notice",
+    "quit",
+    "court",
+    "hearing",
+    "aid",
+    "union",
+    "late",
+    "unpaid",
+    "lockout",
+    "kicked"
+   ],
+   "topic": "tenant-rights-and-housing",
+   "source": "tenant-rights-and-housing",
+   "source_topic": "tenant-rights-and-housing",
+   "related": []
+  },
+  {
+   "id": "tnrh-leases",
+   "label": "Leases, Roommates and Breaking a Lease",
+   "desc": "Reading a lease before signing, fees, landlord entry, pets, roommates and subletting, and ending a lease early.",
+   "keywords": [
+    "lease",
+    "leases",
+    "signing",
+    "clause",
+    "clauses",
+    "roommate",
+    "roommates",
+    "sublet",
+    "sublease",
+    "break",
+    "breaking",
+    "early",
+    "fees",
+    "apartment",
+    "renter",
+    "renters",
+    "tenant",
+    "tenants",
+    "rental"
+   ],
+   "topic": "tenant-rights-and-housing",
+   "source": "tenant-rights-and-housing",
+   "source_topic": "tenant-rights-and-housing",
+   "related": []
+  },
+  {
+   "id": "tnrh-rent-increases",
+   "label": "Rent Increases and Rent Control",
+   "desc": "How much and how often a landlord may raise the rent, rent control and stabilization caps, notice periods, and negotiating at lease renewal.",
+   "keywords": [
+    "rent",
+    "raise",
+    "raising",
+    "increase",
+    "increases",
+    "control",
+    "stabilization",
+    "percent",
+    "cap",
+    "renewal",
+    "renew",
+    "landlord",
+    "legal"
+   ],
+   "topic": "tenant-rights-and-housing",
+   "source": "tenant-rights-and-housing",
+   "source_topic": "tenant-rights-and-housing",
+   "related": []
+  },
+  {
+   "id": "tnrh-repairs",
+   "label": "Repairs and Habitability",
+   "desc": "Getting repairs done: no heat or hot water, mold, pests, leaks and broken appliances, written repair requests, code enforcement and rent withholding rules.",
+   "keywords": [
+    "repair",
+    "repairs",
+    "heat",
+    "heating",
+    "hot",
+    "mold",
+    "pests",
+    "roaches",
+    "mice",
+    "leak",
+    "broken",
+    "habitability",
+    "ignores",
+    "ignoring",
+    "code",
+    "inspector",
+    "withhold",
+    "withholding"
+   ],
+   "topic": "tenant-rights-and-housing",
+   "source": "tenant-rights-and-housing",
+   "source_topic": "tenant-rights-and-housing",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "tnrh-deposit-demand-letter",
+   "concept": "tnrh-deposits",
+   "label": "Security Deposit Demand Letter Writer",
+   "desc": "Writes a demand letter to get a security deposit back from a former landlord, citing the state deadline for return and itemized deductions, with small claims court as the next step.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2153",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2154",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2155",
+     "role": "support"
+    }
+   ],
+   "source": "tenant-rights-and-housing"
+  },
+  {
+   "id": "tnrh-move-out-checklist",
+   "concept": "tnrh-deposits",
+   "label": "Move-Out Inspection Checklist",
+   "desc": "Plans a move-out walkthrough with dated photos, cleaning and small repairs so normal wear and tear is not taken from the deposit.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2153",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2154",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2155",
+     "role": "support"
+    }
+   ],
+   "source": "tenant-rights-and-housing"
+  },
+  {
+   "id": "tnrh-eviction-notice-explainer",
+   "concept": "tnrh-eviction",
+   "label": "Eviction Notice Explainer",
+   "desc": "Explains an eviction or pay-or-quit notice, the deadlines it sets, what the landlord may not do, such as changing the locks, and where to find legal aid or a tenant union before the hearing.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2154",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2153",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2155",
+     "role": "support"
+    }
+   ],
+   "source": "tenant-rights-and-housing"
+  },
+  {
+   "id": "tnrh-break-lease-planner",
+   "concept": "tnrh-leases",
+   "label": "Breaking a Lease Planner",
+   "desc": "Plans how to end a lease early: written notice, early termination fees, finding a replacement tenant and the landlord's duty to re-rent where it applies.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2153",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2154",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2155",
+     "role": "support"
+    }
+   ],
+   "source": "tenant-rights-and-housing"
+  },
+  {
+   "id": "tnrh-lease-clause-reviewer",
+   "concept": "tnrh-leases",
+   "label": "Lease Clause Reviewer",
+   "desc": "Reads a lease before signing and flags clauses on fees, repairs, landlord entry, pets, subletting and breaking the lease early.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2154",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2153",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2155",
+     "role": "support"
+    }
+   ],
+   "source": "tenant-rights-and-housing"
+  },
+  {
+   "id": "tnrh-renewal-letter-writer",
+   "concept": "tnrh-rent-increases",
+   "label": "Lease Renewal Negotiation Letter Writer",
+   "desc": "Writes a polite letter asking a landlord to keep the rent the same or limit the increase at lease renewal, with reasons such as on-time payment and nearby rents.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2153",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2154",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2155",
+     "role": "support"
+    }
+   ],
+   "source": "tenant-rights-and-housing"
+  },
+  {
+   "id": "tnrh-rent-increase-checker",
+   "concept": "tnrh-rent-increases",
+   "label": "Rent Increase Legality Checker",
+   "desc": "Checks whether a rent increase is allowed where the tenant lives: rent control or stabilization caps, the notice the landlord must give, and how to push back or negotiate.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2155",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2154",
+     "role": "checker"
+    }
+   ],
+   "source": "tenant-rights-and-housing"
+  },
+  {
+   "id": "tnrh-habitability-rights-explainer",
+   "concept": "tnrh-repairs",
+   "label": "Habitability Rights Explainer",
+   "desc": "Explains what a tenant can do when a landlord ignores serious repairs: calling code enforcement, repair and deduct, rent escrow, and where withholding rent is allowed.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2155",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2154",
+     "role": "checker"
+    }
+   ],
+   "source": "tenant-rights-and-housing"
+  },
+  {
+   "id": "tnrh-repair-request-writer",
+   "concept": "tnrh-repairs",
+   "label": "Repair Request Letter Writer",
+   "desc": "Writes a dated written repair request to a landlord for no heat, no hot water, mold, pests or leaks, and keeps a record of the replies.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2153",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2154",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2155",
+     "role": "support"
+    }
+   ],
+   "source": "tenant-rights-and-housing"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2153",
+   "name": "Tenant Rights Agent",
+   "legacy_key": "tenant-rights-and-housing-advisor",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2154",
+   "name": "Housing Law Checker Agent",
+   "legacy_key": "tenant-rights-and-housing-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2155",
+   "name": "Local Law Research Agent",
+   "legacy_key": "tenant-rights-and-housing-research",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "a38cc6ae-c7fb-4136-b50e-cf49a4ded4b3",
+   "name": "Legal Data Hunter",
+   "desc": "Legal Data Hunter connector: search over 23 million legal documents in more than 160 jurisdictions, such as statutes, regulations and cases.",
+   "tools": [
+    "search",
+    "resolve_reference",
+    "get_document",
+    "discover_countries",
+    "discover_sources",
+    "get_filters"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "a38cc6ae-c7fb-4136-b50e-cf49a4ded4b3",
+   "origins": [
+    "contracts-wills-and-small-business-law",
+    "tenant-rights-and-housing"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "a38cc6ae-c7fb-4136-b50e-cf49a4ded4b3"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "tnrhrentincreases": "rent raise raising increase increases control stabilization percent cap renewal renew landlord legal",
+  "tnrhdeposits": "security deposit deposits return returned deduction deductions damage wear tear walkthrough demand itemized move moving",
+  "tnrhrepairs": "repair repairs heat heating hot mold pests roaches mice leak broken habitability ignores ignoring code inspector withhold withholding",
+  "tnrheviction": "eviction evict evicted evicting notice quit court hearing aid union late unpaid lockout kicked",
+  "tnrhleases": "lease leases signing clause clauses roommate roommates sublet sublease break breaking early fees apartment renter renters tenant tenants rental"
+ },
+ "sources": [
+  "tenant-rights-and-housing"
+ ]
+}

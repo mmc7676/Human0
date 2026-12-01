@@ -1,0 +1,491 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "engineering",
+ "topic": {
+  "id": "computer-hardware-and-pc-troubleshooting",
+  "label": "Computer Hardware and PC Troubleshooting",
+  "desc": "Computer Hardware and PC Troubleshooting: Device Drivers and Device Manager Errors, Graphics Cards and Display Faults, BIOS, UEFI and Firmware Updates, Components and Upgrade Compatibility, Hardware Diagnostics and Repair Decisions and Performance, Heat and Noise."
+ },
+ "concepts": [
+  {
+   "id": "pchw-components",
+   "label": "Components and Upgrade Compatibility",
+   "desc": "CPU, RAM, SSD, GPU and power supply compatibility for upgrades and builds.",
+   "keywords": [
+    "cpu",
+    "ram",
+    "ssd",
+    "motherboard",
+    "compatibility",
+    "upgrade"
+   ],
+   "topic": "computer-hardware-and-pc-troubleshooting",
+   "source": "computer-hardware-and-pc-troubleshooting",
+   "source_topic": "computer-hardware-and-pc-troubleshooting",
+   "related": []
+  },
+  {
+   "id": "pchw-diagnostics",
+   "label": "Hardware Diagnostics and Repair Decisions",
+   "desc": "Built-in and vendor diagnostics, stress tests, warranty and repair or replace decisions.",
+   "keywords": [
+    "diagnostic",
+    "stress",
+    "test",
+    "warranty",
+    "repair",
+    "replace",
+    "boot",
+    "beep",
+    "post",
+    "power",
+    "start"
+   ],
+   "topic": "computer-hardware-and-pc-troubleshooting",
+   "source": "computer-hardware-and-pc-troubleshooting",
+   "source_topic": "computer-hardware-and-pc-troubleshooting",
+   "related": []
+  },
+  {
+   "id": "pchw-drivers",
+   "label": "Device Drivers and Device Manager Errors",
+   "desc": "Device Manager error codes such as Code 22, 28 and 43, disabled devices, driver rollback and clean reinstall.",
+   "keywords": [
+    "driver",
+    "device",
+    "manager",
+    "error",
+    "code",
+    "rollback",
+    "crash",
+    "blue",
+    "screen",
+    "stop"
+   ],
+   "topic": "computer-hardware-and-pc-troubleshooting",
+   "source": "computer-hardware-and-pc-troubleshooting",
+   "source_topic": "computer-hardware-and-pc-troubleshooting",
+   "related": []
+  },
+  {
+   "id": "pchw-firmware",
+   "label": "BIOS, UEFI and Firmware Updates",
+   "desc": "BIOS and UEFI versions, vendor update utilities and safe update steps.",
+   "keywords": [
+    "bios",
+    "uefi",
+    "firmware",
+    "update",
+    "vendor",
+    "utility"
+   ],
+   "topic": "computer-hardware-and-pc-troubleshooting",
+   "source": "computer-hardware-and-pc-troubleshooting",
+   "source_topic": "computer-hardware-and-pc-troubleshooting",
+   "related": []
+  },
+  {
+   "id": "pchw-gpu",
+   "label": "Graphics Cards and Display Faults",
+   "desc": "Laptop discrete and integrated graphics, hybrid switching, a GPU that disappears or is disabled, and display faults.",
+   "keywords": [
+    "gpu",
+    "graphics",
+    "card",
+    "laptop",
+    "hybrid",
+    "display"
+   ],
+   "topic": "computer-hardware-and-pc-troubleshooting",
+   "source": "computer-hardware-and-pc-troubleshooting",
+   "source_topic": "computer-hardware-and-pc-troubleshooting",
+   "related": []
+  },
+  {
+   "id": "pchw-performance",
+   "label": "Performance, Heat and Noise",
+   "desc": "Slow computers, overheating, loud fans, thermal paste, dust, full disks and startup programs.",
+   "keywords": [
+    "slow",
+    "hot",
+    "overheating",
+    "fan",
+    "loud",
+    "thermal",
+    "performance",
+    "games"
+   ],
+   "topic": "computer-hardware-and-pc-troubleshooting",
+   "source": "computer-hardware-and-pc-troubleshooting",
+   "source_topic": "computer-hardware-and-pc-troubleshooting",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "pchw-build-parts-planner",
+   "concept": "pchw-components",
+   "label": "PC Build Parts Planner",
+   "desc": "Picks compatible parts for a PC build within a budget.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1868",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1869",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1870",
+     "role": "support"
+    }
+   ],
+   "source": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "id": "pchw-upgrade-compatibility-checker",
+   "concept": "pchw-components",
+   "label": "Upgrade Compatibility Checker",
+   "desc": "Checks whether a RAM, SSD or GPU upgrade fits a computer's slots, power and firmware.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1868",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1869",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1870",
+     "role": "support"
+    }
+   ],
+   "source": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "id": "pchw-boot-failure-troubleshooter",
+   "concept": "pchw-diagnostics",
+   "label": "Boot Failure Troubleshooter",
+   "desc": "Finds why a desktop or laptop will not boot or power on: POST beep codes, RAM seating, power supply, display output and BIOS settings.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1868",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1869",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1870",
+     "role": "support"
+    }
+   ],
+   "source": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "id": "pchw-diagnostic-runner",
+   "concept": "pchw-diagnostics",
+   "label": "Hardware Diagnostic Runner",
+   "desc": "Runs built-in and vendor diagnostics, reads the results and says whether the fault is software or hardware.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1868",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1869",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1870",
+     "role": "support"
+    }
+   ],
+   "source": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "id": "pchw-repair-or-replace",
+   "concept": "pchw-diagnostics",
+   "label": "Repair or Replace Advisor",
+   "desc": "Weighs warranty, repair cost and age to decide whether to repair or replace a computer.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1868",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1869",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1870",
+     "role": "support"
+    }
+   ],
+   "source": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "id": "pchw-blue-screen-analyzer",
+   "concept": "pchw-drivers",
+   "label": "Blue Screen Crash Analyzer",
+   "desc": "Reads Windows blue screen stop codes and crash dumps to find the failing driver or hardware.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1870",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1869",
+     "role": "checker"
+    }
+   ],
+   "source": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "id": "pchw-device-error-resolver",
+   "concept": "pchw-drivers",
+   "label": "Device Manager Error Resolver",
+   "desc": "Fixes a laptop device or GPU that shows a Device Manager error code, such as Code 22 after a driver update: check, re-enable, roll back or clean-install the driver.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1868",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1869",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1870",
+     "role": "support"
+    }
+   ],
+   "source": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "id": "pchw-driver-rollback-planner",
+   "concept": "pchw-drivers",
+   "label": "Driver Rollback Planner",
+   "desc": "Plans a safe driver rollback or clean reinstall, with a restore point first.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1868",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1869",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1870",
+     "role": "support"
+    }
+   ],
+   "source": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "id": "pchw-bios-update-checker",
+   "concept": "pchw-firmware",
+   "label": "BIOS Update Checker",
+   "desc": "Checks the installed BIOS or UEFI version against the vendor's latest and lists the safe update steps.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1870",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1869",
+     "role": "checker"
+    }
+   ],
+   "source": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "id": "pchw-hybrid-graphics-explainer",
+   "concept": "pchw-gpu",
+   "label": "Hybrid Graphics Explainer",
+   "desc": "Explains how a laptop switches between integrated and discrete graphics and which settings break it.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1870",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1869",
+     "role": "checker"
+    }
+   ],
+   "source": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "id": "pchw-laptop-gpu-diagnoser",
+   "concept": "pchw-gpu",
+   "label": "Laptop GPU Fault Diagnoser",
+   "desc": "Diagnoses a laptop GPU that is missing or disabled, separating driver, firmware, power-setting and hardware causes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1868",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1869",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1870",
+     "role": "support"
+    }
+   ],
+   "source": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "id": "pchw-overheating-diagnoser",
+   "concept": "pchw-performance",
+   "label": "Overheating and Fan Noise Diagnoser",
+   "desc": "Finds why a laptop or desktop runs hot or its fan is loud, especially in games: dust, blocked vents, thermal paste, power plans and background load, and how to cool it.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1868",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1869",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1870",
+     "role": "support"
+    }
+   ],
+   "source": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "id": "pchw-slow-pc-speedup",
+   "concept": "pchw-performance",
+   "label": "Slow Computer Speed-Up Planner",
+   "desc": "Finds why a computer is slow, such as startup programs, a full or failing disk, too little RAM or malware, and lists fixes in order.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1868",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1869",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1870",
+     "role": "support"
+    }
+   ],
+   "source": "computer-hardware-and-pc-troubleshooting"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1868",
+   "name": "PC Technician Agent",
+   "legacy_key": "computer-hardware-and-pc-troubleshooting-technician",
+   "mcp": [
+    "89a7ddf5-2a6b-410c-be11-aa0e1a1b35a6"
+   ]
+  },
+  {
+   "key": "Maxey1869",
+   "name": "Hardware Reviewer Agent",
+   "legacy_key": "computer-hardware-and-pc-troubleshooting-reviewer",
+   "mcp": [
+    "89a7ddf5-2a6b-410c-be11-aa0e1a1b35a6"
+   ]
+  },
+  {
+   "key": "Maxey1870",
+   "name": "Vendor Docs Researcher Agent",
+   "legacy_key": "computer-hardware-and-pc-troubleshooting-docs",
+   "mcp": [
+    "89a7ddf5-2a6b-410c-be11-aa0e1a1b35a6"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "89a7ddf5-2a6b-410c-be11-aa0e1a1b35a6",
+   "name": "Microsoft Learn",
+   "desc": "Microsoft Learn connector: search and fetch Microsoft documentation, including Windows Device Manager error codes and driver troubleshooting.",
+   "tools": [
+    "microsoft_docs_search",
+    "microsoft_docs_fetch",
+    "microsoft_code_sample_search"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "id": "89a7ddf5-2a6b-410c-be11-aa0e1a1b35a6",
+   "origins": [
+    "computer-hardware-and-pc-troubleshooting",
+    "computer-science",
+    "programming-languages"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "89a7ddf5-2a6b-410c-be11-aa0e1a1b35a6"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1868",
+   "mcp": "89a7ddf5-2a6b-410c-be11-aa0e1a1b35a6",
+   "topic": "computer-hardware-and-pc-troubleshooting",
+   "score": 0.2718,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "agent": "Maxey1869",
+   "mcp": "89a7ddf5-2a6b-410c-be11-aa0e1a1b35a6",
+   "topic": "computer-hardware-and-pc-troubleshooting",
+   "score": 0.3206,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1870",
+    "skill": "pchw-bios-update-checker"
+   },
+   "source_topic": "computer-hardware-and-pc-troubleshooting"
+  },
+  {
+   "agent": "Maxey1870",
+   "mcp": "89a7ddf5-2a6b-410c-be11-aa0e1a1b35a6",
+   "topic": "computer-hardware-and-pc-troubleshooting",
+   "score": 0.3206,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "computer-hardware-and-pc-troubleshooting"
+  }
+ ],
+ "lexicon": {
+  "pchwdrivers": "driver device manager error code rollback crash blue screen stop",
+  "pchwgpu": "gpu graphics card laptop hybrid display",
+  "pchwfirmware": "bios uefi firmware update vendor utility",
+  "pchwcomponents": "cpu ram ssd motherboard compatibility upgrade",
+  "pchwdiagnostics": "diagnostic stress test warranty repair replace boot beep post power start",
+  "pchwperformance": "slow hot overheating fan loud thermal performance games"
+ },
+ "sources": [
+  "computer-hardware-and-pc-troubleshooting"
+ ]
+}

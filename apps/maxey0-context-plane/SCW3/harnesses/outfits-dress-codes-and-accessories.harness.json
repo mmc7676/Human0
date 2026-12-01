@@ -1,0 +1,224 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "outfits-dress-codes-and-accessories",
+  "label": "Outfits, Dress Codes and Accessories",
+  "desc": "Outfits, Dress Codes and Accessories: Dress Codes and Event Outfits, Interview Outfits and Shoes, Accessories, Jewelry and Watches."
+ },
+ "concepts": [
+  {
+   "id": "odca-accessories",
+   "label": "Shoes, Accessories, Jewelry and Watches",
+   "desc": "Picking shoes, belts, bags, ties and jewelry, choosing a watch, and matching metals and colors to an outfit.",
+   "keywords": [
+    "shoes",
+    "belt",
+    "bags",
+    "accessories",
+    "accessory",
+    "jewelry",
+    "necklace",
+    "earrings",
+    "watch",
+    "watches",
+    "metals",
+    "gold",
+    "silver",
+    "colors",
+    "matching"
+   ],
+   "topic": "outfits-dress-codes-and-accessories",
+   "source": "outfits-dress-codes-and-accessories",
+   "source_topic": "outfits-dress-codes-and-accessories",
+   "related": []
+  },
+  {
+   "id": "odca-dress-codes",
+   "label": "Dress Codes and Event Outfits",
+   "desc": "Decoding a dress code such as black tie, black tie optional, cocktail, semi-formal or business casual, and what to wear as a wedding guest or to a gala, funeral or party.",
+   "keywords": [
+    "wear",
+    "wearing",
+    "outfit",
+    "outfits",
+    "dress",
+    "code",
+    "codes",
+    "black",
+    "tie",
+    "optional",
+    "cocktail",
+    "formal",
+    "semi",
+    "guest",
+    "gala",
+    "suit",
+    "attire",
+    "man",
+    "woman",
+    "wedding",
+    "summer"
+   ],
+   "topic": "outfits-dress-codes-and-accessories",
+   "source": "outfits-dress-codes-and-accessories",
+   "source_topic": "outfits-dress-codes-and-accessories",
+   "related": []
+  },
+  {
+   "id": "odca-interview",
+   "label": "Interview Outfits",
+   "desc": "What to wear to a job interview, a first week at a new job or a client meeting, from a tech startup to a law firm.",
+   "keywords": [
+    "interview",
+    "wear",
+    "outfit",
+    "startup",
+    "tech",
+    "impression",
+    "professional",
+    "client"
+   ],
+   "topic": "outfits-dress-codes-and-accessories",
+   "source": "outfits-dress-codes-and-accessories",
+   "source_topic": "outfits-dress-codes-and-accessories",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "odca-accessory-matcher",
+   "concept": "odca-accessories",
+   "label": "Accessory Matcher",
+   "desc": "Matches shoes, a belt, a bag and jewelry to an outfit and an occasion.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2052",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2053",
+     "role": "checker"
+    }
+   ],
+   "source": "outfits-dress-codes-and-accessories"
+  },
+  {
+   "id": "odca-watch-buying-guide",
+   "concept": "odca-accessories",
+   "label": "Watch Buying Guide",
+   "desc": "Compares watch styles, movements and price ranges for a first good watch.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2052",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2053",
+     "role": "checker"
+    }
+   ],
+   "source": "outfits-dress-codes-and-accessories"
+  },
+  {
+   "id": "odca-dress-code-decoder",
+   "concept": "odca-dress-codes",
+   "label": "Dress Code Decoder",
+   "desc": "Explains what a dress code on an invitation means, for men and women, with outfit examples.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2053",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2054",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2052",
+     "role": "support"
+    }
+   ],
+   "source": "outfits-dress-codes-and-accessories"
+  },
+  {
+   "id": "odca-event-outfit-picker",
+   "concept": "odca-dress-codes",
+   "label": "Event Outfit Picker",
+   "desc": "Puts together an outfit to wear as a wedding guest or to a gala, funeral or party, from the dress code and the season, summer or winter.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2054",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2053",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2052",
+     "role": "support"
+    }
+   ],
+   "source": "outfits-dress-codes-and-accessories"
+  },
+  {
+   "id": "odca-interview-outfit-planner",
+   "concept": "odca-interview",
+   "label": "Interview Outfit Planner",
+   "desc": "Picks what to wear to an interview so it fits the company and the role, and what to avoid.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2054",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2053",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2052",
+     "role": "support"
+    }
+   ],
+   "source": "outfits-dress-codes-and-accessories"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2052",
+   "name": "Accessories and Jewelry Agent",
+   "legacy_key": "outfits-dress-codes-and-accessories-accessories",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2053",
+   "name": "Dress Code Checker Agent",
+   "legacy_key": "outfits-dress-codes-and-accessories-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2054",
+   "name": "Personal Stylist Agent",
+   "legacy_key": "outfits-dress-codes-and-accessories-stylist",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "odcadresscodes": "wear wearing outfit outfits dress code codes black tie optional cocktail formal semi guest gala suit attire man woman wedding summer",
+  "odcainterview": "interview wear outfit startup tech impression professional client",
+  "odcaaccessories": "shoes belt bags accessories accessory jewelry necklace earrings watch watches metals gold silver colors matching"
+ },
+ "sources": [
+  "outfits-dress-codes-and-accessories"
+ ]
+}

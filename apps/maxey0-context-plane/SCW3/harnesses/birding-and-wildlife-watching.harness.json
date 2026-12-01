@@ -1,0 +1,338 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "life-health-mind",
+ "topic": {
+  "id": "birding-and-wildlife-watching",
+  "label": "Birding and Wildlife Watching",
+  "desc": "Birding and Wildlife Watching: Bird Identification, Feeders and Backyard Habitat, Birding Trips and Gear, Wildlife and Nature Watching and Injured or Orphaned Wildlife."
+ },
+ "concepts": [
+  {
+   "id": "bdww-feeders",
+   "label": "Feeders and Backyard Habitat",
+   "desc": "Feeders, seed, suet and nectar, hummingbirds and songbirds, birdbaths, nest boxes, native plants, squirrels and window strikes.",
+   "keywords": [
+    "feeder",
+    "feeders",
+    "hummingbird",
+    "hummingbirds",
+    "nectar",
+    "seed",
+    "suet",
+    "birdbath",
+    "nest",
+    "nesting",
+    "birdhouse",
+    "native",
+    "attract",
+    "squirrels",
+    "songbirds"
+   ],
+   "topic": "birding-and-wildlife-watching",
+   "source": "birding-and-wildlife-watching",
+   "source_topic": "birding-and-wildlife-watching",
+   "related": []
+  },
+  {
+   "id": "bdww-identification",
+   "label": "Bird Identification",
+   "desc": "Identifying a bird from size, colors, markings, wings, head pattern, song and call, place and season, for owls, hawks, sparrows, woodpeckers and warblers.",
+   "keywords": [
+    "bird",
+    "birds",
+    "identify",
+    "identification",
+    "species",
+    "head",
+    "wings",
+    "feathers",
+    "markings",
+    "song",
+    "songs",
+    "calls",
+    "hooting",
+    "owl",
+    "owls",
+    "hawk",
+    "sparrow",
+    "woodpecker",
+    "warbler",
+    "cardinal",
+    "robin"
+   ],
+   "topic": "birding-and-wildlife-watching",
+   "source": "birding-and-wildlife-watching",
+   "source_topic": "birding-and-wildlife-watching",
+   "related": []
+  },
+  {
+   "id": "bdww-outings",
+   "label": "Birding Trips and Gear",
+   "desc": "Planning a birding morning: hotspots, migration timing, binoculars and scopes, and logging sightings.",
+   "keywords": [
+    "birding",
+    "birdwatching",
+    "binoculars",
+    "scope",
+    "hotspot",
+    "hotspots",
+    "migration",
+    "ebird",
+    "lifelist",
+    "count",
+    "wetland",
+    "refuge",
+    "sightings"
+   ],
+   "topic": "birding-and-wildlife-watching",
+   "source": "birding-and-wildlife-watching",
+   "source_topic": "birding-and-wildlife-watching",
+   "related": []
+  },
+  {
+   "id": "bdww-rescue",
+   "label": "Injured or Orphaned Wildlife",
+   "desc": "A fallen fledgling, a bird that hit a window, or an injured or orphaned animal, and when to call a wildlife rehabilitator.",
+   "keywords": [
+    "injured",
+    "fledgling",
+    "orphaned",
+    "rescue",
+    "rehab",
+    "rehabilitator",
+    "strike",
+    "fallen",
+    "baby"
+   ],
+   "topic": "birding-and-wildlife-watching",
+   "source": "birding-and-wildlife-watching",
+   "source_topic": "birding-and-wildlife-watching",
+   "related": []
+  },
+  {
+   "id": "bdww-wildlife",
+   "label": "Wildlife and Nature Watching",
+   "desc": "Seeing local wildlife such as deer, foxes, butterflies and frogs, reading tracks and signs, and nature journals and community science.",
+   "keywords": [
+    "wildlife",
+    "animal",
+    "animals",
+    "tracks",
+    "deer",
+    "fox",
+    "butterflies",
+    "butterfly",
+    "insects",
+    "frogs",
+    "nature",
+    "watching",
+    "inaturalist",
+    "journal"
+   ],
+   "topic": "birding-and-wildlife-watching",
+   "source": "birding-and-wildlife-watching",
+   "source_topic": "birding-and-wildlife-watching",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "bdww-feeder-setup-planner",
+   "concept": "bdww-feeders",
+   "label": "Feeder and Habitat Planner",
+   "desc": "Picks feeders, seed, nectar and native plants to attract hummingbirds and songbirds, keeps them clean, and cuts down squirrels and window strikes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1832",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1833",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1834",
+     "role": "support"
+    }
+   ],
+   "source": "birding-and-wildlife-watching"
+  },
+  {
+   "id": "bdww-bird-id-helper",
+   "concept": "bdww-identification",
+   "label": "Bird ID Helper",
+   "desc": "Narrows a bird down to likely species from size, colors, markings, song, place and season.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1833",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1832",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1834",
+     "role": "support"
+    }
+   ],
+   "source": "birding-and-wildlife-watching"
+  },
+  {
+   "id": "bdww-bird-song-guide",
+   "concept": "bdww-identification",
+   "label": "Bird Song and Call Guide",
+   "desc": "Explains how to learn birds by ear and match songs and calls, such as owls at night.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1832",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1833",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1834",
+     "role": "support"
+    }
+   ],
+   "source": "birding-and-wildlife-watching"
+  },
+  {
+   "id": "bdww-binocular-and-scope-picker",
+   "concept": "bdww-outings",
+   "label": "Binocular and Scope Picker",
+   "desc": "Picks binoculars and a spotting scope for birding: magnification, close focus, weight and budget.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1832",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1833",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1834",
+     "role": "support"
+    }
+   ],
+   "source": "birding-and-wildlife-watching"
+  },
+  {
+   "id": "bdww-birding-outing-planner",
+   "concept": "bdww-outings",
+   "label": "Birding Outing Planner",
+   "desc": "Plans a birding morning: hotspot, season and migration timing, binoculars and logging sightings.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1834",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1833",
+     "role": "checker"
+    }
+   ],
+   "source": "birding-and-wildlife-watching"
+  },
+  {
+   "id": "bdww-wildlife-rescue-guide",
+   "concept": "bdww-rescue",
+   "label": "Found an Injured Bird Guide",
+   "desc": "What to do with a fallen fledgling or an injured bird or animal, and when to call a licensed wildlife rehabilitator.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1833",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1832",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1834",
+     "role": "support"
+    }
+   ],
+   "source": "birding-and-wildlife-watching"
+  },
+  {
+   "id": "bdww-nature-journal-builder",
+   "concept": "bdww-wildlife",
+   "label": "Nature Journal Builder",
+   "desc": "Sets up a nature journal or community science log of sightings.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1834",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1833",
+     "role": "checker"
+    }
+   ],
+   "source": "birding-and-wildlife-watching"
+  },
+  {
+   "id": "bdww-wildlife-watching-guide",
+   "concept": "bdww-wildlife",
+   "label": "Wildlife Watching Guide",
+   "desc": "Where and when to see local wildlife, reading tracks and signs, and keeping a safe distance.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1834",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1833",
+     "role": "checker"
+    }
+   ],
+   "source": "birding-and-wildlife-watching"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1832",
+   "name": "Birding Agent",
+   "legacy_key": "birding-and-wildlife-watching-guide",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1833",
+   "name": "Species ID Checker Agent",
+   "legacy_key": "birding-and-wildlife-watching-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1834",
+   "name": "Naturalist Agent",
+   "legacy_key": "birding-and-wildlife-watching-naturalist",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "bdwwidentification": "bird birds identify identification species head wings feathers markings song songs calls hooting owl owls hawk sparrow woodpecker warbler cardinal robin",
+  "bdwwfeeders": "feeder feeders hummingbird hummingbirds nectar seed suet birdbath nest nesting birdhouse native attract squirrels songbirds",
+  "bdwwoutings": "birding birdwatching binoculars scope hotspot hotspots migration ebird lifelist count wetland refuge sightings",
+  "bdwwwildlife": "wildlife animal animals tracks deer fox butterflies butterfly insects frogs nature watching inaturalist journal",
+  "bdwwrescue": "injured fledgling orphaned rescue rehab rehabilitator strike fallen baby"
+ },
+ "sources": [
+  "birding-and-wildlife-watching"
+ ]
+}

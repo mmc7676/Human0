@@ -1,0 +1,577 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "claude",
+ "topic": {
+  "id": "human0-skills-library",
+  "label": "Human0 Skills Library",
+  "desc": "Human0 Skills Library: Approvals, Pushes and Live Checks, Always-on Pipelines and Skill Stacks, Job and Freelance Applications, Catalogs, Topic Graphs and SCW Models, Usage Checks and Voice Capture and Zero-to-one Worked Examples."
+ },
+ "concepts": [
+  {
+   "id": "h0sl-applications",
+   "label": "Job and Freelance Applications",
+   "desc": "Filling job and freelance application questions from one standing answers file, and building one Upwork proposal with a client check, rate after fees, milestones and Connects cost.",
+   "keywords": [
+    "application",
+    "applications",
+    "apply",
+    "job",
+    "jobs",
+    "upwork",
+    "proposal",
+    "proposals",
+    "freelance",
+    "connects",
+    "salary",
+    "eeo",
+    "cover",
+    "letter"
+   ],
+   "topic": "human0-skills-library",
+   "source": "human0-skills-library",
+   "source_topic": "human0-skills-library",
+   "related": [
+    "fgwk-rates-proposals"
+   ]
+  },
+  {
+   "id": "h0sl-approvals-and-shipping",
+   "label": "Approvals, Pushes and Live Checks",
+   "desc": "One numbered approval list across chats, channels, tasks, PRs and scheduled runs, and taking a finished change from merged to live with a live check and provenance.",
+   "keywords": [
+    "approval",
+    "approvals",
+    "approve",
+    "digest",
+    "queue",
+    "pending",
+    "waiting",
+    "push",
+    "merge",
+    "deploy",
+    "live",
+    "ship",
+    "provenance",
+    "release"
+   ],
+   "topic": "human0-skills-library",
+   "source": "human0-skills-library",
+   "source_topic": "human0-skills-library",
+   "related": []
+  },
+  {
+   "id": "h0sl-catalogs-graphs-and-scws",
+   "label": "Catalogs, Topic Graphs and SCW Models",
+   "desc": "Turning a store catalog into a dataset and MCP server, generating topic packs for the Context Plane with the gap loop, and modeling systems as SCWs with a live board.",
+   "keywords": [
+    "catalog",
+    "catalogs",
+    "dataset",
+    "store",
+    "mcp",
+    "server",
+    "topic",
+    "topics",
+    "pack",
+    "packs",
+    "graph",
+    "gap",
+    "gaps",
+    "scw",
+    "scws",
+    "board",
+    "model"
+   ],
+   "topic": "human0-skills-library",
+   "source": "human0-skills-library",
+   "source_topic": "human0-skills-library",
+   "related": []
+  },
+  {
+   "id": "h0sl-pipelines-and-stacks",
+   "label": "Always-on Pipelines and Skill Stacks",
+   "desc": "Pipelines with find, prep, ready and submit stages and one worker always running, and chains of skills run in order from one command.",
+   "keywords": [
+    "pipeline",
+    "pipelines",
+    "always",
+    "stages",
+    "stage",
+    "worker",
+    "stack",
+    "stacks",
+    "chain",
+    "chains",
+    "sequence"
+   ],
+   "topic": "human0-skills-library",
+   "source": "human0-skills-library",
+   "source_topic": "human0-skills-library",
+   "related": []
+  },
+  {
+   "id": "h0sl-usage-and-voice",
+   "label": "Usage Checks and Voice Capture",
+   "desc": "Explaining a conversation's usage and checking a heavy job's cost before it runs, and handling dictated messages with known dictation fixes and short spoken replies.",
+   "keywords": [
+    "usage",
+    "tokens",
+    "cost",
+    "preflight",
+    "heavy",
+    "budget",
+    "voice",
+    "dictation",
+    "dictated",
+    "spoken",
+    "driving"
+   ],
+   "topic": "human0-skills-library",
+   "source": "human0-skills-library",
+   "source_topic": "human0-skills-library",
+   "related": []
+  },
+  {
+   "id": "h0sl-worked-examples",
+   "label": "Zero-to-one Worked Examples",
+   "desc": "Complete copy-paste worked examples for any app, setup or build: every field value, every step in order, what you should see, and sample files.",
+   "keywords": [
+    "example",
+    "examples",
+    "walkthrough",
+    "setup",
+    "install",
+    "steps",
+    "zero",
+    "copy",
+    "paste",
+    "field",
+    "fields"
+   ],
+   "topic": "human0-skills-library",
+   "source": "human0-skills-library",
+   "source_topic": "human0-skills-library",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "h0sl-candidate-answer-bank",
+   "concept": "h0sl-applications",
+   "label": "Candidate Answer Bank",
+   "desc": "Fills job and freelance application questions from one standing answers file so forms only ask what is new.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1981",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1982",
+     "role": "checker"
+    }
+   ],
+   "source": "human0-skills-library"
+  },
+  {
+   "id": "h0sl-upwork-proposal-pack",
+   "concept": "h0sl-applications",
+   "label": "Upwork Proposal Pack",
+   "desc": "Builds one Upwork proposal ready for approval: job filter, client check, rate after fees, milestones, cover letter and Connects cost.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1981",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1982",
+     "role": "checker"
+    }
+   ],
+   "source": "human0-skills-library"
+  },
+  {
+   "id": "h0sl-approval-digest",
+   "concept": "h0sl-approvals-and-shipping",
+   "label": "Approval Digest",
+   "desc": "One pass across the main chat, channels, tasks, PRs and scheduled runs into one numbered approval queue approved at once.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1983",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1982",
+     "role": "checker"
+    }
+   ],
+   "source": "human0-skills-library"
+  },
+  {
+   "id": "h0sl-ship-and-verify",
+   "concept": "h0sl-approvals-and-shipping",
+   "label": "Ship and Verify",
+   "desc": "Takes a finished change from merged to live: checks holds and merge state, pushes on the owner's yes, deploys, verifies live and reports provenance.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1984",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1982",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1983",
+     "role": "support"
+    }
+   ],
+   "source": "human0-skills-library"
+  },
+  {
+   "id": "h0sl-retail-catalog-to-mcp",
+   "concept": "h0sl-catalogs-graphs-and-scws",
+   "label": "Retail Catalog to MCP",
+   "desc": "Turns a store's product catalog into a dataset, a stdlib MCP server and an app tab, fetching by script first and testing before packaging.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1984",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1982",
+     "role": "checker"
+    }
+   ],
+   "source": "human0-skills-library"
+  },
+  {
+   "id": "h0sl-scw-modeler",
+   "concept": "h0sl-catalogs-graphs-and-scws",
+   "label": "SCW Modeler",
+   "desc": "Models any system as SCWs in text or an inline graph and shows a live board of SCWs and agent frames.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1984",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1982",
+     "role": "checker"
+    }
+   ],
+   "source": "human0-skills-library"
+  },
+  {
+   "id": "h0sl-topic-graph-generator",
+   "concept": "h0sl-catalogs-graphs-and-scws",
+   "label": "Topic Graph Generator",
+   "desc": "Generates topic packs with real MCP servers and runs the route, fill gaps, route again loop with a held-out check and an approval queue.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1984",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1982",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1983",
+     "role": "support"
+    }
+   ],
+   "source": "human0-skills-library"
+  },
+  {
+   "id": "h0sl-always-on-pipeline",
+   "concept": "h0sl-pipelines-and-stacks",
+   "label": "Always-on Pipeline",
+   "desc": "Sets up and runs pipelines with find, prep, ready and submit stages, one worker always running and one approve-all list per update.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1983",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1982",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1981",
+     "role": "support"
+    }
+   ],
+   "source": "human0-skills-library"
+  },
+  {
+   "id": "h0sl-skill-stack",
+   "concept": "h0sl-pipelines-and-stacks",
+   "label": "Skill Stack",
+   "desc": "Runs several skills in order from one command, each stage's output feeding the next.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1983",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1982",
+     "role": "checker"
+    }
+   ],
+   "source": "human0-skills-library"
+  },
+  {
+   "id": "h0sl-explain-usage",
+   "concept": "h0sl-usage-and-voice",
+   "label": "Explain Usage and Preflight",
+   "desc": "Explains a conversation's usage by class, skill and Context Plane path, and checks a heavy job's cost on a small sample before it runs.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1985",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1982",
+     "role": "checker"
+    }
+   ],
+   "source": "human0-skills-library"
+  },
+  {
+   "id": "h0sl-voice-capture-mode",
+   "concept": "h0sl-usage-and-voice",
+   "label": "Voice Capture Mode",
+   "desc": "Handles dictated messages: fixes known dictation slips, keeps spoken replies short and builds lists quietly until the speaker finishes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1985",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1982",
+     "role": "checker"
+    }
+   ],
+   "source": "human0-skills-library"
+  },
+  {
+   "id": "h0sl-zero-to-one",
+   "concept": "h0sl-worked-examples",
+   "label": "Zero to One",
+   "desc": "Gives a complete copy-paste worked example for an app, setup or build, with every value, every step, what you should see and sample files.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1984",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1982",
+     "role": "checker"
+    }
+   ],
+   "source": "human0-skills-library"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1981",
+   "name": "Applications Agent",
+   "legacy_key": "human0-skills-library-applicant",
+   "mcp": [
+    "27973c01-c053-413b-997b-a08064f5b444"
+   ]
+  },
+  {
+   "key": "Maxey1982",
+   "name": "Skills Checker Agent",
+   "legacy_key": "human0-skills-library-checker",
+   "mcp": [
+    "27973c01-c053-413b-997b-a08064f5b444",
+    "2d60210c-dd92-4be0-b09c-3662f10445c9",
+    "local:github-mcp-server",
+    "local:maxey0-scws"
+   ]
+  },
+  {
+   "key": "Maxey1983",
+   "name": "Skills Orchestrator Agent",
+   "legacy_key": "human0-skills-library-orchestrator",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1984",
+   "name": "Build and Ship Agent",
+   "legacy_key": "human0-skills-library-builder",
+   "mcp": [
+    "2d60210c-dd92-4be0-b09c-3662f10445c9",
+    "local:github-mcp-server"
+   ]
+  },
+  {
+   "key": "Maxey1985",
+   "name": "Usage and Voice Agent",
+   "legacy_key": "human0-skills-library-usage",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "27973c01-c053-413b-997b-a08064f5b444",
+   "name": "Upwork",
+   "desc": "Upwork connector: find freelance jobs and freelancers, and manage proposals, offers and contracts on Upwork.",
+   "tools": [
+    "upwork__find_jobs",
+    "upwork__find_freelancers",
+    "upwork__find_saved_jobs",
+    "upwork__get_account",
+    "upwork__boost_profile"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "27973c01-c053-413b-997b-a08064f5b444",
+   "origins": [
+    "freelancing-and-gig-work",
+    "human0-skills-library"
+   ]
+  },
+  {
+   "uuid": "2d60210c-dd92-4be0-b09c-3662f10445c9",
+   "name": "Cloudflare Developer Platform",
+   "desc": "Cloudflare connector: Workers, KV, R2 and D1, for the ship-and-verify live check and the catalog servers.",
+   "tools": [
+    "workers_list",
+    "workers_get_worker",
+    "kv_namespaces_list",
+    "r2_buckets_list",
+    "d1_databases_list"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-12-01)",
+   "id": "2d60210c-dd92-4be0-b09c-3662f10445c9",
+   "origins": [
+    "human0-skills-library",
+    "maxey0_base"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "GitHub MCP Server",
+   "desc": "GitHub's official MCP server: repositories, code, issues, pull requests, Actions workflows and deployment pipelines, security alerts.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/github/github-mcp-server",
+   "id": "local:github-mcp-server",
+   "origins": [
+    "environments",
+    "human0-skills-library"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Maxey0 SCWs",
+   "desc": "Human0's Maxey0 connector: reads and writes SCWs, their files and stored artifacts; the Skills Library is SCW6.",
+   "tools": [
+    "maxey0_get_workspace",
+    "scw_create",
+    "scw_add_file",
+    "scw_read_file",
+    "artifact_list",
+    "artifact_upsert"
+   ],
+   "state": "web-listed",
+   "source": "https://maxey0-mcp.maxey0.workers.dev/health (read 2026-12-01; tools seen in this session)",
+   "id": "local:maxey0-scws",
+   "origins": [
+    "human0-skills-library"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:maxey0-scws",
+  "2d60210c-dd92-4be0-b09c-3662f10445c9",
+  "27973c01-c053-413b-997b-a08064f5b444",
+  "local:github-mcp-server"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1981",
+   "mcp": "27973c01-c053-413b-997b-a08064f5b444",
+   "topic": "human0-skills-library",
+   "score": 0.4049,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "human0-skills-library"
+  },
+  {
+   "agent": "Maxey1982",
+   "mcp": "27973c01-c053-413b-997b-a08064f5b444",
+   "topic": "human0-skills-library",
+   "score": 0.3993,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "human0-skills-library"
+  },
+  {
+   "agent": "Maxey1982",
+   "mcp": "2d60210c-dd92-4be0-b09c-3662f10445c9",
+   "topic": "human0-skills-library",
+   "score": 0.1722,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "human0-skills-library"
+  },
+  {
+   "agent": "Maxey1982",
+   "mcp": "local:github-mcp-server",
+   "topic": "human0-skills-library",
+   "score": 0.1216,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "human0-skills-library"
+  },
+  {
+   "agent": "Maxey1982",
+   "mcp": "local:maxey0-scws",
+   "topic": "human0-skills-library",
+   "score": 0.3153,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "human0-skills-library"
+  },
+  {
+   "agent": "Maxey1984",
+   "mcp": "2d60210c-dd92-4be0-b09c-3662f10445c9",
+   "topic": "human0-skills-library",
+   "score": 0.2044,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "human0-skills-library"
+  },
+  {
+   "agent": "Maxey1984",
+   "mcp": "local:github-mcp-server",
+   "topic": "human0-skills-library",
+   "score": 0.1208,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "human0-skills-library"
+  }
+ ],
+ "lexicon": {
+  "h0slapprovalsandshipping": "approval approvals approve digest queue pending waiting push merge deploy live ship provenance release",
+  "h0slpipelinesandstacks": "pipeline pipelines always stages stage worker stack stacks chain chains sequence",
+  "h0slapplications": "application applications apply job jobs upwork proposal proposals freelance connects salary eeo cover letter",
+  "h0slcatalogsgraphsandscws": "catalog catalogs dataset store mcp server topic topics pack packs graph gap gaps scw scws board model",
+  "h0slusageandvoice": "usage tokens cost preflight heavy budget voice dictation dictated spoken driving",
+  "h0slworkedexamples": "example examples walkthrough setup install steps zero copy paste field fields"
+ },
+ "sources": [
+  "human0-skills-library"
+ ]
+}

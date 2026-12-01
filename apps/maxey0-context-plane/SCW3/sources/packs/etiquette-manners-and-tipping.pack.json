@@ -1,0 +1,191 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "etiquette-manners-and-tipping",
+ "topic": {
+  "id": "etiquette-manners-and-tipping",
+  "label": "Etiquette, Manners and Tipping",
+  "desc": "Everyday manners: how much to tip and who, table manners and formal place settings, and being a good guest or host."
+ },
+ "concepts": [
+  [
+   "etmt-tipping",
+   "Tipping: How Much and Who",
+   "etiquette-manners-and-tipping",
+   "How much to tip servers, hairdressers and barbers, food delivery drivers, movers, hotel housekeeping and valets, tipping screens at a counter, and tipping abroad.",
+   [
+    "tip",
+    "tips",
+    "tipping",
+    "tipped",
+    "gratuity",
+    "hairdresser",
+    "barber",
+    "delivery",
+    "driver",
+    "movers",
+    "housekeeping",
+    "valet",
+    "waiter",
+    "server",
+    "counter",
+    "screen",
+    "rude",
+    "percent"
+   ]
+  ],
+  [
+   "etmt-table-manners",
+   "Table Manners and Formal Dining",
+   "etiquette-manners-and-tipping",
+   "Which fork to use first, reading a formal place setting, napkins and glasses, and table manners for business meals and dinners at someone's home.",
+   [
+    "fork",
+    "forks",
+    "spoon",
+    "place",
+    "setting",
+    "napkin",
+    "formal",
+    "table",
+    "manners",
+    "etiquette",
+    "elbows",
+    "dining"
+   ]
+  ],
+  [
+   "etmt-guests-hosts",
+   "Etiquette for Guests and Hosts",
+   "etiquette-manners-and-tipping",
+   "Being a good houseguest, what to bring a host, answering an RSVP, and phone manners in public.",
+   [
+    "houseguest",
+    "host",
+    "hostess",
+    "rsvp",
+    "polite",
+    "manners",
+    "etiquette",
+    "phone",
+    "speakerphone",
+    "bring",
+    "dinner",
+    "invited",
+    "invitation",
+    "thank",
+    "note",
+    "wine",
+    "gift"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "etmt-tipping-guide",
+   "etmt-tipping",
+   "Tipping Guide",
+   "Says how much to tip a server, a hairdresser, a delivery driver, movers or hotel staff, and when no tip is expected.",
+   "procedural",
+   [
+    [
+     "etiquette-manners-and-tipping-tipping",
+     "primary"
+    ],
+    [
+     "etiquette-manners-and-tipping-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "etmt-tip-calculator",
+   "etmt-tipping",
+   "Tip Calculator",
+   "Works out the tip on a bill, before or after tax, at the percent you choose.",
+   "procedural",
+   [
+    [
+     "etiquette-manners-and-tipping-tipping",
+     "primary"
+    ],
+    [
+     "etiquette-manners-and-tipping-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "etmt-table-manners-coach",
+   "etmt-table-manners",
+   "Table Manners Coach",
+   "Explains a formal place setting, which fork to use first, and table manners for a nice dinner.",
+   "semantic",
+   [
+    [
+     "etiquette-manners-and-tipping-guide",
+     "primary"
+    ],
+    [
+     "etiquette-manners-and-tipping-checker",
+     "checker"
+    ],
+    [
+     "etiquette-manners-and-tipping-tipping",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "etmt-guest-host-etiquette-guide",
+   "etmt-guests-hosts",
+   "Guest and Host Etiquette Guide",
+   "Covers being a good houseguest, what to bring a host, RSVPs and phone manners in public.",
+   "semantic",
+   [
+    [
+     "etiquette-manners-and-tipping-checker",
+     "primary"
+    ],
+    [
+     "etiquette-manners-and-tipping-guide",
+     "checker"
+    ],
+    [
+     "etiquette-manners-and-tipping-tipping",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "etiquette-manners-and-tipping-guide": "Etiquette Guide Agent",
+  "etiquette-manners-and-tipping-checker": "Custom and Culture Checker Agent",
+  "etiquette-manners-and-tipping-tipping": "Tipping Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "etmttipping": "tip tips tipping tipped gratuity hairdresser barber delivery driver movers housekeeping valet waiter server counter screen rude percent",
+  "etmttablemanners": "fork forks spoon place setting napkin formal table manners etiquette elbows dining",
+  "etmtguestshosts": "houseguest host hostess rsvp polite manners etiquette phone speakerphone bring dinner invited invitation thank note wine gift"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-009, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "j01",
+   "j02"
+  ],
+  "broadened": true,
+  "proposed_domain": "home-food-living",
+  "alternative_domain": "society-governance",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Customs differ by country and region, and a tip is never owed for poor service where tipping is optional."
+ }
+}

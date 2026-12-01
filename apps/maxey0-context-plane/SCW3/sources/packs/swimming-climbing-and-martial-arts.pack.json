@@ -1,0 +1,232 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "swimming-climbing-and-martial-arts",
+ "topic": {
+  "id": "swimming-climbing-and-martial-arts",
+  "label": "Swimming, Climbing and Martial Arts",
+  "desc": "Active sports to learn as an adult: swimming and water confidence, rock climbing and bouldering, martial arts and self-defense, and yoga and flexibility."
+ },
+ "concepts": [
+  [
+   "scma-swimming",
+   "Learning to Swim",
+   "swimming-climbing-and-martial-arts",
+   "Learning to swim as an adult, getting over fear of the water, breathing, floating, strokes and lap swimming.",
+   [
+    "swim",
+    "swimming",
+    "swimmer",
+    "pool",
+    "laps",
+    "stroke",
+    "strokes",
+    "freestyle",
+    "breaststroke",
+    "float",
+    "floating",
+    "breathing",
+    "water",
+    "nervous",
+    "fear",
+    "afraid"
+   ]
+  ],
+  [
+   "scma-climbing",
+   "Climbing and Bouldering",
+   "swimming-climbing-and-martial-arts",
+   "Starting at a bouldering or climbing gym: grades, shoes, technique, falling safely, top-rope belaying and avoiding finger injuries.",
+   [
+    "climb",
+    "climbing",
+    "climber",
+    "boulder",
+    "bouldering",
+    "gym",
+    "grades",
+    "shoes",
+    "chalk",
+    "belay",
+    "rope",
+    "finger",
+    "fingers",
+    "pulley",
+    "crimp",
+    "wall"
+   ]
+  ],
+  [
+   "scma-martial-arts",
+   "Martial Arts and Self-Defense",
+   "swimming-climbing-and-martial-arts",
+   "Choosing a martial art such as Brazilian jiu-jitsu, Muay Thai, boxing, karate or judo for fitness or self-defense, finding a gym and first classes.",
+   [
+    "martial",
+    "arts",
+    "jiu",
+    "jitsu",
+    "bjj",
+    "muay",
+    "thai",
+    "boxing",
+    "karate",
+    "judo",
+    "taekwondo",
+    "kickboxing",
+    "mma",
+    "self",
+    "defense",
+    "dojo",
+    "sparring"
+   ]
+  ],
+  [
+   "scma-yoga",
+   "Yoga and Flexibility",
+   "swimming-climbing-and-martial-arts",
+   "Beginner yoga, stretching routines and mobility for stiffness.",
+   [
+    "yoga",
+    "stretch",
+    "stretching",
+    "flexibility",
+    "mobility",
+    "poses",
+    "stiff",
+    "stiffness"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "scma-adult-swim-plan",
+   "scma-swimming",
+   "Adult Learn-to-Swim Plan",
+   "Builds a step-by-step plan from water comfort and floating to swimming a lap.",
+   "procedural",
+   [
+    [
+     "swimming-climbing-and-martial-arts-coach",
+     "primary"
+    ],
+    [
+     "swimming-climbing-and-martial-arts-checker",
+     "checker"
+    ],
+    [
+     "swimming-climbing-and-martial-arts-instructor",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "scma-bouldering-starter-plan",
+   "scma-climbing",
+   "Bouldering Starter Plan",
+   "Plans first sessions at a climbing gym: warmup, technique drills, rest and protecting your fingers.",
+   "procedural",
+   [
+    [
+     "swimming-climbing-and-martial-arts-checker",
+     "primary"
+    ],
+    [
+     "swimming-climbing-and-martial-arts-coach",
+     "checker"
+    ],
+    [
+     "swimming-climbing-and-martial-arts-instructor",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "scma-martial-art-picker",
+   "scma-martial-arts",
+   "Martial Art Picker",
+   "Compares martial arts by goal, age and fitness, and what to look for in a gym.",
+   "semantic",
+   [
+    [
+     "swimming-climbing-and-martial-arts-instructor",
+     "primary"
+    ],
+    [
+     "swimming-climbing-and-martial-arts-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "scma-beginner-yoga-routine",
+   "scma-yoga",
+   "Beginner Yoga Routine",
+   "Builds a short beginner yoga and stretching routine.",
+   "procedural",
+   [
+    [
+     "swimming-climbing-and-martial-arts-coach",
+     "primary"
+    ],
+    [
+     "swimming-climbing-and-martial-arts-checker",
+     "checker"
+    ],
+    [
+     "swimming-climbing-and-martial-arts-instructor",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "swimming-climbing-and-martial-arts-coach": "Sports Coach Agent",
+  "swimming-climbing-and-martial-arts-checker": "Injury Safety Checker Agent",
+  "swimming-climbing-and-martial-arts-instructor": "Martial Arts Instructor Agent"
+ },
+ "mcp": [
+  [
+   "Strava",
+   "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+   "Strava connector: analyze, summarize and explore activities such as swims, rides and runs, heart-rate zones and activity streams.",
+   [
+    "get_athlete_profile",
+    "list_activities",
+    "get_athlete_zones",
+    "get_activity_streams",
+    "get_activity_performance"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "scmaswimming": "swim swimming swimmer pool laps stroke strokes freestyle breaststroke float floating breathing water nervous fear afraid",
+  "scmaclimbing": "climb climbing climber boulder bouldering gym grades shoes chalk belay rope finger fingers pulley crimp wall",
+  "scmamartialarts": "martial arts jiu jitsu bjj muay thai boxing karate judo taekwondo kickboxing mma self defense dojo sparring",
+  "scmayoga": "yoga stretch stretching flexibility mobility poses stiff stiffness"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-005, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "z27",
+   "z28",
+   "z29"
+  ],
+  "broadened": false,
+  "proposed_domain": "sports-games-recreation",
+  "alternative_domain": "life-health-mind",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "Strava": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Swim where a lifeguard is on duty while learning. Pain that lasts after training, or any head injury, goes to a doctor."
+ }
+}

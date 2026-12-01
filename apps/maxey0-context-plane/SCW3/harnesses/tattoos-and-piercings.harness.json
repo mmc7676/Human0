@@ -1,0 +1,231 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "life-health-mind",
+ "topic": {
+  "id": "tattoos-and-piercings",
+  "label": "Tattoos and Piercings",
+  "desc": "Tattoos and Piercings: New Tattoo Aftercare, Piercing Care and Planning a Tattoo, Cover-Ups and Removal."
+ },
+ "concepts": [
+  {
+   "id": "ttps-getting-tattooed",
+   "label": "Planning a Tattoo, Cover-Ups and Removal",
+   "desc": "Planning a first tattoo: placement, size, cost, pain, finding a licensed shop and artist, and later cover-ups or laser removal.",
+   "keywords": [
+    "first",
+    "placement",
+    "artist",
+    "shop",
+    "parlor",
+    "licensed",
+    "cost",
+    "price",
+    "pain",
+    "hurt",
+    "cover",
+    "coverup",
+    "removal",
+    "laser",
+    "regret",
+    "tip"
+   ],
+   "topic": "tattoos-and-piercings",
+   "source": "tattoos-and-piercings",
+   "source_topic": "tattoos-and-piercings",
+   "related": []
+  },
+  {
+   "id": "ttps-piercing-care",
+   "label": "Piercing Care",
+   "desc": "Caring for an ear, nose, belly or other piercing: saline cleaning, swelling and bumps, changing jewelry and how long it takes to heal.",
+   "keywords": [
+    "piercing",
+    "piercings",
+    "pierced",
+    "ear",
+    "nose",
+    "belly",
+    "cartilage",
+    "septum",
+    "saline",
+    "clean",
+    "cleaning",
+    "swollen",
+    "swelling",
+    "bump",
+    "jewelry",
+    "red",
+    "normal"
+   ],
+   "topic": "tattoos-and-piercings",
+   "source": "tattoos-and-piercings",
+   "source_topic": "tattoos-and-piercings",
+   "related": []
+  },
+  {
+   "id": "ttps-tattoo-aftercare",
+   "label": "New Tattoo Aftercare",
+   "desc": "Taking care of a new tattoo while it heals: washing, ointment or lotion, wrap, peeling and itching, sun, swimming and the first two weeks.",
+   "keywords": [
+    "tattoo",
+    "tattoos",
+    "new",
+    "aftercare",
+    "care",
+    "heal",
+    "heals",
+    "healing",
+    "wash",
+    "ointment",
+    "lotion",
+    "wrap",
+    "peeling",
+    "itching",
+    "itchy",
+    "weeks",
+    "sun",
+    "swimming"
+   ],
+   "topic": "tattoos-and-piercings",
+   "source": "tattoos-and-piercings",
+   "source_topic": "tattoos-and-piercings",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "ttps-first-tattoo-planner",
+   "concept": "ttps-getting-tattooed",
+   "label": "First Tattoo Planner",
+   "desc": "Plans a first tattoo: placement, size, budget and tip, and how to vet a licensed shop.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2150",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2151",
+     "role": "checker"
+    }
+   ],
+   "source": "tattoos-and-piercings"
+  },
+  {
+   "id": "ttps-tattoo-removal-guide",
+   "concept": "ttps-getting-tattooed",
+   "label": "Tattoo Cover-Up and Removal Guide",
+   "desc": "Compares a cover-up with laser removal by cost, sessions and results.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2150",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2151",
+     "role": "checker"
+    }
+   ],
+   "source": "tattoos-and-piercings"
+  },
+  {
+   "id": "ttps-piercing-care-guide",
+   "concept": "ttps-piercing-care",
+   "label": "Piercing Care Guide",
+   "desc": "Explains cleaning and healing times for a new piercing and when it is safe to change the jewelry.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2152",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2151",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2150",
+     "role": "support"
+    }
+   ],
+   "source": "tattoos-and-piercings"
+  },
+  {
+   "id": "ttps-healing-problem-checker",
+   "concept": "ttps-tattoo-aftercare",
+   "label": "Healing Problem Checker",
+   "desc": "Compares signs in a healing tattoo or piercing against what is normal and when to see a doctor.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2151",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2152",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2150",
+     "role": "support"
+    }
+   ],
+   "source": "tattoos-and-piercings"
+  },
+  {
+   "id": "ttps-tattoo-aftercare-plan",
+   "concept": "ttps-tattoo-aftercare",
+   "label": "Tattoo Aftercare Plan",
+   "desc": "Gives a day-by-day aftercare plan for a new tattoo through the first weeks of healing.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2152",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2151",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2150",
+     "role": "support"
+    }
+   ],
+   "source": "tattoos-and-piercings"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2150",
+   "name": "Tattoo Planning Agent",
+   "legacy_key": "tattoos-and-piercings-planner",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2151",
+   "name": "Healing and Infection Checker Agent",
+   "legacy_key": "tattoos-and-piercings-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2152",
+   "name": "Tattoo and Piercing Aftercare Agent",
+   "legacy_key": "tattoos-and-piercings-aftercare",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "ttpstattooaftercare": "tattoo tattoos new aftercare care heal heals healing wash ointment lotion wrap peeling itching itchy weeks sun swimming",
+  "ttpspiercingcare": "piercing piercings pierced ear nose belly cartilage septum saline clean cleaning swollen swelling bump jewelry red normal",
+  "ttpsgettingtattooed": "first placement artist shop parlor licensed cost price pain hurt cover coverup removal laser regret tip"
+ },
+ "sources": [
+  "tattoos-and-piercings"
+ ]
+}

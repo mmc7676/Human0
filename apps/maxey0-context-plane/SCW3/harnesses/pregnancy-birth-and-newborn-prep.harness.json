@@ -1,0 +1,283 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "life-health-mind",
+ "topic": {
+  "id": "pregnancy-birth-and-newborn-prep",
+  "label": "Pregnancy, Birth and Newborn Prep",
+  "desc": "Pregnancy, Birth and Newborn Prep: Pregnancy and Prenatal Care, Foods and Medicines to Avoid While Pregnant, Birth Plan and Hospital Bag and Getting Ready for a Newborn."
+ },
+ "concepts": [
+  {
+   "id": "pbnp-avoid",
+   "label": "Foods and Medicines to Avoid While Pregnant",
+   "desc": "What to eat and avoid while pregnant: raw fish, deli meat, soft cheese, caffeine limits and alcohol, and asking whether a medicine is safe in pregnancy.",
+   "keywords": [
+    "avoid",
+    "foods",
+    "eat",
+    "raw",
+    "sushi",
+    "deli",
+    "soft",
+    "caffeine",
+    "alcohol",
+    "safe",
+    "pregnant",
+    "pregnancy",
+    "medicine"
+   ],
+   "topic": "pregnancy-birth-and-newborn-prep",
+   "source": "pregnancy-birth-and-newborn-prep",
+   "source_topic": "pregnancy-birth-and-newborn-prep",
+   "related": []
+  },
+  {
+   "id": "pbnp-birth-plan",
+   "label": "Birth Plan and Hospital Bag",
+   "desc": "Writing a birth plan, choosing pain relief, packing the hospital bag and getting to the hospital or birth center in labor.",
+   "keywords": [
+    "birth",
+    "labor",
+    "delivery",
+    "hospital",
+    "epidural",
+    "pain",
+    "relief",
+    "doula",
+    "contractions",
+    "csection"
+   ],
+   "topic": "pregnancy-birth-and-newborn-prep",
+   "source": "pregnancy-birth-and-newborn-prep",
+   "source_topic": "pregnancy-birth-and-newborn-prep",
+   "related": []
+  },
+  {
+   "id": "pbnp-newborn",
+   "label": "Getting Ready for a Newborn",
+   "desc": "Preparing the home and buying baby gear before a newborn arrives: a crib and safe sleep, a stroller, diapers, a baby registry and the first weeks home.",
+   "keywords": [
+    "newborn",
+    "baby",
+    "babies",
+    "registry",
+    "crib",
+    "nursery",
+    "diapers",
+    "stroller",
+    "gear",
+    "ready",
+    "arrives",
+    "expecting",
+    "shower"
+   ],
+   "topic": "pregnancy-birth-and-newborn-prep",
+   "source": "pregnancy-birth-and-newborn-prep",
+   "source_topic": "pregnancy-birth-and-newborn-prep",
+   "related": []
+  },
+  {
+   "id": "pbnp-prenatal",
+   "label": "Pregnancy and Prenatal Care",
+   "desc": "Early pregnancy and prenatal care: the first trimester, prenatal vitamins and folic acid, OB or midwife appointments, ultrasounds and tests by week.",
+   "keywords": [
+    "pregnant",
+    "pregnancy",
+    "prenatal",
+    "trimester",
+    "vitamins",
+    "folic",
+    "acid",
+    "ob",
+    "obgyn",
+    "midwife",
+    "appointments",
+    "ultrasound",
+    "due",
+    "nausea",
+    "sickness"
+   ],
+   "topic": "pregnancy-birth-and-newborn-prep",
+   "source": "pregnancy-birth-and-newborn-prep",
+   "source_topic": "pregnancy-birth-and-newborn-prep",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "pbnp-pregnancy-food-checker",
+   "concept": "pbnp-avoid",
+   "label": "Pregnancy Food Guide",
+   "desc": "Says whether a food or drink is safe while pregnant and why, from sushi to coffee.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2072",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2073",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2074",
+     "role": "support"
+    }
+   ],
+   "source": "pregnancy-birth-and-newborn-prep"
+  },
+  {
+   "id": "pbnp-birth-plan-writer",
+   "concept": "pbnp-birth-plan",
+   "label": "Birth Plan Writer",
+   "desc": "Writes a one-page birth plan with choices for labor, pain relief and right after the birth.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2073",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2072",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2074",
+     "role": "support"
+    }
+   ],
+   "source": "pregnancy-birth-and-newborn-prep"
+  },
+  {
+   "id": "pbnp-hospital-packing-list",
+   "concept": "pbnp-birth-plan",
+   "label": "Hospital Packing List for Birth",
+   "desc": "Lists what to pack for the hospital for labor and birth, for the parent, the partner and the newborn.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2074",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2072",
+     "role": "checker"
+    }
+   ],
+   "source": "pregnancy-birth-and-newborn-prep"
+  },
+  {
+   "id": "pbnp-baby-registry-builder",
+   "concept": "pbnp-newborn",
+   "label": "Baby Registry Builder",
+   "desc": "Builds a baby registry by budget and space, with must-haves first.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2074",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2072",
+     "role": "checker"
+    }
+   ],
+   "source": "pregnancy-birth-and-newborn-prep"
+  },
+  {
+   "id": "pbnp-newborn-shopping-list",
+   "concept": "pbnp-newborn",
+   "label": "Newborn Shopping List",
+   "desc": "Lists the baby gear and supplies to buy before a newborn arrives, what can wait and what to skip.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2074",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2072",
+     "role": "checker"
+    }
+   ],
+   "source": "pregnancy-birth-and-newborn-prep"
+  },
+  {
+   "id": "pbnp-prenatal-visit-planner",
+   "concept": "pbnp-prenatal",
+   "label": "Prenatal Visit Planner",
+   "desc": "Lays out prenatal appointments, ultrasounds and tests by week, and questions to ask at each.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2073",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2072",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2074",
+     "role": "support"
+    }
+   ],
+   "source": "pregnancy-birth-and-newborn-prep"
+  },
+  {
+   "id": "pbnp-trimester-guide",
+   "concept": "pbnp-prenatal",
+   "label": "Trimester by Trimester Guide",
+   "desc": "Explains what changes in each trimester of pregnancy and what to do about common symptoms.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2073",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2072",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2074",
+     "role": "support"
+    }
+   ],
+   "source": "pregnancy-birth-and-newborn-prep"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2072",
+   "name": "Prenatal Safety Checker Agent",
+   "legacy_key": "pregnancy-birth-and-newborn-prep-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2073",
+   "name": "Pregnancy Guide Agent",
+   "legacy_key": "pregnancy-birth-and-newborn-prep-guide",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2074",
+   "name": "Newborn Prep Agent",
+   "legacy_key": "pregnancy-birth-and-newborn-prep-baby",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "pbnpprenatal": "pregnant pregnancy prenatal trimester vitamins folic acid ob obgyn midwife appointments ultrasound due nausea sickness",
+  "pbnpavoid": "avoid foods eat raw sushi deli soft caffeine alcohol safe pregnant pregnancy medicine",
+  "pbnpbirthplan": "birth labor delivery hospital epidural pain relief doula contractions csection",
+  "pbnpnewborn": "newborn baby babies registry crib nursery diapers stroller gear ready arrives expecting shower"
+ },
+ "sources": [
+  "pregnancy-birth-and-newborn-prep"
+ ]
+}

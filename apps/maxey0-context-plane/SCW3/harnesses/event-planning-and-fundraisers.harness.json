@@ -1,0 +1,378 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "event-planning-and-fundraisers",
+  "label": "Event Planning and Fundraisers",
+  "desc": "Event Planning and Fundraisers: Weddings, Parties and Celebrations, School and Community Fundraisers, Venues, Vendors and Catering and Invitations, RSVPs and Etiquette."
+ },
+ "concepts": [
+  {
+   "id": "evpf-fundraisers",
+   "label": "School and Community Fundraisers",
+   "desc": "PTA and school fundraisers, bake sales, fun runs, silent auctions, sponsorships and donation drives.",
+   "keywords": [
+    "fundraiser",
+    "fundraising",
+    "school",
+    "pta",
+    "parent",
+    "association",
+    "bake",
+    "sale",
+    "auction",
+    "donations",
+    "sponsors",
+    "raise"
+   ],
+   "topic": "event-planning-and-fundraisers",
+   "source": "event-planning-and-fundraisers",
+   "source_topic": "event-planning-and-fundraisers",
+   "related": []
+  },
+  {
+   "id": "evpf-invitations",
+   "label": "Invitations, RSVPs and Etiquette",
+   "desc": "Invitations, save-the-dates, RSVP tracking, declining politely and thank-you notes.",
+   "keywords": [
+    "invitation",
+    "invite",
+    "rsvp",
+    "decline",
+    "declining",
+    "thank",
+    "notes",
+    "etiquette",
+    "save"
+   ],
+   "topic": "event-planning-and-fundraisers",
+   "source": "event-planning-and-fundraisers",
+   "source_topic": "event-planning-and-fundraisers",
+   "related": []
+  },
+  {
+   "id": "evpf-parties",
+   "label": "Parties and Celebrations",
+   "desc": "Birthday, surprise, holiday and graduation parties: themes, run-of-show, food and games.",
+   "keywords": [
+    "party",
+    "birthday",
+    "surprise",
+    "celebration",
+    "graduation",
+    "holiday",
+    "theme",
+    "games",
+    "run",
+    "show"
+   ],
+   "topic": "event-planning-and-fundraisers",
+   "source": "event-planning-and-fundraisers",
+   "source_topic": "event-planning-and-fundraisers",
+   "related": []
+  },
+  {
+   "id": "evpf-vendors-venues",
+   "label": "Venues, Vendors and Catering",
+   "desc": "Comparing venues, caterers and rentals, quotes, deposits, contracts and day-of logistics.",
+   "keywords": [
+    "venue",
+    "caterer",
+    "catering",
+    "rental",
+    "quote",
+    "deposit",
+    "contract",
+    "decor",
+    "dj",
+    "photographer"
+   ],
+   "topic": "event-planning-and-fundraisers",
+   "source": "event-planning-and-fundraisers",
+   "source_topic": "event-planning-and-fundraisers",
+   "related": []
+  },
+  {
+   "id": "evpf-weddings",
+   "label": "Weddings",
+   "desc": "Wedding budgets, guest lists, vendor checklists, planning timelines and day-of schedules.",
+   "keywords": [
+    "wedding",
+    "bride",
+    "groom",
+    "guests",
+    "guest",
+    "list",
+    "vendor",
+    "vendors",
+    "timeline",
+    "budget",
+    "ceremony",
+    "reception"
+   ],
+   "topic": "event-planning-and-fundraisers",
+   "source": "event-planning-and-fundraisers",
+   "source_topic": "event-planning-and-fundraisers",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "evpf-fundraiser-planner",
+   "concept": "evpf-fundraisers",
+   "label": "School Fundraiser Planner",
+   "desc": "Plans a school or community fundraiser with the parent association: goal, event type, volunteers, timeline and how to count the money.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1916",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1917",
+     "role": "checker"
+    }
+   ],
+   "source": "event-planning-and-fundraisers"
+  },
+  {
+   "id": "evpf-sponsor-ask-writer",
+   "concept": "evpf-fundraisers",
+   "label": "Sponsor and Donation Ask Writer",
+   "desc": "Drafts a short sponsorship or donation request to local businesses.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1916",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1917",
+     "role": "checker"
+    }
+   ],
+   "source": "event-planning-and-fundraisers"
+  },
+  {
+   "id": "evpf-etiquette-note-writer",
+   "concept": "evpf-invitations",
+   "label": "Polite Decline and Thank-You Writer",
+   "desc": "Writes a polite note declining an invitation, or a thank-you note after an event or gift.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1916",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1917",
+     "role": "checker"
+    }
+   ],
+   "source": "event-planning-and-fundraisers"
+  },
+  {
+   "id": "evpf-invitation-writer",
+   "concept": "evpf-invitations",
+   "label": "Invitation and RSVP Writer",
+   "desc": "Writes invitations and save-the-dates and sets up RSVP tracking.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1916",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1917",
+     "role": "checker"
+    }
+   ],
+   "source": "event-planning-and-fundraisers"
+  },
+  {
+   "id": "evpf-headcount-food-calculator",
+   "concept": "evpf-parties",
+   "label": "Party Food and Drink Calculator",
+   "desc": "Calculates how much food, drinks and supplies to buy for a headcount and party length.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1917",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1916",
+     "role": "checker"
+    }
+   ],
+   "source": "event-planning-and-fundraisers"
+  },
+  {
+   "id": "evpf-party-plan-builder",
+   "concept": "evpf-parties",
+   "label": "Party Plan Builder",
+   "desc": "Plans a birthday, surprise or holiday party: theme, guest list, food, games and a run-of-show timeline.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1916",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1917",
+     "role": "checker"
+    }
+   ],
+   "source": "event-planning-and-fundraisers"
+  },
+  {
+   "id": "evpf-vendor-quote-comparer",
+   "concept": "evpf-vendors-venues",
+   "label": "Vendor Quote Comparer",
+   "desc": "Compares venue, caterer and rental quotes line by line, including deposits, fees and cancellation terms.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1917",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1916",
+     "role": "checker"
+    }
+   ],
+   "source": "event-planning-and-fundraisers"
+  },
+  {
+   "id": "evpf-wedding-budget-splitter",
+   "concept": "evpf-weddings",
+   "label": "Wedding Budget Splitter",
+   "desc": "Splits a wedding budget across venue, food, photographer, attire, music and flowers, and finds savings.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1917",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1916",
+     "role": "checker"
+    }
+   ],
+   "source": "event-planning-and-fundraisers"
+  },
+  {
+   "id": "evpf-wedding-timeline-builder",
+   "concept": "evpf-weddings",
+   "label": "Wedding Planning Timeline Builder",
+   "desc": "Builds a month-by-month wedding planning timeline and vendor checklist for a guest count and budget.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1916",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1917",
+     "role": "checker"
+    }
+   ],
+   "source": "event-planning-and-fundraisers"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1916",
+   "name": "Event Planner Agent",
+   "legacy_key": "event-planning-and-fundraisers-planner",
+   "mcp": [
+    "2a838eaa-f7b4-4bc2-bd47-c326f3c813c5"
+   ]
+  },
+  {
+   "key": "Maxey1917",
+   "name": "Event Budget Checker Agent",
+   "legacy_key": "event-planning-and-fundraisers-checker",
+   "mcp": [
+    "2a838eaa-f7b4-4bc2-bd47-c326f3c813c5"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "2a838eaa-f7b4-4bc2-bd47-c326f3c813c5",
+   "name": "Google Calendar",
+   "desc": "Manage your schedule and coordinate meetings effortlessly",
+   "tools": [
+    "create_event",
+    "delete_event",
+    "get_event",
+    "list_calendars",
+    "list_events",
+    "respond_to_event",
+    "search_events",
+    "suggest_time"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "id": "2a838eaa-f7b4-4bc2-bd47-c326f3c813c5",
+   "origins": [
+    "event-planning-and-fundraisers",
+    "jobseeker"
+   ]
+  },
+  {
+   "uuid": "eb9240f2-e1c1-43c1-828f-0fda40c22e4c",
+   "name": "Canva",
+   "desc": "Canva connector: search, create, autofill and export designs such as invitations, flyers, thumbnails and cover art.",
+   "tools": [
+    "search-designs",
+    "get-design",
+    "get-design-pages",
+    "get-design-content",
+    "import-design-from-url"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "id": "eb9240f2-e1c1-43c1-828f-0fda40c22e4c",
+   "origins": [
+    "event-planning-and-fundraisers",
+    "photography-video-and-podcast-production",
+    "public-speaking-and-presentations"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "2a838eaa-f7b4-4bc2-bd47-c326f3c813c5",
+  "eb9240f2-e1c1-43c1-828f-0fda40c22e4c"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1916",
+   "mcp": "2a838eaa-f7b4-4bc2-bd47-c326f3c813c5",
+   "topic": "event-planning-and-fundraisers",
+   "score": 0.1328,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "event-planning-and-fundraisers"
+  },
+  {
+   "agent": "Maxey1917",
+   "mcp": "2a838eaa-f7b4-4bc2-bd47-c326f3c813c5",
+   "topic": "event-planning-and-fundraisers",
+   "score": 0.1289,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "event-planning-and-fundraisers"
+  }
+ ],
+ "lexicon": {
+  "evpfweddings": "wedding bride groom guests guest list vendor vendors timeline budget ceremony reception",
+  "evpfparties": "party birthday surprise celebration graduation holiday theme games run show",
+  "evpffundraisers": "fundraiser fundraising school pta parent association bake sale auction donations sponsors raise",
+  "evpfvendorsvenues": "venue caterer catering rental quote deposit contract decor dj photographer",
+  "evpfinvitations": "invitation invite rsvp decline declining thank notes etiquette save"
+ },
+ "sources": [
+  "event-planning-and-fundraisers"
+ ]
+}

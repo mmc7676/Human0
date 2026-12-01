@@ -1,0 +1,369 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "business-finance",
+ "topic": {
+  "id": "email-notes-and-personal-productivity",
+  "label": "Email, Notes and Personal Productivity",
+  "desc": "Email, Notes and Personal Productivity: Email and Inbox Zero, Notes and Personal Knowledge Bases, To-Do Lists and Focus, Weekly Planning and Reviews and Digital File Organization."
+ },
+ "concepts": [
+  {
+   "id": "enpp-digital-files",
+   "label": "Digital File Organization",
+   "desc": "Organizing computer files, downloads and desktop clutter, cloud folders, file naming and photo libraries.",
+   "keywords": [
+    "files",
+    "file",
+    "downloads",
+    "desktop",
+    "cloud",
+    "drive",
+    "dropbox",
+    "naming",
+    "photos",
+    "digital",
+    "folder"
+   ],
+   "topic": "email-notes-and-personal-productivity",
+   "source": "email-notes-and-personal-productivity",
+   "source_topic": "email-notes-and-personal-productivity",
+   "related": []
+  },
+  {
+   "id": "enpp-inbox",
+   "label": "Email and Inbox Zero",
+   "desc": "Inbox zero, filters, labels and folders, unsubscribing from newsletters, and replying faster in Gmail or Outlook.",
+   "keywords": [
+    "email",
+    "emails",
+    "inbox",
+    "zero",
+    "filter",
+    "filters",
+    "label",
+    "labels",
+    "unsubscribe",
+    "newsletters",
+    "folders",
+    "rules",
+    "clutter",
+    "gmail",
+    "outlook",
+    "reply"
+   ],
+   "topic": "email-notes-and-personal-productivity",
+   "source": "email-notes-and-personal-productivity",
+   "source_topic": "email-notes-and-personal-productivity",
+   "related": []
+  },
+  {
+   "id": "enpp-notes",
+   "label": "Notes and Personal Knowledge Bases",
+   "desc": "Note-taking, linked notes, personal knowledge bases in Obsidian or Notion, templates and journaling.",
+   "keywords": [
+    "notes",
+    "note",
+    "taking",
+    "obsidian",
+    "notion",
+    "knowledge",
+    "base",
+    "linked",
+    "links",
+    "second",
+    "brain",
+    "zettelkasten",
+    "journal",
+    "templates",
+    "personal"
+   ],
+   "topic": "email-notes-and-personal-productivity",
+   "source": "email-notes-and-personal-productivity",
+   "source_topic": "email-notes-and-personal-productivity",
+   "related": []
+  },
+  {
+   "id": "enpp-tasks-focus",
+   "label": "To-Do Lists and Focus",
+   "desc": "To-do lists, prioritizing, procrastination, the Pomodoro method, time blocking and limiting distractions.",
+   "keywords": [
+    "todo",
+    "list",
+    "lists",
+    "priorities",
+    "prioritize",
+    "prioritizing",
+    "focus",
+    "procrastination",
+    "procrastinate",
+    "pomodoro",
+    "distractions",
+    "distracted",
+    "blocking",
+    "productive",
+    "productivity"
+   ],
+   "topic": "email-notes-and-personal-productivity",
+   "source": "email-notes-and-personal-productivity",
+   "source_topic": "email-notes-and-personal-productivity",
+   "related": []
+  },
+  {
+   "id": "enpp-weekly-planning",
+   "label": "Weekly Planning and Reviews",
+   "desc": "Weekly reviews, planning the week on a calendar, morning and evening routines and personal goals.",
+   "keywords": [
+    "weekly",
+    "week",
+    "review",
+    "planning",
+    "planner",
+    "calendar",
+    "morning",
+    "evening",
+    "goals",
+    "goal"
+   ],
+   "topic": "email-notes-and-personal-productivity",
+   "source": "email-notes-and-personal-productivity",
+   "source_topic": "email-notes-and-personal-productivity",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "enpp-file-organization-planner",
+   "concept": "enpp-digital-files",
+   "label": "Digital File Organization Planner",
+   "desc": "Plans a folder structure and naming rules for documents, downloads and photos, and a monthly cleanup.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1908",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1909",
+     "role": "checker"
+    }
+   ],
+   "source": "email-notes-and-personal-productivity"
+  },
+  {
+   "id": "enpp-email-filter-builder",
+   "concept": "enpp-inbox",
+   "label": "Email Filter and Label Builder",
+   "desc": "Writes Gmail or Outlook filters and rules that label, archive or move newsletters, receipts and notifications.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1909",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1908",
+     "role": "checker"
+    }
+   ],
+   "source": "email-notes-and-personal-productivity"
+  },
+  {
+   "id": "enpp-inbox-zero-system",
+   "concept": "enpp-inbox",
+   "label": "Inbox Zero System Builder",
+   "desc": "Sets up an inbox system to reach inbox zero each day: filters, labels or folders, a daily triage routine and quick reply templates.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1908",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1909",
+     "role": "checker"
+    }
+   ],
+   "source": "email-notes-and-personal-productivity"
+  },
+  {
+   "id": "enpp-knowledge-base-builder",
+   "concept": "enpp-notes",
+   "label": "Personal Knowledge Base Builder",
+   "desc": "Sets up a personal knowledge base in Obsidian or Notion with folders, linked notes, tags and templates.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1908",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1909",
+     "role": "checker"
+    }
+   ],
+   "source": "email-notes-and-personal-productivity"
+  },
+  {
+   "id": "enpp-note-template-writer",
+   "concept": "enpp-notes",
+   "label": "Note Template Writer",
+   "desc": "Writes note templates for meetings, books, projects and daily journals.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1908",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1909",
+     "role": "checker"
+    }
+   ],
+   "source": "email-notes-and-personal-productivity"
+  },
+  {
+   "id": "enpp-focus-plan-builder",
+   "concept": "enpp-tasks-focus",
+   "label": "Focus Plan Builder",
+   "desc": "Plans focus blocks, Pomodoro sessions and ways to cut distractions and procrastination.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1908",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1909",
+     "role": "checker"
+    }
+   ],
+   "source": "email-notes-and-personal-productivity"
+  },
+  {
+   "id": "enpp-todo-system-builder",
+   "concept": "enpp-tasks-focus",
+   "label": "To-Do System Builder",
+   "desc": "Builds a simple to-do system with priorities, a daily top three and a place for someday tasks.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1908",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1909",
+     "role": "checker"
+    }
+   ],
+   "source": "email-notes-and-personal-productivity"
+  },
+  {
+   "id": "enpp-weekly-review-builder",
+   "concept": "enpp-weekly-planning",
+   "label": "Weekly Review Builder",
+   "desc": "Builds a weekly review and planning routine: clear the inbox, review the calendar and choose the week's goals.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1909",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1908",
+     "role": "checker"
+    }
+   ],
+   "source": "email-notes-and-personal-productivity"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1908",
+   "name": "Productivity Coach Agent",
+   "legacy_key": "email-notes-and-personal-productivity-coach",
+   "mcp": [
+    "2701e52f-b826-4aaf-8b25-11f2a97c98b0"
+   ]
+  },
+  {
+   "key": "Maxey1909",
+   "name": "System Review Agent",
+   "legacy_key": "email-notes-and-personal-productivity-checker",
+   "mcp": [
+    "2701e52f-b826-4aaf-8b25-11f2a97c98b0"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "2701e52f-b826-4aaf-8b25-11f2a97c98b0",
+   "name": "Gmail",
+   "desc": "Gmail connector: search the inbox, summarize threads, draft replies, and create filters and labels.",
+   "tools": [
+    "get_message",
+    "create_draft",
+    "create_filter",
+    "create_label",
+    "forward"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "2701e52f-b826-4aaf-8b25-11f2a97c98b0",
+   "origins": [
+    "email-notes-and-personal-productivity"
+   ]
+  },
+  {
+   "uuid": "69f3a300-cc60-48c4-b237-dfac56530dbf",
+   "name": "Notion",
+   "desc": "Notion connector: search, create and update pages and databases in a Notion workspace.",
+   "tools": [
+    "notion-search",
+    "notion-fetch",
+    "notion-create-pages",
+    "notion-update-page",
+    "notion-query-data-sources"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "69f3a300-cc60-48c4-b237-dfac56530dbf",
+   "origins": [
+    "email-notes-and-personal-productivity",
+    "maxey0_base"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "2701e52f-b826-4aaf-8b25-11f2a97c98b0",
+  "69f3a300-cc60-48c4-b237-dfac56530dbf"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1908",
+   "mcp": "2701e52f-b826-4aaf-8b25-11f2a97c98b0",
+   "topic": "email-notes-and-personal-productivity",
+   "score": 0.3688,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "email-notes-and-personal-productivity"
+  },
+  {
+   "agent": "Maxey1909",
+   "mcp": "2701e52f-b826-4aaf-8b25-11f2a97c98b0",
+   "topic": "email-notes-and-personal-productivity",
+   "score": 0.3829,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "email-notes-and-personal-productivity"
+  }
+ ],
+ "lexicon": {
+  "enppinbox": "email emails inbox zero filter filters label labels unsubscribe newsletters folders rules clutter gmail outlook reply",
+  "enppnotes": "notes note taking obsidian notion knowledge base linked links second brain zettelkasten journal templates personal",
+  "enpptasksfocus": "todo list lists priorities prioritize prioritizing focus procrastination procrastinate pomodoro distractions distracted blocking productive productivity",
+  "enppweeklyplanning": "weekly week review planning planner calendar morning evening goals goal",
+  "enppdigitalfiles": "files file downloads desktop cloud drive dropbox naming photos digital folder"
+ },
+ "sources": [
+  "email-notes-and-personal-productivity"
+ ]
+}

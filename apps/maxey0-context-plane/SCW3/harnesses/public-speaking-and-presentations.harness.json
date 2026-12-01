@@ -1,0 +1,409 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "languages-communication",
+ "topic": {
+  "id": "public-speaking-and-presentations",
+  "label": "Public Speaking and Presentations",
+  "desc": "Public Speaking and Presentations: Delivery and Nerves, Structuring a Talk, Slide Decks, Toasts and Personal Speeches and Questions and Meetings."
+ },
+ "concepts": [
+  {
+   "id": "pspr-delivery",
+   "label": "Delivery and Nerves",
+   "desc": "Calming nerves, voice, pace, pauses, filler words, eye contact and body language when presenting or speaking.",
+   "keywords": [
+    "nervous",
+    "nerves",
+    "anxiety",
+    "voice",
+    "eye",
+    "contact",
+    "body",
+    "language",
+    "pace",
+    "pauses",
+    "filler",
+    "confidence",
+    "presenting",
+    "speaking",
+    "public",
+    "stage"
+   ],
+   "topic": "public-speaking-and-presentations",
+   "source": "public-speaking-and-presentations",
+   "source_topic": "public-speaking-and-presentations",
+   "related": []
+  },
+  {
+   "id": "pspr-questions",
+   "label": "Questions and Meetings",
+   "desc": "Handling audience questions, tough questions, panels and speaking up in meetings.",
+   "keywords": [
+    "questions",
+    "question",
+    "tough",
+    "audience",
+    "panel",
+    "panels",
+    "meeting",
+    "meetings",
+    "update",
+    "updates",
+    "boss"
+   ],
+   "topic": "public-speaking-and-presentations",
+   "source": "public-speaking-and-presentations",
+   "source_topic": "public-speaking-and-presentations",
+   "related": []
+  },
+  {
+   "id": "pspr-slides",
+   "label": "Slide Decks",
+   "desc": "Designing slide decks in PowerPoint, Keynote, Google Slides, Pitch or Canva: one idea per slide, visuals, charts and speaker notes.",
+   "keywords": [
+    "slide",
+    "slides",
+    "deck",
+    "decks",
+    "powerpoint",
+    "presentation",
+    "presentations",
+    "visuals",
+    "charts",
+    "speaker",
+    "notes",
+    "design"
+   ],
+   "topic": "public-speaking-and-presentations",
+   "source": "public-speaking-and-presentations",
+   "source_topic": "public-speaking-and-presentations",
+   "related": []
+  },
+  {
+   "id": "pspr-talk-structure",
+   "label": "Structuring a Talk",
+   "desc": "Outlines for talks and speeches: an opening hook, stories, three key points, talking points, timing and a strong close.",
+   "keywords": [
+    "talk",
+    "talks",
+    "speech",
+    "speeches",
+    "outline",
+    "opening",
+    "hook",
+    "story",
+    "stories",
+    "close",
+    "closing",
+    "conference",
+    "keynote",
+    "points",
+    "minute"
+   ],
+   "topic": "public-speaking-and-presentations",
+   "source": "public-speaking-and-presentations",
+   "source_topic": "public-speaking-and-presentations",
+   "related": []
+  },
+  {
+   "id": "pspr-toasts",
+   "label": "Toasts and Personal Speeches",
+   "desc": "Wedding toasts, best man and maid of honor speeches, retirement and birthday speeches, and speaking without notes.",
+   "keywords": [
+    "toast",
+    "toasts",
+    "wedding",
+    "best",
+    "man",
+    "maid",
+    "honor",
+    "birthday",
+    "retirement",
+    "without",
+    "notes",
+    "memorize",
+    "rehearse",
+    "rehearsing"
+   ],
+   "topic": "public-speaking-and-presentations",
+   "source": "public-speaking-and-presentations",
+   "source_topic": "public-speaking-and-presentations",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "pspr-delivery-feedback",
+   "concept": "pspr-delivery",
+   "label": "Delivery Feedback Coach",
+   "desc": "Gives feedback on voice, pace, pauses, filler words, eye contact and body language from a practice recording or description.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2077",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2078",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2079",
+     "role": "support"
+    }
+   ],
+   "source": "public-speaking-and-presentations"
+  },
+  {
+   "id": "pspr-nerves-coach",
+   "concept": "pspr-delivery",
+   "label": "Presentation Nerves Coach",
+   "desc": "Helps calm nerves before speaking with breathing, preparation and practice routines, and builds confidence step by step.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2078",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2077",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2079",
+     "role": "support"
+    }
+   ],
+   "source": "public-speaking-and-presentations"
+  },
+  {
+   "id": "pspr-qa-prep-coach",
+   "concept": "pspr-questions",
+   "label": "Q&A Prep Coach",
+   "desc": "Predicts likely and tough questions for a talk or meeting and drafts short, honest answers.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2077",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2078",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2079",
+     "role": "support"
+    }
+   ],
+   "source": "public-speaking-and-presentations"
+  },
+  {
+   "id": "pspr-slide-deck-builder",
+   "concept": "pspr-slides",
+   "label": "Slide Deck Builder",
+   "desc": "Turns an outline into a clean slide deck with one idea per slide, visuals and speaker notes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2079",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2077",
+     "role": "checker"
+    }
+   ],
+   "source": "public-speaking-and-presentations"
+  },
+  {
+   "id": "pspr-speech-timer-planner",
+   "concept": "pspr-talk-structure",
+   "label": "Speech Timing Planner",
+   "desc": "Fits a talk to a time limit and marks where to cut if running long.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2077",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2078",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2079",
+     "role": "support"
+    }
+   ],
+   "source": "public-speaking-and-presentations"
+  },
+  {
+   "id": "pspr-talk-outline-builder",
+   "concept": "pspr-talk-structure",
+   "label": "Talk Outline Builder",
+   "desc": "Builds an outline and talking points for a talk of a given length: an opening hook, key points with stories, and a clear close.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2078",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2077",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2079",
+     "role": "support"
+    }
+   ],
+   "source": "public-speaking-and-presentations"
+  },
+  {
+   "id": "pspr-rehearsal-planner",
+   "concept": "pspr-toasts",
+   "label": "Rehearsal Planner",
+   "desc": "Builds a practice plan to give a speech or toast without notes: chunking, cue words and timed run-throughs.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2078",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2077",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2079",
+     "role": "support"
+    }
+   ],
+   "source": "public-speaking-and-presentations"
+  },
+  {
+   "id": "pspr-toast-writer",
+   "concept": "pspr-toasts",
+   "label": "Toast and Speech Writer",
+   "desc": "Writes a short wedding toast or personal speech with a story, warmth and a clear raise-your-glass ending.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2078",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2077",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2079",
+     "role": "support"
+    }
+   ],
+   "source": "public-speaking-and-presentations"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2077",
+   "name": "Talk Review Agent",
+   "legacy_key": "public-speaking-and-presentations-checker",
+   "mcp": [
+    "d959d963-dafc-4609-9ec9-9a87ad7acd11"
+   ]
+  },
+  {
+   "key": "Maxey2078",
+   "name": "Speaking Coach Agent",
+   "legacy_key": "public-speaking-and-presentations-coach",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2079",
+   "name": "Slide Designer Agent",
+   "legacy_key": "public-speaking-and-presentations-designer",
+   "mcp": [
+    "d959d963-dafc-4609-9ec9-9a87ad7acd11"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "d959d963-dafc-4609-9ec9-9a87ad7acd11",
+   "name": "Pitch",
+   "desc": "Pitch connector: create, edit and share presentations and see who engaged with them.",
+   "tools": [
+    "create-presentation",
+    "add-slide-from-template",
+    "compose-slide",
+    "create-presentation-link",
+    "create-theme"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "d959d963-dafc-4609-9ec9-9a87ad7acd11",
+   "origins": [
+    "public-speaking-and-presentations"
+   ]
+  },
+  {
+   "uuid": "eb9240f2-e1c1-43c1-828f-0fda40c22e4c",
+   "name": "Canva",
+   "desc": "Canva connector: search, create, autofill and export designs such as invitations, flyers, thumbnails and cover art.",
+   "tools": [
+    "search-designs",
+    "get-design",
+    "get-design-pages",
+    "get-design-content",
+    "import-design-from-url"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "id": "eb9240f2-e1c1-43c1-828f-0fda40c22e4c",
+   "origins": [
+    "event-planning-and-fundraisers",
+    "photography-video-and-podcast-production",
+    "public-speaking-and-presentations"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "d959d963-dafc-4609-9ec9-9a87ad7acd11",
+  "eb9240f2-e1c1-43c1-828f-0fda40c22e4c"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2077",
+   "mcp": "d959d963-dafc-4609-9ec9-9a87ad7acd11",
+   "topic": "public-speaking-and-presentations",
+   "score": 0.2239,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2079",
+    "skill": "pspr-slide-deck-builder"
+   },
+   "source_topic": "public-speaking-and-presentations"
+  },
+  {
+   "agent": "Maxey2079",
+   "mcp": "d959d963-dafc-4609-9ec9-9a87ad7acd11",
+   "topic": "public-speaking-and-presentations",
+   "score": 0.2239,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "public-speaking-and-presentations"
+  }
+ ],
+ "lexicon": {
+  "psprdelivery": "nervous nerves anxiety voice eye contact body language pace pauses filler confidence presenting speaking public stage",
+  "psprtalkstructure": "talk talks speech speeches outline opening hook story stories close closing conference keynote points minute",
+  "psprslides": "slide slides deck decks powerpoint presentation presentations visuals charts speaker notes design",
+  "psprtoasts": "toast toasts wedding best man maid honor birthday retirement without notes memorize rehearse rehearsing",
+  "psprquestions": "questions question tough audience panel panels meeting meetings update updates boss"
+ },
+ "sources": [
+  "public-speaking-and-presentations"
+ ]
+}

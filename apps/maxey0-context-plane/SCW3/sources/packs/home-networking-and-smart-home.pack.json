@@ -1,0 +1,256 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "home-networking-and-smart-home",
+ "topic": {
+  "id": "home-networking-and-smart-home",
+  "label": "Home Networking and Smart Home",
+  "desc": "Running a home network and smart devices: Wi-Fi coverage and mesh systems, slow internet, smart home hubs and automations with Home Assistant, Alexa or Google Home, smart plugs, lights, thermostats and cameras, and router security."
+ },
+ "concepts": [
+  [
+   "hnsh-wifi",
+   "Wi-Fi Coverage and Mesh",
+   "home-networking-and-smart-home",
+   "Routers, mesh systems and extenders, dead zones, the 2.4 and 5 GHz bands, channels and placement.",
+   [
+    "wifi",
+    "wi-fi",
+    "mesh",
+    "router",
+    "extender",
+    "signal",
+    "coverage",
+    "dead",
+    "zone",
+    "backyard",
+    "ghz",
+    "band"
+   ]
+  ],
+  [
+   "hnsh-internet",
+   "Slow Internet Troubleshooting",
+   "home-networking-and-smart-home",
+   "Speed tests, modems, ISP outages, restarts, wired versus wireless and buffering.",
+   [
+    "internet",
+    "slow",
+    "speed",
+    "test",
+    "modem",
+    "isp",
+    "outage",
+    "buffering",
+    "ethernet",
+    "drops"
+   ]
+  ],
+  [
+   "hnsh-automations",
+   "Smart Home Hubs and Automations",
+   "home-networking-and-smart-home",
+   "Home Assistant, Alexa, Google Home and Apple Home; Zigbee, Z-Wave and Matter; routines and automations.",
+   [
+    "smart",
+    "home",
+    "assistant",
+    "alexa",
+    "google",
+    "apple",
+    "homekit",
+    "automation",
+    "routine",
+    "zigbee",
+    "matter",
+    "hub"
+   ]
+  ],
+  [
+   "hnsh-devices",
+   "Smart Devices",
+   "home-networking-and-smart-home",
+   "Smart plugs, bulbs, thermostats, doorbells and cameras: setup, pairing and devices that keep dropping offline.",
+   [
+    "plug",
+    "plugs",
+    "bulb",
+    "lights",
+    "thermostat",
+    "doorbell",
+    "camera",
+    "pairing",
+    "offline",
+    "device"
+   ]
+  ],
+  [
+   "hnsh-security",
+   "Home Network Security",
+   "home-networking-and-smart-home",
+   "Router passwords and updates, guest networks, separating smart devices and parental controls.",
+   [
+    "password",
+    "security",
+    "guest",
+    "network",
+    "firmware",
+    "parental",
+    "controls",
+    "separate"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "hnsh-mesh-wifi-planner",
+   "hnsh-wifi",
+   "Mesh Wi-Fi Planner",
+   "Plans router and mesh node placement so every room, the garage or the backyard gets a good signal.",
+   "procedural",
+   [
+    [
+     "home-networking-and-smart-home-tech",
+     "primary"
+    ],
+    [
+     "home-networking-and-smart-home-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "hnsh-wifi-band-explainer",
+   "hnsh-wifi",
+   "Wi-Fi Band and Channel Explainer",
+   "Explains 2.4 and 5 GHz bands and channels, and why some devices only join 2.4 GHz.",
+   "semantic",
+   [
+    [
+     "home-networking-and-smart-home-tech",
+     "primary"
+    ],
+    [
+     "home-networking-and-smart-home-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "hnsh-slow-internet-troubleshooter",
+   "hnsh-internet",
+   "Slow Internet Troubleshooter",
+   "Finds why home internet is slow or drops: speed tests, modem and router restarts, interference and ISP problems.",
+   "procedural",
+   [
+    [
+     "home-networking-and-smart-home-tech",
+     "primary"
+    ],
+    [
+     "home-networking-and-smart-home-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "hnsh-home-automation-builder",
+   "hnsh-automations",
+   "Smart Home Automation Builder",
+   "Builds an automation that links smart lights, plugs, a thermostat or sensors in Home Assistant, Alexa or Google Home.",
+   "procedural",
+   [
+    [
+     "home-networking-and-smart-home-tech",
+     "primary"
+    ],
+    [
+     "home-networking-and-smart-home-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "hnsh-hub-chooser",
+   "hnsh-automations",
+   "Smart Home Hub Chooser",
+   "Compares Home Assistant, Alexa, Google Home and Apple Home and the Zigbee, Z-Wave and Matter devices each works with.",
+   "semantic",
+   [
+    [
+     "home-networking-and-smart-home-tech",
+     "primary"
+    ],
+    [
+     "home-networking-and-smart-home-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "hnsh-device-pairing-fixer",
+   "hnsh-devices",
+   "Smart Device Pairing and Dropout Fixer",
+   "Fixes a smart plug, bulb or camera that will not pair or keeps going offline.",
+   "procedural",
+   [
+    [
+     "home-networking-and-smart-home-tech",
+     "primary"
+    ],
+    [
+     "home-networking-and-smart-home-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "hnsh-router-security-checklist",
+   "hnsh-security",
+   "Router Security Checklist",
+   "Checks router admin password, firmware, encryption, a guest network for smart devices and parental controls.",
+   "procedural",
+   [
+    [
+     "home-networking-and-smart-home-checker",
+     "primary"
+    ],
+    [
+     "home-networking-and-smart-home-tech",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "home-networking-and-smart-home-tech": "Home Network Technician Agent",
+  "home-networking-and-smart-home-checker": "Network Security Checker Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "hnshwifi": "wifi wi-fi mesh router extender signal coverage dead zone backyard ghz band",
+  "hnshinternet": "internet slow speed test modem isp outage buffering ethernet drops",
+  "hnshautomations": "smart home assistant alexa google apple homekit automation routine zigbee matter hub",
+  "hnshdevices": "plug plugs bulb lights thermostat doorbell camera pairing offline device",
+  "hnshsecurity": "password security guest network firmware parental controls separate"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-002, 2026-11-27",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "b15",
+   "b16"
+  ],
+  "broadened": false,
+  "proposed_domain": "engineering",
+  "alternative_domain": "home-food-living",
+  "mcp_checked_at": "2026-11-27",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action."
+ }
+}

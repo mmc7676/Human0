@@ -1,0 +1,247 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "life-health-mind",
+ "topic": {
+  "id": "meditation-and-mindfulness",
+  "label": "Meditation and Mindfulness",
+  "desc": "Meditation and Mindfulness: Learning to Meditate, Breathing Exercises to Calm Down and Quieting Racing Thoughts at Bedtime."
+ },
+ "concepts": [
+  {
+   "id": "medm-breathing",
+   "label": "Breathing Exercises to Calm Down",
+   "desc": "Simple breathing exercises such as box breathing to calm yourself before a meeting, a test or a hard conversation.",
+   "keywords": [
+    "breathing",
+    "breathe",
+    "box",
+    "exercise",
+    "exercises",
+    "calm",
+    "calming",
+    "stress",
+    "stressed",
+    "relax",
+    "relaxation",
+    "tense",
+    "anxious",
+    "moment"
+   ],
+   "topic": "meditation-and-mindfulness",
+   "source": "meditation-and-mindfulness",
+   "source_topic": "meditation-and-mindfulness",
+   "related": []
+  },
+  {
+   "id": "medm-meditation-basics",
+   "label": "Learning to Meditate",
+   "desc": "Starting a meditation practice as a beginner: sitting, focusing on the breath, what to do with a wandering mind, guided meditations and apps, and building a daily habit.",
+   "keywords": [
+    "meditate",
+    "meditation",
+    "meditating",
+    "mindfulness",
+    "mindful",
+    "beginner",
+    "guided",
+    "breath",
+    "focus",
+    "wandering",
+    "mind",
+    "sit",
+    "sitting",
+    "daily",
+    "habit",
+    "ten",
+    "minute",
+    "minutes",
+    "stick"
+   ],
+   "topic": "meditation-and-mindfulness",
+   "source": "meditation-and-mindfulness",
+   "source_topic": "meditation-and-mindfulness",
+   "related": []
+  },
+  {
+   "id": "medm-racing-thoughts",
+   "label": "Quieting Racing Thoughts at Bedtime",
+   "desc": "A body scan, a worry list and a short meditation to quiet racing thoughts and overthinking at night.",
+   "keywords": [
+    "racing",
+    "thoughts",
+    "thought",
+    "worry",
+    "worries",
+    "worrying",
+    "overthinking",
+    "quiet",
+    "body",
+    "scan",
+    "bedtime",
+    "night",
+    "mind"
+   ],
+   "topic": "meditation-and-mindfulness",
+   "source": "meditation-and-mindfulness",
+   "source_topic": "meditation-and-mindfulness",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "medm-breathing-exercise-coach",
+   "concept": "medm-breathing",
+   "label": "Breathing Exercise Coach",
+   "desc": "Teaches a short breathing exercise to calm yourself in the moment, step by step.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2013",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2014",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2015",
+     "role": "support"
+    }
+   ],
+   "source": "meditation-and-mindfulness"
+  },
+  {
+   "id": "medm-first-meditation-plan",
+   "concept": "medm-meditation-basics",
+   "label": "First Meditation Plan",
+   "desc": "Plans a short daily meditation practice for a beginner and how to keep the habit going.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2013",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2014",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2015",
+     "role": "support"
+    }
+   ],
+   "source": "meditation-and-mindfulness"
+  },
+  {
+   "id": "medm-guided-meditation-picker",
+   "concept": "medm-meditation-basics",
+   "label": "Guided Meditation Picker",
+   "desc": "Picks guided meditations by length and goal, such as focus, stress or sleep.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2013",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2014",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2015",
+     "role": "support"
+    }
+   ],
+   "source": "meditation-and-mindfulness"
+  },
+  {
+   "id": "medm-racing-thoughts-wind-down",
+   "concept": "medm-racing-thoughts",
+   "label": "Racing Thoughts Wind-Down",
+   "desc": "Builds a short bedtime practice with a body scan and a worry list to quiet racing thoughts.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2015",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2014",
+     "role": "checker"
+    }
+   ],
+   "source": "meditation-and-mindfulness"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2013",
+   "name": "Meditation Teacher Agent",
+   "legacy_key": "meditation-and-mindfulness-teacher",
+   "mcp": [
+    "449d7aec-cc22-4ef6-a7c9-52735775341c"
+   ]
+  },
+  {
+   "key": "Maxey2014",
+   "name": "Practice Habit Checker Agent",
+   "legacy_key": "meditation-and-mindfulness-checker",
+   "mcp": [
+    "449d7aec-cc22-4ef6-a7c9-52735775341c"
+   ]
+  },
+  {
+   "key": "Maxey2015",
+   "name": "Wind-Down Coach Agent",
+   "legacy_key": "meditation-and-mindfulness-calm",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "449d7aec-cc22-4ef6-a7c9-52735775341c",
+   "name": "Insight Timer",
+   "desc": "Insight Timer connector: search guided meditations and other content for emotional health and sleep.",
+   "tools": [
+    "search_content",
+    "send_event"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "449d7aec-cc22-4ef6-a7c9-52735775341c",
+   "origins": [
+    "meditation-and-mindfulness"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "449d7aec-cc22-4ef6-a7c9-52735775341c"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2013",
+   "mcp": "449d7aec-cc22-4ef6-a7c9-52735775341c",
+   "topic": "meditation-and-mindfulness",
+   "score": 0.3339,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "meditation-and-mindfulness"
+  },
+  {
+   "agent": "Maxey2014",
+   "mcp": "449d7aec-cc22-4ef6-a7c9-52735775341c",
+   "topic": "meditation-and-mindfulness",
+   "score": 0.3177,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "meditation-and-mindfulness"
+  }
+ ],
+ "lexicon": {
+  "medmmeditationbasics": "meditate meditation meditating mindfulness mindful beginner guided breath focus wandering mind sit sitting daily habit ten minute minutes stick",
+  "medmbreathing": "breathing breathe box exercise exercises calm calming stress stressed relax relaxation tense anxious moment",
+  "medmracingthoughts": "racing thoughts thought worry worries worrying overthinking quiet body scan bedtime night mind"
+ },
+ "sources": [
+  "meditation-and-mindfulness"
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "life-health-mind",
+ "topic": {
+  "id": "dental-vision-and-hearing-care",
+  "label": "Dental, Vision and Hearing Care",
+  "desc": "Dental, Vision and Hearing Care: Brushing, Flossing and Gum Care, Glasses, Contacts and Eye Exams and Hearing Aids and Hearing Loss."
+ },
+ "concepts": [
+  {
+   "id": "dvhc-glasses-eyes",
+   "label": "Glasses, Contacts and Eye Exams",
+   "desc": "Reading an eyeglass prescription, picking frames for your face, lenses and coatings, contact lenses, and how often to get an eye exam.",
+   "keywords": [
+    "glasses",
+    "eyeglass",
+    "eyeglasses",
+    "frames",
+    "frame",
+    "lenses",
+    "lens",
+    "prescription",
+    "sphere",
+    "cylinder",
+    "axis",
+    "contacts",
+    "eye",
+    "eyes",
+    "exam",
+    "optometrist",
+    "vision",
+    "progressive",
+    "bifocal"
+   ],
+   "topic": "dental-vision-and-hearing-care",
+   "source": "dental-vision-and-hearing-care",
+   "source_topic": "dental-vision-and-hearing-care",
+   "related": []
+  },
+  {
+   "id": "dvhc-hearing",
+   "label": "Hearing Aids and Hearing Loss",
+   "desc": "Hearing tests, over-the-counter and prescription hearing aids, whistling or feedback, cleaning and batteries, ringing in the ears, and protecting your hearing.",
+   "keywords": [
+    "hearing",
+    "aid",
+    "aids",
+    "hear",
+    "loss",
+    "audiologist",
+    "ear",
+    "ears",
+    "whistling",
+    "feedback",
+    "ringing",
+    "tinnitus",
+    "earplugs",
+    "loud"
+   ],
+   "topic": "dental-vision-and-hearing-care",
+   "source": "dental-vision-and-hearing-care",
+   "source_topic": "dental-vision-and-hearing-care",
+   "related": []
+  },
+  {
+   "id": "dvhc-teeth-gums",
+   "label": "Brushing, Flossing and Gum Care",
+   "desc": "Choosing an electric or manual toothbrush, flossing and water flossers, bleeding gums, sensitive teeth, whitening, and when to see a dentist.",
+   "keywords": [
+    "tooth",
+    "teeth",
+    "toothbrush",
+    "toothpaste",
+    "electric",
+    "brush",
+    "brushing",
+    "floss",
+    "flossing",
+    "flosser",
+    "gum",
+    "gums",
+    "bleeding",
+    "dentist",
+    "dental",
+    "cavity",
+    "cavities",
+    "sensitive",
+    "whitening"
+   ],
+   "topic": "dental-vision-and-hearing-care",
+   "source": "dental-vision-and-hearing-care",
+   "source_topic": "dental-vision-and-hearing-care",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "dvhc-eyeglass-prescription-reader",
+   "concept": "dvhc-glasses-eyes",
+   "label": "Eyeglass Prescription Reader",
+   "desc": "Explains each number on an eyeglass or contact lens prescription.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1902",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1903",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1904",
+     "role": "support"
+    }
+   ],
+   "source": "dental-vision-and-hearing-care"
+  },
+  {
+   "id": "dvhc-glasses-frame-picker",
+   "concept": "dvhc-glasses-eyes",
+   "label": "Glasses Frame Picker",
+   "desc": "Suggests frame shapes and sizes for your face and prescription, and which lens coatings are worth it.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1902",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1903",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1904",
+     "role": "support"
+    }
+   ],
+   "source": "dental-vision-and-hearing-care"
+  },
+  {
+   "id": "dvhc-hearing-aid-chooser",
+   "concept": "dvhc-hearing",
+   "label": "Hearing Aid Chooser",
+   "desc": "Compares over-the-counter and prescription hearing aids by hearing loss, features and cost.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1904",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1903",
+     "role": "checker"
+    }
+   ],
+   "source": "dental-vision-and-hearing-care"
+  },
+  {
+   "id": "dvhc-hearing-aid-troubleshooter",
+   "concept": "dvhc-hearing",
+   "label": "Hearing Aid Troubleshooter",
+   "desc": "Fixes common hearing aid problems such as whistling, weak sound or dead batteries, and says when to see an audiologist.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1904",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1903",
+     "role": "checker"
+    }
+   ],
+   "source": "dental-vision-and-hearing-care"
+  },
+  {
+   "id": "dvhc-dental-treatment-explainer",
+   "concept": "dvhc-teeth-gums",
+   "label": "Dental Treatment and Cost Explainer",
+   "desc": "Explains a dentist's treatment plan, such as fillings, crowns or a root canal, and what dental insurance usually covers.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1903",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1902",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1904",
+     "role": "support"
+    }
+   ],
+   "source": "dental-vision-and-hearing-care"
+  },
+  {
+   "id": "dvhc-toothbrush-floss-picker",
+   "concept": "dvhc-teeth-gums",
+   "label": "Toothbrush and Floss Picker",
+   "desc": "Compares electric and manual toothbrushes, floss and water flossers, and shows how to floss well.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1902",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1903",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1904",
+     "role": "support"
+    }
+   ],
+   "source": "dental-vision-and-hearing-care"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1902",
+   "name": "Dental and Eye Care Guide Agent",
+   "legacy_key": "dental-vision-and-hearing-care-guide",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1903",
+   "name": "See-a-Professional Checker Agent",
+   "legacy_key": "dental-vision-and-hearing-care-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1904",
+   "name": "Hearing Care Agent",
+   "legacy_key": "dental-vision-and-hearing-care-hearing",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "dvhcteethgums": "tooth teeth toothbrush toothpaste electric brush brushing floss flossing flosser gum gums bleeding dentist dental cavity cavities sensitive whitening",
+  "dvhcglasseseyes": "glasses eyeglass eyeglasses frames frame lenses lens prescription sphere cylinder axis contacts eye eyes exam optometrist vision progressive bifocal",
+  "dvhchearing": "hearing aid aids hear loss audiologist ear ears whistling feedback ringing tinnitus earplugs loud"
+ },
+ "sources": [
+  "dental-vision-and-hearing-care"
+ ]
+}

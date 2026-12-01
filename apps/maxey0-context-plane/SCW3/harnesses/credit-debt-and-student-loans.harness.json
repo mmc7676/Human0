@@ -1,0 +1,345 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "business-finance",
+ "topic": {
+  "id": "credit-debt-and-student-loans",
+  "label": "Credit, Debt and Student Loans",
+  "desc": "Credit, Debt and Student Loans: Credit Scores and Reports, Paying Off Credit Card Debt, Student Loans and Forgiveness and Dealing with Debt Collectors."
+ },
+ "concepts": [
+  {
+   "id": "cdsl-credit-score",
+   "label": "Credit Scores and Reports",
+   "desc": "Raising a credit score before a mortgage or car loan, what affects it, credit utilization, checking credit reports for errors and disputing them, and freezing credit.",
+   "keywords": [
+    "credit",
+    "score",
+    "scores",
+    "fico",
+    "report",
+    "reports",
+    "raise",
+    "improve",
+    "utilization",
+    "dispute",
+    "error",
+    "errors",
+    "bureau",
+    "equifax",
+    "experian",
+    "transunion",
+    "freeze",
+    "inquiry",
+    "mortgage",
+    "applying"
+   ],
+   "topic": "credit-debt-and-student-loans",
+   "source": "credit-debt-and-student-loans",
+   "source_topic": "credit-debt-and-student-loans",
+   "related": []
+  },
+  {
+   "id": "cdsl-debt-collectors",
+   "label": "Dealing with Debt Collectors",
+   "desc": "Calls and letters from debt collectors, asking them to validate a debt, old debts past the statute of limitations, and your rights.",
+   "keywords": [
+    "collector",
+    "collectors",
+    "collection",
+    "collections",
+    "validate",
+    "validation",
+    "calls",
+    "calling",
+    "harassing",
+    "statute",
+    "limitations",
+    "rights",
+    "old",
+    "owe"
+   ],
+   "topic": "credit-debt-and-student-loans",
+   "source": "credit-debt-and-student-loans",
+   "source_topic": "credit-debt-and-student-loans",
+   "related": []
+  },
+  {
+   "id": "cdsl-debt-payoff",
+   "label": "Paying Off Credit Card Debt",
+   "desc": "Paying off credit card and other debt with the avalanche or snowball method, balance transfers, consolidation, and asking for a lower interest rate.",
+   "keywords": [
+    "debt",
+    "debts",
+    "pay",
+    "payoff",
+    "credit",
+    "card",
+    "cards",
+    "avalanche",
+    "snowball",
+    "balance",
+    "transfer",
+    "consolidate",
+    "consolidation",
+    "interest",
+    "apr",
+    "minimum",
+    "payments",
+    "high"
+   ],
+   "topic": "credit-debt-and-student-loans",
+   "source": "credit-debt-and-student-loans",
+   "source_topic": "credit-debt-and-student-loans",
+   "related": []
+  },
+  {
+   "id": "cdsl-student-loans",
+   "label": "Student Loans and Forgiveness",
+   "desc": "Federal and private student loans, income-driven repayment, Public Service Loan Forgiveness, refinancing, deferment and forbearance, and paying loans off faster.",
+   "keywords": [
+    "student",
+    "loan",
+    "loans",
+    "federal",
+    "private",
+    "repayment",
+    "income",
+    "driven",
+    "forgiveness",
+    "pslf",
+    "public",
+    "service",
+    "refinance",
+    "refinancing",
+    "deferment",
+    "forbearance",
+    "servicer",
+    "faster",
+    "qualify"
+   ],
+   "topic": "credit-debt-and-student-loans",
+   "source": "credit-debt-and-student-loans",
+   "source_topic": "credit-debt-and-student-loans",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cdsl-credit-dispute-writer",
+   "concept": "cdsl-credit-score",
+   "label": "Credit Report Dispute Letter Writer",
+   "desc": "Writes a dispute to a credit bureau for an error on your credit report.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1888",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1889",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1890",
+     "role": "support"
+    }
+   ],
+   "source": "credit-debt-and-student-loans"
+  },
+  {
+   "id": "cdsl-credit-score-plan",
+   "concept": "cdsl-credit-score",
+   "label": "Credit Score Improvement Plan",
+   "desc": "Plans steps to raise a credit score before applying for a mortgage or loan: utilization, on-time payments and errors to dispute.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1889",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1888",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1890",
+     "role": "support"
+    }
+   ],
+   "source": "credit-debt-and-student-loans"
+  },
+  {
+   "id": "cdsl-debt-validation-letter-writer",
+   "concept": "cdsl-debt-collectors",
+   "label": "Debt Validation Letter Writer",
+   "desc": "Writes a letter asking a collector to validate a debt and to stop calls, and explains your rights.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1888",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1889",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1890",
+     "role": "support"
+    }
+   ],
+   "source": "credit-debt-and-student-loans"
+  },
+  {
+   "id": "cdsl-consolidation-checker",
+   "concept": "cdsl-debt-payoff",
+   "label": "Balance Transfer and Consolidation Checker",
+   "desc": "Checks whether a balance transfer card or a consolidation loan saves money after fees and the promo period.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1888",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1889",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1890",
+     "role": "support"
+    }
+   ],
+   "source": "credit-debt-and-student-loans"
+  },
+  {
+   "id": "cdsl-debt-payoff-planner",
+   "concept": "cdsl-debt-payoff",
+   "label": "Debt Payoff Planner",
+   "desc": "Builds a month-by-month plan to pay off credit cards and other debts by the avalanche or snowball method.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1889",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1888",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1890",
+     "role": "support"
+    }
+   ],
+   "source": "credit-debt-and-student-loans"
+  },
+  {
+   "id": "cdsl-forgiveness-eligibility-checker",
+   "concept": "cdsl-student-loans",
+   "label": "Loan Forgiveness Eligibility Checker",
+   "desc": "Checks whether you may qualify for Public Service Loan Forgiveness or another forgiveness program and what to send your servicer.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1890",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1888",
+     "role": "checker"
+    }
+   ],
+   "source": "credit-debt-and-student-loans"
+  },
+  {
+   "id": "cdsl-repayment-plan-picker",
+   "concept": "cdsl-student-loans",
+   "label": "Student Loan Repayment Plan Picker",
+   "desc": "Compares repayment plans and paying extra by total cost and payoff date.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1890",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1888",
+     "role": "checker"
+    }
+   ],
+   "source": "credit-debt-and-student-loans"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1888",
+   "name": "Credit Report Checker Agent",
+   "legacy_key": "credit-debt-and-student-loans-checker",
+   "mcp": [
+    "03eb6f77-dac4-473f-a1fa-3adebb4b6ca0"
+   ]
+  },
+  {
+   "key": "Maxey1889",
+   "name": "Debt Payoff Coach Agent",
+   "legacy_key": "credit-debt-and-student-loans-coach",
+   "mcp": [
+    "03eb6f77-dac4-473f-a1fa-3adebb4b6ca0"
+   ]
+  },
+  {
+   "key": "Maxey1890",
+   "name": "Student Loan Agent",
+   "legacy_key": "credit-debt-and-student-loans-loans",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "03eb6f77-dac4-473f-a1fa-3adebb4b6ca0",
+   "name": "Intuit Credit Karma",
+   "desc": "Intuit Credit Karma connector: credit score factors and insights.",
+   "tools": [
+    "get_credit_factors"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "03eb6f77-dac4-473f-a1fa-3adebb4b6ca0",
+   "origins": [
+    "credit-debt-and-student-loans"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "03eb6f77-dac4-473f-a1fa-3adebb4b6ca0"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1888",
+   "mcp": "03eb6f77-dac4-473f-a1fa-3adebb4b6ca0",
+   "topic": "credit-debt-and-student-loans",
+   "score": 0.2865,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "credit-debt-and-student-loans"
+  },
+  {
+   "agent": "Maxey1889",
+   "mcp": "03eb6f77-dac4-473f-a1fa-3adebb4b6ca0",
+   "topic": "credit-debt-and-student-loans",
+   "score": 0.2407,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "credit-debt-and-student-loans"
+  }
+ ],
+ "lexicon": {
+  "cdslcreditscore": "credit score scores fico report reports raise improve utilization dispute error errors bureau equifax experian transunion freeze inquiry mortgage applying",
+  "cdsldebtpayoff": "debt debts pay payoff credit card cards avalanche snowball balance transfer consolidate consolidation interest apr minimum payments high",
+  "cdslstudentloans": "student loan loans federal private repayment income driven forgiveness pslf public service refinance refinancing deferment forbearance servicer faster qualify",
+  "cdsldebtcollectors": "collector collectors collection collections validate validation calls calling harassing statute limitations rights old owe"
+ },
+ "sources": [
+  "credit-debt-and-student-loans"
+ ]
+}

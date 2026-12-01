@@ -1,0 +1,330 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "fantasy-sports-and-sports-analytics",
+ "topic": {
+  "id": "fantasy-sports-and-sports-analytics",
+  "label": "Fantasy Sports and Sports Analytics",
+  "desc": "Picking players and reading the numbers: daily and season-long fantasy lineups under a salary cap, player projections and matchups, injury and rest news, sports statistics, and contests built from owned digital player cards."
+ },
+ "concepts": [
+  [
+   "fsan-lineups",
+   "Lineup Building Under a Salary Cap",
+   "fantasy-sports-and-sports-analytics",
+   "Daily fantasy rosters, positions, salary caps, stacks and contest types.",
+   [
+    "lineup",
+    "salary",
+    "cap",
+    "fantasy",
+    "roster",
+    "positions",
+    "football",
+    "league",
+    "start",
+    "sit",
+    "draft",
+    "waiver",
+    "trade"
+   ]
+  ],
+  [
+   "fsan-projections",
+   "Player Projections and Matchups",
+   "fantasy-sports-and-sports-analytics",
+   "Minutes, usage, pace, matchups and projected fantasy points.",
+   [
+    "projection",
+    "minutes",
+    "usage",
+    "pace",
+    "matchup",
+    "player",
+    "value",
+    "slate",
+    "draftkings",
+    "fanduel",
+    "ownership",
+    "nba"
+   ]
+  ],
+  [
+   "fsan-injuries",
+   "Injuries, Rest and Schedules",
+   "fantasy-sports-and-sports-analytics",
+   "Injury reports, rest days, back-to-backs and late news before lineup lock.",
+   [
+    "injury",
+    "report",
+    "rest",
+    "schedule",
+    "lock",
+    "status"
+   ]
+  ],
+  [
+   "fsan-stats",
+   "Sports Statistics",
+   "fantasy-sports-and-sports-analytics",
+   "Box scores, advanced basketball metrics and trends.",
+   [
+    "statistics",
+    "box",
+    "score",
+    "advanced",
+    "metrics",
+    "efficiency"
+   ]
+  ],
+  [
+   "fsan-card-contests",
+   "Card-Based Lineup Contests",
+   "fantasy-sports-and-sports-analytics",
+   "Contests played with owned digital player cards in fixed slots with limited substitutions.",
+   [
+    "card",
+    "contest",
+    "slots",
+    "substitutions",
+    "digital",
+    "owned"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "fsan-dfs-lineup-optimizer",
+   "fsan-lineups",
+   "Daily Fantasy Lineup Optimizer",
+   "Picks a daily fantasy basketball lineup for tonight's games under a salary cap, with positions and projected points.",
+   "procedural",
+   [
+    [
+     "fantasy-sports-and-sports-analytics-analyst",
+     "primary"
+    ],
+    [
+     "fantasy-sports-and-sports-analytics-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "fsan-stack-planner",
+   "fsan-lineups",
+   "Lineup Stack Planner",
+   "Plans correlated player stacks and contrarian picks for large contests.",
+   "procedural",
+   [
+    [
+     "fantasy-sports-and-sports-analytics-analyst",
+     "primary"
+    ],
+    [
+     "fantasy-sports-and-sports-analytics-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "fsan-start-sit-advisor",
+   "fsan-lineups",
+   "Start-Sit Advisor",
+   "Decides who to start or sit each week in a fantasy football, basketball or baseball league from matchups, projections and injuries.",
+   "procedural",
+   [
+    [
+     "fantasy-sports-and-sports-analytics-analyst",
+     "primary"
+    ],
+    [
+     "fantasy-sports-and-sports-analytics-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "fsan-waiver-trade-advisor",
+   "fsan-lineups",
+   "Waiver Wire and Trade Advisor",
+   "Ranks waiver wire pickups and judges trade offers in a season-long fantasy league.",
+   "procedural",
+   [
+    [
+     "fantasy-sports-and-sports-analytics-analyst",
+     "primary"
+    ],
+    [
+     "fantasy-sports-and-sports-analytics-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "fsan-draft-strategy-planner",
+   "fsan-lineups",
+   "Fantasy Draft Strategy Planner",
+   "Plans a fantasy draft from rankings, tiers, positional scarcity and auction values.",
+   "procedural",
+   [
+    [
+     "fantasy-sports-and-sports-analytics-analyst",
+     "primary"
+    ],
+    [
+     "fantasy-sports-and-sports-analytics-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "fsan-projection-builder",
+   "fsan-projections",
+   "Player Projection Builder",
+   "Projects a player's fantasy points from minutes, usage, pace and matchup.",
+   "procedural",
+   [
+    [
+     "fantasy-sports-and-sports-analytics-analyst",
+     "primary"
+    ],
+    [
+     "fantasy-sports-and-sports-analytics-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "fsan-dfs-value-finder",
+   "fsan-projections",
+   "Daily Fantasy Value Finder",
+   "Finds value plays in a DraftKings or FanDuel slate from salary, projected points and expected ownership.",
+   "procedural",
+   [
+    [
+     "fantasy-sports-and-sports-analytics-analyst",
+     "primary"
+    ],
+    [
+     "fantasy-sports-and-sports-analytics-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "fsan-injury-news-checker",
+   "fsan-injuries",
+   "Injury News Checker",
+   "Checks injury reports and rest news before lineup lock and flags lineup changes.",
+   "procedural",
+   [
+    [
+     "fantasy-sports-and-sports-analytics-checker",
+     "primary"
+    ],
+    [
+     "fantasy-sports-and-sports-analytics-analyst",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "fsan-advanced-stats-explainer",
+   "fsan-stats",
+   "Advanced Stats Explainer",
+   "Explains advanced basketball statistics such as usage rate, true shooting and plus-minus.",
+   "semantic",
+   [
+    [
+     "fantasy-sports-and-sports-analytics-analyst",
+     "primary"
+    ],
+    [
+     "fantasy-sports-and-sports-analytics-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "fsan-box-score-analyzer",
+   "fsan-stats",
+   "Box Score Analyzer",
+   "Reads box scores across games to find player trends.",
+   "procedural",
+   [
+    [
+     "fantasy-sports-and-sports-analytics-analyst",
+     "primary"
+    ],
+    [
+     "fantasy-sports-and-sports-analytics-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "fsan-card-contest-planner",
+   "fsan-card-contests",
+   "Card Contest Lineup Planner",
+   "Plans a lineup and substitutions for a contest that uses owned digital player cards in fixed slots.",
+   "procedural",
+   [
+    [
+     "fantasy-sports-and-sports-analytics-analyst",
+     "primary"
+    ],
+    [
+     "fantasy-sports-and-sports-analytics-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "fsan-contest-rules-reader",
+   "fsan-card-contests",
+   "Contest Rules Reader",
+   "Reads a contest's scoring and substitution rules and turns them into lineup constraints.",
+   "semantic",
+   [
+    [
+     "fantasy-sports-and-sports-analytics-checker",
+     "primary"
+    ],
+    [
+     "fantasy-sports-and-sports-analytics-analyst",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "fantasy-sports-and-sports-analytics-analyst": "Fantasy Sports Analyst Agent",
+  "fantasy-sports-and-sports-analytics-checker": "Lineup Checker Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "fsanlineups": "lineup salary cap fantasy roster positions football league start sit draft waiver trade",
+  "fsanprojections": "projection minutes usage pace matchup player value slate draftkings fanduel ownership nba",
+  "fsaninjuries": "injury report rest schedule lock status",
+  "fsanstats": "statistics box score advanced metrics efficiency",
+  "fsancardcontests": "card contest slots substitutions digital owned"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-001, 2026-11-27",
+  "broadened": "second pass after held-out routing checks (see gap-log.md)",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "t38"
+  ],
+  "proposed_domain": "sports-games-recreation",
+  "mcp_checked_at": "2026-11-27",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Context only: nothing here enters a contest, places a bet or spends money."
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "business-finance",
+ "topic": {
+  "id": "kids-money-allowance-and-teen-budgeting",
+  "label": "Kids' Money, Allowance and Teen Budgeting",
+  "desc": "Kids' Money, Allowance and Teen Budgeting: Allowance and Chores, A First Bank Account or Debit Card for a Teen and Budgeting a First Paycheck."
+ },
+ "concepts": [
+  {
+   "id": "kmat-allowance",
+   "label": "Allowance and Chores",
+   "desc": "Deciding how much allowance to give a child by age, whether chores earn it, paying it weekly, and save, spend and give jars.",
+   "keywords": [
+    "allowance",
+    "chores",
+    "chore",
+    "kids",
+    "kid",
+    "pocket",
+    "jars",
+    "jar",
+    "spend",
+    "earn",
+    "child",
+    "money"
+   ],
+   "topic": "kids-money-allowance-and-teen-budgeting",
+   "source": "kids-money-allowance-and-teen-budgeting",
+   "source_topic": "kids-money-allowance-and-teen-budgeting",
+   "related": []
+  },
+  {
+   "id": "kmat-first-paycheck",
+   "label": "Budgeting a First Paycheck",
+   "desc": "Helping a teenager budget a first paycheck from a part-time job: reading the pay stub, saving a share, spending money and a first savings goal.",
+   "keywords": [
+    "paycheck",
+    "stub",
+    "part",
+    "teenager",
+    "teen",
+    "budget",
+    "budgeting",
+    "goal",
+    "earning"
+   ],
+   "topic": "kids-money-allowance-and-teen-budgeting",
+   "source": "kids-money-allowance-and-teen-budgeting",
+   "source_topic": "kids-money-allowance-and-teen-budgeting",
+   "related": []
+  },
+  {
+   "id": "kmat-teen-accounts",
+   "label": "A First Bank Account or Debit Card for a Teen",
+   "desc": "Opening a first savings or checking account or a debit card for a teenager, custodial and teen accounts, and apps parents can watch.",
+   "keywords": [
+    "teen",
+    "teens",
+    "teenager",
+    "bank",
+    "account",
+    "checking",
+    "savings",
+    "debit",
+    "custodial",
+    "open",
+    "opening"
+   ],
+   "topic": "kids-money-allowance-and-teen-budgeting",
+   "source": "kids-money-allowance-and-teen-budgeting",
+   "source_topic": "kids-money-allowance-and-teen-budgeting",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "kmat-allowance-planner",
+   "concept": "kmat-allowance",
+   "label": "Allowance Planner",
+   "desc": "Picks an allowance amount by age, ties it to chores or not, and splits it into save, spend and give.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2003",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2004",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2005",
+     "role": "support"
+    }
+   ],
+   "source": "kids-money-allowance-and-teen-budgeting"
+  },
+  {
+   "id": "kmat-money-lessons-by-age",
+   "concept": "kmat-allowance",
+   "label": "Money Lessons by Age",
+   "desc": "Lists money lessons and games for each age, from counting coins to compound interest.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2005",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2004",
+     "role": "checker"
+    }
+   ],
+   "source": "kids-money-allowance-and-teen-budgeting"
+  },
+  {
+   "id": "kmat-first-paycheck-budget",
+   "concept": "kmat-first-paycheck",
+   "label": "First Paycheck Budget Builder",
+   "desc": "Helps a teen split a first paycheck into saving, spending and a goal, and read the pay stub.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2005",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2004",
+     "role": "checker"
+    }
+   ],
+   "source": "kids-money-allowance-and-teen-budgeting"
+  },
+  {
+   "id": "kmat-teen-account-comparer",
+   "concept": "kmat-teen-accounts",
+   "label": "Teen Account Comparer",
+   "desc": "Compares teen checking accounts, debit cards and custodial savings accounts by fees and parent controls.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2004",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2003",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2005",
+     "role": "support"
+    }
+   ],
+   "source": "kids-money-allowance-and-teen-budgeting"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2003",
+   "name": "Kids Money Coach Agent",
+   "legacy_key": "kids-money-allowance-and-teen-budgeting-teacher",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2004",
+   "name": "Account and Fee Checker Agent",
+   "legacy_key": "kids-money-allowance-and-teen-budgeting-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2005",
+   "name": "Teen Budget Agent",
+   "legacy_key": "kids-money-allowance-and-teen-budgeting-budget",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "kmatallowance": "allowance chores chore kids kid pocket jars jar spend earn child money",
+  "kmatteenaccounts": "teen teens teenager bank account checking savings debit custodial open opening",
+  "kmatfirstpaycheck": "paycheck stub part teenager teen budget budgeting goal earning"
+ },
+ "sources": [
+  "kids-money-allowance-and-teen-budgeting"
+ ]
+}

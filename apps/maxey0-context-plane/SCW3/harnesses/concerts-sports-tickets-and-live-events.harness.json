@@ -1,0 +1,399 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "concerts-sports-tickets-and-live-events",
+  "label": "Concerts, Sports Tickets and Live Events",
+  "desc": "Concerts, Sports Tickets and Live Events: Buying Tickets and Resale, Picking Seats, Cancelled Shows and Refunds and Festivals and Game Day Planning."
+ },
+ "concepts": [
+  {
+   "id": "ctle-buying-tickets",
+   "label": "Buying Tickets and Resale",
+   "desc": "Getting concert, NBA, NFL or theater tickets: presales and queues, cheap tickets, resale sites such as StubHub, fees, and avoiding fake tickets.",
+   "keywords": [
+    "tickets",
+    "ticket",
+    "concert",
+    "concerts",
+    "tour",
+    "presale",
+    "queue",
+    "cheap",
+    "fees",
+    "resale",
+    "stubhub",
+    "ticketmaster",
+    "seatgeek",
+    "fake",
+    "scam",
+    "safe",
+    "nba",
+    "nfl",
+    "mlb",
+    "nhl",
+    "theater",
+    "broadway"
+   ],
+   "topic": "concerts-sports-tickets-and-live-events",
+   "source": "concerts-sports-tickets-and-live-events",
+   "source_topic": "concerts-sports-tickets-and-live-events",
+   "related": []
+  },
+  {
+   "id": "ctle-event-day",
+   "label": "Festivals and Game Day Planning",
+   "desc": "Planning a music festival or a game day: what to pack, bag rules, parking and transit, tailgating and getting home.",
+   "keywords": [
+    "festival",
+    "festivals",
+    "game",
+    "bag",
+    "policy",
+    "parking",
+    "tailgate",
+    "tailgating",
+    "pack",
+    "lineup",
+    "weekend",
+    "venue",
+    "find",
+    "events",
+    "near"
+   ],
+   "topic": "concerts-sports-tickets-and-live-events",
+   "source": "concerts-sports-tickets-and-live-events",
+   "source_topic": "concerts-sports-tickets-and-live-events",
+   "related": []
+  },
+  {
+   "id": "ctle-refunds",
+   "label": "Cancelled Shows and Refunds",
+   "desc": "Getting a refund for a cancelled or postponed concert or game, ticket insurance, and transferring or reselling tickets you can't use.",
+   "keywords": [
+    "refund",
+    "refunds",
+    "cancelled",
+    "canceled",
+    "postponed",
+    "rescheduled",
+    "insurance",
+    "transfer",
+    "sell",
+    "money",
+    "back",
+    "show"
+   ],
+   "topic": "concerts-sports-tickets-and-live-events",
+   "source": "concerts-sports-tickets-and-live-events",
+   "source_topic": "concerts-sports-tickets-and-live-events",
+   "related": []
+  },
+  {
+   "id": "ctle-seats",
+   "label": "Picking Seats",
+   "desc": "Choosing seats at an arena, stadium or theater: best view for the money, sections, rows, floor or lower bowl, and accessible seating.",
+   "keywords": [
+    "seat",
+    "seats",
+    "seating",
+    "view",
+    "views",
+    "section",
+    "sections",
+    "row",
+    "rows",
+    "floor",
+    "arena",
+    "stadium",
+    "bowl",
+    "best",
+    "accessible"
+   ],
+   "topic": "concerts-sports-tickets-and-live-events",
+   "source": "concerts-sports-tickets-and-live-events",
+   "source_topic": "concerts-sports-tickets-and-live-events",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "ctle-ticket-buying-planner",
+   "concept": "ctle-buying-tickets",
+   "label": "Ticket Buying Planner",
+   "desc": "Plans how to get tickets: presale, the official sale or resale, what a fair price is and how to avoid fakes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1871",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1872",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1873",
+     "role": "support"
+    }
+   ],
+   "source": "concerts-sports-tickets-and-live-events"
+  },
+  {
+   "id": "ctle-ticket-price-checker",
+   "concept": "ctle-buying-tickets",
+   "label": "Ticket Price Checker",
+   "desc": "Compares ticket prices and fees on resale sites and spots listings that look fake.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1872",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1871",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1873",
+     "role": "support"
+    }
+   ],
+   "source": "concerts-sports-tickets-and-live-events"
+  },
+  {
+   "id": "ctle-festival-and-tailgate-planner",
+   "concept": "ctle-event-day",
+   "label": "Festival and Tailgate Planner",
+   "desc": "Plans a festival or a game: bag rules, what to pack, parking or transit and meeting up.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1873",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1872",
+     "role": "checker"
+    }
+   ],
+   "source": "concerts-sports-tickets-and-live-events"
+  },
+  {
+   "id": "ctle-event-refund-request-writer",
+   "concept": "ctle-refunds",
+   "label": "Event Refund Request Writer",
+   "desc": "Writes a refund request for a cancelled or postponed event using the seller's policy.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1872",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1871",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1873",
+     "role": "support"
+    }
+   ],
+   "source": "concerts-sports-tickets-and-live-events"
+  },
+  {
+   "id": "ctle-seat-picker",
+   "concept": "ctle-seats",
+   "label": "Seat Picker",
+   "desc": "Compares sections at an arena, stadium or theater by view, sound and price.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1871",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1872",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1873",
+     "role": "support"
+    }
+   ],
+   "source": "concerts-sports-tickets-and-live-events"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1871",
+   "name": "Live Events Agent",
+   "legacy_key": "concerts-sports-tickets-and-live-events-fan",
+   "mcp": [
+    "2d7bb4a8-769b-4d75-8e02-daf4ba8c1eb1",
+    "6e1be2c2-7237-4f8e-bf16-486799ec42a1",
+    "ee04ec30-7005-4dd3-803d-2d0cc7a88289"
+   ]
+  },
+  {
+   "key": "Maxey1872",
+   "name": "Ticket and Refund Checker Agent",
+   "legacy_key": "concerts-sports-tickets-and-live-events-checker",
+   "mcp": [
+    "2d7bb4a8-769b-4d75-8e02-daf4ba8c1eb1",
+    "6e1be2c2-7237-4f8e-bf16-486799ec42a1",
+    "ee04ec30-7005-4dd3-803d-2d0cc7a88289"
+   ]
+  },
+  {
+   "key": "Maxey1873",
+   "name": "Event Day Planner Agent",
+   "legacy_key": "concerts-sports-tickets-and-live-events-planner",
+   "mcp": [
+    "2d7bb4a8-769b-4d75-8e02-daf4ba8c1eb1",
+    "ee04ec30-7005-4dd3-803d-2d0cc7a88289"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "2d7bb4a8-769b-4d75-8e02-daf4ba8c1eb1",
+   "name": "Ticketmaster",
+   "desc": "Ticketmaster connector: search Ticketmaster for events and view tickets.",
+   "tools": [
+    "find_tickets",
+    "unified_search"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "2d7bb4a8-769b-4d75-8e02-daf4ba8c1eb1",
+   "origins": [
+    "concerts-sports-tickets-and-live-events"
+   ]
+  },
+  {
+   "uuid": "6e1be2c2-7237-4f8e-bf16-486799ec42a1",
+   "name": "Fever Event Discovery",
+   "desc": "Fever Event Discovery connector: discover live entertainment events by city.",
+   "tools": [
+    "search_cities",
+    "search_events"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "6e1be2c2-7237-4f8e-bf16-486799ec42a1",
+   "origins": [
+    "concerts-sports-tickets-and-live-events"
+   ]
+  },
+  {
+   "uuid": "ee04ec30-7005-4dd3-803d-2d0cc7a88289",
+   "name": "StubHub",
+   "desc": "StubHub connector: find events and ticket listings on the StubHub ticket marketplace.",
+   "tools": [
+    "event_search",
+    "fetch_listings",
+    "highlight_listing"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "ee04ec30-7005-4dd3-803d-2d0cc7a88289",
+   "origins": [
+    "concerts-sports-tickets-and-live-events"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "2d7bb4a8-769b-4d75-8e02-daf4ba8c1eb1",
+  "ee04ec30-7005-4dd3-803d-2d0cc7a88289",
+  "6e1be2c2-7237-4f8e-bf16-486799ec42a1"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1871",
+   "mcp": "2d7bb4a8-769b-4d75-8e02-daf4ba8c1eb1",
+   "topic": "concerts-sports-tickets-and-live-events",
+   "score": 0.2161,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "concerts-sports-tickets-and-live-events"
+  },
+  {
+   "agent": "Maxey1871",
+   "mcp": "6e1be2c2-7237-4f8e-bf16-486799ec42a1",
+   "topic": "concerts-sports-tickets-and-live-events",
+   "score": 0.2191,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "concerts-sports-tickets-and-live-events"
+  },
+  {
+   "agent": "Maxey1871",
+   "mcp": "ee04ec30-7005-4dd3-803d-2d0cc7a88289",
+   "topic": "concerts-sports-tickets-and-live-events",
+   "score": 0.3111,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "concerts-sports-tickets-and-live-events"
+  },
+  {
+   "agent": "Maxey1872",
+   "mcp": "2d7bb4a8-769b-4d75-8e02-daf4ba8c1eb1",
+   "topic": "concerts-sports-tickets-and-live-events",
+   "score": 0.2142,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1873",
+    "skill": "ctle-festival-and-tailgate-planner"
+   },
+   "source_topic": "concerts-sports-tickets-and-live-events"
+  },
+  {
+   "agent": "Maxey1872",
+   "mcp": "6e1be2c2-7237-4f8e-bf16-486799ec42a1",
+   "topic": "concerts-sports-tickets-and-live-events",
+   "score": 0.2191,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1871",
+    "skill": "ctle-seat-picker"
+   },
+   "source_topic": "concerts-sports-tickets-and-live-events"
+  },
+  {
+   "agent": "Maxey1872",
+   "mcp": "ee04ec30-7005-4dd3-803d-2d0cc7a88289",
+   "topic": "concerts-sports-tickets-and-live-events",
+   "score": 0.3084,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1873",
+    "skill": "ctle-festival-and-tailgate-planner"
+   },
+   "source_topic": "concerts-sports-tickets-and-live-events"
+  },
+  {
+   "agent": "Maxey1873",
+   "mcp": "2d7bb4a8-769b-4d75-8e02-daf4ba8c1eb1",
+   "topic": "concerts-sports-tickets-and-live-events",
+   "score": 0.2142,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "concerts-sports-tickets-and-live-events"
+  },
+  {
+   "agent": "Maxey1873",
+   "mcp": "ee04ec30-7005-4dd3-803d-2d0cc7a88289",
+   "topic": "concerts-sports-tickets-and-live-events",
+   "score": 0.3084,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "concerts-sports-tickets-and-live-events"
+  }
+ ],
+ "lexicon": {
+  "ctlebuyingtickets": "tickets ticket concert concerts tour presale queue cheap fees resale stubhub ticketmaster seatgeek fake scam safe nba nfl mlb nhl theater broadway",
+  "ctleseats": "seat seats seating view views section sections row rows floor arena stadium bowl best accessible",
+  "ctlerefunds": "refund refunds cancelled canceled postponed rescheduled insurance transfer sell money back show",
+  "ctleeventday": "festival festivals game bag policy parking tailgate tailgating pack lineup weekend venue find events near"
+ },
+ "sources": [
+  "concerts-sports-tickets-and-live-events"
+ ]
+}

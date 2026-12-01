@@ -62,11 +62,11 @@ The papers behind Maxey0 (the Context Plane, Structured Context Worlds, System O
 
 | | |
 |---|---|
-| **12 domains** | Agentic Systems and Software Engineering · Data Science and Quantitative Methods · Mathematical and Physical Sciences · Engineering · Life, Health and Mind Sciences · Earth, Environment and Place · Business, Finance and Economics · Society, Governance and Ethics · Languages, Literatures and Communication · Area and Identity Studies · Humanities and Arts · Claude |
-| **149 topics** | formed from the concepts up, from Agent Harnesses and MCP Contracts to Derivatives, Quantum Physics and Translation Studies; the Claude domain's 21 topics come from the Claude, Claude Code, Claude Platform and Claude Duet docs |
-| **844 concepts · 2,845 skills** | 3–8 concepts per topic, 1–46 skills per concept (a Claude skill is one docs page); 3 skills are runnable: a full `SKILL.md` with steps, checks and sources, served by `get_skill` |
-| **1,064 agents** | every one a permanent **MaxeyN** key (Maxey0 is the orchestrator); each skill has a primary, a checker and support agents |
-| **116 MCP servers · 562 links** | real, existence-checked servers, linked to the agents whose skills they fit |
+| **14 domains** | Agentic Systems and Software Engineering · Data Science and Quantitative Methods · Mathematical and Physical Sciences · Engineering · Life, Health and Mind Sciences · Earth, Environment and Place · Business, Finance and Economics · Society, Governance and Ethics · Languages, Literatures and Communication · Area and Identity Studies · Humanities and Arts · Claude · Home, Food and Everyday Living · Sports, Games and Recreation |
+| **286 topics** | formed from the concepts up, from Agent Harnesses and MCP Contracts to Derivatives, Quantum Physics and Translation Studies; the Claude domain's topics come from the Claude, Claude Code, Claude Platform and Claude Duet docs; 137 everyday topics, from cooking and car care to tenant rights and camping, were added in v1.5.0 |
+| **1,421 concepts · 3,778 skills** | 3–8 concepts per topic, 1–46 skills per concept (a Claude skill is one docs page); 3 skills are runnable: a full `SKILL.md` with steps, checks and sources, served by `get_skill` |
+| **1,445 agents** | every one a permanent **MaxeyN** key (Maxey0 is the orchestrator); each skill has a primary, a checker and support agents |
+| **169 MCP servers · 699 links** | real, existence-checked servers, linked to the agents whose skills they fit |
 
 Agents in the map are **context records**: a role, the skills it serves and the tools it would hold. They are not running agents.
 

@@ -1,0 +1,391 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "home-repair-and-maintenance",
+  "label": "Home Repair and Maintenance",
+  "desc": "Home Repair and Maintenance: Plumbing Repairs, Household Electrical Basics, Appliance Troubleshooting, Seasonal Home Maintenance, Tools and Hiring a Contractor and Walls, Doors and Floors."
+ },
+ "concepts": [
+  {
+   "id": "hrmt-appliances",
+   "label": "Appliance Troubleshooting",
+   "desc": "Air conditioners, dishwashers, washers, dryers and refrigerators: symptoms, error codes and filters.",
+   "keywords": [
+    "appliance",
+    "conditioner",
+    "dishwasher",
+    "washer",
+    "refrigerator",
+    "filter"
+   ],
+   "topic": "home-repair-and-maintenance",
+   "source": "home-repair-and-maintenance",
+   "source_topic": "home-repair-and-maintenance",
+   "related": []
+  },
+  {
+   "id": "hrmt-contractors",
+   "label": "Tools and Hiring a Contractor",
+   "desc": "Tool and parts lists, contractor quotes, licenses and warranties.",
+   "keywords": [
+    "tools",
+    "contractor",
+    "quote",
+    "estimate",
+    "license",
+    "warranty"
+   ],
+   "topic": "home-repair-and-maintenance",
+   "source": "home-repair-and-maintenance",
+   "source_topic": "home-repair-and-maintenance",
+   "related": []
+  },
+  {
+   "id": "hrmt-electrical",
+   "label": "Household Electrical Basics",
+   "desc": "Breakers, GFCI outlets, switches and fixtures, and which jobs need an electrician.",
+   "keywords": [
+    "outlet",
+    "breaker",
+    "gfci",
+    "switch",
+    "fixture",
+    "electrician",
+    "tripping",
+    "trips",
+    "circuit",
+    "overload",
+    "microwave"
+   ],
+   "topic": "home-repair-and-maintenance",
+   "source": "home-repair-and-maintenance",
+   "source_topic": "home-repair-and-maintenance",
+   "related": []
+  },
+  {
+   "id": "hrmt-plumbing",
+   "label": "Plumbing Repairs",
+   "desc": "Faucets and cartridges, drains, toilets, shutoff valves and small leaks.",
+   "keywords": [
+    "plumbing",
+    "faucet",
+    "leak",
+    "cartridge",
+    "drain",
+    "valve",
+    "toilet",
+    "flapper",
+    "flush",
+    "running",
+    "clog",
+    "pipe"
+   ],
+   "topic": "home-repair-and-maintenance",
+   "source": "home-repair-and-maintenance",
+   "source_topic": "home-repair-and-maintenance",
+   "related": []
+  },
+  {
+   "id": "hrmt-seasonal",
+   "label": "Seasonal Home Maintenance",
+   "desc": "HVAC filters, smoke and CO detectors, gutters, water heaters and a yearly schedule.",
+   "keywords": [
+    "seasonal",
+    "maintenance",
+    "hvac",
+    "gutter",
+    "detector",
+    "heater"
+   ],
+   "topic": "home-repair-and-maintenance",
+   "source": "home-repair-and-maintenance",
+   "source_topic": "home-repair-and-maintenance",
+   "related": []
+  },
+  {
+   "id": "hrmt-walls-doors-floors",
+   "label": "Walls, Doors and Floors",
+   "desc": "Drywall holes and cracks, paint touch-ups, caulk, sticking or squeaky doors and windows, and floor scratches.",
+   "keywords": [
+    "drywall",
+    "hole",
+    "patch",
+    "paint",
+    "caulk",
+    "door",
+    "window",
+    "floor"
+   ],
+   "topic": "home-repair-and-maintenance",
+   "source": "home-repair-and-maintenance",
+   "source_topic": "home-repair-and-maintenance",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "hrmt-appliance-fault-finder",
+   "concept": "hrmt-appliances",
+   "label": "Appliance Fault Finder",
+   "desc": "Troubleshoots a home appliance from its symptoms and error codes before calling for service.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1973",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1974",
+     "role": "checker"
+    }
+   ],
+   "source": "home-repair-and-maintenance"
+  },
+  {
+   "id": "hrmt-quote-comparer",
+   "concept": "hrmt-contractors",
+   "label": "Contractor Quote Comparer",
+   "desc": "Compares contractor quotes by scope, price, license and warranty.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1974",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1973",
+     "role": "checker"
+    }
+   ],
+   "source": "home-repair-and-maintenance"
+  },
+  {
+   "id": "hrmt-tool-list-builder",
+   "concept": "hrmt-contractors",
+   "label": "Repair Tool List Builder",
+   "desc": "Lists the tools and parts a repair needs before it starts.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1973",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1974",
+     "role": "checker"
+    }
+   ],
+   "source": "home-repair-and-maintenance"
+  },
+  {
+   "id": "hrmt-breaker-troubleshooter",
+   "concept": "hrmt-electrical",
+   "label": "Breaker and GFCI Troubleshooter",
+   "desc": "Finds why an outlet is dead: a tripped breaker, a GFCI to reset, or a fault that needs an electrician.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1973",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1974",
+     "role": "checker"
+    }
+   ],
+   "source": "home-repair-and-maintenance"
+  },
+  {
+   "id": "hrmt-electrician-check",
+   "concept": "hrmt-electrical",
+   "label": "Electrician Call Checker",
+   "desc": "Says which electrical jobs are safe for a homeowner and which need a licensed electrician or a permit.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1974",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1973",
+     "role": "checker"
+    }
+   ],
+   "source": "home-repair-and-maintenance"
+  },
+  {
+   "id": "hrmt-tripping-breaker-diagnoser",
+   "concept": "hrmt-electrical",
+   "label": "Tripping Breaker Diagnoser",
+   "desc": "Finds why a circuit breaker or GFCI keeps tripping, such as an overloaded kitchen circuit, a short or a ground fault, and when to call an electrician.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1973",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1974",
+     "role": "checker"
+    }
+   ],
+   "source": "home-repair-and-maintenance"
+  },
+  {
+   "id": "hrmt-clogged-drain-clearer",
+   "concept": "hrmt-plumbing",
+   "label": "Clogged Drain Clearer",
+   "desc": "Clears a clogged sink, tub or toilet with a plunger, drain snake or trap cleaning, and says when to call a plumber.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1973",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1974",
+     "role": "checker"
+    }
+   ],
+   "source": "home-repair-and-maintenance"
+  },
+  {
+   "id": "hrmt-drain-fixer",
+   "concept": "hrmt-plumbing",
+   "label": "Clog and Drain Fixer",
+   "desc": "Clears a slow or clogged drain, from plunger to cleaning the trap.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1973",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1974",
+     "role": "checker"
+    }
+   ],
+   "source": "home-repair-and-maintenance"
+  },
+  {
+   "id": "hrmt-faucet-cartridge-replacer",
+   "concept": "hrmt-plumbing",
+   "label": "Faucet Cartridge Replacer",
+   "desc": "Fixes a leaking kitchen faucet by shutting off the water, identifying and replacing the cartridge, and testing for leaks.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1973",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1974",
+     "role": "checker"
+    }
+   ],
+   "source": "home-repair-and-maintenance"
+  },
+  {
+   "id": "hrmt-running-toilet-fixer",
+   "concept": "hrmt-plumbing",
+   "label": "Running Toilet Fixer",
+   "desc": "Fixes a toilet that keeps running, will not flush or leaks at the base by checking the flapper, chain, fill valve and wax ring.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1973",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1974",
+     "role": "checker"
+    }
+   ],
+   "source": "home-repair-and-maintenance"
+  },
+  {
+   "id": "hrmt-maintenance-calendar",
+   "concept": "hrmt-seasonal",
+   "label": "Home Maintenance Calendar Builder",
+   "desc": "Builds a seasonal home maintenance calendar: filters, detectors, gutters and the water heater.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1973",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1974",
+     "role": "checker"
+    }
+   ],
+   "source": "home-repair-and-maintenance"
+  },
+  {
+   "id": "hrmt-door-window-fixer",
+   "concept": "hrmt-walls-doors-floors",
+   "label": "Door and Window Fixer",
+   "desc": "Fixes a door or window that sticks, squeaks, will not latch or lets in drafts.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1973",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1974",
+     "role": "checker"
+    }
+   ],
+   "source": "home-repair-and-maintenance"
+  },
+  {
+   "id": "hrmt-drywall-patcher",
+   "concept": "hrmt-walls-doors-floors",
+   "label": "Drywall Hole Patcher",
+   "desc": "Patches nail holes, dents and larger holes in drywall with spackle, mesh or a drywall patch, then sands and paints.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1973",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1974",
+     "role": "checker"
+    }
+   ],
+   "source": "home-repair-and-maintenance"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1973",
+   "name": "Home Repair Agent",
+   "legacy_key": "home-repair-and-maintenance-handy",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1974",
+   "name": "Home Safety Reviewer Agent",
+   "legacy_key": "home-repair-and-maintenance-safety",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "hrmtplumbing": "plumbing faucet leak cartridge drain valve toilet flapper flush running clog pipe",
+  "hrmtelectrical": "outlet breaker gfci switch fixture electrician tripping trips circuit overload microwave",
+  "hrmtappliances": "appliance conditioner dishwasher washer refrigerator filter",
+  "hrmtseasonal": "seasonal maintenance hvac gutter detector heater",
+  "hrmtcontractors": "tools contractor quote estimate license warranty",
+  "hrmtwallsdoorsfloors": "drywall hole patch paint caulk door window floor"
+ },
+ "sources": [
+  "home-repair-and-maintenance"
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "van-life-and-camper-conversions",
+ "topic": {
+  "id": "van-life-and-camper-conversions",
+  "label": "Van Life and Camper Conversions",
+  "desc": "Living and traveling in a van or small camper: picking a base van, planning a camper van conversion with a bed, storage and a kitchen, solar and batteries, and finding places to park overnight on the road."
+ },
+ "concepts": [
+  [
+   "vlcc-base-van",
+   "Choosing a Van for a Build",
+   "van-life-and-camper-conversions",
+   "Picking a cargo van to convert, such as a Sprinter or ProMaster, by roof height, length, four-wheel drive and budget, or buying a camper van ready-made.",
+   [
+    "van",
+    "vans",
+    "cargo",
+    "sprinter",
+    "promaster",
+    "roof",
+    "camper",
+    "campervan",
+    "conversion",
+    "convert"
+   ]
+  ],
+  [
+   "vlcc-conversion",
+   "Camper Van Build Layout",
+   "van-life-and-camper-conversions",
+   "Planning a camper van conversion on a budget: the bed and storage layout, insulation, a small galley kitchen, water tanks and a toilet.",
+   [
+    "convert",
+    "conversion",
+    "build",
+    "bed",
+    "insulation",
+    "galley",
+    "sink",
+    "tank",
+    "tanks",
+    "toilet",
+    "camper",
+    "campervan",
+    "van",
+    "cabinets",
+    "budget"
+   ]
+  ],
+  [
+   "vlcc-power",
+   "Solar, Batteries and Van Electrical",
+   "van-life-and-camper-conversions",
+   "Powering a camper van: rooftop solar, a lithium bank and inverter, a charger from the alternator, and enough power for a van fridge and lights.",
+   [
+    "lithium",
+    "inverter",
+    "alternator",
+    "charger",
+    "fridge",
+    "van",
+    "camper",
+    "campervan",
+    "electrical",
+    "solar"
+   ]
+  ],
+  [
+   "vlcc-road-life",
+   "Overnight Parking and Life on the Road",
+   "van-life-and-camper-conversions",
+   "Living in a van on the road: free overnight spots and boondocking, public land, campgrounds, showers, mail and staying safe.",
+   [
+    "overnight",
+    "boondocking",
+    "dispersed",
+    "public",
+    "land",
+    "blm",
+    "campground",
+    "campgrounds",
+    "showers",
+    "mail",
+    "road",
+    "nomad",
+    "living",
+    "van",
+    "free"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "vlcc-base-van-picker",
+   "vlcc-base-van",
+   "Base Van Picker",
+   "Compares cargo vans for a camper conversion by roof height, length, drive and budget.",
+   "semantic",
+   [
+    [
+     "van-life-and-camper-conversions-checker",
+     "primary"
+    ],
+    [
+     "van-life-and-camper-conversions-builder",
+     "checker"
+    ],
+    [
+     "van-life-and-camper-conversions-nomad",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "vlcc-van-build-layout-planner",
+   "vlcc-conversion",
+   "Van Build Layout Planner",
+   "Lays out the bed, storage, galley and water in a camper van conversion, with a parts list and cost.",
+   "procedural",
+   [
+    [
+     "van-life-and-camper-conversions-builder",
+     "primary"
+    ],
+    [
+     "van-life-and-camper-conversions-checker",
+     "checker"
+    ],
+    [
+     "van-life-and-camper-conversions-nomad",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "vlcc-van-power-planner",
+   "vlcc-power",
+   "Camper Van Power Planner",
+   "Plans a camper van's electrical system: a lithium bank, an inverter, alternator charging and power for the fridge.",
+   "procedural",
+   [
+    [
+     "van-life-and-camper-conversions-builder",
+     "primary"
+    ],
+    [
+     "van-life-and-camper-conversions-checker",
+     "checker"
+    ],
+    [
+     "van-life-and-camper-conversions-nomad",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "vlcc-overnight-spot-finder",
+   "vlcc-road-life",
+   "Overnight Spot Finder",
+   "Lists ways to find free or cheap overnight spots for a van, from public land to campgrounds, and the local rules to follow.",
+   "procedural",
+   [
+    [
+     "van-life-and-camper-conversions-nomad",
+     "primary"
+    ],
+    [
+     "van-life-and-camper-conversions-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "van-life-and-camper-conversions-builder": "Van Build Agent",
+  "van-life-and-camper-conversions-checker": "Safety and Rules Checker Agent",
+  "van-life-and-camper-conversions-nomad": "Road Life Agent"
+ },
+ "mcp": [
+  [
+   "CarGurus",
+   "f78c2d49-167a-4299-9b23-94197eb4b649",
+   "CarGurus connector: find, research and compare vehicle listings, such as a used cargo van to convert.",
+   [
+    "vehicle-listing-search",
+    "vehicle-listing-detail"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "vlccbasevan": "van vans cargo sprinter promaster roof camper campervan conversion convert",
+  "vlccconversion": "convert conversion build bed insulation galley sink tank tanks toilet camper campervan van cabinets budget",
+  "vlccpower": "lithium inverter alternator charger fridge van camper campervan electrical solar",
+  "vlccroadlife": "overnight boondocking dispersed public land blm campground campgrounds showers mail road nomad living van free"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-008, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "a21",
+   "a53",
+   "a54"
+  ],
+  "broadened": false,
+  "proposed_domain": "sports-games-recreation",
+  "alternative_domain": "earth-environment-place",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "CarGurus": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Have a qualified person check gas, electrical and propane work. Overnight parking rules differ by town, land agency and campground."
+ }
+}

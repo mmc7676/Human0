@@ -36,7 +36,7 @@ dl.qa dt{font-weight:700;margin-top:12px}dl.qa dd{margin:4px 0 0;color:var(--dim
 <td>MCP, every domain</td>
 </tr>
 <tr>
-<td><code>/mcp/&lt;domain id&gt;</code> (11, e.g. <code>/mcp/agentic-systems</code>, <code>/mcp/business-finance</code>)</td>
+<td><code>/mcp/&lt;domain id&gt;</code> (14, e.g. <code>/mcp/agentic-systems</code>, <code>/mcp/business-finance</code>)</td>
 <td>POST</td>
 <td>MCP, one domain each: the same tools over a smaller map</td>
 </tr>
@@ -79,7 +79,7 @@ dl.qa dt{font-weight:700;margin-top:12px}dl.qa dd{margin:4px 0 0;color:var(--dim
 <tr>
 <td><code>list_domains</code></td>
 <td>—</td>
-<td>The five domains with topic counts</td>
+<td>The domains with topic counts (14 on <code>/mcp</code>)</td>
 </tr>
 <tr>
 <td><code>list_topics</code></td>
@@ -104,7 +104,7 @@ dl.qa dt{font-weight:700;margin-top:12px}dl.qa dd{margin:4px 0 0;color:var(--dim
 <tr>
 <td><code>get_skill</code></td>
 <td><code>skill_id</code></td>
-<td>The skill, its path, its agents by role and each agent's servers with score, basis and source</td>
+<td>The skill, its path, its agents by role and each agent's servers with score, basis and source. A runnable skill also carries <code>runnable: true</code> and <code>skill_md</code>: the whole <code>SKILL.md</code> (path, sha256, name, description, body)</td>
 </tr>
 <tr>
 <td><code>get_agent</code></td>
@@ -129,7 +129,7 @@ dl.qa dt{font-weight:700;margin-top:12px}dl.qa dd{margin:4px 0 0;color:var(--dim
 <tr>
 <td><code>route_task</code></td>
 <td><code>task</code>, <code>limit?</code>, <code>domain?</code>, <code>use_priority?</code>, <code>mode?</code> (<code>flat</code> · <code>lens</code>), <code>domains?</code></td>
-<td><code>matched</code>, and candidate paths domain → topic → concept → skill → agents → servers. With <code>mode: "lens"</code>: the observer chain <code>lens</code> (per level: selected nodes, weights, each branch's signed contribution, suppressed candidates) and <code>remaining_task</code></td>
+<td><code>matched</code>, and candidate paths domain → topic → concept → skill → agents → servers; a path whose skill is runnable carries <code>runnable: true</code>. With <code>mode: "lens"</code>: the observer chain <code>lens</code> (per level: selected nodes, weights, each branch's signed contribution, suppressed candidates) and <code>remaining_task</code></td>
 </tr>
 <tr>
 <td><code>children</code></td>
@@ -153,7 +153,7 @@ dl.qa dt{font-weight:700;margin-top:12px}dl.qa dd{margin:4px 0 0;color:var(--dim
 </tr>
 </tbody>
 </table>
-<p><code>domain</code> is one of the 11 domain ids: <code>agentic-systems</code>, <code>data-science</code>, <code>math-physical-sciences</code>, <code>engineering</code>, <code>life-health-mind</code>, <code>earth-environment-place</code>, <code>business-finance</code>, <code>society-governance</code>, <code>languages-communication</code>, <code>area-identity-studies</code>, <code>humanities-arts</code>. <code>limit</code> is 1–50.</p>
+<p><code>domain</code> is one of the 14 domain ids: <code>agentic-systems</code>, <code>data-science</code>, <code>math-physical-sciences</code>, <code>engineering</code>, <code>life-health-mind</code>, <code>earth-environment-place</code>, <code>business-finance</code>, <code>society-governance</code>, <code>languages-communication</code>, <code>area-identity-studies</code>, <code>humanities-arts</code>, <code>claude</code>, <code>home-food-living</code>, <code>sports-games-recreation</code>. <code>limit</code> is 1–50.</p>
 <h3 id="observer-lens-routing-mode-lens">Observer-lens routing (<code>mode: "lens"</code>)</h3>
 <p>The observer starts above the topic plane, or at the domains given in <code>domains</code> (superposed when more than one). It selects up to three topics, then reads the concept plane from those topics and the skill plane from the chosen concepts. A candidate x seen from a selected node p scores φ = λ·a + (1−λ)·s, where a = cos(x, p) and s is the cosine between what x adds beyond p and what is left of the task (it can be negative). Several selected nodes add their weighted φ (ψ = Σ wᵢφᵢ, Σ wᵢ² = 1); candidates are ranked by ψ and selected only when ψ &gt; 0. λ is 0 at the topic level, 0.5 for concepts and 0.3 for skills. Agents and servers come from the ontology (roles, gates, checker inheritance), not from the lens.</p>
 <h3 id="reading-results">Reading results</h3>

@@ -1,0 +1,596 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "math-physical-sciences",
+ "topic": {
+  "id": "astronomy-and-astrophysics",
+  "label": "Astronomy and Astrophysics",
+  "desc": "Astronomy and Astrophysics: Star Catalogs, Coordinates and Distances, Stellar Spectra and Classification, Asteroids, Comets and Small Bodies, Exoplanets and Planetary Systems, Telescopes and Observing, Stellar Evolution and Star Life Cycles and Galaxies and Cosmic Distances."
+ },
+ "concepts": [
+  {
+   "id": "astr-catalogs",
+   "label": "Star Catalogs, Coordinates and Distances",
+   "desc": "Star catalogs, right ascension and declination, parallax and distance in light years or parsecs.",
+   "keywords": [
+    "catalog",
+    "right",
+    "ascension",
+    "declination",
+    "parallax",
+    "distance"
+   ],
+   "topic": "astronomy-and-astrophysics",
+   "source": "astronomy-and-astrophysics",
+   "source_topic": "astronomy-and-astrophysics",
+   "related": []
+  },
+  {
+   "id": "astr-exoplanets",
+   "label": "Exoplanets and Planetary Systems",
+   "desc": "Exoplanet detection by transit and radial velocity, host stars and habitable zones.",
+   "keywords": [
+    "exoplanet",
+    "transit",
+    "radial",
+    "velocity",
+    "habitable",
+    "host"
+   ],
+   "topic": "astronomy-and-astrophysics",
+   "source": "astronomy-and-astrophysics",
+   "source_topic": "astronomy-and-astrophysics",
+   "related": []
+  },
+  {
+   "id": "astr-galaxies",
+   "label": "Galaxies and Cosmic Distances",
+   "desc": "The Milky Way, Andromeda and other galaxies, galaxy types, redshift and the distance ladder from parallax to Cepheids and supernovae.",
+   "keywords": [
+    "galaxy",
+    "milky",
+    "way",
+    "andromeda",
+    "redshift",
+    "cepheid",
+    "ladder",
+    "far"
+   ],
+   "topic": "astronomy-and-astrophysics",
+   "source": "astronomy-and-astrophysics",
+   "source_topic": "astronomy-and-astrophysics",
+   "related": []
+  },
+  {
+   "id": "astr-observing",
+   "label": "Telescopes and Observing",
+   "desc": "Telescope types, aperture and magnitude, and what is visible from a place and time.",
+   "keywords": [
+    "telescope",
+    "aperture",
+    "magnitude",
+    "observing",
+    "visible",
+    "night",
+    "moon",
+    "planet",
+    "eclipse",
+    "meteor"
+   ],
+   "topic": "astronomy-and-astrophysics",
+   "source": "astronomy-and-astrophysics",
+   "source_topic": "astronomy-and-astrophysics",
+   "related": []
+  },
+  {
+   "id": "astr-small-bodies",
+   "label": "Asteroids, Comets and Small Bodies",
+   "desc": "Near-Earth objects, main-belt asteroids and comets: orbital elements, sizes and spectral types.",
+   "keywords": [
+    "asteroid",
+    "comet",
+    "near",
+    "earth",
+    "object",
+    "orbital"
+   ],
+   "topic": "astronomy-and-astrophysics",
+   "source": "astronomy-and-astrophysics",
+   "source_topic": "astronomy-and-astrophysics",
+   "related": []
+  },
+  {
+   "id": "astr-spectra",
+   "label": "Stellar Spectra and Classification",
+   "desc": "Spectral classes, absorption lines, surface temperature, chemical composition and the Hertzsprung-Russell diagram.",
+   "keywords": [
+    "spectrum",
+    "spectral",
+    "class",
+    "temperature",
+    "composition",
+    "absorption"
+   ],
+   "topic": "astronomy-and-astrophysics",
+   "source": "astronomy-and-astrophysics",
+   "source_topic": "astronomy-and-astrophysics",
+   "related": []
+  },
+  {
+   "id": "astr-stellar-evolution",
+   "label": "Stellar Evolution and Star Life Cycles",
+   "desc": "How stars form, burn on the main sequence and end as red giants, white dwarfs, supernovae, neutron stars or black holes.",
+   "keywords": [
+    "star",
+    "main",
+    "sequence",
+    "giant",
+    "dwarf",
+    "supernova",
+    "neutron",
+    "black",
+    "hole"
+   ],
+   "topic": "astronomy-and-astrophysics",
+   "source": "astronomy-and-astrophysics",
+   "source_topic": "astronomy-and-astrophysics",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "astr-nearby-star-map",
+   "concept": "astr-catalogs",
+   "label": "Nearby Star Map Builder",
+   "desc": "Builds a 3D star map of every star within a given distance, such as 50 light years, placed from catalog positions and parallax.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1820",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  },
+  {
+   "id": "astr-sky-coordinate-converter",
+   "concept": "astr-catalogs",
+   "label": "Sky Coordinate Converter",
+   "desc": "Converts right ascension, declination and distance into Cartesian, galactic or ecliptic coordinates.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1822",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1820",
+     "role": "support"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  },
+  {
+   "id": "astr-exoplanet-summarizer",
+   "concept": "astr-exoplanets",
+   "label": "Exoplanet System Summarizer",
+   "desc": "Summarizes a known exoplanet system: host star, planets, detection method and habitable zone.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1822",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1820",
+     "role": "support"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  },
+  {
+   "id": "astr-distance-ladder-explainer",
+   "concept": "astr-galaxies",
+   "label": "Cosmic Distance Ladder Explainer",
+   "desc": "Explains how astronomers measure how far away stars and galaxies are, from parallax to Cepheid variables, Type Ia supernovae and redshift.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1822",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1820",
+     "role": "support"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  },
+  {
+   "id": "astr-galaxy-type-explainer",
+   "concept": "astr-galaxies",
+   "label": "Galaxy Type Explainer",
+   "desc": "Explains spiral, elliptical and irregular galaxies, the Milky Way's structure and neighbors such as Andromeda.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1822",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1820",
+     "role": "support"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  },
+  {
+   "id": "astr-observing-plan-builder",
+   "concept": "astr-observing",
+   "label": "Observing Plan Builder",
+   "desc": "Plans what is visible tonight from a location, with rise and set times and the telescope or binoculars it needs.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1822",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1820",
+     "role": "support"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  },
+  {
+   "id": "astr-sky-events-guide",
+   "concept": "astr-observing",
+   "label": "Moon, Planet and Sky Events Guide",
+   "desc": "Explains moon phases, eclipses, meteor showers and when planets such as Mars, Jupiter and Saturn are visible.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1822",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1820",
+     "role": "support"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  },
+  {
+   "id": "astr-telescope-chooser",
+   "concept": "astr-observing",
+   "label": "Telescope Chooser",
+   "desc": "Compares telescope types by aperture, mount and use.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1822",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1820",
+     "role": "support"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  },
+  {
+   "id": "astr-asteroid-type-explainer",
+   "concept": "astr-small-bodies",
+   "label": "Asteroid Spectral Type Explainer",
+   "desc": "Explains asteroid spectral types such as C, S and M and what each says about composition.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1822",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1820",
+     "role": "support"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  },
+  {
+   "id": "astr-small-body-lookup",
+   "concept": "astr-small-bodies",
+   "label": "Small Body Lookup",
+   "desc": "Looks up an asteroid's or comet's orbital elements, size and spectral type from public small-body databases.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1820",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  },
+  {
+   "id": "astr-hr-diagram-placer",
+   "concept": "astr-spectra",
+   "label": "Hertzsprung-Russell Placer",
+   "desc": "Places stars on a Hertzsprung-Russell diagram from luminosity and temperature and names their evolutionary stage.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1822",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1820",
+     "role": "support"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  },
+  {
+   "id": "astr-spectrum-interpreter",
+   "concept": "astr-spectra",
+   "label": "Stellar Spectrum Interpreter",
+   "desc": "Explains how a star's spectrum reveals its surface temperature and chemical composition through spectral class and absorption lines.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1822",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1820",
+     "role": "support"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  },
+  {
+   "id": "astr-star-life-cycle-explainer",
+   "concept": "astr-stellar-evolution",
+   "label": "Star Life Cycle Explainer",
+   "desc": "Explains how a star is born, lives on the main sequence and ends as a red giant and white dwarf, or a supernova, neutron star or black hole, and why its mass decides the path.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1822",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1820",
+     "role": "support"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  },
+  {
+   "id": "astr-star-type-comparer",
+   "concept": "astr-stellar-evolution",
+   "label": "Star Type Comparer",
+   "desc": "Compares kinds of stars, such as red dwarfs, sun-like stars, red giants, white dwarfs and neutron stars, by size, temperature, brightness and lifetime.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1822",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1821",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1820",
+     "role": "support"
+    }
+   ],
+   "source": "astronomy-and-astrophysics"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1820",
+   "name": "Astronomy Data Agent",
+   "legacy_key": "astronomy-and-astrophysics-data",
+   "mcp": [
+    "local:astro-mcp"
+   ]
+  },
+  {
+   "key": "Maxey1821",
+   "name": "Astrophysics Checker Agent",
+   "legacy_key": "astronomy-and-astrophysics-checker",
+   "mcp": [
+    "local:astro-mcp"
+   ]
+  },
+  {
+   "key": "Maxey1822",
+   "name": "Observational Astronomer Agent",
+   "legacy_key": "astronomy-and-astrophysics-astronomer",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "de1d1dc7-ec10-459d-b511-797982834b43",
+   "name": "Wolfram",
+   "desc": "Inject precise, real-time computation and knowledge",
+   "tools": [
+    "WolframContext",
+    "WolframLanguageEvaluator",
+    "WolframAlpha"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-10-22)",
+   "id": "de1d1dc7-ec10-459d-b511-797982834b43",
+   "origins": [
+    "aeronautics-and-astronautics",
+    "applied-physics",
+    "astronomy-and-astrophysics",
+    "atmosphere-energy",
+    "bioengineering",
+    "biomechanical-engineering",
+    "chemical-engineering",
+    "chemistry",
+    "civil-engineering",
+    "classical-physics",
+    "earth-systems",
+    "economics",
+    "electrical-engineering",
+    "energy-science-and-engineering",
+    "engineering-physics",
+    "environmental-systems-engineering",
+    "geophysics",
+    "management-science-and-engineering",
+    "materials-science-and-engineering",
+    "math",
+    "mathematical-and-computational-science",
+    "mechanical-engineering",
+    "physics",
+    "reasoning",
+    "symbolic-systems"
+   ]
+  },
+  {
+   "uuid": "fa0fb2e1-c3ba-4486-b576-0881432c5a4e",
+   "name": "alphaXiv",
+   "desc": "Fast search and full-text access over arXiv pre-prints",
+   "tools": [
+    "answer_pdf_queries",
+    "get_paper_content",
+    "read_files_from_github",
+    "embedding_similarity_search",
+    "full_text_papers_search",
+    "agentic_paper_retrieval"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-10-23)",
+   "id": "fa0fb2e1-c3ba-4486-b576-0881432c5a4e",
+   "origins": [
+    "aeronautics-and-astronautics",
+    "applied-physics",
+    "astronomy-and-astrophysics",
+    "atmosphere-energy",
+    "biomechanical-engineering",
+    "chemistry",
+    "computer-science",
+    "data-science",
+    "earth-systems",
+    "electrical-engineering",
+    "energy-science-and-engineering",
+    "engineering-physics",
+    "ethics-and-technology",
+    "geophysics",
+    "linguistics",
+    "materials-science-and-engineering",
+    "mathematical-and-computational-science",
+    "maxey0_base",
+    "physics",
+    "research",
+    "science-technology-and-society",
+    "symbolic-systems"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "astro_mcp",
+   "desc": "Astronomy MCP server: query astronomical survey data and catalogs for objects, positions and spectra.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/SandyYuan/astro_mcp (git ls-remote, 2026-11-27)",
+   "id": "local:astro-mcp",
+   "origins": [
+    "astronomy-and-astrophysics",
+    "physics"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:astro-mcp",
+  "fa0fb2e1-c3ba-4486-b576-0881432c5a4e",
+  "de1d1dc7-ec10-459d-b511-797982834b43"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1820",
+   "mcp": "local:astro-mcp",
+   "topic": "astronomy-and-astrophysics",
+   "score": 0.219,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "astronomy-and-astrophysics"
+  },
+  {
+   "agent": "Maxey1821",
+   "mcp": "local:astro-mcp",
+   "topic": "astronomy-and-astrophysics",
+   "score": 0.1118,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "astronomy-and-astrophysics"
+  }
+ ],
+ "lexicon": {
+  "astrcatalogs": "catalog right ascension declination parallax distance",
+  "astrspectra": "spectrum spectral class temperature composition absorption",
+  "astrsmallbodies": "asteroid comet near earth object orbital",
+  "astrexoplanets": "exoplanet transit radial velocity habitable host",
+  "astrobserving": "telescope aperture magnitude observing visible night moon planet eclipse meteor",
+  "astrstellarevolution": "star main sequence giant dwarf supernova neutron black hole",
+  "astrgalaxies": "galaxy milky way andromeda redshift cepheid ladder far"
+ },
+ "sources": [
+  "astronomy-and-astrophysics"
+ ]
+}

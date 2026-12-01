@@ -1,0 +1,273 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "shopping-gifts-and-product-research",
+ "topic": {
+  "id": "shopping-gifts-and-product-research",
+  "label": "Shopping, Gifts and Product Research",
+  "desc": "Buying things well: comparing products and reading reviews before buying, finding gifts by a person's interests and a budget, spotting real deals, and returning or exchanging what didn't work out."
+ },
+ "concepts": [
+  [
+   "sgpr-product-research",
+   "Comparing Products and Reading Reviews",
+   "shopping-gifts-and-product-research",
+   "Comparing products before buying, such as robot vacuums, air fryers, headphones, mattresses or TVs, reading reviews and ratings, and picking the best one for the budget and needs.",
+   [
+    "compare",
+    "comparing",
+    "comparison",
+    "product",
+    "products",
+    "review",
+    "reviews",
+    "rating",
+    "ratings",
+    "best",
+    "buy",
+    "buying",
+    "brand",
+    "brands",
+    "model",
+    "models",
+    "features",
+    "vacuum",
+    "vacuums",
+    "robot",
+    "air",
+    "fryer",
+    "headphones",
+    "mattress",
+    "appliance",
+    "pet",
+    "hair"
+   ]
+  ],
+  [
+   "sgpr-gifts",
+   "Gift Ideas",
+   "shopping-gifts-and-product-research",
+   "Finding a gift for a birthday, anniversary, holiday or thank-you by the person's hobbies and interests and a budget.",
+   [
+    "gift",
+    "gifts",
+    "present",
+    "presents",
+    "idea",
+    "ideas",
+    "birthday",
+    "anniversary",
+    "holiday",
+    "christmas",
+    "hobby",
+    "hobbies",
+    "interests",
+    "likes",
+    "dad",
+    "mom",
+    "wife",
+    "husband",
+    "friend",
+    "under",
+    "dollars",
+    "budget",
+    "thoughtful"
+   ]
+  ],
+  [
+   "sgpr-deals-returns",
+   "Deals, Price Drops and Returns",
+   "shopping-gifts-and-product-research",
+   "Waiting for a sale, tracking price drops and price matching, coupons and Black Friday deals, and returning or exchanging something that broke or doesn't fit.",
+   [
+    "deal",
+    "deals",
+    "sale",
+    "sales",
+    "discount",
+    "coupon",
+    "coupons",
+    "price",
+    "prices",
+    "drop",
+    "black",
+    "friday",
+    "match",
+    "return",
+    "returns",
+    "exchange",
+    "receipt",
+    "cheaper",
+    "store"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "sgpr-product-comparison-builder",
+   "sgpr-product-research",
+   "Product Comparison Builder",
+   "Compares products side by side on price, features, reviews and warranty and picks the best one for your budget and needs.",
+   "semantic",
+   [
+    [
+     "shopping-gifts-and-product-research-shopper",
+     "primary"
+    ],
+    [
+     "shopping-gifts-and-product-research-checker",
+     "checker"
+    ],
+    [
+     "shopping-gifts-and-product-research-gifter",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "sgpr-fake-review-spotter",
+   "sgpr-product-research",
+   "Fake Review Spotter",
+   "Checks reviews and ratings for signs they are fake or paid and sums up what real owners say.",
+   "semantic",
+   [
+    [
+     "shopping-gifts-and-product-research-checker",
+     "primary"
+    ],
+    [
+     "shopping-gifts-and-product-research-shopper",
+     "checker"
+    ],
+    [
+     "shopping-gifts-and-product-research-gifter",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "sgpr-gift-idea-finder",
+   "sgpr-gifts",
+   "Gift Idea Finder",
+   "Suggests gift ideas for a person by their hobbies, interests and your budget.",
+   "procedural",
+   [
+    [
+     "shopping-gifts-and-product-research-gifter",
+     "primary"
+    ],
+    [
+     "shopping-gifts-and-product-research-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "sgpr-gift-list-budget-tracker",
+   "sgpr-gifts",
+   "Holiday Gift List and Budget Tracker",
+   "Keeps a holiday gift list of who gets what and how much you plan to spend.",
+   "procedural",
+   [
+    [
+     "shopping-gifts-and-product-research-gifter",
+     "primary"
+    ],
+    [
+     "shopping-gifts-and-product-research-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "sgpr-price-and-deal-checker",
+   "sgpr-deals-returns",
+   "Price and Deal Checker",
+   "Checks whether a sale price is a real deal, when prices usually drop, and where to price match or use a coupon.",
+   "semantic",
+   [
+    [
+     "shopping-gifts-and-product-research-checker",
+     "primary"
+    ],
+    [
+     "shopping-gifts-and-product-research-shopper",
+     "checker"
+    ],
+    [
+     "shopping-gifts-and-product-research-gifter",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "sgpr-return-request-writer",
+   "sgpr-deals-returns",
+   "Return and Exchange Request Writer",
+   "Writes a return or exchange request to a store with the order details and the store's return window.",
+   "procedural",
+   [
+    [
+     "shopping-gifts-and-product-research-shopper",
+     "primary"
+    ],
+    [
+     "shopping-gifts-and-product-research-checker",
+     "checker"
+    ],
+    [
+     "shopping-gifts-and-product-research-gifter",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "shopping-gifts-and-product-research-shopper": "Shopping Research Agent",
+  "shopping-gifts-and-product-research-checker": "Deal and Review Checker Agent",
+  "shopping-gifts-and-product-research-gifter": "Gift Finder Agent"
+ },
+ "mcp": [
+  [
+   "Shop",
+   "b3749cf7-45bb-41ea-8696-54057992408e",
+   "Shop connector: search a catalog of brands' products and build carts and checkouts.",
+   [
+    "search_catalog",
+    "create_cart",
+    "get_cart",
+    "update_cart",
+    "create_checkout",
+    "get_checkout"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "sgprproductresearch": "compare comparing comparison product products review reviews rating ratings best buy buying brand brands model models features vacuum vacuums robot air fryer headphones mattress appliance pet hair",
+  "sgprgifts": "gift gifts present presents idea ideas birthday anniversary holiday christmas hobby hobbies interests likes dad mom wife husband friend under dollars budget thoughtful",
+  "sgprdealsreturns": "deal deals sale sales discount coupon coupons price prices drop black friday match return returns exchange receipt cheaper store"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-006, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "v01",
+   "y19"
+  ],
+  "broadened": false,
+  "proposed_domain": "home-food-living",
+  "alternative_domain": "business-finance",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "Shop": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Prices, stock and return windows change, so check them on the store's own page before you buy. Reviews can be paid or fake."
+ }
+}

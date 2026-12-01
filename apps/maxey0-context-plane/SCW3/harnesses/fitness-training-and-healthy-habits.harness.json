@@ -1,0 +1,506 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "life-health-mind",
+ "topic": {
+  "id": "fitness-training-and-healthy-habits",
+  "label": "Fitness Training and Healthy Habits",
+  "desc": "Fitness Training and Healthy Habits: Running and Endurance Plans, Strength Training, Warm-Ups, Rest and Recovery and Sleep and Daily Habits."
+ },
+ "concepts": [
+  {
+   "id": "fthh-habits-sleep",
+   "label": "Sleep and Daily Habits",
+   "desc": "Sleep routines, wind-down habits, bedroom setup, steps, hydration and building habits that stick.",
+   "keywords": [
+    "sleep",
+    "bedtime",
+    "wind",
+    "routine",
+    "habit",
+    "habits",
+    "steps",
+    "hydration",
+    "caffeine",
+    "screens",
+    "tired",
+    "energy"
+   ],
+   "topic": "fitness-training-and-healthy-habits",
+   "source": "fitness-training-and-healthy-habits",
+   "source_topic": "fitness-training-and-healthy-habits",
+   "related": []
+  },
+  {
+   "id": "fthh-recovery",
+   "label": "Warm-Ups, Rest and Recovery",
+   "desc": "Warm-ups, stretching and mobility, rest days, soreness, overtraining and easing back after time off.",
+   "keywords": [
+    "rest",
+    "recovery",
+    "rest days",
+    "stretching",
+    "warm",
+    "mobility",
+    "soreness",
+    "sore",
+    "overtraining",
+    "deload",
+    "foam",
+    "injury",
+    "injured",
+    "knee",
+    "comeback",
+    "return",
+    "gradual",
+    "build",
+    "back"
+   ],
+   "topic": "fitness-training-and-healthy-habits",
+   "source": "fitness-training-and-healthy-habits",
+   "source_topic": "fitness-training-and-healthy-habits",
+   "related": []
+  },
+  {
+   "id": "fthh-running",
+   "label": "Running and Endurance Plans",
+   "desc": "Couch to 5K, 10K, half marathon and marathon plans: weekly mileage, long runs, easy pace, intervals, tapering and race day.",
+   "keywords": [
+    "run",
+    "running",
+    "marathon",
+    "half",
+    "5k",
+    "10k",
+    "mileage",
+    "pace",
+    "long",
+    "taper",
+    "race",
+    "endurance",
+    "cycling",
+    "swimming",
+    "jog",
+    "jogging",
+    "start",
+    "faster",
+    "beginner"
+   ],
+   "topic": "fitness-training-and-healthy-habits",
+   "source": "fitness-training-and-healthy-habits",
+   "source_topic": "fitness-training-and-healthy-habits",
+   "related": []
+  },
+  {
+   "id": "fthh-strength",
+   "label": "Strength Training",
+   "desc": "Beginner gym and home routines: compound lifts, sets and reps, progressive overload, form cues and bodyweight training.",
+   "keywords": [
+    "strength",
+    "gym",
+    "weights",
+    "lifting",
+    "routine",
+    "beginner",
+    "sets",
+    "reps",
+    "squat",
+    "deadlift",
+    "bench",
+    "bodyweight",
+    "workout",
+    "muscle",
+    "home",
+    "dumbbell",
+    "dumbbells",
+    "bands",
+    "core",
+    "abs"
+   ],
+   "topic": "fitness-training-and-healthy-habits",
+   "source": "fitness-training-and-healthy-habits",
+   "source_topic": "fitness-training-and-healthy-habits",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "fthh-habit-plan-builder",
+   "concept": "fthh-habits-sleep",
+   "label": "Healthy Habit Planner",
+   "desc": "Turns a goal such as more steps, water or movement into small daily habits with a simple tracker.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1932",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1933",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1934",
+     "role": "support"
+    }
+   ],
+   "source": "fitness-training-and-healthy-habits"
+  },
+  {
+   "id": "fthh-sleep-routine-builder",
+   "concept": "fthh-habits-sleep",
+   "label": "Sleep and Wind-Down Routine Builder",
+   "desc": "Builds a wind-down routine and bedroom changes for better sleep: a steady schedule, light, screens, caffeine and temperature.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1932",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1933",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1934",
+     "role": "support"
+    }
+   ],
+   "source": "fitness-training-and-healthy-habits"
+  },
+  {
+   "id": "fthh-rest-day-planner",
+   "concept": "fthh-recovery",
+   "label": "Rest and Recovery Planner",
+   "desc": "Plans rest days, easy weeks and sleep around hard training, and spots signs of overtraining.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1933",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1932",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1934",
+     "role": "support"
+    }
+   ],
+   "source": "fitness-training-and-healthy-habits"
+  },
+  {
+   "id": "fthh-return-to-training-planner",
+   "concept": "fthh-recovery",
+   "label": "Return to Training Planner",
+   "desc": "Plans a gradual way back into running, lifting or sport after an injury or time off: how fast to build back up mileage, weight or minutes each week, and which signs mean stop and see a clinician.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1933",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1932",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1934",
+     "role": "support"
+    }
+   ],
+   "source": "fitness-training-and-healthy-habits"
+  },
+  {
+   "id": "fthh-warmup-builder",
+   "concept": "fthh-recovery",
+   "label": "Warm-Up and Mobility Routine Builder",
+   "desc": "Builds a short warm-up and mobility routine before runs or lifting, and a cool-down after.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1932",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1933",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1934",
+     "role": "support"
+    }
+   ],
+   "source": "fitness-training-and-healthy-habits"
+  },
+  {
+   "id": "fthh-cross-training-planner",
+   "concept": "fthh-running",
+   "label": "Cross-Training Planner",
+   "desc": "Adds cycling, swimming or rowing to a running plan to build endurance with less impact.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1932",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1933",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1934",
+     "role": "support"
+    }
+   ],
+   "source": "fitness-training-and-healthy-habits"
+  },
+  {
+   "id": "fthh-pace-zone-planner",
+   "concept": "fthh-running",
+   "label": "Pace and Heart Rate Zone Planner",
+   "desc": "Sets easy, tempo and interval paces or heart-rate zones from a recent race time or a run log.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1934",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1933",
+     "role": "checker"
+    }
+   ],
+   "source": "fitness-training-and-healthy-habits"
+  },
+  {
+   "id": "fthh-race-plan-builder",
+   "concept": "fthh-running",
+   "label": "Race Training Plan Builder",
+   "desc": "Builds a week-by-week plan to run a first 5K, 10K, half marathon or marathon: easy runs, long runs, speed work, rest days and a taper before race day.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1932",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1933",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1934",
+     "role": "support"
+    }
+   ],
+   "source": "fitness-training-and-healthy-habits"
+  },
+  {
+   "id": "fthh-exercise-form-guide",
+   "concept": "fthh-strength",
+   "label": "Exercise Form Guide",
+   "desc": "Explains how to do squats, deadlifts, presses, rows and push-ups with good form, and common mistakes.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1932",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1933",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1934",
+     "role": "support"
+    }
+   ],
+   "source": "fitness-training-and-healthy-habits"
+  },
+  {
+   "id": "fthh-home-workout-builder",
+   "concept": "fthh-strength",
+   "label": "Home Workout Builder",
+   "desc": "Builds a short home workout with little or no equipment, such as dumbbells or resistance bands, for strength, core and general fitness.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1932",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1933",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1934",
+     "role": "support"
+    }
+   ],
+   "source": "fitness-training-and-healthy-habits"
+  },
+  {
+   "id": "fthh-strength-routine-builder",
+   "concept": "fthh-strength",
+   "label": "Beginner Strength Routine Builder",
+   "desc": "Builds a two-, three- or four-day-a-week strength routine for a beginner at the gym or at home, with exercises, sets, reps and how to add weight over time.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1932",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1933",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1934",
+     "role": "support"
+    }
+   ],
+   "source": "fitness-training-and-healthy-habits"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1932",
+   "name": "Fitness Coach Agent",
+   "legacy_key": "fitness-training-and-healthy-habits-coach",
+   "mcp": [
+    "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+    "994de25b-b747-446b-b318-d8edc82119d0"
+   ]
+  },
+  {
+   "key": "Maxey1933",
+   "name": "Training Load Checker Agent",
+   "legacy_key": "fitness-training-and-healthy-habits-checker",
+   "mcp": [
+    "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+    "994de25b-b747-446b-b318-d8edc82119d0"
+   ]
+  },
+  {
+   "key": "Maxey1934",
+   "name": "Activity Data Agent",
+   "legacy_key": "fitness-training-and-healthy-habits-data",
+   "mcp": [
+    "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+    "994de25b-b747-446b-b318-d8edc82119d0"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+   "name": "Strava",
+   "desc": "Strava connector: analyze, summarize and explore rides and runs, heart-rate zones, activity streams and gear.",
+   "tools": [
+    "get_athlete_profile",
+    "list_activities",
+    "get_athlete_zones",
+    "get_activity_streams",
+    "get_activity_performance",
+    "get_gear"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+   "origins": [
+    "cycling-and-bike-maintenance",
+    "fitness-training-and-healthy-habits",
+    "swimming-climbing-and-martial-arts"
+   ]
+  },
+  {
+   "uuid": "994de25b-b747-446b-b318-d8edc82119d0",
+   "name": "athletedata",
+   "desc": "athletedata connector: training, sleep and HRV from Garmin, WHOOP, Oura, Apple Health and other apps, and workouts sent to a watch.",
+   "tools": [
+    "analyze_pattern",
+    "apple_health_get_sleep",
+    "apple_health_get_hrv",
+    "apple_health_get_resting_hr"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "id": "994de25b-b747-446b-b318-d8edc82119d0",
+   "origins": [
+    "fitness-training-and-healthy-habits"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+  "994de25b-b747-446b-b318-d8edc82119d0"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1932",
+   "mcp": "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+   "topic": "fitness-training-and-healthy-habits",
+   "score": 0.2313,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1933",
+    "skill": "fthh-rest-day-planner"
+   },
+   "source_topic": "fitness-training-and-healthy-habits"
+  },
+  {
+   "agent": "Maxey1932",
+   "mcp": "994de25b-b747-446b-b318-d8edc82119d0",
+   "topic": "fitness-training-and-healthy-habits",
+   "score": 0.1304,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey1933",
+    "skill": "fthh-rest-day-planner"
+   },
+   "source_topic": "fitness-training-and-healthy-habits"
+  },
+  {
+   "agent": "Maxey1933",
+   "mcp": "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+   "topic": "fitness-training-and-healthy-habits",
+   "score": 0.2313,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "fitness-training-and-healthy-habits"
+  },
+  {
+   "agent": "Maxey1933",
+   "mcp": "994de25b-b747-446b-b318-d8edc82119d0",
+   "topic": "fitness-training-and-healthy-habits",
+   "score": 0.1304,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "fitness-training-and-healthy-habits"
+  },
+  {
+   "agent": "Maxey1934",
+   "mcp": "135cc9eb-d5aa-4e24-81b0-6e78a3cff862",
+   "topic": "fitness-training-and-healthy-habits",
+   "score": 0.31,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "fitness-training-and-healthy-habits"
+  },
+  {
+   "agent": "Maxey1934",
+   "mcp": "994de25b-b747-446b-b318-d8edc82119d0",
+   "topic": "fitness-training-and-healthy-habits",
+   "score": 0.1045,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "fitness-training-and-healthy-habits"
+  }
+ ],
+ "lexicon": {
+  "fthhrunning": "run running marathon half 5k 10k mileage pace long taper race endurance cycling swimming jog jogging start faster beginner",
+  "fthhstrength": "strength gym weights lifting routine beginner sets reps squat deadlift bench bodyweight workout muscle home dumbbell dumbbells bands core abs",
+  "fthhrecovery": "rest recovery rest days stretching warm mobility soreness sore overtraining deload foam injury injured knee comeback return gradual build back",
+  "fthhhabitssleep": "sleep bedtime wind routine habit habits steps hydration caffeine screens tired energy"
+ },
+ "sources": [
+  "fitness-training-and-healthy-habits"
+ ]
+}

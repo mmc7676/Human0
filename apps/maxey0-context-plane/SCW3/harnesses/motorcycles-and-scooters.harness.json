@@ -1,0 +1,264 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "engineering",
+ "topic": {
+  "id": "motorcycles-and-scooters",
+  "label": "Motorcycles and Scooters",
+  "desc": "Motorcycles and Scooters: Permit, License and Rider Training, Choosing a First Motorcycle or Scooter, Riding Gear, Motorcycle Maintenance and Riding Skills."
+ },
+ "concepts": [
+  {
+   "id": "mtsc-first-bike",
+   "label": "Choosing a First Motorcycle or Scooter",
+   "desc": "Picking a first motorcycle or scooter by size, engine, seat height, new or used, and insurance.",
+   "keywords": [
+    "bike",
+    "bikes",
+    "motorbike",
+    "scooter",
+    "moped",
+    "engine",
+    "cc",
+    "seat",
+    "height",
+    "used",
+    "cruiser",
+    "sport",
+    "standard",
+    "beginner"
+   ],
+   "topic": "motorcycles-and-scooters",
+   "source": "motorcycles-and-scooters",
+   "source_topic": "motorcycles-and-scooters",
+   "related": []
+  },
+  {
+   "id": "mtsc-gear",
+   "label": "Riding Gear",
+   "desc": "Helmets, jackets, gloves, boots and visibility.",
+   "keywords": [
+    "helmet",
+    "helmets",
+    "jacket",
+    "gloves",
+    "boots",
+    "armor",
+    "gear",
+    "visibility"
+   ],
+   "topic": "motorcycles-and-scooters",
+   "source": "motorcycles-and-scooters",
+   "source_topic": "motorcycles-and-scooters",
+   "related": []
+  },
+  {
+   "id": "mtsc-license",
+   "label": "Permit, License and Rider Training",
+   "desc": "Getting a motorcycle permit and license, the written and road tests, and basic rider courses.",
+   "keywords": [
+    "motorcycle",
+    "motorcycles",
+    "license",
+    "licence",
+    "permit",
+    "endorsement",
+    "test",
+    "dmv",
+    "course",
+    "msf",
+    "training",
+    "rider"
+   ],
+   "topic": "motorcycles-and-scooters",
+   "source": "motorcycles-and-scooters",
+   "source_topic": "motorcycles-and-scooters",
+   "related": []
+  },
+  {
+   "id": "mtsc-maintenance",
+   "label": "Motorcycle Maintenance",
+   "desc": "Changing oil, adjusting and lubing the chain, tire pressure and tread, brakes and winter storage.",
+   "keywords": [
+    "oil",
+    "chain",
+    "adjust",
+    "lube",
+    "slack",
+    "tire",
+    "tires",
+    "pressure",
+    "brakes",
+    "battery",
+    "maintenance",
+    "service",
+    "storage"
+   ],
+   "topic": "motorcycles-and-scooters",
+   "source": "motorcycles-and-scooters",
+   "source_topic": "motorcycles-and-scooters",
+   "related": []
+  },
+  {
+   "id": "mtsc-riding-skills",
+   "label": "Riding Skills",
+   "desc": "Low-speed control, cornering, braking, riding in traffic and group rides.",
+   "keywords": [
+    "riding",
+    "ride",
+    "cornering",
+    "braking",
+    "traffic",
+    "lane",
+    "group",
+    "counter",
+    "steering"
+   ],
+   "topic": "motorcycles-and-scooters",
+   "source": "motorcycles-and-scooters",
+   "source_topic": "motorcycles-and-scooters",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "mtsc-first-motorcycle-picker",
+   "concept": "mtsc-first-bike",
+   "label": "First Motorcycle Picker",
+   "desc": "Compares beginner motorcycles and scooters by engine size, seat height, weight and cost.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2027",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2028",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2029",
+     "role": "support"
+    }
+   ],
+   "source": "motorcycles-and-scooters"
+  },
+  {
+   "id": "mtsc-riding-gear-checklist",
+   "concept": "mtsc-gear",
+   "label": "Riding Gear Checklist",
+   "desc": "Lists the gear to buy first and what safety ratings to look for.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2028",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2027",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2029",
+     "role": "support"
+    }
+   ],
+   "source": "motorcycles-and-scooters"
+  },
+  {
+   "id": "mtsc-motorcycle-license-plan",
+   "concept": "mtsc-license",
+   "label": "Motorcycle License Plan",
+   "desc": "Lists the steps for a permit, a rider course and the license test in your state.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2027",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2028",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2029",
+     "role": "support"
+    }
+   ],
+   "source": "motorcycles-and-scooters"
+  },
+  {
+   "id": "mtsc-motorcycle-maintenance-guide",
+   "concept": "mtsc-maintenance",
+   "label": "Motorcycle Maintenance Guide",
+   "desc": "Walks through an oil change, chain adjustment and a pre-ride check.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2029",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2028",
+     "role": "checker"
+    }
+   ],
+   "source": "motorcycles-and-scooters"
+  },
+  {
+   "id": "mtsc-riding-skills-drills",
+   "concept": "mtsc-riding-skills",
+   "label": "Riding Skills Drills",
+   "desc": "Gives parking lot drills for low-speed control, braking and cornering.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2027",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2028",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2029",
+     "role": "support"
+    }
+   ],
+   "source": "motorcycles-and-scooters"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2027",
+   "name": "Rider Coach Agent",
+   "legacy_key": "motorcycles-and-scooters-rider",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2028",
+   "name": "Riding Safety Checker Agent",
+   "legacy_key": "motorcycles-and-scooters-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2029",
+   "name": "Motorcycle Mechanic Agent",
+   "legacy_key": "motorcycles-and-scooters-mechanic",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "mtsclicense": "motorcycle motorcycles license licence permit endorsement test dmv course msf training rider",
+  "mtscfirstbike": "bike bikes motorbike scooter moped engine cc seat height used cruiser sport standard beginner",
+  "mtscgear": "helmet helmets jacket gloves boots armor gear visibility",
+  "mtscmaintenance": "oil chain adjust lube slack tire tires pressure brakes battery maintenance service storage",
+  "mtscridingskills": "riding ride cornering braking traffic lane group counter steering"
+ },
+ "sources": [
+  "motorcycles-and-scooters"
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "rockhounding-fossils-and-gem-hunting",
+ "topic": {
+  "id": "rockhounding-fossils-and-gem-hunting",
+  "label": "Rockhounding, Fossils and Gem Hunting",
+  "desc": "Collecting rocks for fun: where to hunt agates, geodes and gems, finding fossils, identifying what you found, and polishing stones in a tumbler."
+ },
+ "concepts": [
+  [
+   "rfgh-rockhounding",
+   "Rockhounding Trips",
+   "rockhounding-fossils-and-gem-hunting",
+   "Where to hunt agates, jasper, quartz and geodes, collecting on public land, fee digs and gem mines, and the tools to bring.",
+   [
+    "rockhound",
+    "rockhounding",
+    "agate",
+    "agates",
+    "jasper",
+    "quartz",
+    "geode",
+    "geodes",
+    "gem",
+    "gems",
+    "mine",
+    "dig",
+    "rocks",
+    "chisel",
+    "beach",
+    "beaches",
+    "sea",
+    "glass",
+    "beachcombing",
+    "collecting"
+   ]
+  ],
+  [
+   "rfgh-fossils",
+   "Fossil Hunting",
+   "rockhounding-fossils-and-gem-hunting",
+   "Looking for shark teeth, trilobites and ammonites on beaches, creeks and road cuts, which finds you may keep, and cleaning them.",
+   [
+    "fossil",
+    "fossils",
+    "shark",
+    "trilobite",
+    "trilobites",
+    "ammonite",
+    "dinosaur",
+    "creek",
+    "cuts"
+   ]
+  ],
+  [
+   "rfgh-identification",
+   "Identifying Rocks, Minerals and Gems",
+   "rockhounding-fossils-and-gem-hunting",
+   "Telling what a found rock is with streak and hardness tests, spotting a geode, agate or meteorite, and polishing stones in a rock tumbler.",
+   [
+    "identify",
+    "mineral",
+    "minerals",
+    "hardness",
+    "streak",
+    "meteorite",
+    "tumbler",
+    "tumbling",
+    "polish",
+    "crystal",
+    "crystals",
+    "geode",
+    "rock"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "rfgh-rockhounding-trip-planner",
+   "rfgh-rockhounding",
+   "Rockhounding Trip Planner",
+   "Finds places to hunt agates, geodes and gems, and the collecting rules on public land and fee digs.",
+   "procedural",
+   [
+    [
+     "rockhounding-fossils-and-gem-hunting-hound",
+     "primary"
+    ],
+    [
+     "rockhounding-fossils-and-gem-hunting-checker",
+     "checker"
+    ],
+    [
+     "rockhounding-fossils-and-gem-hunting-identifier",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "rfgh-fossil-hunting-guide",
+   "rfgh-fossils",
+   "Fossil Hunting Guide",
+   "Where to look for shark teeth, trilobites and other fossils, and which finds you may keep.",
+   "procedural",
+   [
+    [
+     "rockhounding-fossils-and-gem-hunting-hound",
+     "primary"
+    ],
+    [
+     "rockhounding-fossils-and-gem-hunting-checker",
+     "checker"
+    ],
+    [
+     "rockhounding-fossils-and-gem-hunting-identifier",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "rfgh-rock-identifier",
+   "rfgh-identification",
+   "Rock and Mineral Identifier",
+   "Narrows down what a found rock is with simple streak, hardness and look tests, from geodes to meteorites.",
+   "semantic",
+   [
+    [
+     "rockhounding-fossils-and-gem-hunting-identifier",
+     "primary"
+    ],
+    [
+     "rockhounding-fossils-and-gem-hunting-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "rfgh-rock-tumbler-guide",
+   "rfgh-identification",
+   "Rock Tumbler Guide",
+   "Runs a rock tumbler through its grits to polish agates and other stones.",
+   "procedural",
+   [
+    [
+     "rockhounding-fossils-and-gem-hunting-identifier",
+     "primary"
+    ],
+    [
+     "rockhounding-fossils-and-gem-hunting-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "rockhounding-fossils-and-gem-hunting-hound": "Rockhound Agent",
+  "rockhounding-fossils-and-gem-hunting-checker": "Collecting Rules Checker Agent",
+  "rockhounding-fossils-and-gem-hunting-identifier": "Rock and Fossil Identifier Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "rfghrockhounding": "rockhound rockhounding agate agates jasper quartz geode geodes gem gems mine dig rocks chisel beach beaches sea glass beachcombing collecting",
+  "rfghfossils": "fossil fossils shark trilobite trilobites ammonite dinosaur creek cuts",
+  "rfghidentification": "identify mineral minerals hardness streak meteorite tumbler tumbling polish crystal crystals geode rock"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-009, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "j11",
+   "j12"
+  ],
+  "broadened": true,
+  "proposed_domain": "earth-environment-place",
+  "alternative_domain": "sports-games-recreation",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Collecting rules differ on public, private and park land; check them, and ask the owner, before you dig or keep anything."
+ }
+}

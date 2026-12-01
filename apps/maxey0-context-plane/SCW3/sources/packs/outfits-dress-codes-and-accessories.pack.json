@@ -1,0 +1,209 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "outfits-dress-codes-and-accessories",
+ "topic": {
+  "id": "outfits-dress-codes-and-accessories",
+  "label": "Outfits, Dress Codes and Accessories",
+  "desc": "What to wear and how to put it together: dress codes from casual to black tie, outfits for job interviews, weddings and events, and picking shoes, accessories, jewelry and watches."
+ },
+ "concepts": [
+  [
+   "odca-dress-codes",
+   "Dress Codes and Event Outfits",
+   "outfits-dress-codes-and-accessories",
+   "Decoding a dress code such as black tie, black tie optional, cocktail, semi-formal or business casual, and what to wear as a wedding guest or to a gala, funeral or party.",
+   [
+    "wear",
+    "wearing",
+    "outfit",
+    "outfits",
+    "dress",
+    "code",
+    "codes",
+    "black",
+    "tie",
+    "optional",
+    "cocktail",
+    "formal",
+    "semi",
+    "guest",
+    "gala",
+    "suit",
+    "attire",
+    "man",
+    "woman",
+    "wedding",
+    "summer"
+   ]
+  ],
+  [
+   "odca-interview",
+   "Interview Outfits",
+   "outfits-dress-codes-and-accessories",
+   "What to wear to a job interview, a first week at a new job or a client meeting, from a tech startup to a law firm.",
+   [
+    "interview",
+    "wear",
+    "outfit",
+    "startup",
+    "tech",
+    "impression",
+    "professional",
+    "client"
+   ]
+  ],
+  [
+   "odca-accessories",
+   "Shoes, Accessories, Jewelry and Watches",
+   "outfits-dress-codes-and-accessories",
+   "Picking shoes, belts, bags, ties and jewelry, choosing a watch, and matching metals and colors to an outfit.",
+   [
+    "shoes",
+    "belt",
+    "bags",
+    "accessories",
+    "accessory",
+    "jewelry",
+    "necklace",
+    "earrings",
+    "watch",
+    "watches",
+    "metals",
+    "gold",
+    "silver",
+    "colors",
+    "matching"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "odca-dress-code-decoder",
+   "odca-dress-codes",
+   "Dress Code Decoder",
+   "Explains what a dress code on an invitation means, for men and women, with outfit examples.",
+   "semantic",
+   [
+    [
+     "outfits-dress-codes-and-accessories-checker",
+     "primary"
+    ],
+    [
+     "outfits-dress-codes-and-accessories-stylist",
+     "checker"
+    ],
+    [
+     "outfits-dress-codes-and-accessories-accessories",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "odca-event-outfit-picker",
+   "odca-dress-codes",
+   "Event Outfit Picker",
+   "Puts together an outfit to wear as a wedding guest or to a gala, funeral or party, from the dress code and the season, summer or winter.",
+   "procedural",
+   [
+    [
+     "outfits-dress-codes-and-accessories-stylist",
+     "primary"
+    ],
+    [
+     "outfits-dress-codes-and-accessories-checker",
+     "checker"
+    ],
+    [
+     "outfits-dress-codes-and-accessories-accessories",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "odca-interview-outfit-planner",
+   "odca-interview",
+   "Interview Outfit Planner",
+   "Picks what to wear to an interview so it fits the company and the role, and what to avoid.",
+   "procedural",
+   [
+    [
+     "outfits-dress-codes-and-accessories-stylist",
+     "primary"
+    ],
+    [
+     "outfits-dress-codes-and-accessories-checker",
+     "checker"
+    ],
+    [
+     "outfits-dress-codes-and-accessories-accessories",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "odca-accessory-matcher",
+   "odca-accessories",
+   "Accessory Matcher",
+   "Matches shoes, a belt, a bag and jewelry to an outfit and an occasion.",
+   "semantic",
+   [
+    [
+     "outfits-dress-codes-and-accessories-accessories",
+     "primary"
+    ],
+    [
+     "outfits-dress-codes-and-accessories-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "odca-watch-buying-guide",
+   "odca-accessories",
+   "Watch Buying Guide",
+   "Compares watch styles, movements and price ranges for a first good watch.",
+   "semantic",
+   [
+    [
+     "outfits-dress-codes-and-accessories-accessories",
+     "primary"
+    ],
+    [
+     "outfits-dress-codes-and-accessories-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "outfits-dress-codes-and-accessories-stylist": "Personal Stylist Agent",
+  "outfits-dress-codes-and-accessories-checker": "Dress Code Checker Agent",
+  "outfits-dress-codes-and-accessories-accessories": "Accessories and Jewelry Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "odcadresscodes": "wear wearing outfit outfits dress code codes black tie optional cocktail formal semi guest gala suit attire man woman wedding summer",
+  "odcainterview": "interview wear outfit startup tech impression professional client",
+  "odcaaccessories": "shoes belt bags accessories accessory jewelry necklace earrings watch watches metals gold silver colors matching"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-008, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "a10",
+   "w25"
+  ],
+  "broadened": false,
+  "proposed_domain": "home-food-living",
+  "alternative_domain": "humanities-arts",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Dress codes vary by place and culture. When an invitation is unclear, ask the host."
+ }
+}

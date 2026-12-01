@@ -1,0 +1,238 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "dental-vision-and-hearing-care",
+ "topic": {
+  "id": "dental-vision-and-hearing-care",
+  "label": "Dental, Vision and Hearing Care",
+  "desc": "Everyday care for teeth, eyes and ears: toothbrushes and flossing, reading a glasses prescription and choosing frames, and hearing aids."
+ },
+ "concepts": [
+  [
+   "dvhc-teeth-gums",
+   "Brushing, Flossing and Gum Care",
+   "dental-vision-and-hearing-care",
+   "Choosing an electric or manual toothbrush, flossing and water flossers, bleeding gums, sensitive teeth, whitening, and when to see a dentist.",
+   [
+    "tooth",
+    "teeth",
+    "toothbrush",
+    "toothpaste",
+    "electric",
+    "brush",
+    "brushing",
+    "floss",
+    "flossing",
+    "flosser",
+    "gum",
+    "gums",
+    "bleeding",
+    "dentist",
+    "dental",
+    "cavity",
+    "cavities",
+    "sensitive",
+    "whitening"
+   ]
+  ],
+  [
+   "dvhc-glasses-eyes",
+   "Glasses, Contacts and Eye Exams",
+   "dental-vision-and-hearing-care",
+   "Reading an eyeglass prescription, picking frames for your face, lenses and coatings, contact lenses, and how often to get an eye exam.",
+   [
+    "glasses",
+    "eyeglass",
+    "eyeglasses",
+    "frames",
+    "frame",
+    "lenses",
+    "lens",
+    "prescription",
+    "sphere",
+    "cylinder",
+    "axis",
+    "contacts",
+    "eye",
+    "eyes",
+    "exam",
+    "optometrist",
+    "vision",
+    "progressive",
+    "bifocal"
+   ]
+  ],
+  [
+   "dvhc-hearing",
+   "Hearing Aids and Hearing Loss",
+   "dental-vision-and-hearing-care",
+   "Hearing tests, over-the-counter and prescription hearing aids, whistling or feedback, cleaning and batteries, ringing in the ears, and protecting your hearing.",
+   [
+    "hearing",
+    "aid",
+    "aids",
+    "hear",
+    "loss",
+    "audiologist",
+    "ear",
+    "ears",
+    "whistling",
+    "feedback",
+    "ringing",
+    "tinnitus",
+    "earplugs",
+    "loud"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "dvhc-toothbrush-floss-picker",
+   "dvhc-teeth-gums",
+   "Toothbrush and Floss Picker",
+   "Compares electric and manual toothbrushes, floss and water flossers, and shows how to floss well.",
+   "semantic",
+   [
+    [
+     "dental-vision-and-hearing-care-guide",
+     "primary"
+    ],
+    [
+     "dental-vision-and-hearing-care-checker",
+     "checker"
+    ],
+    [
+     "dental-vision-and-hearing-care-hearing",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "dvhc-dental-treatment-explainer",
+   "dvhc-teeth-gums",
+   "Dental Treatment and Cost Explainer",
+   "Explains a dentist's treatment plan, such as fillings, crowns or a root canal, and what dental insurance usually covers.",
+   "semantic",
+   [
+    [
+     "dental-vision-and-hearing-care-checker",
+     "primary"
+    ],
+    [
+     "dental-vision-and-hearing-care-guide",
+     "checker"
+    ],
+    [
+     "dental-vision-and-hearing-care-hearing",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "dvhc-eyeglass-prescription-reader",
+   "dvhc-glasses-eyes",
+   "Eyeglass Prescription Reader",
+   "Explains each number on an eyeglass or contact lens prescription.",
+   "semantic",
+   [
+    [
+     "dental-vision-and-hearing-care-guide",
+     "primary"
+    ],
+    [
+     "dental-vision-and-hearing-care-checker",
+     "checker"
+    ],
+    [
+     "dental-vision-and-hearing-care-hearing",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "dvhc-glasses-frame-picker",
+   "dvhc-glasses-eyes",
+   "Glasses Frame Picker",
+   "Suggests frame shapes and sizes for your face and prescription, and which lens coatings are worth it.",
+   "semantic",
+   [
+    [
+     "dental-vision-and-hearing-care-guide",
+     "primary"
+    ],
+    [
+     "dental-vision-and-hearing-care-checker",
+     "checker"
+    ],
+    [
+     "dental-vision-and-hearing-care-hearing",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "dvhc-hearing-aid-troubleshooter",
+   "dvhc-hearing",
+   "Hearing Aid Troubleshooter",
+   "Fixes common hearing aid problems such as whistling, weak sound or dead batteries, and says when to see an audiologist.",
+   "procedural",
+   [
+    [
+     "dental-vision-and-hearing-care-hearing",
+     "primary"
+    ],
+    [
+     "dental-vision-and-hearing-care-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "dvhc-hearing-aid-chooser",
+   "dvhc-hearing",
+   "Hearing Aid Chooser",
+   "Compares over-the-counter and prescription hearing aids by hearing loss, features and cost.",
+   "semantic",
+   [
+    [
+     "dental-vision-and-hearing-care-hearing",
+     "primary"
+    ],
+    [
+     "dental-vision-and-hearing-care-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "dental-vision-and-hearing-care-guide": "Dental and Eye Care Guide Agent",
+  "dental-vision-and-hearing-care-checker": "See-a-Professional Checker Agent",
+  "dental-vision-and-hearing-care-hearing": "Hearing Care Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "dvhcteethgums": "tooth teeth toothbrush toothpaste electric brush brushing floss flossing flosser gum gums bleeding dentist dental cavity cavities sensitive whitening",
+  "dvhcglasseseyes": "glasses eyeglass eyeglasses frames frame lenses lens prescription sphere cylinder axis contacts eye eyes exam optometrist vision progressive bifocal",
+  "dvhchearing": "hearing aid aids hear loss audiologist ear ears whistling feedback ringing tinnitus earplugs loud"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-006, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "v34",
+   "v43"
+  ],
+  "broadened": false,
+  "proposed_domain": "life-health-mind",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Not medical advice. Pain, swelling, sudden vision changes or sudden hearing loss need a dentist, eye doctor or audiologist right away."
+ }
+}

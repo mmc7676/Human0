@@ -1998,6 +1998,7 @@
    "key": "Maxey145",
    "name": "OTel Collector Agent",
    "mcp": [
+    "63125588-06e1-4567-8130-f5a26ed1d20f",
     "session:memory"
    ]
   },
@@ -2014,7 +2015,9 @@
   {
    "key": "Maxey160",
    "name": "OTel Module Agent",
-   "mcp": []
+   "mcp": [
+    "63125588-06e1-4567-8130-f5a26ed1d20f"
+   ]
   },
   {
    "key": "Maxey164",
@@ -2111,7 +2114,9 @@
    "name": "Promotion Policy Agent",
    "mcp": [
     "3119bc71-0dfd-48f8-a764-c2fca895325c",
+    "63125588-06e1-4567-8130-f5a26ed1d20f",
     "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
+    "a12a9e90-4b84-4dcc-a2c3-146f91e46f25",
     "d683d022-090c-4f0c-ad5e-77c5f4be5df8",
     "session:memory"
    ]
@@ -2140,7 +2145,8 @@
    "name": "Seed Agent Graph Agent",
    "mcp": [
     "3119bc71-0dfd-48f8-a764-c2fca895325c",
-    "78db989f-19e7-4ff3-8b66-5b5abf5208b2"
+    "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
+    "a12a9e90-4b84-4dcc-a2c3-146f91e46f25"
    ]
   },
   {
@@ -2162,6 +2168,7 @@
    "key": "Maxey52",
    "name": "Cost Guard",
    "mcp": [
+    "1e23b148-2355-4ead-95e9-9b9b359985f7",
     "254e954c-da06-44e1-8f83-e0c599a1a495",
     "a6a88aa0-b038-43ba-ac83-912f459bf576",
     "d683d022-090c-4f0c-ad5e-77c5f4be5df8",
@@ -2188,6 +2195,7 @@
     "254e954c-da06-44e1-8f83-e0c599a1a495",
     "3119bc71-0dfd-48f8-a764-c2fca895325c",
     "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
+    "a12a9e90-4b84-4dcc-a2c3-146f91e46f25",
     "b9049585-f39b-45e8-8626-6ca78d9d7d22",
     "d0585e82-4190-4588-ab31-b1afd254cf0f",
     "d683d022-090c-4f0c-ad5e-77c5f4be5df8"
@@ -2197,15 +2205,14 @@
    "key": "Maxey74",
    "name": "Debugger Agent",
    "mcp": [
+    "63125588-06e1-4567-8130-f5a26ed1d20f",
     "session:memory"
    ]
   },
   {
    "key": "Maxey79",
    "name": "DR Coordinator",
-   "mcp": [
-    "1e23b148-2355-4ead-95e9-9b9b359985f7"
-   ]
+   "mcp": []
   },
   {
    "key": "Maxey795",
@@ -2317,6 +2324,23 @@
    ]
   },
   {
+   "uuid": "63125588-06e1-4567-8130-f5a26ed1d20f",
+   "name": "Honeycomb",
+   "desc": "Query and explore observability data and SLOs",
+   "tools": [
+    "get_dataset",
+    "get_slos",
+    "get_trace",
+    "get_query_history"
+   ],
+   "state": "registry",
+   "source": "Maxey0 base graph MCP table",
+   "id": "63125588-06e1-4567-8130-f5a26ed1d20f",
+   "origins": [
+    "maxey0_base"
+   ]
+  },
+  {
    "uuid": "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
    "name": "DevRev",
    "desc": "Search and update your company's knowledge graph",
@@ -2330,6 +2354,23 @@
    "state": "registry",
    "source": "Maxey0 base graph MCP table",
    "id": "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
+   "origins": [
+    "maxey0_base"
+   ]
+  },
+  {
+   "uuid": "a12a9e90-4b84-4dcc-a2c3-146f91e46f25",
+   "name": "JupiterOne",
+   "desc": "Ask questions about your JupiterOne agentic security and it asset graph and manage alerts, rules, and dashboards",
+   "tools": [
+    "execute-j1ql-query",
+    "get-active-alerts",
+    "create-dashboard",
+    "evaluate-rule"
+   ],
+   "state": "registry",
+   "source": "Maxey0 base graph MCP table",
+   "id": "a12a9e90-4b84-4dcc-a2c3-146f91e46f25",
    "origins": [
     "maxey0_base"
    ]
@@ -2491,21 +2532,21 @@
    "agent": "Maxey00",
    "mcp": "1e23b148-2355-4ead-95e9-9b9b359985f7",
    "topic": null,
-   "score": 0.1077,
+   "score": 0.1066,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey00",
    "mcp": "254e954c-da06-44e1-8f83-e0c599a1a495",
    "topic": null,
-   "score": 0.1619,
+   "score": 0.1363,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey00",
    "mcp": "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
    "topic": "maxey0-context-architecture",
-   "score": 0.1644,
+   "score": 0.163,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey27",
@@ -2529,14 +2570,14 @@
    "agent": "Maxey10",
    "mcp": "d0585e82-4190-4588-ab31-b1afd254cf0f",
    "topic": null,
-   "score": 0.1019,
+   "score": 0.109,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey109",
    "mcp": "1e23b148-2355-4ead-95e9-9b9b359985f7",
    "topic": "maxey0-context-architecture",
-   "score": 0.1077,
+   "score": 0.1066,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey00",
@@ -2548,7 +2589,7 @@
    "agent": "Maxey109",
    "mcp": "254e954c-da06-44e1-8f83-e0c599a1a495",
    "topic": "maxey0-context-architecture",
-   "score": 0.1619,
+   "score": 0.1363,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey00",
@@ -2560,35 +2601,49 @@
    "agent": "Maxey109",
    "mcp": "session:memory",
    "topic": null,
-   "score": 0.2453,
+   "score": 0.2466,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey11",
    "mcp": "d683d022-090c-4f0c-ad5e-77c5f4be5df8",
    "topic": null,
-   "score": 0.218,
+   "score": 0.2197,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey13",
    "mcp": "d7e0c27c-a722-420a-ae2c-e4fb16ea853e",
    "topic": null,
-   "score": 0.1488,
+   "score": 0.1458,
+   "basis": "derived:tfidf-cosine"
+  },
+  {
+   "agent": "Maxey145",
+   "mcp": "63125588-06e1-4567-8130-f5a26ed1d20f",
+   "topic": null,
+   "score": 0.1008,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey145",
    "mcp": "session:memory",
    "topic": null,
-   "score": 0.2413,
+   "score": 0.2426,
+   "basis": "derived:tfidf-cosine"
+  },
+  {
+   "agent": "Maxey160",
+   "mcp": "63125588-06e1-4567-8130-f5a26ed1d20f",
+   "topic": null,
+   "score": 0.1009,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey17",
    "mcp": "1e23b148-2355-4ead-95e9-9b9b359985f7",
    "topic": "maxey0-context-architecture",
-   "score": 0.1077,
+   "score": 0.1066,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey00",
@@ -2600,7 +2655,7 @@
    "agent": "Maxey17",
    "mcp": "254e954c-da06-44e1-8f83-e0c599a1a495",
    "topic": "maxey0-context-architecture",
-   "score": 0.1619,
+   "score": 0.1363,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey00",
@@ -2612,35 +2667,35 @@
    "agent": "Maxey180",
    "mcp": "a6a88aa0-b038-43ba-ac83-912f459bf576",
    "topic": null,
-   "score": 0.1065,
+   "score": 0.1124,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey180",
    "mcp": "session:Maxey0",
    "topic": null,
-   "score": 0.2814,
+   "score": 0.28,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey27",
    "mcp": "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
    "topic": null,
-   "score": 0.1644,
+   "score": 0.163,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey30",
    "mcp": "b9049585-f39b-45e8-8626-6ca78d9d7d22",
    "topic": null,
-   "score": 0.1427,
+   "score": 0.1522,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey307",
    "mcp": "3119bc71-0dfd-48f8-a764-c2fca895325c",
    "topic": "maxey0-context-architecture",
-   "score": 0.2691,
+   "score": 0.2732,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey394",
@@ -2650,9 +2705,21 @@
   },
   {
    "agent": "Maxey307",
+   "mcp": "63125588-06e1-4567-8130-f5a26ed1d20f",
+   "topic": "maxey0-context-architecture",
+   "score": 0.1008,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey145",
+    "skill": "memory-access-telemetry"
+   },
+   "source_topic": "maxey0"
+  },
+  {
+   "agent": "Maxey307",
    "mcp": "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
    "topic": "maxey0-context-architecture",
-   "score": 0.1644,
+   "score": 0.163,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey27",
@@ -2662,16 +2729,28 @@
   },
   {
    "agent": "Maxey307",
+   "mcp": "a12a9e90-4b84-4dcc-a2c3-146f91e46f25",
+   "topic": "maxey0-context-architecture",
+   "score": 0.1006,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey394",
+    "skill": "semantic-memory-engineering"
+   },
+   "source_topic": "maxey0"
+  },
+  {
+   "agent": "Maxey307",
    "mcp": "d683d022-090c-4f0c-ad5e-77c5f4be5df8",
    "topic": null,
-   "score": 0.219,
+   "score": 0.2214,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey307",
    "mcp": "session:memory",
    "topic": "maxey0-context-architecture",
-   "score": 0.2413,
+   "score": 0.2426,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey145",
@@ -2683,14 +2762,14 @@
    "agent": "Maxey364",
    "mcp": "a6a88aa0-b038-43ba-ac83-912f459bf576",
    "topic": null,
-   "score": 0.11,
+   "score": 0.1152,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey364",
    "mcp": "d0585e82-4190-4588-ab31-b1afd254cf0f",
    "topic": "maxey0-context-architecture",
-   "score": 0.1019,
+   "score": 0.109,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey10",
@@ -2702,35 +2781,49 @@
    "agent": "Maxey364",
    "mcp": "session:Maxey0",
    "topic": null,
-   "score": 0.2907,
+   "score": 0.2871,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey394",
    "mcp": "3119bc71-0dfd-48f8-a764-c2fca895325c",
    "topic": null,
-   "score": 0.2691,
+   "score": 0.2732,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey394",
    "mcp": "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
    "topic": null,
-   "score": 0.1618,
+   "score": 0.1657,
+   "basis": "derived:tfidf-cosine"
+  },
+  {
+   "agent": "Maxey394",
+   "mcp": "a12a9e90-4b84-4dcc-a2c3-146f91e46f25",
+   "topic": null,
+   "score": 0.1006,
+   "basis": "derived:tfidf-cosine"
+  },
+  {
+   "agent": "Maxey52",
+   "mcp": "1e23b148-2355-4ead-95e9-9b9b359985f7",
+   "topic": null,
+   "score": 0.1061,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey52",
    "mcp": "254e954c-da06-44e1-8f83-e0c599a1a495",
    "topic": null,
-   "score": 0.1616,
+   "score": 0.137,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey52",
    "mcp": "a6a88aa0-b038-43ba-ac83-912f459bf576",
    "topic": "maxey0-context-architecture",
-   "score": 0.1065,
+   "score": 0.1124,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey180",
@@ -2742,7 +2835,7 @@
    "agent": "Maxey52",
    "mcp": "d683d022-090c-4f0c-ad5e-77c5f4be5df8",
    "topic": "maxey0-context-architecture",
-   "score": 0.218,
+   "score": 0.2197,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey11",
@@ -2754,7 +2847,7 @@
    "agent": "Maxey52",
    "mcp": "session:Maxey0",
    "topic": "maxey0-context-architecture",
-   "score": 0.2814,
+   "score": 0.28,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey180",
@@ -2766,14 +2859,14 @@
    "agent": "Maxey54",
    "mcp": "c703ddc2-743d-4677-b37e-4f58476c6a60",
    "topic": null,
-   "score": 0.1579,
+   "score": 0.1537,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey71",
    "mcp": "1e23b148-2355-4ead-95e9-9b9b359985f7",
    "topic": "maxey0-context-architecture",
-   "score": 0.1077,
+   "score": 0.1066,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey00",
@@ -2785,7 +2878,7 @@
    "agent": "Maxey71",
    "mcp": "254e954c-da06-44e1-8f83-e0c599a1a495",
    "topic": "maxey0-context-architecture",
-   "score": 0.1619,
+   "score": 0.1363,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey00",
@@ -2797,14 +2890,14 @@
    "agent": "Maxey71",
    "mcp": "3119bc71-0dfd-48f8-a764-c2fca895325c",
    "topic": null,
-   "score": 0.2861,
+   "score": 0.2887,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey71",
    "mcp": "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
    "topic": "maxey0-context-architecture",
-   "score": 0.1644,
+   "score": 0.163,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey27",
@@ -2814,23 +2907,35 @@
   },
   {
    "agent": "Maxey71",
+   "mcp": "a12a9e90-4b84-4dcc-a2c3-146f91e46f25",
+   "topic": "maxey0-context-architecture",
+   "score": 0.1006,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey394",
+    "skill": "knowledge-graph-engineering"
+   },
+   "source_topic": "maxey0"
+  },
+  {
+   "agent": "Maxey71",
    "mcp": "b9049585-f39b-45e8-8626-6ca78d9d7d22",
    "topic": null,
-   "score": 0.1511,
+   "score": 0.1607,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey71",
    "mcp": "d0585e82-4190-4588-ab31-b1afd254cf0f",
    "topic": null,
-   "score": 0.1182,
+   "score": 0.1264,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey71",
    "mcp": "d683d022-090c-4f0c-ad5e-77c5f4be5df8",
    "topic": "maxey0-context-architecture",
-   "score": 0.218,
+   "score": 0.2197,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey11",
@@ -2840,9 +2945,9 @@
   },
   {
    "agent": "Maxey74",
-   "mcp": "session:memory",
+   "mcp": "63125588-06e1-4567-8130-f5a26ed1d20f",
    "topic": "maxey0-context-architecture",
-   "score": 0.2413,
+   "score": 0.1008,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey145",
@@ -2851,11 +2956,16 @@
    "source_topic": "maxey0"
   },
   {
-   "agent": "Maxey79",
-   "mcp": "1e23b148-2355-4ead-95e9-9b9b359985f7",
-   "topic": null,
-   "score": 0.107,
-   "basis": "derived:tfidf-cosine"
+   "agent": "Maxey74",
+   "mcp": "session:memory",
+   "topic": "maxey0-context-architecture",
+   "score": 0.2426,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey145",
+    "skill": "ai-observability"
+   },
+   "source_topic": "maxey0"
   },
   {
    "agent": "Maxey8",
@@ -2873,7 +2983,7 @@
    "agent": "Maxey88",
    "mcp": "1e23b148-2355-4ead-95e9-9b9b359985f7",
    "topic": "maxey0-context-architecture",
-   "score": 0.1077,
+   "score": 0.1066,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey00",
@@ -2885,7 +2995,7 @@
    "agent": "Maxey88",
    "mcp": "254e954c-da06-44e1-8f83-e0c599a1a495",
    "topic": "maxey0-context-architecture",
-   "score": 0.1619,
+   "score": 0.1363,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey00",
@@ -2897,7 +3007,7 @@
    "agent": "Maxey88",
    "mcp": "c703ddc2-743d-4677-b37e-4f58476c6a60",
    "topic": "maxey0-context-architecture",
-   "score": 0.1579,
+   "score": 0.1537,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey54",
@@ -2909,7 +3019,7 @@
    "agent": "Maxey88",
    "mcp": "d683d022-090c-4f0c-ad5e-77c5f4be5df8",
    "topic": "maxey0-context-architecture",
-   "score": 0.219,
+   "score": 0.2214,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey307",
@@ -2921,7 +3031,7 @@
    "agent": "Maxey88",
    "mcp": "session:memory",
    "topic": "maxey0-context-architecture",
-   "score": 0.2453,
+   "score": 0.2466,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey109",
@@ -2933,7 +3043,7 @@
    "agent": "Maxey96",
    "mcp": "d7e0c27c-a722-420a-ae2c-e4fb16ea853e",
    "topic": null,
-   "score": 0.137,
+   "score": 0.1457,
    "basis": "derived:tfidf-cosine"
   }
  ],

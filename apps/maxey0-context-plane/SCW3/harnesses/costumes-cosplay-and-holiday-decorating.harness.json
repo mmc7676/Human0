@@ -1,0 +1,230 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "costumes-cosplay-and-holiday-decorating",
+  "label": "Costumes, Cosplay and Holiday Decorating",
+  "desc": "Costumes, Cosplay and Holiday Decorating: Halloween Costumes, Cosplay Builds and Pumpkins, Halloween Yards and Christmas Lights."
+ },
+ "concepts": [
+  {
+   "id": "cchd-cosplay",
+   "label": "Cosplay Builds",
+   "desc": "Building a cosplay of a character for a convention: foam armor, props, wigs, sewing pieces and getting the details right.",
+   "keywords": [
+    "cosplay",
+    "cosplayer",
+    "character",
+    "convention",
+    "con",
+    "comic",
+    "anime",
+    "foam",
+    "armor",
+    "prop",
+    "props",
+    "wig",
+    "wigs",
+    "build"
+   ],
+   "topic": "costumes-cosplay-and-holiday-decorating",
+   "source": "costumes-cosplay-and-holiday-decorating",
+   "source_topic": "costumes-cosplay-and-holiday-decorating",
+   "related": []
+  },
+  {
+   "id": "cchd-halloween-costumes",
+   "label": "Halloween Costumes",
+   "desc": "Picking and making Halloween costumes for kids, adults, couples or a whole family, homemade on a small budget or from things at home, for trick or treating or a party.",
+   "keywords": [
+    "halloween",
+    "costume",
+    "costumes",
+    "homemade",
+    "diy",
+    "make",
+    "family",
+    "group",
+    "couples",
+    "trick",
+    "treat",
+    "treating",
+    "dress",
+    "party",
+    "cheap",
+    "budget",
+    "under",
+    "dollars",
+    "superhero",
+    "kids"
+   ],
+   "topic": "costumes-cosplay-and-holiday-decorating",
+   "source": "costumes-cosplay-and-holiday-decorating",
+   "source_topic": "costumes-cosplay-and-holiday-decorating",
+   "related": []
+  },
+  {
+   "id": "cchd-holiday-decorating",
+   "label": "Pumpkins, Halloween Yards and Christmas Lights",
+   "desc": "Carving pumpkins, decorating a Halloween yard, hanging Christmas lights on a house, and decorating a tree and the home for the holidays.",
+   "keywords": [
+    "pumpkin",
+    "pumpkins",
+    "carving",
+    "carve",
+    "yard",
+    "spooky",
+    "decorations",
+    "decorate",
+    "decorating",
+    "christmas",
+    "lights",
+    "tree",
+    "ornaments",
+    "wreath",
+    "porch",
+    "inflatables"
+   ],
+   "topic": "costumes-cosplay-and-holiday-decorating",
+   "source": "costumes-cosplay-and-holiday-decorating",
+   "source_topic": "costumes-cosplay-and-holiday-decorating",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cchd-cosplay-build-planner",
+   "concept": "cchd-cosplay",
+   "label": "Cosplay Build Planner",
+   "desc": "Breaks a character cosplay into pieces, materials and a schedule before the convention.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1879",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1880",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1881",
+     "role": "support"
+    }
+   ],
+   "source": "costumes-cosplay-and-holiday-decorating"
+  },
+  {
+   "id": "cchd-costume-idea-picker",
+   "concept": "cchd-halloween-costumes",
+   "label": "Costume Idea Picker",
+   "desc": "Suggests Halloween costume ideas for a person, couple or family by age, theme and budget.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1879",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1880",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1881",
+     "role": "support"
+    }
+   ],
+   "source": "costumes-cosplay-and-holiday-decorating"
+  },
+  {
+   "id": "cchd-diy-costume-planner",
+   "concept": "cchd-halloween-costumes",
+   "label": "DIY Costume Planner",
+   "desc": "Plans a homemade costume from clothes and craft supplies you have, with a cost and a step-by-step make list.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1879",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1880",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1881",
+     "role": "support"
+    }
+   ],
+   "source": "costumes-cosplay-and-holiday-decorating"
+  },
+  {
+   "id": "cchd-holiday-lights-planner",
+   "concept": "cchd-holiday-decorating",
+   "label": "Holiday Lights Planner",
+   "desc": "Plans Christmas lights on a house: how many strands, outlets and timers, and how to hang them safely.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1881",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1880",
+     "role": "checker"
+    }
+   ],
+   "source": "costumes-cosplay-and-holiday-decorating"
+  },
+  {
+   "id": "cchd-pumpkin-carving-guide",
+   "concept": "cchd-holiday-decorating",
+   "label": "Pumpkin Carving Guide",
+   "desc": "Explains picking, carving and keeping a pumpkin, with patterns from easy to hard.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1881",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1880",
+     "role": "checker"
+    }
+   ],
+   "source": "costumes-cosplay-and-holiday-decorating"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1879",
+   "name": "Costume Maker Agent",
+   "legacy_key": "costumes-cosplay-and-holiday-decorating-maker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1880",
+   "name": "Budget and Safety Checker Agent",
+   "legacy_key": "costumes-cosplay-and-holiday-decorating-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1881",
+   "name": "Holiday Decorating Agent",
+   "legacy_key": "costumes-cosplay-and-holiday-decorating-decorator",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "cchdhalloweencostumes": "halloween costume costumes homemade diy make family group couples trick treat treating dress party cheap budget under dollars superhero kids",
+  "cchdcosplay": "cosplay cosplayer character convention con comic anime foam armor prop props wig wigs build",
+  "cchdholidaydecorating": "pumpkin pumpkins carving carve yard spooky decorations decorate decorating christmas lights tree ornaments wreath porch inflatables"
+ },
+ "sources": [
+  "costumes-cosplay-and-holiday-decorating"
+ ]
+}

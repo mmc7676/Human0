@@ -1,0 +1,217 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "rc-cars-kites-and-hobby-planes",
+  "label": "RC Cars, Kites and Hobby Planes",
+  "desc": "RC Cars, Kites and Hobby Planes: RC Cars and Crawlers, Kite Flying and RC Planes and Foam Gliders."
+ },
+ "concepts": [
+  {
+   "id": "rckp-kites",
+   "label": "Kite Flying",
+   "desc": "Single-line, stunt and power kites, launching in light wind, flying at a beach or park, and line safety.",
+   "keywords": [
+    "kite",
+    "kites",
+    "stunt",
+    "breeze",
+    "wind",
+    "launch",
+    "flying",
+    "fly"
+   ],
+   "topic": "rc-cars-kites-and-hobby-planes",
+   "source": "rc-cars-kites-and-hobby-planes",
+   "source_topic": "rc-cars-kites-and-hobby-planes",
+   "related": []
+  },
+  {
+   "id": "rckp-rc-cars",
+   "label": "RC Cars and Crawlers",
+   "desc": "A first RC car for a kid: ready-to-run or kits, brushed or brushless motors, scale, crawlers and bashers, and LiPo batteries.",
+   "keywords": [
+    "rc",
+    "crawler",
+    "crawlers",
+    "basher",
+    "brushless",
+    "lipo",
+    "rtr",
+    "scale",
+    "remote",
+    "car",
+    "cars",
+    "truck",
+    "trucks",
+    "servo",
+    "steering",
+    "repair",
+    "fix"
+   ],
+   "topic": "rc-cars-kites-and-hobby-planes",
+   "source": "rc-cars-kites-and-hobby-planes",
+   "source_topic": "rc-cars-kites-and-hobby-planes",
+   "related": []
+  },
+  {
+   "id": "rckp-rc-planes",
+   "label": "RC Planes and Foam Gliders",
+   "desc": "A first RC trainer plane or foam glider, practicing on a simulator, flying fields and model aircraft clubs.",
+   "keywords": [
+    "rc",
+    "airplane",
+    "foam",
+    "trainer",
+    "simulator",
+    "club",
+    "planes"
+   ],
+   "topic": "rc-cars-kites-and-hobby-planes",
+   "source": "rc-cars-kites-and-hobby-planes",
+   "source_topic": "rc-cars-kites-and-hobby-planes",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "rckp-kite-flying-guide",
+   "concept": "rckp-kites",
+   "label": "Kite Flying Guide",
+   "desc": "Picks a kite for the wind and launches it, even in a light breeze, with tips for stunt kites.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2086",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2087",
+     "role": "checker"
+    }
+   ],
+   "source": "rc-cars-kites-and-hobby-planes"
+  },
+  {
+   "id": "rckp-rc-car-picker",
+   "concept": "rckp-rc-cars",
+   "label": "First RC Car Picker",
+   "desc": "Picks a first RC car or crawler for a kid: ready to run, speed, scale and batteries.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2088",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2087",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2086",
+     "role": "support"
+    }
+   ],
+   "source": "rc-cars-kites-and-hobby-planes"
+  },
+  {
+   "id": "rckp-rc-repair-helper",
+   "concept": "rckp-rc-cars",
+   "label": "RC Car Repair Helper",
+   "desc": "Fixes common RC car and truck problems: a steering servo, stripped gears, a dead battery or a burnt-out motor.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2088",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2087",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2086",
+     "role": "support"
+    }
+   ],
+   "source": "rc-cars-kites-and-hobby-planes"
+  },
+  {
+   "id": "rckp-rc-plane-starter",
+   "concept": "rckp-rc-planes",
+   "label": "RC Plane Starter",
+   "desc": "Picks a first RC trainer plane or foam glider, and practice on a simulator before the field.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2087",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2088",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2086",
+     "role": "support"
+    }
+   ],
+   "source": "rc-cars-kites-and-hobby-planes"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2086",
+   "name": "Kite Flying Agent",
+   "legacy_key": "rc-cars-kites-and-hobby-planes-kite",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2087",
+   "name": "Battery and Flying Safety Checker Agent",
+   "legacy_key": "rc-cars-kites-and-hobby-planes-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2088",
+   "name": "RC Hobby Agent",
+   "legacy_key": "rc-cars-kites-and-hobby-planes-hobby",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "111502a6-f2e8-45ee-bcf7-a7d325367723",
+   "name": "AccuWeather®",
+   "desc": "AccuWeather connector: hyper-local forecasts and government weather alerts.",
+   "tools": [
+    "widgets-gov-alert-map-claude",
+    "widgets-hourly-claude",
+    "widgets-daily-claude",
+    "widgets-current-claude"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "111502a6-f2e8-45ee-bcf7-a7d325367723",
+   "origins": [
+    "emergency-preparedness-and-disaster-readiness",
+    "fishing-boating-and-water-sports",
+    "lawn-pool-and-pest-control",
+    "rc-cars-kites-and-hobby-planes"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "111502a6-f2e8-45ee-bcf7-a7d325367723"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "rckprccars": "rc crawler crawlers basher brushless lipo rtr scale remote car cars truck trucks servo steering repair fix",
+  "rckpkites": "kite kites stunt breeze wind launch flying fly",
+  "rckprcplanes": "rc airplane foam trainer simulator club planes"
+ },
+ "sources": [
+  "rc-cars-kites-and-hobby-planes"
+ ]
+}

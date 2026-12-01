@@ -1,0 +1,208 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "meditation-and-mindfulness",
+ "topic": {
+  "id": "meditation-and-mindfulness",
+  "label": "Meditation and Mindfulness",
+  "desc": "Learning to meditate and keep at it, simple breathing exercises to calm down, and quieting racing thoughts at bedtime."
+ },
+ "concepts": [
+  [
+   "medm-meditation-basics",
+   "Learning to Meditate",
+   "meditation-and-mindfulness",
+   "Starting a meditation practice as a beginner: sitting, focusing on the breath, what to do with a wandering mind, guided meditations and apps, and building a daily habit.",
+   [
+    "meditate",
+    "meditation",
+    "meditating",
+    "mindfulness",
+    "mindful",
+    "beginner",
+    "guided",
+    "breath",
+    "focus",
+    "wandering",
+    "mind",
+    "sit",
+    "sitting",
+    "daily",
+    "habit",
+    "ten",
+    "minute",
+    "minutes",
+    "stick"
+   ]
+  ],
+  [
+   "medm-breathing",
+   "Breathing Exercises to Calm Down",
+   "meditation-and-mindfulness",
+   "Simple breathing exercises such as box breathing to calm yourself before a meeting, a test or a hard conversation.",
+   [
+    "breathing",
+    "breathe",
+    "box",
+    "exercise",
+    "exercises",
+    "calm",
+    "calming",
+    "stress",
+    "stressed",
+    "relax",
+    "relaxation",
+    "tense",
+    "anxious",
+    "moment"
+   ]
+  ],
+  [
+   "medm-racing-thoughts",
+   "Quieting Racing Thoughts at Bedtime",
+   "meditation-and-mindfulness",
+   "A body scan, a worry list and a short meditation to quiet racing thoughts and overthinking at night.",
+   [
+    "racing",
+    "thoughts",
+    "thought",
+    "worry",
+    "worries",
+    "worrying",
+    "overthinking",
+    "quiet",
+    "body",
+    "scan",
+    "bedtime",
+    "night",
+    "mind"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "medm-first-meditation-plan",
+   "medm-meditation-basics",
+   "First Meditation Plan",
+   "Plans a short daily meditation practice for a beginner and how to keep the habit going.",
+   "procedural",
+   [
+    [
+     "meditation-and-mindfulness-teacher",
+     "primary"
+    ],
+    [
+     "meditation-and-mindfulness-checker",
+     "checker"
+    ],
+    [
+     "meditation-and-mindfulness-calm",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "medm-guided-meditation-picker",
+   "medm-meditation-basics",
+   "Guided Meditation Picker",
+   "Picks guided meditations by length and goal, such as focus, stress or sleep.",
+   "semantic",
+   [
+    [
+     "meditation-and-mindfulness-teacher",
+     "primary"
+    ],
+    [
+     "meditation-and-mindfulness-checker",
+     "checker"
+    ],
+    [
+     "meditation-and-mindfulness-calm",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "medm-breathing-exercise-coach",
+   "medm-breathing",
+   "Breathing Exercise Coach",
+   "Teaches a short breathing exercise to calm yourself in the moment, step by step.",
+   "procedural",
+   [
+    [
+     "meditation-and-mindfulness-teacher",
+     "primary"
+    ],
+    [
+     "meditation-and-mindfulness-checker",
+     "checker"
+    ],
+    [
+     "meditation-and-mindfulness-calm",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "medm-racing-thoughts-wind-down",
+   "medm-racing-thoughts",
+   "Racing Thoughts Wind-Down",
+   "Builds a short bedtime practice with a body scan and a worry list to quiet racing thoughts.",
+   "procedural",
+   [
+    [
+     "meditation-and-mindfulness-calm",
+     "primary"
+    ],
+    [
+     "meditation-and-mindfulness-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "meditation-and-mindfulness-teacher": "Meditation Teacher Agent",
+  "meditation-and-mindfulness-checker": "Practice Habit Checker Agent",
+  "meditation-and-mindfulness-calm": "Wind-Down Coach Agent"
+ },
+ "mcp": [
+  [
+   "Insight Timer",
+   "449d7aec-cc22-4ef6-a7c9-52735775341c",
+   "Insight Timer connector: search guided meditations and other content for emotional health and sleep.",
+   [
+    "search_content",
+    "send_event"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "medmmeditationbasics": "meditate meditation meditating mindfulness mindful beginner guided breath focus wandering mind sit sitting daily habit ten minute minutes stick",
+  "medmbreathing": "breathing breathe box exercise exercises calm calming stress stressed relax relaxation tense anxious moment",
+  "medmracingthoughts": "racing thoughts thought worry worries worrying overthinking quiet body scan bedtime night mind"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-006, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "v16",
+   "y35"
+  ],
+  "broadened": false,
+  "proposed_domain": "life-health-mind",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "Insight Timer": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Meditation is not a treatment for mental illness. If you feel unsafe or in crisis, call or text 988 in the US or your local emergency number."
+ }
+}

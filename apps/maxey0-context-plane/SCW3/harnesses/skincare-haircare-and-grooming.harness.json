@@ -1,0 +1,284 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "life-health-mind",
+ "topic": {
+  "id": "skincare-haircare-and-grooming",
+  "label": "Skincare, Haircare and Grooming",
+  "desc": "Skincare, Haircare and Grooming: Skincare Routines, Acne and Breakouts, Hair Care, Shaving, Beards and Grooming and Makeup Basics."
+ },
+ "concepts": [
+  {
+   "id": "skhg-acne",
+   "label": "Acne and Breakouts",
+   "desc": "Acne, pimples, blackheads, salicylic acid, benzoyl peroxide, scarring and when to see a dermatologist.",
+   "keywords": [
+    "acne",
+    "pimple",
+    "pimples",
+    "breakout",
+    "breakouts",
+    "blackheads",
+    "salicylic",
+    "benzoyl",
+    "peroxide",
+    "scars",
+    "scarring",
+    "prone"
+   ],
+   "topic": "skincare-haircare-and-grooming",
+   "source": "skincare-haircare-and-grooming",
+   "source_topic": "skincare-haircare-and-grooming",
+   "related": []
+  },
+  {
+   "id": "skhg-hair",
+   "label": "Hair Care",
+   "desc": "Shampoo and conditioner, curly, thick, thin or oily hair, frizz, dandruff, heat styling, haircuts and color care.",
+   "keywords": [
+    "hair",
+    "shampoo",
+    "conditioner",
+    "curly",
+    "curls",
+    "thick",
+    "thin",
+    "frizz",
+    "dandruff",
+    "haircut",
+    "styling",
+    "color",
+    "dyed",
+    "scalp"
+   ],
+   "topic": "skincare-haircare-and-grooming",
+   "source": "skincare-haircare-and-grooming",
+   "source_topic": "skincare-haircare-and-grooming",
+   "related": []
+  },
+  {
+   "id": "skhg-makeup",
+   "label": "Makeup Basics",
+   "desc": "Finding a foundation shade, a simple everyday makeup routine and removing makeup gently.",
+   "keywords": [
+    "makeup",
+    "foundation",
+    "concealer",
+    "shade",
+    "mascara",
+    "lipstick",
+    "natural",
+    "everyday",
+    "remover"
+   ],
+   "topic": "skincare-haircare-and-grooming",
+   "source": "skincare-haircare-and-grooming",
+   "source_topic": "skincare-haircare-and-grooming",
+   "related": []
+  },
+  {
+   "id": "skhg-shaving",
+   "label": "Shaving, Beards and Grooming",
+   "desc": "Shaving without bumps or irritation, beard care, razors, nails and everyday grooming.",
+   "keywords": [
+    "shave",
+    "shaving",
+    "beard",
+    "beards",
+    "razor",
+    "razors",
+    "bumps",
+    "ingrown",
+    "grooming",
+    "nails",
+    "deodorant",
+    "trim"
+   ],
+   "topic": "skincare-haircare-and-grooming",
+   "source": "skincare-haircare-and-grooming",
+   "source_topic": "skincare-haircare-and-grooming",
+   "related": []
+  },
+  {
+   "id": "skhg-skin-routine",
+   "label": "Skincare Routines",
+   "desc": "Morning and night skincare routines by skin type: cleanser, moisturizer, sunscreen, serums, retinol and exfoliation.",
+   "keywords": [
+    "skincare",
+    "skin",
+    "routine",
+    "oily",
+    "dry",
+    "combination",
+    "sensitive",
+    "cleanser",
+    "moisturizer",
+    "sunscreen",
+    "spf",
+    "serum",
+    "retinol",
+    "exfoliate",
+    "face"
+   ],
+   "topic": "skincare-haircare-and-grooming",
+   "source": "skincare-haircare-and-grooming",
+   "source_topic": "skincare-haircare-and-grooming",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "skhg-acne-routine-planner",
+   "concept": "skhg-acne",
+   "label": "Acne Routine Planner",
+   "desc": "Plans an over-the-counter acne routine with salicylic acid or benzoyl peroxide, how long to try it, and signs it is time for a dermatologist.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2115",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2116",
+     "role": "checker"
+    }
+   ],
+   "source": "skincare-haircare-and-grooming"
+  },
+  {
+   "id": "skhg-hair-routine-builder",
+   "concept": "skhg-hair",
+   "label": "Hair Care Routine Builder",
+   "desc": "Builds a wash, condition and styling routine for curly, thick, thin or oily hair, and suggests a haircut that suits it.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2115",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2116",
+     "role": "checker"
+    }
+   ],
+   "source": "skincare-haircare-and-grooming"
+  },
+  {
+   "id": "skhg-scalp-problem-guide",
+   "concept": "skhg-hair",
+   "label": "Scalp Problem Guide",
+   "desc": "Explains dandruff, an itchy or oily scalp and product buildup, and when hair loss needs a doctor.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2116",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2115",
+     "role": "checker"
+    }
+   ],
+   "source": "skincare-haircare-and-grooming"
+  },
+  {
+   "id": "skhg-makeup-routine-builder",
+   "concept": "skhg-makeup",
+   "label": "Everyday Makeup Routine Builder",
+   "desc": "Builds a quick everyday makeup routine and helps match a foundation shade.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2115",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2116",
+     "role": "checker"
+    }
+   ],
+   "source": "skincare-haircare-and-grooming"
+  },
+  {
+   "id": "skhg-shaving-guide",
+   "concept": "skhg-shaving",
+   "label": "Shaving and Beard Care Guide",
+   "desc": "Explains shaving without razor bumps or ingrown hairs, beard trimming and beard care.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2115",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2116",
+     "role": "checker"
+    }
+   ],
+   "source": "skincare-haircare-and-grooming"
+  },
+  {
+   "id": "skhg-ingredient-explainer",
+   "concept": "skhg-skin-routine",
+   "label": "Skincare Ingredient Explainer",
+   "desc": "Explains what retinol, niacinamide, vitamin C, AHAs and BHAs do and which ones should not be mixed.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2116",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2115",
+     "role": "checker"
+    }
+   ],
+   "source": "skincare-haircare-and-grooming"
+  },
+  {
+   "id": "skhg-skin-routine-builder",
+   "concept": "skhg-skin-routine",
+   "label": "Skincare Routine Builder",
+   "desc": "Builds a simple morning and night skincare routine for oily, dry, combination or sensitive skin, with sunscreen and how to add one product at a time.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2115",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2116",
+     "role": "checker"
+    }
+   ],
+   "source": "skincare-haircare-and-grooming"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2115",
+   "name": "Personal Care Advisor Agent",
+   "legacy_key": "skincare-haircare-and-grooming-advisor",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2116",
+   "name": "Skin Safety Checker Agent",
+   "legacy_key": "skincare-haircare-and-grooming-checker",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "skhgskinroutine": "skincare skin routine oily dry combination sensitive cleanser moisturizer sunscreen spf serum retinol exfoliate face",
+  "skhgacne": "acne pimple pimples breakout breakouts blackheads salicylic benzoyl peroxide scars scarring prone",
+  "skhghair": "hair shampoo conditioner curly curls thick thin frizz dandruff haircut styling color dyed scalp",
+  "skhgshaving": "shave shaving beard beards razor razors bumps ingrown grooming nails deodorant trim",
+  "skhgmakeup": "makeup foundation concealer shade mascara lipstick natural everyday remover"
+ },
+ "sources": [
+  "skincare-haircare-and-grooming"
+ ]
+}

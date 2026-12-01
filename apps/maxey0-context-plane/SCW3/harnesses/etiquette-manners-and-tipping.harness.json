@@ -1,0 +1,205 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "etiquette-manners-and-tipping",
+  "label": "Etiquette, Manners and Tipping",
+  "desc": "Etiquette, Manners and Tipping: Tipping: How Much and Who, Table Manners and Formal Dining and Etiquette for Guests and Hosts."
+ },
+ "concepts": [
+  {
+   "id": "etmt-guests-hosts",
+   "label": "Etiquette for Guests and Hosts",
+   "desc": "Being a good houseguest, what to bring a host, answering an RSVP, and phone manners in public.",
+   "keywords": [
+    "houseguest",
+    "host",
+    "hostess",
+    "rsvp",
+    "polite",
+    "manners",
+    "etiquette",
+    "phone",
+    "speakerphone",
+    "bring",
+    "dinner",
+    "invited",
+    "invitation",
+    "thank",
+    "note",
+    "wine",
+    "gift"
+   ],
+   "topic": "etiquette-manners-and-tipping",
+   "source": "etiquette-manners-and-tipping",
+   "source_topic": "etiquette-manners-and-tipping",
+   "related": []
+  },
+  {
+   "id": "etmt-table-manners",
+   "label": "Table Manners and Formal Dining",
+   "desc": "Which fork to use first, reading a formal place setting, napkins and glasses, and table manners for business meals and dinners at someone's home.",
+   "keywords": [
+    "fork",
+    "forks",
+    "spoon",
+    "place",
+    "setting",
+    "napkin",
+    "formal",
+    "table",
+    "manners",
+    "etiquette",
+    "elbows",
+    "dining"
+   ],
+   "topic": "etiquette-manners-and-tipping",
+   "source": "etiquette-manners-and-tipping",
+   "source_topic": "etiquette-manners-and-tipping",
+   "related": []
+  },
+  {
+   "id": "etmt-tipping",
+   "label": "Tipping: How Much and Who",
+   "desc": "How much to tip servers, hairdressers and barbers, food delivery drivers, movers, hotel housekeeping and valets, tipping screens at a counter, and tipping abroad.",
+   "keywords": [
+    "tip",
+    "tips",
+    "tipping",
+    "tipped",
+    "gratuity",
+    "hairdresser",
+    "barber",
+    "delivery",
+    "driver",
+    "movers",
+    "housekeeping",
+    "valet",
+    "waiter",
+    "server",
+    "counter",
+    "screen",
+    "rude",
+    "percent"
+   ],
+   "topic": "etiquette-manners-and-tipping",
+   "source": "etiquette-manners-and-tipping",
+   "source_topic": "etiquette-manners-and-tipping",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "etmt-guest-host-etiquette-guide",
+   "concept": "etmt-guests-hosts",
+   "label": "Guest and Host Etiquette Guide",
+   "desc": "Covers being a good houseguest, what to bring a host, RSVPs and phone manners in public.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1913",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1914",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1915",
+     "role": "support"
+    }
+   ],
+   "source": "etiquette-manners-and-tipping"
+  },
+  {
+   "id": "etmt-table-manners-coach",
+   "concept": "etmt-table-manners",
+   "label": "Table Manners Coach",
+   "desc": "Explains a formal place setting, which fork to use first, and table manners for a nice dinner.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1914",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1913",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1915",
+     "role": "support"
+    }
+   ],
+   "source": "etiquette-manners-and-tipping"
+  },
+  {
+   "id": "etmt-tip-calculator",
+   "concept": "etmt-tipping",
+   "label": "Tip Calculator",
+   "desc": "Works out the tip on a bill, before or after tax, at the percent you choose.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1915",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1913",
+     "role": "checker"
+    }
+   ],
+   "source": "etiquette-manners-and-tipping"
+  },
+  {
+   "id": "etmt-tipping-guide",
+   "concept": "etmt-tipping",
+   "label": "Tipping Guide",
+   "desc": "Says how much to tip a server, a hairdresser, a delivery driver, movers or hotel staff, and when no tip is expected.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1915",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1913",
+     "role": "checker"
+    }
+   ],
+   "source": "etiquette-manners-and-tipping"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1913",
+   "name": "Custom and Culture Checker Agent",
+   "legacy_key": "etiquette-manners-and-tipping-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1914",
+   "name": "Etiquette Guide Agent",
+   "legacy_key": "etiquette-manners-and-tipping-guide",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1915",
+   "name": "Tipping Agent",
+   "legacy_key": "etiquette-manners-and-tipping-tipping",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "etmttipping": "tip tips tipping tipped gratuity hairdresser barber delivery driver movers housekeeping valet waiter server counter screen rude percent",
+  "etmttablemanners": "fork forks spoon place setting napkin formal table manners etiquette elbows dining",
+  "etmtguestshosts": "houseguest host hostess rsvp polite manners etiquette phone speakerphone bring dinner invited invitation thank note wine gift"
+ },
+ "sources": [
+  "etiquette-manners-and-tipping"
+ ]
+}

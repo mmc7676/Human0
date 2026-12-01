@@ -1,0 +1,178 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "home-audio-vinyl-and-headphones",
+ "topic": {
+  "id": "home-audio-vinyl-and-headphones",
+  "label": "Home Audio, Vinyl and Headphones",
+  "desc": "Listening at home and on the go: turntables and vinyl records, speakers and amplifiers for a stereo, and picking headphones and earbuds."
+ },
+ "concepts": [
+  [
+   "havh-turntables",
+   "Turntables and Vinyl Records",
+   "home-audio-vinyl-and-headphones",
+   "Picking a turntable, styluses and cartridges, phono preamps, starting a vinyl collection, and cleaning and storing records.",
+   [
+    "turntable",
+    "turntables",
+    "vinyl",
+    "record",
+    "records",
+    "player",
+    "stylus",
+    "needle",
+    "cartridge",
+    "phono",
+    "preamp",
+    "lp",
+    "albums"
+   ]
+  ],
+  [
+   "havh-speakers",
+   "Speakers, Amplifiers and Stereo Setup",
+   "home-audio-vinyl-and-headphones",
+   "Bookshelf and powered speakers, receivers and amplifiers, subwoofers, speaker wire and placing speakers in a room.",
+   [
+    "speaker",
+    "speakers",
+    "bookshelf",
+    "powered",
+    "amplifier",
+    "amp",
+    "receiver",
+    "stereo",
+    "subwoofer",
+    "hifi",
+    "audio"
+   ]
+  ],
+  [
+   "havh-headphones",
+   "Headphones and Earbuds",
+   "home-audio-vinyl-and-headphones",
+   "Noise cancelling headphones versus earbuds, wired or wireless, comfort over long wear, and safe listening levels.",
+   [
+    "headphones",
+    "headphone",
+    "earbuds",
+    "earbud",
+    "noise",
+    "cancelling",
+    "canceling",
+    "wireless",
+    "airpods",
+    "comfort"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "havh-turntable-setup-guide",
+   "havh-turntables",
+   "Turntable Setup Guide",
+   "Picks a turntable, stylus and phono preamp, and connects a record player to speakers.",
+   "procedural",
+   [
+    [
+     "home-audio-vinyl-and-headphones-vinyl",
+     "primary"
+    ],
+    [
+     "home-audio-vinyl-and-headphones-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "havh-record-care-guide",
+   "havh-turntables",
+   "Vinyl Cleaning and Storage Guide",
+   "Cleans vinyl records and stores them upright, away from heat, so they last.",
+   "semantic",
+   [
+    [
+     "home-audio-vinyl-and-headphones-vinyl",
+     "primary"
+    ],
+    [
+     "home-audio-vinyl-and-headphones-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "havh-stereo-setup-planner",
+   "havh-speakers",
+   "Stereo Setup Planner",
+   "Matches speakers, an amplifier or receiver and a subwoofer to a room and a budget.",
+   "procedural",
+   [
+    [
+     "home-audio-vinyl-and-headphones-audio",
+     "primary"
+    ],
+    [
+     "home-audio-vinyl-and-headphones-checker",
+     "checker"
+    ],
+    [
+     "home-audio-vinyl-and-headphones-vinyl",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "havh-headphone-picker",
+   "havh-headphones",
+   "Headphone and Earbud Picker",
+   "Compares noise cancelling headphones and earbuds for commuting, workouts or calls.",
+   "semantic",
+   [
+    [
+     "home-audio-vinyl-and-headphones-checker",
+     "primary"
+    ],
+    [
+     "home-audio-vinyl-and-headphones-audio",
+     "checker"
+    ],
+    [
+     "home-audio-vinyl-and-headphones-vinyl",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "home-audio-vinyl-and-headphones-audio": "Home Audio Agent",
+  "home-audio-vinyl-and-headphones-checker": "Audio Setup Checker Agent",
+  "home-audio-vinyl-and-headphones-vinyl": "Vinyl Collector Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "havhturntables": "turntable turntables vinyl record records player stylus needle cartridge phono preamp lp albums",
+  "havhspeakers": "speaker speakers bookshelf powered amplifier amp receiver stereo subwoofer hifi audio",
+  "havhheadphones": "headphones headphone earbuds earbud noise cancelling canceling wireless airpods comfort"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-009, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "j05",
+   "j06"
+  ],
+  "broadened": false,
+  "proposed_domain": "home-food-living",
+  "alternative_domain": "humanities-arts",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Keep the volume at a safe level: hearing damage from loud headphones does not heal."
+ }
+}

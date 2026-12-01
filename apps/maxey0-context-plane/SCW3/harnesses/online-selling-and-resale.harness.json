@@ -1,0 +1,362 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "business-finance",
+ "topic": {
+  "id": "online-selling-and-resale",
+  "label": "Online Selling and Resale",
+  "desc": "Online Selling and Resale: Resale Pricing and Comparables, Listing Writing and Photos, Marketplaces and Sales Channels, Buyers, Payment and Safety and Small Online Store Operations."
+ },
+ "concepts": [
+  {
+   "id": "olsr-buyers",
+   "label": "Buyers, Payment and Safety",
+   "desc": "Buyer questions and offers, counteroffers, pickup, safe payment and common scams.",
+   "keywords": [
+    "buyer",
+    "offer",
+    "scam",
+    "payment",
+    "pickup",
+    "meetup"
+   ],
+   "topic": "online-selling-and-resale",
+   "source": "online-selling-and-resale",
+   "source_topic": "online-selling-and-resale",
+   "related": []
+  },
+  {
+   "id": "olsr-listings",
+   "label": "Listing Writing and Photos",
+   "desc": "Listing titles, descriptions, details, features, condition notes, retailer links and photos.",
+   "keywords": [
+    "listing",
+    "title",
+    "description",
+    "condition",
+    "photo",
+    "details"
+   ],
+   "topic": "online-selling-and-resale",
+   "source": "online-selling-and-resale",
+   "source_topic": "online-selling-and-resale",
+   "related": []
+  },
+  {
+   "id": "olsr-marketplaces",
+   "label": "Marketplaces and Sales Channels",
+   "desc": "Local pickup and shipped marketplaces, fees, reach and effort.",
+   "keywords": [
+    "marketplace",
+    "local",
+    "pickup",
+    "shipping",
+    "fee",
+    "channel",
+    "facebook",
+    "craigslist",
+    "poshmark",
+    "mercari",
+    "etsy",
+    "delivery"
+   ],
+   "topic": "online-selling-and-resale",
+   "source": "online-selling-and-resale",
+   "source_topic": "online-selling-and-resale",
+   "related": []
+  },
+  {
+   "id": "olsr-pricing",
+   "label": "Resale Pricing and Comparables",
+   "desc": "Asking prices for used goods from retail price, age, condition and sold comparables.",
+   "keywords": [
+    "price",
+    "comparable",
+    "sold",
+    "used",
+    "resale",
+    "asking",
+    "ebay",
+    "sell",
+    "fast",
+    "week"
+   ],
+   "topic": "online-selling-and-resale",
+   "source": "online-selling-and-resale",
+   "source_topic": "online-selling-and-resale",
+   "related": []
+  },
+  {
+   "id": "olsr-store",
+   "label": "Small Online Store Operations",
+   "desc": "Product records, variants, prices, inventory and orders for a small online store.",
+   "keywords": [
+    "store",
+    "product",
+    "catalog",
+    "orders",
+    "inventory",
+    "variant"
+   ],
+   "topic": "online-selling-and-resale",
+   "source": "online-selling-and-resale",
+   "source_topic": "online-selling-and-resale",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "olsr-buyer-reply-drafter",
+   "concept": "olsr-buyers",
+   "label": "Buyer Reply Drafter",
+   "desc": "Drafts replies to buyer questions and offers, including counteroffers and pickup times, for the seller to send.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2050",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2051",
+     "role": "checker"
+    }
+   ],
+   "source": "online-selling-and-resale"
+  },
+  {
+   "id": "olsr-resale-scam-checker",
+   "concept": "olsr-buyers",
+   "label": "Resale Scam Checker",
+   "desc": "Spots common buyer scams such as overpayment, fake payment notices and requests for verification codes.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2051",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2050",
+     "role": "checker"
+    }
+   ],
+   "source": "online-selling-and-resale"
+  },
+  {
+   "id": "olsr-listing-photo-checklist",
+   "concept": "olsr-listings",
+   "label": "Listing Photo Checklist",
+   "desc": "Lists the photos a buyer needs to trust a listing, including model labels, defects and scale.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2050",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2051",
+     "role": "checker"
+    }
+   ],
+   "source": "online-selling-and-resale"
+  },
+  {
+   "id": "olsr-resale-listing-writer",
+   "concept": "olsr-listings",
+   "label": "Resale Listing Writer",
+   "desc": "Writes a resale listing for a used item such as a window air conditioner: title, asking price, description, details, features, condition notes and real retailer links.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2050",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2051",
+     "role": "checker"
+    }
+   ],
+   "source": "online-selling-and-resale"
+  },
+  {
+   "id": "olsr-large-item-seller",
+   "concept": "olsr-marketplaces",
+   "label": "Furniture and Large Item Seller",
+   "desc": "Sells a couch, table, bike or other large item locally: listing, price, pickup or delivery, and a safe meetup.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2050",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2051",
+     "role": "checker"
+    }
+   ],
+   "source": "online-selling-and-resale"
+  },
+  {
+   "id": "olsr-marketplace-chooser",
+   "concept": "olsr-marketplaces",
+   "label": "Marketplace Chooser",
+   "desc": "Compares local pickup and shipped marketplaces, such as eBay, Facebook Marketplace, Craigslist, Poshmark, Mercari and Etsy, by fees, reach and effort for a given item.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2050",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2051",
+     "role": "checker"
+    }
+   ],
+   "source": "online-selling-and-resale"
+  },
+  {
+   "id": "olsr-price-drop-planner",
+   "concept": "olsr-pricing",
+   "label": "Price Drop Planner",
+   "desc": "Plans when and how far to lower an asking price if the item does not sell.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2050",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2051",
+     "role": "checker"
+    }
+   ],
+   "source": "online-selling-and-resale"
+  },
+  {
+   "id": "olsr-resale-price-finder",
+   "concept": "olsr-pricing",
+   "label": "Resale Price Finder",
+   "desc": "Sets a fair asking price for a used item from its retail price, age, condition and comparable sold listings.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2050",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2051",
+     "role": "checker"
+    }
+   ],
+   "source": "online-selling-and-resale"
+  },
+  {
+   "id": "olsr-used-item-price-checker",
+   "concept": "olsr-pricing",
+   "label": "Used Item Price Checker",
+   "desc": "Prices a used item, such as books, clothes, electronics or furniture, from recently sold listings so it sells within a target time.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2050",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2051",
+     "role": "checker"
+    }
+   ],
+   "source": "online-selling-and-resale"
+  },
+  {
+   "id": "olsr-product-catalog-builder",
+   "concept": "olsr-store",
+   "label": "Product Catalog Builder",
+   "desc": "Builds product records with titles, variants, prices and inventory for a small online store.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2050",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2051",
+     "role": "checker"
+    }
+   ],
+   "source": "online-selling-and-resale"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2050",
+   "name": "Resale Seller Agent",
+   "legacy_key": "online-selling-and-resale-seller",
+   "mcp": [
+    "80917cb7-3071-4fca-b053-a4262d356c60"
+   ]
+  },
+  {
+   "key": "Maxey2051",
+   "name": "Listing Reviewer Agent",
+   "legacy_key": "online-selling-and-resale-reviewer",
+   "mcp": [
+    "80917cb7-3071-4fca-b053-a4262d356c60"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "80917cb7-3071-4fca-b053-a4262d356c60",
+   "name": "Shopify",
+   "desc": "Shopify connector: build, manage and analyze a Shopify store: products, orders and customers.",
+   "tools": [
+    "search_products",
+    "get-shop-info",
+    "get-product",
+    "create-product",
+    "update-product",
+    "list-orders",
+    "get-order",
+    "list-customers"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
+   "id": "80917cb7-3071-4fca-b053-a4262d356c60",
+   "origins": [
+    "online-selling-and-resale",
+    "retail-operations-inventory-and-shipping"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "80917cb7-3071-4fca-b053-a4262d356c60"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2050",
+   "mcp": "80917cb7-3071-4fca-b053-a4262d356c60",
+   "topic": "online-selling-and-resale",
+   "score": 0.2306,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "online-selling-and-resale"
+  },
+  {
+   "agent": "Maxey2051",
+   "mcp": "80917cb7-3071-4fca-b053-a4262d356c60",
+   "topic": "online-selling-and-resale",
+   "score": 0.2399,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "online-selling-and-resale"
+  }
+ ],
+ "lexicon": {
+  "olsrpricing": "price comparable sold used resale asking ebay sell fast week",
+  "olsrlistings": "listing title description condition photo details",
+  "olsrmarketplaces": "marketplace local pickup shipping fee channel facebook craigslist poshmark mercari etsy delivery",
+  "olsrbuyers": "buyer offer scam payment pickup meetup",
+  "olsrstore": "store product catalog orders inventory variant"
+ },
+ "sources": [
+  "online-selling-and-resale"
+ ]
+}

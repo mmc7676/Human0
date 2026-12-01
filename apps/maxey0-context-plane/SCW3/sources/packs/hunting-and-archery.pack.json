@@ -1,0 +1,253 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "hunting-and-archery",
+ "topic": {
+  "id": "hunting-and-archery",
+  "label": "Hunting and Archery",
+  "desc": "Hunting and archery as outdoor sports: hunter safety courses, licenses, tags and seasons, deer and turkey hunting basics, archery and choosing a first bow, and processing game meat."
+ },
+ "concepts": [
+  [
+   "htar-licenses-seasons",
+   "Hunting Licenses, Tags and Seasons",
+   "hunting-and-archery",
+   "Getting a hunting license and tags, passing hunter safety, and the season dates and rules for deer, turkey, duck or elk in your state.",
+   [
+    "hunting",
+    "hunt",
+    "hunter",
+    "hunters",
+    "license",
+    "licenses",
+    "tag",
+    "tags",
+    "season",
+    "seasons",
+    "rules",
+    "regulations",
+    "state",
+    "safety",
+    "course",
+    "education",
+    "deer",
+    "turkey",
+    "duck",
+    "elk"
+   ]
+  ],
+  [
+   "htar-first-hunt",
+   "Planning a First Hunt",
+   "hunting-and-archery",
+   "Planning a first deer or turkey hunt: scouting, a stand or blind, gear and clothing, a mentor, and field dressing.",
+   [
+    "first",
+    "scouting",
+    "scout",
+    "stand",
+    "blind",
+    "tree",
+    "gear",
+    "clothing",
+    "blaze",
+    "orange",
+    "mentor",
+    "field",
+    "dressing",
+    "public",
+    "land"
+   ]
+  ],
+  [
+   "htar-archery",
+   "Archery and Choosing a Bow",
+   "hunting-and-archery",
+   "Learning archery at a range, picking a first recurve or compound bow and arrows, draw weight, form and bowhunting.",
+   [
+    "archery",
+    "bow",
+    "bows",
+    "recurve",
+    "compound",
+    "crossbow",
+    "arrows",
+    "arrow",
+    "draw",
+    "weight",
+    "target",
+    "range",
+    "form",
+    "bowhunting"
+   ]
+  ],
+  [
+   "htar-game-meat",
+   "Processing Venison and Game Meat",
+   "hunting-and-archery",
+   "Butchering and processing a deer or other game, using a processor, and cooking venison.",
+   [
+    "venison",
+    "meat",
+    "processing",
+    "processor",
+    "butcher",
+    "butchering",
+    "freezer",
+    "jerky",
+    "cook"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "htar-hunting-license-planner",
+   "htar-licenses-seasons",
+   "Hunting License Planner",
+   "Plans the hunter safety course, license and tags you need and the season dates to check.",
+   "procedural",
+   [
+    [
+     "hunting-and-archery-guide",
+     "primary"
+    ],
+    [
+     "hunting-and-archery-checker",
+     "checker"
+    ],
+    [
+     "hunting-and-archery-archer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "htar-season-rules-checker",
+   "htar-licenses-seasons",
+   "Season Rules Checker",
+   "Lists what to check in a state's hunting rules: dates, bag limits, shooting times and blaze orange.",
+   "semantic",
+   [
+    [
+     "hunting-and-archery-checker",
+     "primary"
+    ],
+    [
+     "hunting-and-archery-guide",
+     "checker"
+    ],
+    [
+     "hunting-and-archery-archer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "htar-first-hunt-planner",
+   "htar-first-hunt",
+   "First Hunt Planner",
+   "Plans a first hunt with scouting, stand or blind placement, a gear list and a mentor.",
+   "procedural",
+   [
+    [
+     "hunting-and-archery-checker",
+     "primary"
+    ],
+    [
+     "hunting-and-archery-guide",
+     "checker"
+    ],
+    [
+     "hunting-and-archery-archer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "htar-bow-picker",
+   "htar-archery",
+   "First Bow Picker",
+   "Picks a first recurve or compound bow, draw weight and arrows for your size and goals.",
+   "semantic",
+   [
+    [
+     "hunting-and-archery-archer",
+     "primary"
+    ],
+    [
+     "hunting-and-archery-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "htar-archery-form-coach",
+   "htar-archery",
+   "Archery Form Coach",
+   "Teaches stance, draw, anchor and release with a practice plan for a beginner.",
+   "procedural",
+   [
+    [
+     "hunting-and-archery-archer",
+     "primary"
+    ],
+    [
+     "hunting-and-archery-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "htar-game-meat-guide",
+   "htar-game-meat",
+   "Game Meat Processing Guide",
+   "Explains cooling, butchering or using a processor, and how to store and cook venison.",
+   "semantic",
+   [
+    [
+     "hunting-and-archery-guide",
+     "primary"
+    ],
+    [
+     "hunting-and-archery-checker",
+     "checker"
+    ],
+    [
+     "hunting-and-archery-archer",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "hunting-and-archery-guide": "Hunting Mentor Agent",
+  "hunting-and-archery-checker": "Season and License Checker Agent",
+  "hunting-and-archery-archer": "Archery Coach Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "htarlicensesseasons": "hunting hunt hunter hunters license licenses tag tags season seasons rules regulations state safety course education deer turkey duck elk",
+  "htarfirsthunt": "first scouting scout stand blind tree gear clothing blaze orange mentor field dressing public land",
+  "htararchery": "archery bow bows recurve compound crossbow arrows arrow draw weight target range form bowhunting",
+  "htargamemeat": "venison meat processing processor butcher butchering freezer jerky cook"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-007, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "w32",
+   "w33"
+  ],
+  "broadened": false,
+  "proposed_domain": "sports-games-recreation",
+  "alternative_domain": "earth-environment-place",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Hunting rules, seasons and license needs differ by state and country and change each year: check your wildlife agency. Take a hunter safety course and follow firearm and archery safety rules."
+ }
+}

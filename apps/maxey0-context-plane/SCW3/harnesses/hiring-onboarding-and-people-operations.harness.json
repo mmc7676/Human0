@@ -1,0 +1,366 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "business-finance",
+ "topic": {
+  "id": "hiring-onboarding-and-people-operations",
+  "label": "Hiring, Onboarding and People Operations",
+  "desc": "Hiring, Onboarding and People Operations: Job Descriptions and Postings, Interviews and Scorecards, Onboarding New Hires, Performance and Feedback and Handbooks and Policies."
+ },
+ "concepts": [
+  {
+   "id": "hrop-interviewing",
+   "label": "Interviews and Scorecards",
+   "desc": "Structured interviews, interview questions, scorecards and rubrics, and comparing candidates fairly.",
+   "keywords": [
+    "interview",
+    "interviews",
+    "interviewing",
+    "questions",
+    "scorecard",
+    "scorecards",
+    "structured",
+    "rubric",
+    "candidate",
+    "candidates",
+    "hire",
+    "hiring",
+    "barista",
+    "supervisor",
+    "cashier"
+   ],
+   "topic": "hiring-onboarding-and-people-operations",
+   "source": "hiring-onboarding-and-people-operations",
+   "source_topic": "hiring-onboarding-and-people-operations",
+   "related": []
+  },
+  {
+   "id": "hrop-job-descriptions",
+   "label": "Job Descriptions and Postings",
+   "desc": "Writing job descriptions and postings: responsibilities, requirements, title, pay range and schedule.",
+   "keywords": [
+    "job",
+    "description",
+    "descriptions",
+    "posting",
+    "postings",
+    "role",
+    "responsibilities",
+    "requirements",
+    "title",
+    "pay",
+    "range",
+    "part",
+    "full"
+   ],
+   "topic": "hiring-onboarding-and-people-operations",
+   "source": "hiring-onboarding-and-people-operations",
+   "source_topic": "hiring-onboarding-and-people-operations",
+   "related": []
+  },
+  {
+   "id": "hrop-onboarding",
+   "label": "Onboarding New Hires",
+   "desc": "Onboarding checklists, first-day and first-week plans, orientation, training, a buddy and 30-60-90 day goals.",
+   "keywords": [
+    "onboarding",
+    "onboard",
+    "hire",
+    "hires",
+    "first",
+    "week",
+    "day",
+    "checklist",
+    "orientation",
+    "training",
+    "buddy",
+    "employee",
+    "employees"
+   ],
+   "topic": "hiring-onboarding-and-people-operations",
+   "source": "hiring-onboarding-and-people-operations",
+   "source_topic": "hiring-onboarding-and-people-operations",
+   "related": []
+  },
+  {
+   "id": "hrop-performance",
+   "label": "Performance and Feedback",
+   "desc": "Performance reviews, giving feedback, goals, coaching and improvement plans.",
+   "keywords": [
+    "performance",
+    "review",
+    "reviews",
+    "feedback",
+    "goals",
+    "coaching",
+    "improvement",
+    "underperforming",
+    "raise",
+    "promotion"
+   ],
+   "topic": "hiring-onboarding-and-people-operations",
+   "source": "hiring-onboarding-and-people-operations",
+   "source_topic": "hiring-onboarding-and-people-operations",
+   "related": [
+    "wrrw-promotion"
+   ]
+  },
+  {
+   "id": "hrop-policies",
+   "label": "Handbooks and Policies",
+   "desc": "Employee handbooks, time off and attendance policies, shift scheduling, and offboarding.",
+   "keywords": [
+    "handbook",
+    "policy",
+    "policies",
+    "pto",
+    "vacation",
+    "attendance",
+    "scheduling",
+    "schedule",
+    "shifts",
+    "offboarding",
+    "leaving",
+    "dress",
+    "code"
+   ],
+   "topic": "hiring-onboarding-and-people-operations",
+   "source": "hiring-onboarding-and-people-operations",
+   "source_topic": "hiring-onboarding-and-people-operations",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "hrop-fair-hiring-reviewer",
+   "concept": "hrop-interviewing",
+   "label": "Fair Hiring Reviewer",
+   "desc": "Reviews job posts and interview questions for questions that should not be asked and for biased wording.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1964",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1965",
+     "role": "checker"
+    }
+   ],
+   "source": "hiring-onboarding-and-people-operations"
+  },
+  {
+   "id": "hrop-interview-kit-builder",
+   "concept": "hrop-interviewing",
+   "label": "Interview Kit Builder",
+   "desc": "Writes structured interview questions and a scorecard with a rating rubric for a role, from barista or cashier to warehouse supervisor.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1965",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1964",
+     "role": "checker"
+    }
+   ],
+   "source": "hiring-onboarding-and-people-operations"
+  },
+  {
+   "id": "hrop-job-description-writer",
+   "concept": "hrop-job-descriptions",
+   "label": "Job Description Writer",
+   "desc": "Writes a job description and posting with responsibilities, must-have and nice-to-have requirements, pay range and schedule.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1965",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1964",
+     "role": "checker"
+    }
+   ],
+   "source": "hiring-onboarding-and-people-operations"
+  },
+  {
+   "id": "hrop-onboarding-plan-builder",
+   "concept": "hrop-onboarding",
+   "label": "Onboarding Plan Builder",
+   "desc": "Builds an onboarding checklist and a first-week plan for a new hire: paperwork, accounts, training, a buddy and early goals.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1965",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1964",
+     "role": "checker"
+    }
+   ],
+   "source": "hiring-onboarding-and-people-operations"
+  },
+  {
+   "id": "hrop-feedback-conversation-planner",
+   "concept": "hrop-performance",
+   "label": "Feedback Conversation Planner",
+   "desc": "Plans a hard feedback conversation with a staff member: what to say, examples and next steps.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1964",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1965",
+     "role": "checker"
+    }
+   ],
+   "source": "hiring-onboarding-and-people-operations"
+  },
+  {
+   "id": "hrop-performance-review-writer",
+   "concept": "hrop-performance",
+   "label": "Performance Review Writer",
+   "desc": "Writes a fair performance review with examples, strengths, growth areas and goals.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1965",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1964",
+     "role": "checker"
+    }
+   ],
+   "source": "hiring-onboarding-and-people-operations"
+  },
+  {
+   "id": "hrop-handbook-section-writer",
+   "concept": "hrop-policies",
+   "label": "Employee Handbook Section Writer",
+   "desc": "Drafts handbook sections on time off, attendance, scheduling, conduct and offboarding for a small business.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1965",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1964",
+     "role": "checker"
+    }
+   ],
+   "source": "hiring-onboarding-and-people-operations"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1964",
+   "name": "Fair Hiring Checker Agent",
+   "legacy_key": "hiring-onboarding-and-people-operations-checker",
+   "mcp": [
+    "7da178a3-8f92-41a0-a823-89a89125e562",
+    "dc1671e0-b14c-47b8-a625-e835ae4067ba"
+   ]
+  },
+  {
+   "key": "Maxey1965",
+   "name": "People Operations Agent",
+   "legacy_key": "hiring-onboarding-and-people-operations-partner",
+   "mcp": [
+    "7da178a3-8f92-41a0-a823-89a89125e562",
+    "dc1671e0-b14c-47b8-a625-e835ae4067ba"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "7da178a3-8f92-41a0-a823-89a89125e562",
+   "name": "Greenhouse",
+   "desc": "Greenhouse connector: candidates, applications, jobs, interviews, scorecards and offers.",
+   "tools": [
+    "add_candidate_note",
+    "bulk_create_jobs",
+    "bulk_create_candidates"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "7da178a3-8f92-41a0-a823-89a89125e562",
+   "origins": [
+    "hiring-onboarding-and-people-operations"
+   ]
+  },
+  {
+   "uuid": "dc1671e0-b14c-47b8-a625-e835ae4067ba",
+   "name": "Ashby",
+   "desc": "Ashby connector: search and act on recruiting data, candidates, interview plans and job pipelines.",
+   "tools": [
+    "filter_records",
+    "search_records_by_name",
+    "get_candidate",
+    "get_interview_plan",
+    "get_interview_details",
+    "get_job_pipeline"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "dc1671e0-b14c-47b8-a625-e835ae4067ba",
+   "origins": [
+    "hiring-onboarding-and-people-operations"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "7da178a3-8f92-41a0-a823-89a89125e562",
+  "dc1671e0-b14c-47b8-a625-e835ae4067ba"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1964",
+   "mcp": "7da178a3-8f92-41a0-a823-89a89125e562",
+   "topic": "hiring-onboarding-and-people-operations",
+   "score": 0.1457,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "hiring-onboarding-and-people-operations"
+  },
+  {
+   "agent": "Maxey1964",
+   "mcp": "dc1671e0-b14c-47b8-a625-e835ae4067ba",
+   "topic": "hiring-onboarding-and-people-operations",
+   "score": 0.1319,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "hiring-onboarding-and-people-operations"
+  },
+  {
+   "agent": "Maxey1965",
+   "mcp": "7da178a3-8f92-41a0-a823-89a89125e562",
+   "topic": "hiring-onboarding-and-people-operations",
+   "score": 0.1504,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "hiring-onboarding-and-people-operations"
+  },
+  {
+   "agent": "Maxey1965",
+   "mcp": "dc1671e0-b14c-47b8-a625-e835ae4067ba",
+   "topic": "hiring-onboarding-and-people-operations",
+   "score": 0.1453,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "hiring-onboarding-and-people-operations"
+  }
+ ],
+ "lexicon": {
+  "hropjobdescriptions": "job description descriptions posting postings role responsibilities requirements title pay range part full",
+  "hropinterviewing": "interview interviews interviewing questions scorecard scorecards structured rubric candidate candidates hire hiring barista supervisor cashier",
+  "hroponboarding": "onboarding onboard hire hires first week day checklist orientation training buddy employee employees",
+  "hropperformance": "performance review reviews feedback goals coaching improvement underperforming raise promotion",
+  "hroppolicies": "handbook policy policies pto vacation attendance scheduling schedule shifts offboarding leaving dress code"
+ },
+ "sources": [
+  "hiring-onboarding-and-people-operations"
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "rc-cars-kites-and-hobby-planes",
+ "topic": {
+  "id": "rc-cars-kites-and-hobby-planes",
+  "label": "RC Cars, Kites and Hobby Planes",
+  "desc": "Things that drive and fly outdoors: picking a first RC car or crawler, flying kites even in a light breeze, and first RC planes and foam gliders."
+ },
+ "concepts": [
+  [
+   "rckp-rc-cars",
+   "RC Cars and Crawlers",
+   "rc-cars-kites-and-hobby-planes",
+   "A first RC car for a kid: ready-to-run or kits, brushed or brushless motors, scale, crawlers and bashers, and LiPo batteries.",
+   [
+    "rc",
+    "crawler",
+    "crawlers",
+    "basher",
+    "brushless",
+    "lipo",
+    "rtr",
+    "scale",
+    "remote",
+    "car",
+    "cars",
+    "truck",
+    "trucks",
+    "servo",
+    "steering",
+    "repair",
+    "fix"
+   ]
+  ],
+  [
+   "rckp-kites",
+   "Kite Flying",
+   "rc-cars-kites-and-hobby-planes",
+   "Single-line, stunt and power kites, launching in light wind, flying at a beach or park, and line safety.",
+   [
+    "kite",
+    "kites",
+    "stunt",
+    "breeze",
+    "wind",
+    "launch",
+    "flying",
+    "fly"
+   ]
+  ],
+  [
+   "rckp-rc-planes",
+   "RC Planes and Foam Gliders",
+   "rc-cars-kites-and-hobby-planes",
+   "A first RC trainer plane or foam glider, practicing on a simulator, flying fields and model aircraft clubs.",
+   [
+    "rc",
+    "airplane",
+    "foam",
+    "trainer",
+    "simulator",
+    "club",
+    "planes"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "rckp-rc-car-picker",
+   "rckp-rc-cars",
+   "First RC Car Picker",
+   "Picks a first RC car or crawler for a kid: ready to run, speed, scale and batteries.",
+   "semantic",
+   [
+    [
+     "rc-cars-kites-and-hobby-planes-hobby",
+     "primary"
+    ],
+    [
+     "rc-cars-kites-and-hobby-planes-checker",
+     "checker"
+    ],
+    [
+     "rc-cars-kites-and-hobby-planes-kite",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "rckp-rc-repair-helper",
+   "rckp-rc-cars",
+   "RC Car Repair Helper",
+   "Fixes common RC car and truck problems: a steering servo, stripped gears, a dead battery or a burnt-out motor.",
+   "procedural",
+   [
+    [
+     "rc-cars-kites-and-hobby-planes-hobby",
+     "primary"
+    ],
+    [
+     "rc-cars-kites-and-hobby-planes-checker",
+     "checker"
+    ],
+    [
+     "rc-cars-kites-and-hobby-planes-kite",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "rckp-kite-flying-guide",
+   "rckp-kites",
+   "Kite Flying Guide",
+   "Picks a kite for the wind and launches it, even in a light breeze, with tips for stunt kites.",
+   "procedural",
+   [
+    [
+     "rc-cars-kites-and-hobby-planes-kite",
+     "primary"
+    ],
+    [
+     "rc-cars-kites-and-hobby-planes-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "rckp-rc-plane-starter",
+   "rckp-rc-planes",
+   "RC Plane Starter",
+   "Picks a first RC trainer plane or foam glider, and practice on a simulator before the field.",
+   "semantic",
+   [
+    [
+     "rc-cars-kites-and-hobby-planes-checker",
+     "primary"
+    ],
+    [
+     "rc-cars-kites-and-hobby-planes-hobby",
+     "checker"
+    ],
+    [
+     "rc-cars-kites-and-hobby-planes-kite",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "rc-cars-kites-and-hobby-planes-hobby": "RC Hobby Agent",
+  "rc-cars-kites-and-hobby-planes-checker": "Battery and Flying Safety Checker Agent",
+  "rc-cars-kites-and-hobby-planes-kite": "Kite Flying Agent"
+ },
+ "mcp": [
+  [
+   "AccuWeather®",
+   "111502a6-f2e8-45ee-bcf7-a7d325367723",
+   "AccuWeather connector: hyper-local and hourly forecasts, including wind, for picking a day to fly a kite or an RC plane.",
+   [
+    "widgets-current-claude",
+    "widgets-daily-claude",
+    "widgets-gov-alert-map-claude",
+    "widgets-historical-claude",
+    "widgets-hourly-claude",
+    "widgets-map-claude",
+    "widgets-minutecast-claude",
+    "widgets-search-claude"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "rckprccars": "rc crawler crawlers basher brushless lipo rtr scale remote car cars truck trucks servo steering repair fix",
+  "rckpkites": "kite kites stunt breeze wind launch flying fly",
+  "rckprcplanes": "rc airplane foam trainer simulator club planes"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-009, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "j20",
+   "j21"
+  ],
+  "broadened": true,
+  "proposed_domain": "sports-games-recreation",
+  "alternative_domain": "engineering",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "AccuWeather®": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Charge LiPo batteries on a fireproof surface, keep kites and RC planes away from power lines and airports, and check local rules for flying model aircraft."
+ }
+}

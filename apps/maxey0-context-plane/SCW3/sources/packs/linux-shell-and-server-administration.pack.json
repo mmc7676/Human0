@@ -1,0 +1,273 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "linux-shell-and-server-administration",
+ "topic": {
+  "id": "linux-shell-and-server-administration",
+  "label": "Linux, Shell and Server Administration",
+  "desc": "Running Linux machines and servers: hardening a new Ubuntu or Debian server with a firewall, SSH keys and automatic updates, users, sudo and permissions, bash scripts and backups, systemd services and logs, and packages."
+ },
+ "concepts": [
+  [
+   "lxsa-hardening",
+   "Server Hardening",
+   "linux-shell-and-server-administration",
+   "Securing a new Ubuntu or Debian server: a firewall with ufw, SSH key login, turning off root and password login, fail2ban and automatic security updates.",
+   [
+    "ubuntu",
+    "debian",
+    "server",
+    "servers",
+    "harden",
+    "hardening",
+    "firewall",
+    "ufw",
+    "ssh",
+    "keys",
+    "fail2ban",
+    "root",
+    "login",
+    "unattended",
+    "upgrades",
+    "vps",
+    "secure"
+   ]
+  ],
+  [
+   "lxsa-users",
+   "Users, Sudo and Permissions",
+   "linux-shell-and-server-administration",
+   "Adding users and groups, sudo access, file permissions with chmod and chown, and the sudoers file.",
+   [
+    "user",
+    "users",
+    "add",
+    "adding",
+    "sudo",
+    "sudoers",
+    "group",
+    "groups",
+    "permissions",
+    "permission",
+    "chmod",
+    "chown",
+    "denied"
+   ]
+  ],
+  [
+   "lxsa-scripting",
+   "Bash Scripts and Backups",
+   "linux-shell-and-server-administration",
+   "Bash scripts, cron jobs, rsync backups to an external drive or server, and safe scripting habits.",
+   [
+    "bash",
+    "script",
+    "scripts",
+    "scripting",
+    "shell",
+    "cron",
+    "backup",
+    "backups",
+    "rsync",
+    "external",
+    "drive",
+    "home",
+    "folder",
+    "nightly"
+   ]
+  ],
+  [
+   "lxsa-services-logs",
+   "Services, Logs and Disk",
+   "linux-shell-and-server-administration",
+   "systemd services, journalctl logs, restarting nginx or other services, boot problems, disk space and memory.",
+   [
+    "systemd",
+    "systemctl",
+    "service",
+    "services",
+    "logs",
+    "journalctl",
+    "nginx",
+    "restart",
+    "boot",
+    "disk",
+    "space",
+    "full",
+    "memory",
+    "processes",
+    "top"
+   ]
+  ],
+  [
+   "lxsa-packages",
+   "Packages and the Command Line",
+   "linux-shell-and-server-administration",
+   "Installing packages with apt, choosing a distro, terminal basics and WSL on Windows.",
+   [
+    "apt",
+    "install",
+    "installing",
+    "package",
+    "packages",
+    "linux",
+    "distro",
+    "command",
+    "terminal",
+    "wsl",
+    "commands"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "lxsa-server-hardening-checklist",
+   "lxsa-hardening",
+   "Server Hardening Checklist",
+   "Hardens a new Ubuntu or Debian server step by step: updates, a non-root sudo user, SSH keys, no root or password login, ufw firewall rules, fail2ban and automatic security updates.",
+   "procedural",
+   [
+    [
+     "linux-shell-and-server-administration-admin",
+     "primary"
+    ],
+    [
+     "linux-shell-and-server-administration-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "lxsa-ssh-config-reviewer",
+   "lxsa-hardening",
+   "SSH Config Reviewer",
+   "Reviews sshd_config and firewall rules and flags weak settings.",
+   "procedural",
+   [
+    [
+     "linux-shell-and-server-administration-checker",
+     "primary"
+    ],
+    [
+     "linux-shell-and-server-administration-admin",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "lxsa-user-permission-setup",
+   "lxsa-users",
+   "User and Permission Setup",
+   "Adds a user with sudo, sets up groups and fixes permission denied errors with chmod and chown.",
+   "procedural",
+   [
+    [
+     "linux-shell-and-server-administration-admin",
+     "primary"
+    ],
+    [
+     "linux-shell-and-server-administration-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "lxsa-backup-script-writer",
+   "lxsa-scripting",
+   "Backup Script Writer",
+   "Writes a bash backup script with rsync for a home folder or server, schedules it with cron and checks that it ran.",
+   "procedural",
+   [
+    [
+     "linux-shell-and-server-administration-admin",
+     "primary"
+    ],
+    [
+     "linux-shell-and-server-administration-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "lxsa-bash-script-reviewer",
+   "lxsa-scripting",
+   "Bash Script Reviewer",
+   "Reviews a bash script for quoting, error handling and dangerous commands before it runs.",
+   "procedural",
+   [
+    [
+     "linux-shell-and-server-administration-checker",
+     "primary"
+    ],
+    [
+     "linux-shell-and-server-administration-admin",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "lxsa-service-troubleshooter",
+   "lxsa-services-logs",
+   "Service and Log Troubleshooter",
+   "Finds why a systemd service fails or a disk fills up, using journalctl, systemctl, df and du.",
+   "procedural",
+   [
+    [
+     "linux-shell-and-server-administration-admin",
+     "primary"
+    ],
+    [
+     "linux-shell-and-server-administration-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "lxsa-linux-command-explainer",
+   "lxsa-packages",
+   "Linux Command Explainer",
+   "Explains Linux commands, flags and apt package installs in plain words, with safer alternatives.",
+   "semantic",
+   [
+    [
+     "linux-shell-and-server-administration-admin",
+     "primary"
+    ],
+    [
+     "linux-shell-and-server-administration-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "linux-shell-and-server-administration-admin": "Linux Admin Agent",
+  "linux-shell-and-server-administration-checker": "Server Security Checker Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "lxsahardening": "ubuntu debian server servers harden hardening firewall ufw ssh keys fail2ban root login unattended upgrades vps secure",
+  "lxsausers": "user users add adding sudo sudoers group groups permissions permission chmod chown denied",
+  "lxsascripting": "bash script scripts scripting shell cron backup backups rsync external drive home folder nightly",
+  "lxsaserviceslogs": "systemd systemctl service services logs journalctl nginx restart boot disk space full memory processes top",
+  "lxsapackages": "apt install installing package packages linux distro command terminal wsl commands"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-003, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "x20"
+  ],
+  "broadened": false,
+  "proposed_domain": "agentic-systems",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action."
+ }
+}

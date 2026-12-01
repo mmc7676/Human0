@@ -1,0 +1,325 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "sports-games-recreation",
+ "topic": {
+  "id": "fishing-boating-and-water-sports",
+  "label": "Fishing, Boating and Water Sports",
+  "desc": "Fishing, Boating and Water Sports: Fishing, Sailing, Kayaking, Canoeing and Paddleboarding, Surfing, Snorkeling and Open Water and Boating Rules and Water Safety."
+ },
+ "concepts": [
+  {
+   "id": "fbws-fishing",
+   "label": "Fishing",
+   "desc": "A first fishing trip: license, rod and reel, line, hooks, bait and lures, knots, and where and when to cast for trout, bass, catfish or salmon.",
+   "keywords": [
+    "fishing",
+    "fish",
+    "angler",
+    "rod",
+    "reel",
+    "bait",
+    "lure",
+    "lures",
+    "cast",
+    "casting",
+    "hook",
+    "hooks",
+    "trout",
+    "bass",
+    "catfish",
+    "salmon",
+    "fly",
+    "pier",
+    "catch",
+    "tackle"
+   ],
+   "topic": "fishing-boating-and-water-sports",
+   "source": "fishing-boating-and-water-sports",
+   "source_topic": "fishing-boating-and-water-sports",
+   "related": []
+  },
+  {
+   "id": "fbws-paddling",
+   "label": "Kayaking, Canoeing and Paddleboarding",
+   "desc": "Calm-water paddling on rivers and lakes: kayaks, canoes and paddleboards, paddles and strokes, launches, current and rapids.",
+   "keywords": [
+    "kayak",
+    "kayaking",
+    "canoe",
+    "canoeing",
+    "paddle",
+    "paddling",
+    "paddleboard",
+    "paddleboarding",
+    "sup",
+    "river",
+    "lake",
+    "rapids",
+    "current",
+    "launch"
+   ],
+   "topic": "fishing-boating-and-water-sports",
+   "source": "fishing-boating-and-water-sports",
+   "source_topic": "fishing-boating-and-water-sports",
+   "related": []
+  },
+  {
+   "id": "fbws-sailing",
+   "label": "Sailing",
+   "desc": "Learning to sail a dinghy or small keelboat: points of sail, tacking and jibing, knots, reading wind, and capsize recovery.",
+   "keywords": [
+    "sail",
+    "sailing",
+    "dinghy",
+    "sailboat",
+    "knots",
+    "knot",
+    "tack",
+    "tacking",
+    "jibe",
+    "jibing",
+    "wind",
+    "mainsail",
+    "jib",
+    "keel",
+    "capsize"
+   ],
+   "topic": "fishing-boating-and-water-sports",
+   "source": "fishing-boating-and-water-sports",
+   "source_topic": "fishing-boating-and-water-sports",
+   "related": []
+  },
+  {
+   "id": "fbws-surf-and-swim",
+   "label": "Surfing, Snorkeling and Open Water",
+   "desc": "Beginner surfing and boards, reading waves and rip currents, snorkeling and scuba, and open-water swimming at the beach or ocean.",
+   "keywords": [
+    "surf",
+    "surfing",
+    "surfboard",
+    "waves",
+    "snorkel",
+    "snorkeling",
+    "scuba",
+    "dive",
+    "diving",
+    "swim",
+    "swimming",
+    "beach",
+    "ocean",
+    "rip"
+   ],
+   "topic": "fishing-boating-and-water-sports",
+   "source": "fishing-boating-and-water-sports",
+   "source_topic": "fishing-boating-and-water-sports",
+   "related": []
+  },
+  {
+   "id": "fbws-water-safety",
+   "label": "Boating Rules and Water Safety",
+   "desc": "Boating licenses and rules, life jackets and PFDs, float plans, weather and tides, and cold water and drowning risks.",
+   "keywords": [
+    "boat",
+    "boating",
+    "motorboat",
+    "pfd",
+    "jacket",
+    "jackets",
+    "float",
+    "tides",
+    "tide",
+    "marine",
+    "drowning",
+    "coast",
+    "guard"
+   ],
+   "topic": "fishing-boating-and-water-sports",
+   "source": "fishing-boating-and-water-sports",
+   "source_topic": "fishing-boating-and-water-sports",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "fbws-first-fishing-trip-planner",
+   "concept": "fbws-fishing",
+   "label": "First Fishing Trip Planner",
+   "desc": "Plans a first fishing trip: license, rod and reel, bait or lures, knots and where and when to cast.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1929",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1930",
+     "role": "checker"
+    }
+   ],
+   "source": "fishing-boating-and-water-sports"
+  },
+  {
+   "id": "fbws-fly-fishing-guide",
+   "concept": "fbws-fishing",
+   "label": "Fly Fishing Guide",
+   "desc": "Picks fly rod weight, line and flies for trout or bass, and teaches basic casting.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1929",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1930",
+     "role": "checker"
+    }
+   ],
+   "source": "fishing-boating-and-water-sports"
+  },
+  {
+   "id": "fbws-paddle-trip-planner",
+   "concept": "fbws-paddling",
+   "label": "Paddle Trip Planner",
+   "desc": "Plans a calm-water kayak, canoe or paddleboard trip: boat and gear, life jacket, launch and take-out, current and weather.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1931",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1930",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1929",
+     "role": "support"
+    }
+   ],
+   "source": "fishing-boating-and-water-sports"
+  },
+  {
+   "id": "fbws-learn-to-sail-guide",
+   "concept": "fbws-sailing",
+   "label": "Learn to Sail Guide",
+   "desc": "Teaches a first dinghy or small keelboat sail: points of sail, tacking and jibing, knots, and what to do in a capsize.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1931",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1930",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1929",
+     "role": "support"
+    }
+   ],
+   "source": "fishing-boating-and-water-sports"
+  },
+  {
+   "id": "fbws-surf-and-snorkel-starter",
+   "concept": "fbws-surf-and-swim",
+   "label": "Surf and Snorkel Starter",
+   "desc": "Picks a beginner surfboard or snorkel kit, reads waves and rip currents, and plans a first session.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1931",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1930",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1929",
+     "role": "support"
+    }
+   ],
+   "source": "fishing-boating-and-water-sports"
+  },
+  {
+   "id": "fbws-boating-safety-checklist",
+   "concept": "fbws-water-safety",
+   "label": "Boating and Water Safety Checklist",
+   "desc": "Life jackets, a float plan, weather and tide checks, boating rules and what to do if someone falls in.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1930",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1931",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1929",
+     "role": "support"
+    }
+   ],
+   "source": "fishing-boating-and-water-sports"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1929",
+   "name": "Fishing Agent",
+   "legacy_key": "fishing-boating-and-water-sports-angler",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1930",
+   "name": "Water Safety Checker Agent",
+   "legacy_key": "fishing-boating-and-water-sports-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1931",
+   "name": "Water Sports Guide Agent",
+   "legacy_key": "fishing-boating-and-water-sports-guide",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "111502a6-f2e8-45ee-bcf7-a7d325367723",
+   "name": "AccuWeather®",
+   "desc": "AccuWeather connector: hyper-local forecasts and government weather alerts.",
+   "tools": [
+    "widgets-gov-alert-map-claude",
+    "widgets-hourly-claude",
+    "widgets-daily-claude",
+    "widgets-current-claude"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "111502a6-f2e8-45ee-bcf7-a7d325367723",
+   "origins": [
+    "emergency-preparedness-and-disaster-readiness",
+    "fishing-boating-and-water-sports",
+    "lawn-pool-and-pest-control",
+    "rc-cars-kites-and-hobby-planes"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "111502a6-f2e8-45ee-bcf7-a7d325367723"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "fbwsfishing": "fishing fish angler rod reel bait lure lures cast casting hook hooks trout bass catfish salmon fly pier catch tackle",
+  "fbwssailing": "sail sailing dinghy sailboat knots knot tack tacking jibe jibing wind mainsail jib keel capsize",
+  "fbwspaddling": "kayak kayaking canoe canoeing paddle paddling paddleboard paddleboarding sup river lake rapids current launch",
+  "fbwssurfandswim": "surf surfing surfboard waves snorkel snorkeling scuba dive diving swim swimming beach ocean rip",
+  "fbwswatersafety": "boat boating motorboat pfd jacket jackets float tides tide marine drowning coast guard"
+ },
+ "sources": [
+  "fishing-boating-and-water-sports"
+ ]
+}

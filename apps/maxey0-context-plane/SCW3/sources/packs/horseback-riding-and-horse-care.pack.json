@@ -1,0 +1,231 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "horseback-riding-and-horse-care",
+ "topic": {
+  "id": "horseback-riding-and-horse-care",
+  "label": "Horseback Riding and Horse Care",
+  "desc": "Riding and caring for horses: taking riding lessons as a beginner or adult, trail rides, grooming, feeding and hooves, tack and saddles, and leasing or buying a horse."
+ },
+ "concepts": [
+  [
+   "hrhc-lessons",
+   "Riding Lessons",
+   "horseback-riding-and-horse-care",
+   "Starting horseback riding lessons as an adult or child: finding a barn, English or Western, what to wear, and the first lessons at walk, trot and canter.",
+   [
+    "horseback",
+    "riding",
+    "ride",
+    "horse",
+    "horses",
+    "lesson",
+    "lessons",
+    "barn",
+    "stable",
+    "instructor",
+    "english",
+    "western",
+    "helmet",
+    "boots",
+    "trot",
+    "canter",
+    "adult",
+    "beginner",
+    "start"
+   ]
+  ],
+  [
+   "hrhc-horse-care",
+   "Grooming, Feeding and Hooves",
+   "horseback-riding-and-horse-care",
+   "Daily horse care: grooming, hay and feed, water, hooves and the farrier, and signs a horse needs a vet.",
+   [
+    "care",
+    "grooming",
+    "groom",
+    "brush",
+    "feed",
+    "feeding",
+    "hay",
+    "grain",
+    "water",
+    "hoof",
+    "hooves",
+    "farrier",
+    "shoes",
+    "colic",
+    "lame",
+    "vet"
+   ]
+  ],
+  [
+   "hrhc-tack-ownership",
+   "Tack, Leasing and Buying a Horse",
+   "horseback-riding-and-horse-care",
+   "Choosing a saddle, bridle and other tack, and what it costs to lease, board or buy a horse.",
+   [
+    "tack",
+    "saddle",
+    "bridle",
+    "girth",
+    "lease",
+    "leasing",
+    "board",
+    "boarding",
+    "buy",
+    "buying",
+    "own",
+    "cost",
+    "costs",
+    "pony"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "hrhc-riding-lesson-starter",
+   "hrhc-lessons",
+   "Riding Lesson Starter",
+   "Plans how to find a riding barn, what to wear and what happens in the first lessons.",
+   "procedural",
+   [
+    [
+     "horseback-riding-and-horse-care-coach",
+     "primary"
+    ],
+    [
+     "horseback-riding-and-horse-care-checker",
+     "checker"
+    ],
+    [
+     "horseback-riding-and-horse-care-barn",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "hrhc-trail-ride-planner",
+   "hrhc-lessons",
+   "Trail Ride Planner",
+   "Plans a guided or own trail ride: the trail, pace, gear and safety points.",
+   "procedural",
+   [
+    [
+     "horseback-riding-and-horse-care-checker",
+     "primary"
+    ],
+    [
+     "horseback-riding-and-horse-care-coach",
+     "checker"
+    ],
+    [
+     "horseback-riding-and-horse-care-barn",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "hrhc-horse-care-schedule",
+   "hrhc-horse-care",
+   "Horse Care Schedule Builder",
+   "Builds a daily and weekly care schedule for grooming, feeding, hooves and signs of health.",
+   "procedural",
+   [
+    [
+     "horseback-riding-and-horse-care-barn",
+     "primary"
+    ],
+    [
+     "horseback-riding-and-horse-care-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "hrhc-horse-health-checker",
+   "hrhc-horse-care",
+   "Horse Health Checker",
+   "Compares signs such as not eating or limping against when to call the vet.",
+   "semantic",
+   [
+    [
+     "horseback-riding-and-horse-care-checker",
+     "primary"
+    ],
+    [
+     "horseback-riding-and-horse-care-coach",
+     "checker"
+    ],
+    [
+     "horseback-riding-and-horse-care-barn",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "hrhc-horse-cost-planner",
+   "hrhc-tack-ownership",
+   "Horse Lease or Buy Cost Planner",
+   "Compares the monthly cost of lessons, a half lease, a full lease and owning a horse with board.",
+   "procedural",
+   [
+    [
+     "horseback-riding-and-horse-care-barn",
+     "primary"
+    ],
+    [
+     "horseback-riding-and-horse-care-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "horseback-riding-and-horse-care-coach": "Riding Coach Agent",
+  "horseback-riding-and-horse-care-checker": "Horse Safety Checker Agent",
+  "horseback-riding-and-horse-care-barn": "Horse Care Agent"
+ },
+ "mcp": [
+  [
+   "AllTrails",
+   "2aab1516-4acf-49b3-a85f-ff16c5d8fbb0",
+   "AllTrails connector: find trails near a place or by name, with trail details and a weather overview.",
+   [
+    "find_trails_near_location",
+    "find_trails_within_bounds",
+    "search_trails_by_name",
+    "get_trail_details",
+    "get_trail_weather_overview"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  ]
+ ],
+ "lexicon": {
+  "hrhclessons": "horseback riding ride horse horses lesson lessons barn stable instructor english western helmet boots trot canter adult beginner start",
+  "hrhchorsecare": "care grooming groom brush feed feeding hay grain water hoof hooves farrier shoes colic lame vet",
+  "hrhctackownership": "tack saddle bridle girth lease leasing board boarding buy buying own cost costs pony"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-007, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "gap_tasks": [
+   "w14",
+   "v13"
+  ],
+  "broadened": false,
+  "proposed_domain": "sports-games-recreation",
+  "alternative_domain": "life-health-mind",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {
+   "AllTrails": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Wear a riding helmet. Call a vet for colic, lameness or injury: this is not veterinary advice."
+ }
+}

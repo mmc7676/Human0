@@ -895,6 +895,7 @@
    "name": "Audit and Provenance Agent",
    "legacy_key": "gv-audit-officer",
    "mcp": [
+    "a06a16f0-182d-43c1-a20d-0f95aee6027e",
     "a847d0cb-319e-4c0a-a70d-5278ee7e5f13",
     "d1e853bb-e524-4771-bb2c-21cef5c67805"
    ]
@@ -903,7 +904,9 @@
    "key": "Maxey832",
    "name": "Records Management Agent",
    "legacy_key": "gv-records-manager",
-   "mcp": []
+   "mcp": [
+    "a06a16f0-182d-43c1-a20d-0f95aee6027e"
+   ]
   },
   {
    "key": "Maxey833",
@@ -911,6 +914,7 @@
    "legacy_key": "gv-skeptic",
    "mcp": [
     "42dbc617-e23b-4319-8e27-6a2c72e3c444",
+    "a06a16f0-182d-43c1-a20d-0f95aee6027e",
     "d1e853bb-e524-4771-bb2c-21cef5c67805"
    ]
   },
@@ -926,6 +930,7 @@
    "legacy_key": "gv-policy-auditor",
    "mcp": [
     "42dbc617-e23b-4319-8e27-6a2c72e3c444",
+    "a06a16f0-182d-43c1-a20d-0f95aee6027e",
     "a847d0cb-319e-4c0a-a70d-5278ee7e5f13",
     "d1e853bb-e524-4771-bb2c-21cef5c67805"
    ]
@@ -969,6 +974,7 @@
    "name": "Compliance Analyst Agent",
    "legacy_key": "gv-compliance-analyst",
    "mcp": [
+    "a06a16f0-182d-43c1-a20d-0f95aee6027e",
     "d1e853bb-e524-4771-bb2c-21cef5c67805"
    ]
   },
@@ -976,7 +982,9 @@
    "key": "Maxey842",
    "name": "Privacy Officer Agent",
    "legacy_key": "gv-privacy-officer",
-   "mcp": []
+   "mcp": [
+    "a06a16f0-182d-43c1-a20d-0f95aee6027e"
+   ]
   },
   {
    "key": "Maxey843",
@@ -1032,21 +1040,13 @@
   {
    "uuid": "a06a16f0-182d-43c1-a20d-0f95aee6027e",
    "name": "Vanta",
-   "desc": "Connect to Vanta's trust management platform",
-   "tools": [
-    "addAnswerLibraryTags",
-    "addDocumentsToEvidenceRequest",
-    "addKnowledgeBaseResource",
-    "addKnowledgeBaseTags",
-    "addPendingAnswerLibraryQuestionAnswers",
-    "addTagsToCategory",
-    "approvePendingAnswerLibraryQuestionAnswers",
-    "assignTestOwnership"
-   ],
+   "desc": "Vanta connector: trust management platform for compliance frameworks, controls, tests and evidence.",
+   "tools": [],
    "state": "registry",
-   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-10-23)",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
    "id": "a06a16f0-182d-43c1-a20d-0f95aee6027e",
    "origins": [
+    "ai-law-regulation-and-workplace-policy",
     "governance",
     "maxey0_base"
    ]
@@ -1097,20 +1097,13 @@
   {
    "uuid": "d1e853bb-e524-4771-bb2c-21cef5c67805",
    "name": "Sprinto MCP",
-   "desc": "Manage trust workflows",
-   "tools": [
-    "action__ACCESS_USER_REVIEW_ACTION",
-    "action__ADD_BULK_ORG_RISK_ITEMS",
-    "action__ADD_CONTROL_FRAMEWORK_MAP",
-    "action__ADD_CONTROL_TO_AUDIT",
-    "action__ADD_CUSTOM_CHECK",
-    "action__ADD_CUSTOM_ORG_RISK_ITEM",
-    "action__ADD_FRAMEWORK_PRINCIPLE"
-   ],
+   "desc": "Sprinto connector: trust and compliance workflows, control frameworks, risks and audits.",
+   "tools": [],
    "state": "registry",
-   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-10-23)",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-27)",
    "id": "d1e853bb-e524-4771-bb2c-21cef5c67805",
    "origins": [
+    "ai-law-regulation-and-workplace-policy",
     "governance",
     "maxey0_base"
    ]
@@ -1129,7 +1122,7 @@
    "agent": "Maxey830",
    "mcp": "d1e853bb-e524-4771-bb2c-21cef5c67805",
    "topic": "agent-governance-and-control",
-   "score": 0.2301,
+   "score": 0.2666,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey831",
@@ -1139,9 +1132,21 @@
   },
   {
    "agent": "Maxey831",
+   "mcp": "a06a16f0-182d-43c1-a20d-0f95aee6027e",
+   "topic": "agent-governance-and-control",
+   "score": 0.2764,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey841",
+    "skill": "gv-control-monitor"
+   },
+   "source_topic": "governance"
+  },
+  {
+   "agent": "Maxey831",
    "mcp": "a847d0cb-319e-4c0a-a70d-5278ee7e5f13",
    "topic": "agent-governance-and-control",
-   "score": 0.2017,
+   "score": 0.2087,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey840",
@@ -1153,7 +1158,15 @@
    "agent": "Maxey831",
    "mcp": "d1e853bb-e524-4771-bb2c-21cef5c67805",
    "topic": "agent-governance-and-control",
-   "score": 0.2301,
+   "score": 0.2666,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "governance"
+  },
+  {
+   "agent": "Maxey832",
+   "mcp": "a06a16f0-182d-43c1-a20d-0f95aee6027e",
+   "topic": "agent-governance-and-control",
+   "score": 0.2637,
    "basis": "derived:tfidf-cosine",
    "source_topic": "governance"
   },
@@ -1161,7 +1174,7 @@
    "agent": "Maxey833",
    "mcp": "42dbc617-e23b-4319-8e27-6a2c72e3c444",
    "topic": "agent-governance-and-control",
-   "score": 0.2565,
+   "score": 0.2402,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey836",
@@ -1171,9 +1184,21 @@
   },
   {
    "agent": "Maxey833",
+   "mcp": "a06a16f0-182d-43c1-a20d-0f95aee6027e",
+   "topic": "agent-governance-and-control",
+   "score": 0.2764,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey841",
+    "skill": "gv-gap-assessor"
+   },
+   "source_topic": "governance"
+  },
+  {
+   "agent": "Maxey833",
    "mcp": "d1e853bb-e524-4771-bb2c-21cef5c67805",
    "topic": "agent-governance-and-control",
-   "score": 0.2301,
+   "score": 0.2666,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey831",
@@ -1185,7 +1210,7 @@
    "agent": "Maxey835",
    "mcp": "42dbc617-e23b-4319-8e27-6a2c72e3c444",
    "topic": "agent-governance-and-control",
-   "score": 0.2565,
+   "score": 0.2402,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey836",
@@ -1195,9 +1220,21 @@
   },
   {
    "agent": "Maxey835",
+   "mcp": "a06a16f0-182d-43c1-a20d-0f95aee6027e",
+   "topic": "agent-governance-and-control",
+   "score": 0.2764,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey841",
+    "skill": "gv-control-mapper"
+   },
+   "source_topic": "governance"
+  },
+  {
+   "agent": "Maxey835",
    "mcp": "a847d0cb-319e-4c0a-a70d-5278ee7e5f13",
    "topic": "agent-governance-and-control",
-   "score": 0.2015,
+   "score": 0.2083,
    "basis": "derived:tfidf-cosine",
    "source_topic": "governance"
   },
@@ -1205,7 +1242,7 @@
    "agent": "Maxey835",
    "mcp": "d1e853bb-e524-4771-bb2c-21cef5c67805",
    "topic": "agent-governance-and-control",
-   "score": 0.2153,
+   "score": 0.2907,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey841",
@@ -1217,7 +1254,7 @@
    "agent": "Maxey836",
    "mcp": "42dbc617-e23b-4319-8e27-6a2c72e3c444",
    "topic": "agent-governance-and-control",
-   "score": 0.2565,
+   "score": 0.2402,
    "basis": "derived:tfidf-cosine",
    "source_topic": "governance"
   },
@@ -1225,7 +1262,15 @@
    "agent": "Maxey840",
    "mcp": "a847d0cb-319e-4c0a-a70d-5278ee7e5f13",
    "topic": "agent-governance-and-control",
-   "score": 0.2017,
+   "score": 0.2087,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "governance"
+  },
+  {
+   "agent": "Maxey841",
+   "mcp": "a06a16f0-182d-43c1-a20d-0f95aee6027e",
+   "topic": "agent-governance-and-control",
+   "score": 0.2764,
    "basis": "derived:tfidf-cosine",
    "source_topic": "governance"
   },
@@ -1233,15 +1278,27 @@
    "agent": "Maxey841",
    "mcp": "d1e853bb-e524-4771-bb2c-21cef5c67805",
    "topic": "agent-governance-and-control",
-   "score": 0.2153,
+   "score": 0.2907,
    "basis": "derived:tfidf-cosine",
+   "source_topic": "governance"
+  },
+  {
+   "agent": "Maxey842",
+   "mcp": "a06a16f0-182d-43c1-a20d-0f95aee6027e",
+   "topic": "agent-governance-and-control",
+   "score": 0.2637,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey832",
+    "skill": "gv-retention-scheduler"
+   },
    "source_topic": "governance"
   },
   {
    "agent": "Maxey843",
    "mcp": "42dbc617-e23b-4319-8e27-6a2c72e3c444",
    "topic": "agent-governance-and-control",
-   "score": 0.3028,
+   "score": 0.2958,
    "basis": "derived:tfidf-cosine",
    "source_topic": "governance"
   }

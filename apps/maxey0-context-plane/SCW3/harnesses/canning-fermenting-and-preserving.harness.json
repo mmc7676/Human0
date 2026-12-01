@@ -1,0 +1,284 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "canning-fermenting-and-preserving",
+  "label": "Canning, Fermenting and Preserving",
+  "desc": "Canning, Fermenting and Preserving: Canning and Jam, Pickles, Fermenting Vegetables and Drinks and Freezing, Drying and Dehydrating."
+ },
+ "concepts": [
+  {
+   "id": "cfpr-canning",
+   "label": "Canning and Jam",
+   "desc": "Water bath and pressure canning of tomatoes, jam, jelly, pickles and salsa: jars and lids, headspace, processing times and altitude.",
+   "keywords": [
+    "canning",
+    "canned",
+    "jar",
+    "jars",
+    "lid",
+    "lids",
+    "mason",
+    "water",
+    "bath",
+    "pressure",
+    "canner",
+    "jam",
+    "jelly",
+    "preserves",
+    "tomatoes",
+    "tomato",
+    "salsa",
+    "headspace",
+    "seal",
+    "processing",
+    "altitude",
+    "strawberry",
+    "safely"
+   ],
+   "topic": "canning-fermenting-and-preserving",
+   "source": "canning-fermenting-and-preserving",
+   "source_topic": "canning-fermenting-and-preserving",
+   "related": []
+  },
+  {
+   "id": "cfpr-fermenting",
+   "label": "Fermenting Vegetables and Drinks",
+   "desc": "Fermenting kimchi, sauerkraut and hot sauce, brewing kombucha with a scoby, making kefir, and telling good fermentation from mold.",
+   "keywords": [
+    "ferment",
+    "fermenting",
+    "fermented",
+    "fermentation",
+    "kimchi",
+    "sauerkraut",
+    "kombucha",
+    "scoby",
+    "kefir",
+    "lacto",
+    "salt",
+    "crock",
+    "mold",
+    "moldy",
+    "fizzy",
+    "probiotic",
+    "hot",
+    "sauce"
+   ],
+   "topic": "canning-fermenting-and-preserving",
+   "source": "canning-fermenting-and-preserving",
+   "source_topic": "canning-fermenting-and-preserving",
+   "related": []
+  },
+  {
+   "id": "cfpr-freezing-drying",
+   "label": "Freezing, Drying and Dehydrating",
+   "desc": "Freezing fruit, vegetables and meals, blanching, freezer burn, dehydrating fruit and jerky, and how long preserved food keeps.",
+   "keywords": [
+    "freeze",
+    "freezing",
+    "freezer",
+    "frozen",
+    "blanch",
+    "blanching",
+    "dehydrate",
+    "dehydrator",
+    "dehydrating",
+    "dried",
+    "drying",
+    "jerky",
+    "burn",
+    "keeps",
+    "storage"
+   ],
+   "topic": "canning-fermenting-and-preserving",
+   "source": "canning-fermenting-and-preserving",
+   "source_topic": "canning-fermenting-and-preserving",
+   "related": []
+  },
+  {
+   "id": "cfpr-pickling",
+   "label": "Pickles",
+   "desc": "Quick fridge pickles and canned pickles: brine and vinegar ratios, crunchy cucumbers, and pickled onions and peppers.",
+   "keywords": [
+    "pickle",
+    "pickles",
+    "pickled",
+    "pickling",
+    "brine",
+    "vinegar",
+    "cucumber",
+    "cucumbers",
+    "crunchy",
+    "crisp",
+    "dill",
+    "onions",
+    "peppers",
+    "fridge"
+   ],
+   "topic": "canning-fermenting-and-preserving",
+   "source": "canning-fermenting-and-preserving",
+   "source_topic": "canning-fermenting-and-preserving",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cfpr-canning-safety-checker",
+   "concept": "cfpr-canning",
+   "label": "Canning Safety Checker",
+   "desc": "Checks a canning plan against tested recipes for the right method, headspace, processing time and altitude, and flags botulism risks.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1846",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1847",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1848",
+     "role": "support"
+    }
+   ],
+   "source": "canning-fermenting-and-preserving"
+  },
+  {
+   "id": "cfpr-jam-and-jelly-guide",
+   "concept": "cfpr-canning",
+   "label": "Jam and Jelly Guide",
+   "desc": "Walks through making jam or jelly that sets, with fruit, sugar and pectin amounts and how to fix a runny batch.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1847",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1846",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1848",
+     "role": "support"
+    }
+   ],
+   "source": "canning-fermenting-and-preserving"
+  },
+  {
+   "id": "cfpr-kimchi-sauerkraut-guide",
+   "concept": "cfpr-fermenting",
+   "label": "Kimchi and Sauerkraut Guide",
+   "desc": "Walks through salting, packing and fermenting kimchi or sauerkraut and how to tell good fermentation from spoilage.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1848",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1846",
+     "role": "checker"
+    }
+   ],
+   "source": "canning-fermenting-and-preserving"
+  },
+  {
+   "id": "cfpr-kombucha-brewing-guide",
+   "concept": "cfpr-fermenting",
+   "label": "Kombucha Brewing Guide",
+   "desc": "Explains brewing kombucha with a scoby, a second fermentation for fizz, and signs of mold.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1848",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1846",
+     "role": "checker"
+    }
+   ],
+   "source": "canning-fermenting-and-preserving"
+  },
+  {
+   "id": "cfpr-freezing-drying-guide",
+   "concept": "cfpr-freezing-drying",
+   "label": "Freezing and Dehydrating Guide",
+   "desc": "Explains how to blanch and freeze produce, dehydrate fruit or jerky, and how long each keeps.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1847",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1846",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1848",
+     "role": "support"
+    }
+   ],
+   "source": "canning-fermenting-and-preserving"
+  },
+  {
+   "id": "cfpr-pickle-brine-guide",
+   "concept": "cfpr-pickling",
+   "label": "Pickle Brine Guide",
+   "desc": "Gives brine and vinegar ratios for quick fridge pickles or canned pickles and tips to keep them crunchy.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1847",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1846",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1848",
+     "role": "support"
+    }
+   ],
+   "source": "canning-fermenting-and-preserving"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1846",
+   "name": "Food Safety Checker Agent",
+   "legacy_key": "canning-fermenting-and-preserving-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1847",
+   "name": "Food Preserving Agent",
+   "legacy_key": "canning-fermenting-and-preserving-preserver",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1848",
+   "name": "Fermentation Agent",
+   "legacy_key": "canning-fermenting-and-preserving-fermenter",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "cfprcanning": "canning canned jar jars lid lids mason water bath pressure canner jam jelly preserves tomatoes tomato salsa headspace seal processing altitude strawberry safely",
+  "cfprpickling": "pickle pickles pickled pickling brine vinegar cucumber cucumbers crunchy crisp dill onions peppers fridge",
+  "cfprfermenting": "ferment fermenting fermented fermentation kimchi sauerkraut kombucha scoby kefir lacto salt crock mold moldy fizzy probiotic hot sauce",
+  "cfprfreezingdrying": "freeze freezing freezer frozen blanch blanching dehydrate dehydrator dehydrating dried drying jerky burn keeps storage"
+ },
+ "sources": [
+  "canning-fermenting-and-preserving"
+ ]
+}

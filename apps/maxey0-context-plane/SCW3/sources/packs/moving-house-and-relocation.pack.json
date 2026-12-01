@@ -1,0 +1,188 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "moving-house-and-relocation",
+ "topic": {
+  "id": "moving-house-and-relocation",
+  "label": "Moving House and Relocation",
+  "desc": "Moving to a new home: getting quotes from movers or renting a truck, long distance moves with a pod or a car shipper, and starting utilities and internet at the new place."
+ },
+ "concepts": [
+  [
+   "mvhr-movers",
+   "Movers, Trucks and Moving Quotes",
+   "moving-house-and-relocation",
+   "Getting moving quotes and choosing full-service movers, labor-only help or a rental truck, and avoiding moving scams.",
+   [
+    "movers",
+    "mover",
+    "moving",
+    "quote",
+    "quotes",
+    "estimate",
+    "truck",
+    "rent",
+    "rental",
+    "uhaul",
+    "labor",
+    "scam",
+    "scams",
+    "hire",
+    "bedroom",
+    "company"
+   ]
+  ],
+  [
+   "mvhr-long-distance",
+   "Long Distance and Cross-Country Moves",
+   "moving-house-and-relocation",
+   "Moving across the country or to another state: portable moving containers such as pods, shipping a car, and timing the drive with pets and kids.",
+   [
+    "long",
+    "distance",
+    "cross",
+    "country",
+    "pod",
+    "pods",
+    "container",
+    "containers",
+    "portable",
+    "shipper",
+    "car",
+    "moving",
+    "interstate"
+   ]
+  ],
+  [
+   "mvhr-utilities",
+   "Utilities and Internet at the New Place",
+   "moving-house-and-relocation",
+   "Starting electricity, gas, water and internet at the new home, moving service dates, and stopping them at the old one.",
+   [
+    "utilities",
+    "electricity",
+    "electric",
+    "gas",
+    "water",
+    "internet",
+    "stop",
+    "new",
+    "old",
+    "moving",
+    "provider"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "mvhr-moving-quote-comparer",
+   "mvhr-movers",
+   "Moving Quote Comparer",
+   "Compares moving quotes from movers, labor-only crews and a rental truck, with the true cost of each.",
+   "procedural",
+   [
+    [
+     "moving-house-and-relocation-mover",
+     "primary"
+    ],
+    [
+     "moving-house-and-relocation-checker",
+     "checker"
+    ],
+    [
+     "moving-house-and-relocation-logistics",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "mvhr-mover-scam-checker",
+   "mvhr-movers",
+   "Moving Company Scam Spotter",
+   "Looks for warning signs in a moving company, from no registration number to a big deposit, before you sign.",
+   "semantic",
+   [
+    [
+     "moving-house-and-relocation-checker",
+     "primary"
+    ],
+    [
+     "moving-house-and-relocation-mover",
+     "checker"
+    ],
+    [
+     "moving-house-and-relocation-logistics",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "mvhr-cross-country-move-planner",
+   "mvhr-long-distance",
+   "Cross-Country Move Planner",
+   "Plans a long distance move by pod, truck or movers, with dates for the car shipper and the drive.",
+   "procedural",
+   [
+    [
+     "moving-house-and-relocation-logistics",
+     "primary"
+    ],
+    [
+     "moving-house-and-relocation-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "mvhr-utility-transfer-checklist",
+   "mvhr-utilities",
+   "Utility Transfer Checklist",
+   "Lists the utilities and services to start at the new home and stop at the old one, with dates.",
+   "procedural",
+   [
+    [
+     "moving-house-and-relocation-checker",
+     "primary"
+    ],
+    [
+     "moving-house-and-relocation-mover",
+     "checker"
+    ],
+    [
+     "moving-house-and-relocation-logistics",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "moving-house-and-relocation-mover": "Moving Planner Agent",
+  "moving-house-and-relocation-checker": "Mover and Quote Checker Agent",
+  "moving-house-and-relocation-logistics": "Long Distance Move Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "mvhrmovers": "movers mover moving quote quotes estimate truck rent rental uhaul labor scam scams hire bedroom company",
+  "mvhrlongdistance": "long distance cross country pod pods container containers portable shipper car moving interstate",
+  "mvhrutilities": "utilities electricity electric gas water internet stop new old moving provider"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-008, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "a08",
+   "x42"
+  ],
+  "broadened": false,
+  "proposed_domain": "home-food-living",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Check an interstate mover's registration with the national regulator and get written estimates before paying a deposit."
+ }
+}

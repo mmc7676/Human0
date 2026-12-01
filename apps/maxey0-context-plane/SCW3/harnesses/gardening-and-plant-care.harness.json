@@ -1,0 +1,356 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "gardening-and-plant-care",
+  "label": "Gardening and Plant Care",
+  "desc": "Gardening and Plant Care: Houseplant Care, Watering, Soil and Feeding, Plant Pests and Diseases, Vegetable and Herb Gardens and Lawn and Yard."
+ },
+ "concepts": [
+  {
+   "id": "gdpc-edible",
+   "label": "Vegetable and Herb Gardens",
+   "desc": "Vegetables and herbs in beds and containers, sun, spacing, climate zones and frost dates.",
+   "keywords": [
+    "vegetable",
+    "herb",
+    "garden",
+    "zone",
+    "frost",
+    "planting",
+    "tomato",
+    "seedlings",
+    "transplant",
+    "seed",
+    "outside",
+    "water"
+   ],
+   "topic": "gardening-and-plant-care",
+   "source": "gardening-and-plant-care",
+   "source_topic": "gardening-and-plant-care",
+   "related": []
+  },
+  {
+   "id": "gdpc-houseplants",
+   "label": "Houseplant Care",
+   "desc": "Indoor plants matched to light, humidity, space and pets.",
+   "keywords": [
+    "houseplant",
+    "indoor",
+    "light",
+    "humidity",
+    "low",
+    "apartment",
+    "leaves",
+    "dropping",
+    "fig",
+    "pothos",
+    "monstera",
+    "wilting"
+   ],
+   "topic": "gardening-and-plant-care",
+   "source": "gardening-and-plant-care",
+   "source_topic": "gardening-and-plant-care",
+   "related": []
+  },
+  {
+   "id": "gdpc-lawn-yard",
+   "label": "Lawn and Yard",
+   "desc": "Lawn mowing, seeding and fertilizing, weeds, mulch and yard cleanup through the seasons.",
+   "keywords": [
+    "lawn",
+    "grass",
+    "mowing",
+    "weeds",
+    "mulch",
+    "yard"
+   ],
+   "topic": "gardening-and-plant-care",
+   "source": "gardening-and-plant-care",
+   "source_topic": "gardening-and-plant-care",
+   "related": [
+    "lppc-lawn"
+   ]
+  },
+  {
+   "id": "gdpc-pests",
+   "label": "Plant Pests and Diseases",
+   "desc": "Yellow leaves, spots, rot, aphids, mites and gentle treatments.",
+   "keywords": [
+    "pest",
+    "disease",
+    "aphid",
+    "mite",
+    "rot",
+    "yellow"
+   ],
+   "topic": "gardening-and-plant-care",
+   "source": "gardening-and-plant-care",
+   "source_topic": "gardening-and-plant-care",
+   "related": []
+  },
+  {
+   "id": "gdpc-watering",
+   "label": "Watering, Soil and Feeding",
+   "desc": "Watering by plant and pot, potting mixes, drainage, fertilizer and repotting.",
+   "keywords": [
+    "watering",
+    "soil",
+    "fertilizer",
+    "potting",
+    "drainage",
+    "repot"
+   ],
+   "topic": "gardening-and-plant-care",
+   "source": "gardening-and-plant-care",
+   "source_topic": "gardening-and-plant-care",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "gdpc-planting-calendar",
+   "concept": "gdpc-edible",
+   "label": "Planting Calendar Builder",
+   "desc": "Builds a planting calendar for vegetables and herbs from the climate zone and frost dates.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1949",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1950",
+     "role": "checker"
+    }
+   ],
+   "source": "gardening-and-plant-care"
+  },
+  {
+   "id": "gdpc-small-garden-planner",
+   "concept": "gdpc-edible",
+   "label": "Small Garden Planner",
+   "desc": "Plans a balcony or raised-bed garden layout by sun and spacing.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1949",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1950",
+     "role": "checker"
+    }
+   ],
+   "source": "gardening-and-plant-care"
+  },
+  {
+   "id": "gdpc-vegetable-planting-calendar",
+   "concept": "gdpc-edible",
+   "label": "Vegetable Planting Calendar",
+   "desc": "Gives planting dates for vegetables such as tomatoes, peppers, lettuce and beans in a growing zone, from starting seeds indoors to moving seedlings outside after the last frost.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1949",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1950",
+     "role": "checker"
+    }
+   ],
+   "source": "gardening-and-plant-care"
+  },
+  {
+   "id": "gdpc-vegetable-watering-planner",
+   "concept": "gdpc-edible",
+   "label": "Vegetable Watering and Feeding Planner",
+   "desc": "Sets how often and how much to water and fertilize vegetables and seedlings in beds or containers.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1949",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1950",
+     "role": "checker"
+    }
+   ],
+   "source": "gardening-and-plant-care"
+  },
+  {
+   "id": "gdpc-houseplant-chooser",
+   "concept": "gdpc-houseplants",
+   "label": "Houseplant Chooser",
+   "desc": "Picks houseplants for a room's light, humidity and pets.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1949",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1950",
+     "role": "checker"
+    }
+   ],
+   "source": "gardening-and-plant-care"
+  },
+  {
+   "id": "gdpc-houseplant-problem-diagnoser",
+   "concept": "gdpc-houseplants",
+   "label": "Houseplant Problem Diagnoser",
+   "desc": "Diagnoses a houseplant that drops leaves, yellows, browns or wilts, such as a fiddle leaf fig, pothos or monstera, from light, water, drafts and pests.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1949",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1950",
+     "role": "checker"
+    }
+   ],
+   "source": "gardening-and-plant-care"
+  },
+  {
+   "id": "gdpc-low-light-care-planner",
+   "concept": "gdpc-houseplants",
+   "label": "Low-Light Houseplant Care Planner",
+   "desc": "Makes a care schedule for houseplants in a low-light apartment: which plants suit it, watering, feeding and rotation.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1949",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1950",
+     "role": "checker"
+    }
+   ],
+   "source": "gardening-and-plant-care"
+  },
+  {
+   "id": "gdpc-lawn-care-planner",
+   "concept": "gdpc-lawn-yard",
+   "label": "Lawn Care Planner",
+   "desc": "Plans mowing height, seeding, fertilizing and watering for a lawn by grass type and season.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1949",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1950",
+     "role": "checker"
+    }
+   ],
+   "source": "gardening-and-plant-care"
+  },
+  {
+   "id": "gdpc-weed-control-advisor",
+   "concept": "gdpc-lawn-yard",
+   "label": "Weed Control Advisor",
+   "desc": "Identifies common weeds and picks a removal method, from pulling and mulch to targeted treatment.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1949",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1950",
+     "role": "checker"
+    }
+   ],
+   "source": "gardening-and-plant-care"
+  },
+  {
+   "id": "gdpc-plant-problem-diagnoser",
+   "concept": "gdpc-pests",
+   "label": "Plant Problem Diagnoser",
+   "desc": "Diagnoses yellow leaves, spots or pests from the symptoms and suggests the gentlest treatment that works.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1950",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1949",
+     "role": "checker"
+    }
+   ],
+   "source": "gardening-and-plant-care"
+  },
+  {
+   "id": "gdpc-repotting-guide",
+   "concept": "gdpc-watering",
+   "label": "Repotting Guide",
+   "desc": "Says when and how to repot a plant and which mix to use.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1949",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1950",
+     "role": "checker"
+    }
+   ],
+   "source": "gardening-and-plant-care"
+  },
+  {
+   "id": "gdpc-watering-schedule",
+   "concept": "gdpc-watering",
+   "label": "Watering Schedule Builder",
+   "desc": "Builds a watering and feeding schedule by plant, pot size and season.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1949",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1950",
+     "role": "checker"
+    }
+   ],
+   "source": "gardening-and-plant-care"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1949",
+   "name": "Gardener Agent",
+   "legacy_key": "gardening-and-plant-care-gardener",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1950",
+   "name": "Plant Care Reviewer Agent",
+   "legacy_key": "gardening-and-plant-care-reviewer",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "gdpchouseplants": "houseplant indoor light humidity low apartment leaves dropping fig pothos monstera wilting",
+  "gdpcwatering": "watering soil fertilizer potting drainage repot",
+  "gdpcpests": "pest disease aphid mite rot yellow",
+  "gdpcedible": "vegetable herb garden zone frost planting tomato seedlings transplant seed outside water",
+  "gdpclawnyard": "lawn grass mowing weeds mulch yard"
+ },
+ "sources": [
+  "gardening-and-plant-care"
+ ]
+}

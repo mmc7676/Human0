@@ -1,0 +1,230 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "languages-communication",
+ "topic": {
+  "id": "book-clubs-and-reading-for-fun",
+  "label": "Book Clubs and Reading for Fun",
+  "desc": "Book Clubs and Reading for Fun: Running a Book Club, Discussion Questions and What to Read Next and Reading Habits."
+ },
+ "concepts": [
+  {
+   "id": "bcrf-book-club",
+   "label": "Running a Book Club",
+   "desc": "Starting a book club, inviting members, how often to meet, picking the books for the year and running a good discussion.",
+   "keywords": [
+    "book",
+    "books",
+    "club",
+    "clubs",
+    "start",
+    "members",
+    "meet",
+    "monthly",
+    "month",
+    "host",
+    "hosting",
+    "pick",
+    "picks",
+    "first",
+    "six",
+    "year",
+    "group"
+   ],
+   "topic": "book-clubs-and-reading-for-fun",
+   "source": "book-clubs-and-reading-for-fun",
+   "source_topic": "book-clubs-and-reading-for-fun",
+   "related": []
+  },
+  {
+   "id": "bcrf-discussion",
+   "label": "Discussion Questions",
+   "desc": "Writing discussion questions for a novel or memoir, a reading guide, and keeping the conversation going at a book club meeting.",
+   "keywords": [
+    "discussion",
+    "discuss",
+    "discussing",
+    "questions",
+    "question",
+    "novel",
+    "novels",
+    "memoir",
+    "guide",
+    "themes",
+    "characters",
+    "ending",
+    "meeting"
+   ],
+   "topic": "book-clubs-and-reading-for-fun",
+   "source": "book-clubs-and-reading-for-fun",
+   "source_topic": "book-clubs-and-reading-for-fun",
+   "related": []
+  },
+  {
+   "id": "bcrf-what-to-read",
+   "label": "What to Read Next and Reading Habits",
+   "desc": "Finding the next book you'll enjoy from ones you liked, reading more each week, library holds, ebooks and audiobooks, and tracking what you've read.",
+   "keywords": [
+    "read",
+    "reading",
+    "next",
+    "recommend",
+    "recommendations",
+    "enjoy",
+    "liked",
+    "genre",
+    "mystery",
+    "thriller",
+    "romance",
+    "fantasy",
+    "library",
+    "hold",
+    "holds",
+    "ebook",
+    "audiobook",
+    "audiobooks",
+    "habit",
+    "goal"
+   ],
+   "topic": "book-clubs-and-reading-for-fun",
+   "source": "book-clubs-and-reading-for-fun",
+   "source_topic": "book-clubs-and-reading-for-fun",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "bcrf-book-club-picks-planner",
+   "concept": "bcrf-book-club",
+   "label": "Book Club Picks Planner",
+   "desc": "Picks a year of book club books that fit the group's tastes, length and how easy they are to find.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1835",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1836",
+     "role": "checker"
+    }
+   ],
+   "source": "book-clubs-and-reading-for-fun"
+  },
+  {
+   "id": "bcrf-book-club-starter",
+   "concept": "bcrf-book-club",
+   "label": "Book Club Starter",
+   "desc": "Plans a new book club: members, how often to meet, how to pick books and the first meeting.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1837",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1836",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1835",
+     "role": "support"
+    }
+   ],
+   "source": "book-clubs-and-reading-for-fun"
+  },
+  {
+   "id": "bcrf-discussion-question-writer",
+   "concept": "bcrf-discussion",
+   "label": "Discussion Question Writer",
+   "desc": "Writes discussion questions for a book about its characters, themes and ending, without spoilers before the meeting.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1837",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1836",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1835",
+     "role": "support"
+    }
+   ],
+   "source": "book-clubs-and-reading-for-fun"
+  },
+  {
+   "id": "bcrf-next-book-recommender",
+   "concept": "bcrf-what-to-read",
+   "label": "Next Book Recommender",
+   "desc": "Recommends books from ones you liked, by genre, length and mood.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1835",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1836",
+     "role": "checker"
+    }
+   ],
+   "source": "book-clubs-and-reading-for-fun"
+  },
+  {
+   "id": "bcrf-reading-habit-planner",
+   "concept": "bcrf-what-to-read",
+   "label": "Reading Habit Planner",
+   "desc": "Plans a reading goal for the year with time each day, library holds and audiobooks for the commute.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1836",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1837",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1835",
+     "role": "support"
+    }
+   ],
+   "source": "book-clubs-and-reading-for-fun"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1835",
+   "name": "Reading Recommendation Agent",
+   "legacy_key": "book-clubs-and-reading-for-fun-librarian",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1836",
+   "name": "Book Pick Checker Agent",
+   "legacy_key": "book-clubs-and-reading-for-fun-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1837",
+   "name": "Book Club Host Agent",
+   "legacy_key": "book-clubs-and-reading-for-fun-host",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "bcrfbookclub": "book books club clubs start members meet monthly month host hosting pick picks first six year group",
+  "bcrfdiscussion": "discussion discuss discussing questions question novel novels memoir guide themes characters ending meeting",
+  "bcrfwhattoread": "read reading next recommend recommendations enjoy liked genre mystery thriller romance fantasy library hold holds ebook audiobook audiobooks habit goal"
+ },
+ "sources": [
+  "book-clubs-and-reading-for-fun"
+ ]
+}

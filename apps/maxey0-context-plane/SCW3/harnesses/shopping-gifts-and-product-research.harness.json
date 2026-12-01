@@ -1,0 +1,293 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "shopping-gifts-and-product-research",
+  "label": "Shopping, Gifts and Product Research",
+  "desc": "Shopping, Gifts and Product Research: Comparing Products and Reading Reviews, Gift Ideas and Deals, Price Drops and Returns."
+ },
+ "concepts": [
+  {
+   "id": "sgpr-deals-returns",
+   "label": "Deals, Price Drops and Returns",
+   "desc": "Waiting for a sale, tracking price drops and price matching, coupons and Black Friday deals, and returning or exchanging something that broke or doesn't fit.",
+   "keywords": [
+    "deal",
+    "deals",
+    "sale",
+    "sales",
+    "discount",
+    "coupon",
+    "coupons",
+    "price",
+    "prices",
+    "drop",
+    "black",
+    "friday",
+    "match",
+    "return",
+    "returns",
+    "exchange",
+    "receipt",
+    "cheaper",
+    "store"
+   ],
+   "topic": "shopping-gifts-and-product-research",
+   "source": "shopping-gifts-and-product-research",
+   "source_topic": "shopping-gifts-and-product-research",
+   "related": []
+  },
+  {
+   "id": "sgpr-gifts",
+   "label": "Gift Ideas",
+   "desc": "Finding a gift for a birthday, anniversary, holiday or thank-you by the person's hobbies and interests and a budget.",
+   "keywords": [
+    "gift",
+    "gifts",
+    "present",
+    "presents",
+    "idea",
+    "ideas",
+    "birthday",
+    "anniversary",
+    "holiday",
+    "christmas",
+    "hobby",
+    "hobbies",
+    "interests",
+    "likes",
+    "dad",
+    "mom",
+    "wife",
+    "husband",
+    "friend",
+    "under",
+    "dollars",
+    "budget",
+    "thoughtful"
+   ],
+   "topic": "shopping-gifts-and-product-research",
+   "source": "shopping-gifts-and-product-research",
+   "source_topic": "shopping-gifts-and-product-research",
+   "related": []
+  },
+  {
+   "id": "sgpr-product-research",
+   "label": "Comparing Products and Reading Reviews",
+   "desc": "Comparing products before buying, such as robot vacuums, air fryers, headphones, mattresses or TVs, reading reviews and ratings, and picking the best one for the budget and needs.",
+   "keywords": [
+    "compare",
+    "comparing",
+    "comparison",
+    "product",
+    "products",
+    "review",
+    "reviews",
+    "rating",
+    "ratings",
+    "best",
+    "buy",
+    "buying",
+    "brand",
+    "brands",
+    "model",
+    "models",
+    "features",
+    "vacuum",
+    "vacuums",
+    "robot",
+    "air",
+    "fryer",
+    "headphones",
+    "mattress",
+    "appliance",
+    "pet",
+    "hair"
+   ],
+   "topic": "shopping-gifts-and-product-research",
+   "source": "shopping-gifts-and-product-research",
+   "source_topic": "shopping-gifts-and-product-research",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "sgpr-price-and-deal-checker",
+   "concept": "sgpr-deals-returns",
+   "label": "Price and Deal Checker",
+   "desc": "Checks whether a sale price is a real deal, when prices usually drop, and where to price match or use a coupon.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2103",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2104",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2105",
+     "role": "support"
+    }
+   ],
+   "source": "shopping-gifts-and-product-research"
+  },
+  {
+   "id": "sgpr-return-request-writer",
+   "concept": "sgpr-deals-returns",
+   "label": "Return and Exchange Request Writer",
+   "desc": "Writes a return or exchange request to a store with the order details and the store's return window.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2104",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2103",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2105",
+     "role": "support"
+    }
+   ],
+   "source": "shopping-gifts-and-product-research"
+  },
+  {
+   "id": "sgpr-gift-idea-finder",
+   "concept": "sgpr-gifts",
+   "label": "Gift Idea Finder",
+   "desc": "Suggests gift ideas for a person by their hobbies, interests and your budget.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2105",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2103",
+     "role": "checker"
+    }
+   ],
+   "source": "shopping-gifts-and-product-research"
+  },
+  {
+   "id": "sgpr-gift-list-budget-tracker",
+   "concept": "sgpr-gifts",
+   "label": "Holiday Gift List and Budget Tracker",
+   "desc": "Keeps a holiday gift list of who gets what and how much you plan to spend.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2105",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2103",
+     "role": "checker"
+    }
+   ],
+   "source": "shopping-gifts-and-product-research"
+  },
+  {
+   "id": "sgpr-fake-review-spotter",
+   "concept": "sgpr-product-research",
+   "label": "Fake Review Spotter",
+   "desc": "Checks reviews and ratings for signs they are fake or paid and sums up what real owners say.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2103",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2104",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2105",
+     "role": "support"
+    }
+   ],
+   "source": "shopping-gifts-and-product-research"
+  },
+  {
+   "id": "sgpr-product-comparison-builder",
+   "concept": "sgpr-product-research",
+   "label": "Product Comparison Builder",
+   "desc": "Compares products side by side on price, features, reviews and warranty and picks the best one for your budget and needs.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2104",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2103",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2105",
+     "role": "support"
+    }
+   ],
+   "source": "shopping-gifts-and-product-research"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2103",
+   "name": "Deal and Review Checker Agent",
+   "legacy_key": "shopping-gifts-and-product-research-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2104",
+   "name": "Shopping Research Agent",
+   "legacy_key": "shopping-gifts-and-product-research-shopper",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2105",
+   "name": "Gift Finder Agent",
+   "legacy_key": "shopping-gifts-and-product-research-gifter",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "b3749cf7-45bb-41ea-8696-54057992408e",
+   "name": "Shop",
+   "desc": "Shop connector: search a catalog of brands' products and build carts and checkouts.",
+   "tools": [
+    "search_catalog",
+    "create_cart",
+    "get_cart",
+    "update_cart",
+    "create_checkout",
+    "get_checkout"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "b3749cf7-45bb-41ea-8696-54057992408e",
+   "origins": [
+    "shopping-gifts-and-product-research"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "b3749cf7-45bb-41ea-8696-54057992408e"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "sgprproductresearch": "compare comparing comparison product products review reviews rating ratings best buy buying brand brands model models features vacuum vacuums robot air fryer headphones mattress appliance pet hair",
+  "sgprgifts": "gift gifts present presents idea ideas birthday anniversary holiday christmas hobby hobbies interests likes dad mom wife husband friend under dollars budget thoughtful",
+  "sgprdealsreturns": "deal deals sale sales discount coupon coupons price prices drop black friday match return returns exchange receipt cheaper store"
+ },
+ "sources": [
+  "shopping-gifts-and-product-research"
+ ]
+}

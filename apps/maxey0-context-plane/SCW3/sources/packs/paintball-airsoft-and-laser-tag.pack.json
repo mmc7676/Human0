@@ -1,0 +1,182 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "paintball-airsoft-and-laser-tag",
+ "topic": {
+  "id": "paintball-airsoft-and-laser-tag",
+  "label": "Paintball, Airsoft and Laser Tag",
+  "desc": "Team shooting games played for fun: a first paintball game, airsoft guns and protection, and laser tag, with field rules and safety."
+ },
+ "concepts": [
+  [
+   "paal-paintball",
+   "Paintball",
+   "paintball-airsoft-and-laser-tag",
+   "A first paintball game at a field: renting a marker and mask, what to wear, how much hits sting, and the field's rules and age limits.",
+   [
+    "paintball",
+    "marker",
+    "markers",
+    "mask",
+    "hopper",
+    "hits",
+    "hurt",
+    "sting",
+    "welts",
+    "wear"
+   ]
+  ],
+  [
+   "paal-airsoft",
+   "Airsoft",
+   "paintball-airsoft-and-laser-tag",
+   "Picking a first airsoft rifle or pistol (electric, gas or spring), BBs, full face protection, velocity limits and milsim games.",
+   [
+    "airsoft",
+    "aeg",
+    "bb",
+    "bbs",
+    "gas",
+    "spring",
+    "rifle",
+    "pistol",
+    "milsim",
+    "goggles",
+    "protection"
+   ]
+  ],
+  [
+   "paal-fields",
+   "Fields, Rules and Playing Safe",
+   "paintball-airsoft-and-laser-tag",
+   "Indoor and outdoor fields, chronographing for velocity, barrel covers, waivers, game types like capture the flag, and referees.",
+   [
+    "field",
+    "fields",
+    "chrono",
+    "chronograph",
+    "velocity",
+    "fps",
+    "barrel",
+    "waiver",
+    "capture",
+    "flag",
+    "referee",
+    "outing",
+    "group",
+    "birthday"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "paal-first-paintball-game-guide",
+   "paal-paintball",
+   "First Paintball Game Guide",
+   "Covers what to wear, renting a marker and mask, how hits feel and the field rules.",
+   "procedural",
+   [
+    [
+     "paintball-airsoft-and-laser-tag-field",
+     "primary"
+    ],
+    [
+     "paintball-airsoft-and-laser-tag-checker",
+     "checker"
+    ],
+    [
+     "paintball-airsoft-and-laser-tag-gear",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "paal-airsoft-starter-picker",
+   "paal-airsoft",
+   "Airsoft Starter Picker",
+   "Picks a first airsoft rifle, BBs and full face protection, and explains velocity limits.",
+   "semantic",
+   [
+    [
+     "paintball-airsoft-and-laser-tag-gear",
+     "primary"
+    ],
+    [
+     "paintball-airsoft-and-laser-tag-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "paal-field-rules-checker",
+   "paal-fields",
+   "Field Rules and Safety Checker",
+   "Reads a field's velocity limits, age rules, waiver and protection rules before a game.",
+   "semantic",
+   [
+    [
+     "paintball-airsoft-and-laser-tag-checker",
+     "primary"
+    ],
+    [
+     "paintball-airsoft-and-laser-tag-field",
+     "checker"
+    ],
+    [
+     "paintball-airsoft-and-laser-tag-gear",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "paal-group-outing-planner",
+   "paal-fields",
+   "Group Outing Planner",
+   "Plans a paintball, airsoft or laser tag outing for a team, a birthday or a group: field, package, age limits and rental gear.",
+   "procedural",
+   [
+    [
+     "paintball-airsoft-and-laser-tag-field",
+     "primary"
+    ],
+    [
+     "paintball-airsoft-and-laser-tag-checker",
+     "checker"
+    ],
+    [
+     "paintball-airsoft-and-laser-tag-gear",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "paintball-airsoft-and-laser-tag-field": "Field Game Agent",
+  "paintball-airsoft-and-laser-tag-checker": "Field Safety Checker Agent",
+  "paintball-airsoft-and-laser-tag-gear": "Marker and Airsoft Gear Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "paalpaintball": "paintball marker markers mask hopper hits hurt sting welts wear",
+  "paalairsoft": "airsoft aeg bb bbs gas spring rifle pistol milsim goggles protection",
+  "paalfields": "field fields chrono chronograph velocity fps barrel waiver capture flag referee outing group birthday"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-009, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "j10"
+  ],
+  "broadened": true,
+  "proposed_domain": "sports-games-recreation",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Wear full face and eye protection on the field at all times, check the field's age limits, and keep airsoft guns marked and cased in public where the law asks for it."
+ }
+}

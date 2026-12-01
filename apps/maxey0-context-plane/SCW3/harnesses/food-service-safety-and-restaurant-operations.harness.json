@@ -1,0 +1,331 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "business-finance",
+ "topic": {
+  "id": "food-service-safety-and-restaurant-operations",
+  "label": "Food Service Safety and Restaurant Operations",
+  "desc": "Food Service Safety and Restaurant Operations: Food Safety and Temperatures, Health Inspections and Permits, Commercial Kitchen Cleaning and Sanitation, Menu Costing and Restaurant Operations and Food Trucks and Starting a Food Business."
+ },
+ "concepts": [
+  {
+   "id": "fsro-food-business",
+   "label": "Food Trucks and Starting a Food Business",
+   "desc": "Starting a food truck, pop-up, cottage food or catering business: commissary, permits, equipment and a launch menu.",
+   "keywords": [
+    "commissary",
+    "cottage",
+    "catering",
+    "popup",
+    "pop",
+    "farmers",
+    "market",
+    "vendor",
+    "launch"
+   ],
+   "topic": "food-service-safety-and-restaurant-operations",
+   "source": "food-service-safety-and-restaurant-operations",
+   "source_topic": "food-service-safety-and-restaurant-operations",
+   "related": []
+  },
+  {
+   "id": "fsro-food-safety",
+   "label": "Food Safety and Temperatures",
+   "desc": "Receiving, cooking, cooling and hot and cold holding temperatures, the danger zone, thermometers, HACCP, cross-contamination, allergens and handwashing.",
+   "keywords": [
+    "food",
+    "safety",
+    "temperature",
+    "temperatures",
+    "log",
+    "logs",
+    "cooling",
+    "holding",
+    "danger",
+    "zone",
+    "thermometer",
+    "haccp",
+    "contamination",
+    "allergens",
+    "servsafe",
+    "handwashing",
+    "restaurant"
+   ],
+   "topic": "food-service-safety-and-restaurant-operations",
+   "source": "food-service-safety-and-restaurant-operations",
+   "source_topic": "food-service-safety-and-restaurant-operations",
+   "related": []
+  },
+  {
+   "id": "fsro-inspections",
+   "label": "Health Inspections and Permits",
+   "desc": "Passing a health inspection, permits and licenses, common violations and inspection grades for restaurants and food trucks.",
+   "keywords": [
+    "inspection",
+    "inspections",
+    "inspector",
+    "department",
+    "permit",
+    "permits",
+    "violation",
+    "violations",
+    "pass",
+    "grade",
+    "truck",
+    "trucks"
+   ],
+   "topic": "food-service-safety-and-restaurant-operations",
+   "source": "food-service-safety-and-restaurant-operations",
+   "source_topic": "food-service-safety-and-restaurant-operations",
+   "related": []
+  },
+  {
+   "id": "fsro-operations",
+   "label": "Menu Costing and Restaurant Operations",
+   "desc": "Food cost and plate costing, menu pricing, prep lists and pars, ordering, and line and front-of-house staffing.",
+   "keywords": [
+    "restaurants",
+    "cafe",
+    "menu",
+    "costing",
+    "plate",
+    "margin",
+    "pars",
+    "ordering",
+    "staff",
+    "shifts",
+    "cooks",
+    "servers",
+    "front",
+    "house"
+   ],
+   "topic": "food-service-safety-and-restaurant-operations",
+   "source": "food-service-safety-and-restaurant-operations",
+   "source_topic": "food-service-safety-and-restaurant-operations",
+   "related": []
+  },
+  {
+   "id": "fsro-sanitation",
+   "label": "Commercial Kitchen Cleaning and Sanitation",
+   "desc": "Daily, weekly and monthly cleaning and sanitizing in a commercial kitchen: sanitizer, hoods, grease traps, dish stations and pests.",
+   "keywords": [
+    "sanitizing",
+    "sanitizer",
+    "sanitation",
+    "commercial",
+    "kitchen",
+    "hood",
+    "grease",
+    "trap",
+    "dishwashing",
+    "line",
+    "prep",
+    "station",
+    "stations"
+   ],
+   "topic": "food-service-safety-and-restaurant-operations",
+   "source": "food-service-safety-and-restaurant-operations",
+   "source_topic": "food-service-safety-and-restaurant-operations",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "fsro-food-business-launch-planner",
+   "concept": "fsro-food-business",
+   "label": "Food Business Launch Planner",
+   "desc": "Plans a food truck, pop-up or catering business: commissary, permits, equipment and a launch menu.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1938",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1939",
+     "role": "checker"
+    }
+   ],
+   "source": "food-service-safety-and-restaurant-operations"
+  },
+  {
+   "id": "fsro-food-safety-checklist-builder",
+   "concept": "fsro-food-safety",
+   "label": "Food Safety Checklist Builder",
+   "desc": "Writes a daily food safety checklist and staff procedures for a restaurant, cafe or bakery covering handwashing, cross-contamination, allergens such as nuts, and labeling and dating.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1939",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1940",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1938",
+     "role": "support"
+    }
+   ],
+   "source": "food-service-safety-and-restaurant-operations"
+  },
+  {
+   "id": "fsro-holding-time-checker",
+   "concept": "fsro-food-safety",
+   "label": "Holding Time Checker",
+   "desc": "How long cooked food such as rice, beans or soup can sit out on the line or be held hot or cold before it must be thrown out, and using time as a control.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1939",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1940",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1938",
+     "role": "support"
+    }
+   ],
+   "source": "food-service-safety-and-restaurant-operations"
+  },
+  {
+   "id": "fsro-temperature-log-builder",
+   "concept": "fsro-food-safety",
+   "label": "Temperature Log Builder",
+   "desc": "Builds receiving, cooking, cooling and hot and cold holding logs with the limits to record.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1940",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1939",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1938",
+     "role": "support"
+    }
+   ],
+   "source": "food-service-safety-and-restaurant-operations"
+  },
+  {
+   "id": "fsro-inspection-prep-planner",
+   "concept": "fsro-inspections",
+   "label": "Inspection Prep Planner",
+   "desc": "Prepares a restaurant or food truck for a health inspection and fixes common violations.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1939",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1940",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1938",
+     "role": "support"
+    }
+   ],
+   "source": "food-service-safety-and-restaurant-operations"
+  },
+  {
+   "id": "fsro-menu-costing-calculator",
+   "concept": "fsro-operations",
+   "label": "Menu Item Costing",
+   "desc": "Costs out a menu item from its recipe and ingredient prices, and sets a price for a target food cost.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1938",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1939",
+     "role": "checker"
+    }
+   ],
+   "source": "food-service-safety-and-restaurant-operations"
+  },
+  {
+   "id": "fsro-prep-list-builder",
+   "concept": "fsro-operations",
+   "label": "Prep List and Par Builder",
+   "desc": "Builds daily prep lists and pars from sales.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1938",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1939",
+     "role": "checker"
+    }
+   ],
+   "source": "food-service-safety-and-restaurant-operations"
+  },
+  {
+   "id": "fsro-kitchen-cleaning-schedule",
+   "concept": "fsro-sanitation",
+   "label": "Commercial Kitchen Cleaning Schedule",
+   "desc": "Builds daily, weekly and monthly cleaning and sanitizing schedules for a commercial kitchen or food truck.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1940",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1939",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1938",
+     "role": "support"
+    }
+   ],
+   "source": "food-service-safety-and-restaurant-operations"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1938",
+   "name": "Kitchen Planner Agent",
+   "legacy_key": "food-service-safety-and-restaurant-operations-planner",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1939",
+   "name": "Food Safety Checker Agent",
+   "legacy_key": "food-service-safety-and-restaurant-operations-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1940",
+   "name": "Restaurant Operations Agent",
+   "legacy_key": "food-service-safety-and-restaurant-operations-operator",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "fsrofoodsafety": "food safety temperature temperatures log logs cooling holding danger zone thermometer haccp contamination allergens servsafe handwashing restaurant",
+  "fsroinspections": "inspection inspections inspector department permit permits violation violations pass grade truck trucks",
+  "fsrosanitation": "sanitizing sanitizer sanitation commercial kitchen hood grease trap dishwashing line prep station stations",
+  "fsrooperations": "restaurants cafe menu costing plate margin pars ordering staff shifts cooks servers front house",
+  "fsrofoodbusiness": "commissary cottage catering popup pop farmers market vendor launch"
+ },
+ "sources": [
+  "food-service-safety-and-restaurant-operations"
+ ]
+}

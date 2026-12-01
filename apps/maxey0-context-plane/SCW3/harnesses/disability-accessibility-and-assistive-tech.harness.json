@@ -1,0 +1,247 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "life-health-mind",
+ "topic": {
+  "id": "disability-accessibility-and-assistive-tech",
+  "label": "Disability, Accessibility and Assistive Tech",
+  "desc": "Disability, Accessibility and Assistive Tech: Accessible Home Changes, Walkers, Wheelchairs and Mobility Aids, Screen Readers and Assistive Tech and Disabled Parking and Accommodations."
+ },
+ "concepts": [
+  {
+   "id": "daat-assistive-tech",
+   "label": "Screen Readers and Assistive Tech",
+   "desc": "Assistive technology for low vision, blindness and other disabilities: screen readers, magnifiers, voice control, large text and accessibility settings on a computer or phone.",
+   "keywords": [
+    "screen",
+    "reader",
+    "readers",
+    "magnifier",
+    "magnification",
+    "vision",
+    "low",
+    "blind",
+    "blindness",
+    "voice",
+    "large",
+    "assistive",
+    "accessibility",
+    "failing",
+    "eyesight"
+   ],
+   "topic": "disability-accessibility-and-assistive-tech",
+   "source": "disability-accessibility-and-assistive-tech",
+   "source_topic": "disability-accessibility-and-assistive-tech",
+   "related": []
+  },
+  {
+   "id": "daat-home-access",
+   "label": "Accessible Home Changes",
+   "desc": "Making a home wheelchair accessible: a ramp, wider doorways, a roll-in shower, a stair lift and a step-free entrance.",
+   "keywords": [
+    "wheelchair",
+    "accessible",
+    "ramp",
+    "ramps",
+    "doorways",
+    "doors",
+    "wider",
+    "roll",
+    "stair",
+    "lift",
+    "step",
+    "entrance",
+    "modifications"
+   ],
+   "topic": "disability-accessibility-and-assistive-tech",
+   "source": "disability-accessibility-and-assistive-tech",
+   "source_topic": "disability-accessibility-and-assistive-tech",
+   "related": []
+  },
+  {
+   "id": "daat-mobility-aids",
+   "label": "Walkers, Wheelchairs and Mobility Aids",
+   "desc": "Choosing a cane, walker, rollator or wheelchair, getting it fitted, and using it after a hip or knee surgery.",
+   "keywords": [
+    "walker",
+    "walkers",
+    "rollator",
+    "cane",
+    "wheelchair",
+    "wheelchairs",
+    "mobility",
+    "aid",
+    "aids",
+    "fitted",
+    "hip",
+    "knee",
+    "crutches"
+   ],
+   "topic": "disability-accessibility-and-assistive-tech",
+   "source": "disability-accessibility-and-assistive-tech",
+   "source_topic": "disability-accessibility-and-assistive-tech",
+   "related": []
+  },
+  {
+   "id": "daat-placards-rights",
+   "label": "Disabled Parking and Accommodations",
+   "desc": "Getting a disabled parking placard, and asking for reasonable accommodations at work or school under disability rights laws such as the ADA.",
+   "keywords": [
+    "disabled",
+    "parking",
+    "placard",
+    "placards",
+    "handicap",
+    "ada",
+    "accommodation",
+    "accommodations",
+    "reasonable",
+    "rights"
+   ],
+   "topic": "disability-accessibility-and-assistive-tech",
+   "source": "disability-accessibility-and-assistive-tech",
+   "source_topic": "disability-accessibility-and-assistive-tech",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "daat-screen-reader-setup-guide",
+   "concept": "daat-assistive-tech",
+   "label": "Screen Reader Setup Guide",
+   "desc": "Walks through turning on a screen reader, magnifier or large text on a computer or phone for someone with low vision.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1905",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1906",
+     "role": "checker"
+    }
+   ],
+   "source": "disability-accessibility-and-assistive-tech"
+  },
+  {
+   "id": "daat-home-accessibility-planner",
+   "concept": "daat-home-access",
+   "label": "Home Accessibility Planner",
+   "desc": "Plans a ramp, wider doors and a step-free entrance for a wheelchair user, with rough costs.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1907",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1906",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1905",
+     "role": "support"
+    }
+   ],
+   "source": "disability-accessibility-and-assistive-tech"
+  },
+  {
+   "id": "daat-mobility-aid-chooser",
+   "concept": "daat-mobility-aids",
+   "label": "Mobility Aid Chooser",
+   "desc": "Compares a cane, walker, rollator and wheelchair for someone's strength, balance and home.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1906",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1907",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1905",
+     "role": "support"
+    }
+   ],
+   "source": "disability-accessibility-and-assistive-tech"
+  },
+  {
+   "id": "daat-accommodation-request-writer",
+   "concept": "daat-placards-rights",
+   "label": "Accommodation Request Writer",
+   "desc": "Writes a request for a reasonable accommodation at work or school.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1907",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1906",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1905",
+     "role": "support"
+    }
+   ],
+   "source": "disability-accessibility-and-assistive-tech"
+  },
+  {
+   "id": "daat-parking-placard-guide",
+   "concept": "daat-placards-rights",
+   "label": "Disabled Parking Placard Guide",
+   "desc": "Explains who qualifies for a disabled parking placard, the doctor's form and where to apply.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1906",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1907",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1905",
+     "role": "support"
+    }
+   ],
+   "source": "disability-accessibility-and-assistive-tech"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1905",
+   "name": "Assistive Tech Agent",
+   "legacy_key": "disability-accessibility-and-assistive-tech-tech",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1906",
+   "name": "Access and Rights Checker Agent",
+   "legacy_key": "disability-accessibility-and-assistive-tech-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1907",
+   "name": "Accessibility Guide Agent",
+   "legacy_key": "disability-accessibility-and-assistive-tech-guide",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "daathomeaccess": "wheelchair accessible ramp ramps doorways doors wider roll stair lift step entrance modifications",
+  "daatmobilityaids": "walker walkers rollator cane wheelchair wheelchairs mobility aid aids fitted hip knee crutches",
+  "daatassistivetech": "screen reader readers magnifier magnification vision low blind blindness voice large assistive accessibility failing eyesight",
+  "daatplacardsrights": "disabled parking placard placards handicap ada accommodation accommodations reasonable rights"
+ },
+ "sources": [
+  "disability-accessibility-and-assistive-tech"
+ ]
+}

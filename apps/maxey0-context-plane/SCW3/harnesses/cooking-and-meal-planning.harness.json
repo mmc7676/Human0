@@ -1,0 +1,315 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "cooking-and-meal-planning",
+  "label": "Cooking and Meal Planning",
+  "desc": "Cooking and Meal Planning: Recipes and Cooking Techniques, Meal Plans and Meal Prep, Grocery Lists and Food Budgets, Scaling and Substitutions and Food Storage and Safety."
+ },
+ "concepts": [
+  {
+   "id": "ckmp-food-safety",
+   "label": "Food Storage and Safety",
+   "desc": "Fridge and freezer storage times, safe temperatures and reheating.",
+   "keywords": [
+    "food",
+    "safety",
+    "storage",
+    "fridge",
+    "freezer",
+    "reheat",
+    "leftovers",
+    "cooked",
+    "days",
+    "spoiled"
+   ],
+   "topic": "cooking-and-meal-planning",
+   "source": "cooking-and-meal-planning",
+   "source_topic": "cooking-and-meal-planning",
+   "related": []
+  },
+  {
+   "id": "ckmp-groceries",
+   "label": "Grocery Lists and Food Budgets",
+   "desc": "Grocery lists by store section, unit prices and weekly food budgets.",
+   "keywords": [
+    "grocery",
+    "list",
+    "budget",
+    "cost",
+    "shopping",
+    "store"
+   ],
+   "topic": "cooking-and-meal-planning",
+   "source": "cooking-and-meal-planning",
+   "source_topic": "cooking-and-meal-planning",
+   "related": []
+  },
+  {
+   "id": "ckmp-meal-prep",
+   "label": "Meal Plans and Meal Prep",
+   "desc": "Weekly meal plans, batch cooking, portions and protein targets.",
+   "keywords": [
+    "meal",
+    "prep",
+    "weekly",
+    "batch",
+    "protein",
+    "portion"
+   ],
+   "topic": "cooking-and-meal-planning",
+   "source": "cooking-and-meal-planning",
+   "source_topic": "cooking-and-meal-planning",
+   "related": []
+  },
+  {
+   "id": "ckmp-recipes",
+   "label": "Recipes and Cooking Techniques",
+   "desc": "Recipes, cooking methods and timing for weeknight meals.",
+   "keywords": [
+    "recipe",
+    "cook",
+    "technique",
+    "dinner",
+    "roast",
+    "saute"
+   ],
+   "topic": "cooking-and-meal-planning",
+   "source": "cooking-and-meal-planning",
+   "source_topic": "cooking-and-meal-planning",
+   "related": []
+  },
+  {
+   "id": "ckmp-scaling",
+   "label": "Scaling and Substitutions",
+   "desc": "Scaling servings, converting units and substituting ingredients.",
+   "keywords": [
+    "scale",
+    "servings",
+    "substitute",
+    "ingredient",
+    "conversion",
+    "units",
+    "vegetarian",
+    "vegan",
+    "gluten",
+    "dairy",
+    "diet"
+   ],
+   "topic": "cooking-and-meal-planning",
+   "source": "cooking-and-meal-planning",
+   "source_topic": "cooking-and-meal-planning",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "ckmp-leftover-safety-timer",
+   "concept": "ckmp-food-safety",
+   "label": "Leftover Safety Timer",
+   "desc": "Says how many days cooked food and leftovers keep in the fridge or freezer and the signs they have spoiled.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1877",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1878",
+     "role": "checker"
+    }
+   ],
+   "source": "cooking-and-meal-planning"
+  },
+  {
+   "id": "ckmp-storage-checker",
+   "concept": "ckmp-food-safety",
+   "label": "Food Storage Checker",
+   "desc": "Says how long cooked and raw foods keep in the fridge or freezer and how to reheat them safely.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1878",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1877",
+     "role": "checker"
+    }
+   ],
+   "source": "cooking-and-meal-planning"
+  },
+  {
+   "id": "ckmp-grocery-list-builder",
+   "concept": "ckmp-groceries",
+   "label": "Grocery List Builder",
+   "desc": "Builds a grocery list from a meal plan, grouped by store section, with an estimated cost.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1877",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1878",
+     "role": "checker"
+    }
+   ],
+   "source": "cooking-and-meal-planning"
+  },
+  {
+   "id": "ckmp-leftover-planner",
+   "concept": "ckmp-meal-prep",
+   "label": "Leftover Reuse Planner",
+   "desc": "Turns leftovers into new meals across the week.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1877",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1878",
+     "role": "checker"
+    }
+   ],
+   "source": "cooking-and-meal-planning"
+  },
+  {
+   "id": "ckmp-meal-prep-planner",
+   "concept": "ckmp-meal-prep",
+   "label": "Meal Prep Week Planner",
+   "desc": "Plans a week of high-protein meal prep on a grocery budget, with a batch-cooking schedule.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1877",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1878",
+     "role": "checker"
+    }
+   ],
+   "source": "cooking-and-meal-planning"
+  },
+  {
+   "id": "ckmp-pantry-dinner-planner",
+   "concept": "ckmp-recipes",
+   "label": "Pantry Dinner Planner",
+   "desc": "Plans a weeknight dinner for four from what is already in the fridge and pantry, with steps and timing.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1877",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1878",
+     "role": "checker"
+    }
+   ],
+   "source": "cooking-and-meal-planning"
+  },
+  {
+   "id": "ckmp-technique-explainer",
+   "concept": "ckmp-recipes",
+   "label": "Cooking Technique Explainer",
+   "desc": "Explains a cooking technique, when to use it and the common mistakes.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1877",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1878",
+     "role": "checker"
+    }
+   ],
+   "source": "cooking-and-meal-planning"
+  },
+  {
+   "id": "ckmp-diet-adapter",
+   "concept": "ckmp-scaling",
+   "label": "Recipe Diet Adapter",
+   "desc": "Adapts recipes and meal plans for vegetarian, vegan, gluten-free, dairy-free or low-sodium diets.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1877",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1878",
+     "role": "checker"
+    }
+   ],
+   "source": "cooking-and-meal-planning"
+  },
+  {
+   "id": "ckmp-recipe-scaler",
+   "concept": "ckmp-scaling",
+   "label": "Recipe Scaler",
+   "desc": "Scales a recipe to a new number of servings and converts its units.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1877",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1878",
+     "role": "checker"
+    }
+   ],
+   "source": "cooking-and-meal-planning"
+  },
+  {
+   "id": "ckmp-substitution-finder",
+   "concept": "ckmp-scaling",
+   "label": "Ingredient Substitution Finder",
+   "desc": "Suggests substitutes for a missing ingredient and how each changes the dish.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1877",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1878",
+     "role": "checker"
+    }
+   ],
+   "source": "cooking-and-meal-planning"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1877",
+   "name": "Home Cook Agent",
+   "legacy_key": "cooking-and-meal-planning-cook",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1878",
+   "name": "Recipe Reviewer Agent",
+   "legacy_key": "cooking-and-meal-planning-reviewer",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "ckmprecipes": "recipe cook technique dinner roast saute",
+  "ckmpmealprep": "meal prep weekly batch protein portion",
+  "ckmpgroceries": "grocery list budget cost shopping store",
+  "ckmpscaling": "scale servings substitute ingredient conversion units vegetarian vegan gluten dairy diet",
+  "ckmpfoodsafety": "food safety storage fridge freezer reheat leftovers cooked days spoiled"
+ },
+ "sources": [
+  "cooking-and-meal-planning"
+ ]
+}

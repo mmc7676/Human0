@@ -1,0 +1,239 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "camping-hiking-and-outdoor-recreation",
+ "topic": {
+  "id": "camping-hiking-and-outdoor-recreation",
+  "label": "Camping, Hiking and Outdoor Recreation",
+  "desc": "Getting outdoors: camping gear and campsites, day hikes and trail safety, water and heat in the desert, backpacking trips, first aid kits, and weather and wildlife."
+ },
+ "concepts": [
+  [
+   "cmpo-camping",
+   "Camping Gear and Campsites",
+   "camping-hiking-and-outdoor-recreation",
+   "Tents, sleeping bags and pads, camp kitchens, gear lists, campsite reservations and car camping.",
+   [
+    "camping",
+    "camp",
+    "tent",
+    "sleeping",
+    "bag",
+    "pad",
+    "campsite",
+    "gear",
+    "reservation",
+    "stove",
+    "national",
+    "park"
+   ]
+  ],
+  [
+   "cmpo-hiking",
+   "Day Hikes and Trail Safety",
+   "camping-hiking-and-outdoor-recreation",
+   "Trail choice, distance and elevation gain, how much water to carry, the ten essentials and first aid kits.",
+   [
+    "hike",
+    "hiking",
+    "trail",
+    "elevation",
+    "gain",
+    "water",
+    "essentials",
+    "first",
+    "aid",
+    "kit",
+    "boots",
+    "map"
+   ]
+  ],
+  [
+   "cmpo-backpacking",
+   "Backpacking Trips",
+   "camping-hiking-and-outdoor-recreation",
+   "Multi-day routes, pack weight, food planning, water filters, permits and leave no trace.",
+   [
+    "backpacking",
+    "backpack",
+    "pack",
+    "weight",
+    "permit",
+    "filter",
+    "overnight",
+    "trail",
+    "trace"
+   ]
+  ],
+  [
+   "cmpo-conditions",
+   "Heat, Weather and Wildlife",
+   "camping-hiking-and-outdoor-recreation",
+   "Desert heat and dehydration, storms and lightning, cold, and wildlife such as bears, snakes and mountain lions.",
+   [
+    "heat",
+    "desert",
+    "dehydration",
+    "weather",
+    "lightning",
+    "storm",
+    "cold",
+    "wildlife",
+    "bears",
+    "snakes",
+    "sun"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "cmpo-camping-gear-list",
+   "cmpo-camping",
+   "Camping Gear List Builder",
+   "Builds a gear list for a camping trip by nights, season and place, such as a desert park in spring.",
+   "procedural",
+   [
+    [
+     "camping-hiking-and-outdoor-recreation-guide",
+     "primary"
+    ],
+    [
+     "camping-hiking-and-outdoor-recreation-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cmpo-campsite-chooser",
+   "cmpo-camping",
+   "Campsite Chooser",
+   "Compares campgrounds by amenities, shade, water and reservation rules.",
+   "semantic",
+   [
+    [
+     "camping-hiking-and-outdoor-recreation-guide",
+     "primary"
+    ],
+    [
+     "camping-hiking-and-outdoor-recreation-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cmpo-day-hike-planner",
+   "cmpo-hiking",
+   "Day Hike Planner",
+   "Plans a day hike with distance, elevation gain, turnaround time, how much water and food to carry, and the ten essentials.",
+   "procedural",
+   [
+    [
+     "camping-hiking-and-outdoor-recreation-guide",
+     "primary"
+    ],
+    [
+     "camping-hiking-and-outdoor-recreation-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cmpo-first-aid-kit-builder",
+   "cmpo-hiking",
+   "Outdoor First Aid Kit Builder",
+   "Builds a first aid kit for a hike, camping trip or backpacking trip.",
+   "procedural",
+   [
+    [
+     "camping-hiking-and-outdoor-recreation-checker",
+     "primary"
+    ],
+    [
+     "camping-hiking-and-outdoor-recreation-guide",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cmpo-backpacking-trip-planner",
+   "cmpo-backpacking",
+   "Backpacking Trip Planner",
+   "Plans a multi-day backpacking trip: route, daily miles, permits, food, water sources and pack weight.",
+   "procedural",
+   [
+    [
+     "camping-hiking-and-outdoor-recreation-guide",
+     "primary"
+    ],
+    [
+     "camping-hiking-and-outdoor-recreation-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cmpo-heat-safety-guide",
+   "cmpo-conditions",
+   "Heat and Desert Safety Guide",
+   "Explains how to hike and camp safely in heat: timing, water per hour, shade and signs of heat illness.",
+   "semantic",
+   [
+    [
+     "camping-hiking-and-outdoor-recreation-checker",
+     "primary"
+    ],
+    [
+     "camping-hiking-and-outdoor-recreation-guide",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "cmpo-wildlife-safety-guide",
+   "cmpo-conditions",
+   "Wildlife Safety Guide",
+   "Explains what to do around bears, snakes, mountain lions and other wildlife on trails and at camp.",
+   "semantic",
+   [
+    [
+     "camping-hiking-and-outdoor-recreation-checker",
+     "primary"
+    ],
+    [
+     "camping-hiking-and-outdoor-recreation-guide",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "camping-hiking-and-outdoor-recreation-guide": "Outdoor Trip Guide Agent",
+  "camping-hiking-and-outdoor-recreation-checker": "Trail Safety Checker Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "cmpocamping": "camping camp tent sleeping bag pad campsite gear reservation stove national park",
+  "cmpohiking": "hike hiking trail elevation gain water essentials first aid kit boots map",
+  "cmpobackpacking": "backpacking backpack pack weight permit filter overnight trail trace",
+  "cmpoconditions": "heat desert dehydration weather lightning storm cold wildlife bears snakes sun"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-002, 2026-11-27",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "b10",
+   "b11"
+  ],
+  "broadened": false,
+  "proposed_domain": "sports-games-recreation",
+  "alternative_domain": "earth-environment-place",
+  "mcp_checked_at": "2026-11-27",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Outdoor conditions change fast; check park alerts and weather before a trip, and call emergency services in an emergency."
+ }
+}

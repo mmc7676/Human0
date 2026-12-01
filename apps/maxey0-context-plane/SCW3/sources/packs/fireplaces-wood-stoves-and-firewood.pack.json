@@ -1,0 +1,168 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "fireplaces-wood-stoves-and-firewood",
+ "topic": {
+  "id": "fireplaces-wood-stoves-and-firewood",
+  "label": "Fireplaces, Wood Stoves and Firewood",
+  "desc": "Heating with wood: lighting a clean fire in a wood stove or fireplace, chimney sweeping and safety, and buying, stacking and drying firewood."
+ },
+ "concepts": [
+  [
+   "fwsf-wood-stoves",
+   "Wood Stoves and Fireplaces",
+   "fireplaces-wood-stoves-and-firewood",
+   "Lighting a fire in a wood stove or fireplace without smoke in the room, kindling and top-down fires, dampers and drafts, inserts, and gas versus wood.",
+   [
+    "wood",
+    "stove",
+    "stoves",
+    "fireplace",
+    "fireplaces",
+    "fire",
+    "kindling",
+    "damper",
+    "draft",
+    "smoky",
+    "insert",
+    "hearth"
+   ]
+  ],
+  [
+   "fwsf-chimney",
+   "Chimney Care and Safety",
+   "fireplaces-wood-stoves-and-firewood",
+   "When to sweep and inspect a chimney, creosote buildup, chimney caps and flues, and smoke and carbon monoxide alarms.",
+   [
+    "chimney",
+    "chimneys",
+    "sweep",
+    "swept",
+    "creosote",
+    "flue",
+    "cap",
+    "carbon",
+    "monoxide",
+    "inspection",
+    "fireplace",
+    "burn",
+    "burning",
+    "pine",
+    "softwood"
+   ]
+  ],
+  [
+   "fwsf-firewood",
+   "Buying and Storing Firewood",
+   "fireplaces-wood-stoves-and-firewood",
+   "Cords and face cords, seasoned versus unseasoned wood, oak and other hardwoods, splitting, and stacking firewood so it dries.",
+   [
+    "firewood",
+    "cord",
+    "cords",
+    "seasoned",
+    "unseasoned",
+    "oak",
+    "hardwood",
+    "splitting",
+    "stack",
+    "stacking",
+    "logs",
+    "pine",
+    "softwood",
+    "burn"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "fwsf-wood-stove-fire-starter",
+   "fwsf-wood-stoves",
+   "Wood Stove Fire Starter",
+   "Starts a clean fire in a wood stove or fireplace: kindling, the damper and a draft without smoke in the room.",
+   "procedural",
+   [
+    [
+     "fireplaces-wood-stoves-and-firewood-hearth",
+     "primary"
+    ],
+    [
+     "fireplaces-wood-stoves-and-firewood-checker",
+     "checker"
+    ],
+    [
+     "fireplaces-wood-stoves-and-firewood-firewood",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "fwsf-chimney-care-planner",
+   "fwsf-chimney",
+   "Chimney Care Planner",
+   "Says when to sweep and inspect a chimney, how creosote builds up and which alarms to keep.",
+   "procedural",
+   [
+    [
+     "fireplaces-wood-stoves-and-firewood-checker",
+     "primary"
+    ],
+    [
+     "fireplaces-wood-stoves-and-firewood-hearth",
+     "checker"
+    ],
+    [
+     "fireplaces-wood-stoves-and-firewood-firewood",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "fwsf-firewood-buying-guide",
+   "fwsf-firewood",
+   "Firewood Buying and Stacking Guide",
+   "Explains cords, seasoned hardwood and how to stack and cover firewood so it dries.",
+   "procedural",
+   [
+    [
+     "fireplaces-wood-stoves-and-firewood-firewood",
+     "primary"
+    ],
+    [
+     "fireplaces-wood-stoves-and-firewood-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "fireplaces-wood-stoves-and-firewood-hearth": "Hearth Agent",
+  "fireplaces-wood-stoves-and-firewood-checker": "Chimney Safety Checker Agent",
+  "fireplaces-wood-stoves-and-firewood-firewood": "Firewood Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "fwsfwoodstoves": "wood stove stoves fireplace fireplaces fire kindling damper draft smoky insert hearth",
+  "fwsfchimney": "chimney chimneys sweep swept creosote flue cap carbon monoxide inspection fireplace burn burning pine softwood",
+  "fwsffirewood": "firewood cord cords seasoned unseasoned oak hardwood splitting stack stacking logs pine softwood burn"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-009, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "j17",
+   "j18"
+  ],
+  "broadened": true,
+  "proposed_domain": "home-food-living",
+  "alternative_domain": null,
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Have a certified sweep inspect a chimney every year, keep working smoke and carbon monoxide alarms, and never burn trash or treated wood."
+ }
+}

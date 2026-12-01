@@ -1,0 +1,256 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "languages-communication",
+ "topic": {
+  "id": "journaling-and-reflective-writing",
+  "label": "Journaling and Reflective Writing",
+  "desc": "Journaling and Reflective Writing: Starting a Journaling Habit, Gratitude and Reflection Prompts and Bullet Journals and Planners."
+ },
+ "concepts": [
+  {
+   "id": "jrnl-bullet-journals",
+   "label": "Bullet Journals and Planners",
+   "desc": "Bullet journals, habit trackers and paper planners: keys and spreads, monthly logs, mood trackers and doodles.",
+   "keywords": [
+    "bullet",
+    "bujo",
+    "spreads",
+    "spread",
+    "tracker",
+    "trackers",
+    "planner",
+    "planners",
+    "mood",
+    "doodle",
+    "doodles",
+    "dotted",
+    "monthly",
+    "journal"
+   ],
+   "topic": "journaling-and-reflective-writing",
+   "source": "journaling-and-reflective-writing",
+   "source_topic": "journaling-and-reflective-writing",
+   "related": []
+  },
+  {
+   "id": "jrnl-habit",
+   "label": "Starting a Journaling Habit",
+   "desc": "Starting and keeping a daily journal or diary: when and where to write, paper or an app, morning pages, writing every night before bed, and getting back to it after skipping days.",
+   "keywords": [
+    "journal",
+    "journaling",
+    "journals",
+    "diary",
+    "daily",
+    "write",
+    "writing",
+    "entry",
+    "entries",
+    "nightly",
+    "bed",
+    "morning",
+    "pages",
+    "notebook",
+    "habit",
+    "start",
+    "every",
+    "night"
+   ],
+   "topic": "journaling-and-reflective-writing",
+   "source": "journaling-and-reflective-writing",
+   "source_topic": "journaling-and-reflective-writing",
+   "related": []
+  },
+  {
+   "id": "jrnl-prompts",
+   "label": "Gratitude and Reflection Prompts",
+   "desc": "Gratitude journaling and reflection prompts: three good things, questions for a hard day, end-of-year reviews and writing to work through feelings.",
+   "keywords": [
+    "gratitude",
+    "grateful",
+    "prompts",
+    "prompt",
+    "reflection",
+    "reflect",
+    "reflective",
+    "feelings",
+    "emotions",
+    "thankful",
+    "review",
+    "journal",
+    "journaling"
+   ],
+   "topic": "journaling-and-reflective-writing",
+   "source": "journaling-and-reflective-writing",
+   "source_topic": "journaling-and-reflective-writing",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "jrnl-bullet-journal-spread-designer",
+   "concept": "jrnl-bullet-journals",
+   "label": "Bullet Journal Spread Designer",
+   "desc": "Designs bullet journal spreads: a monthly log, a habit tracker or a mood tracker.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2000",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2001",
+     "role": "checker"
+    }
+   ],
+   "source": "journaling-and-reflective-writing"
+  },
+  {
+   "id": "jrnl-journaling-starter",
+   "concept": "jrnl-habit",
+   "label": "Journaling Habit Starter",
+   "desc": "Picks a format, a place and a few minutes a day to start a journal, and ways to keep going after missed days.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2002",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2001",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2000",
+     "role": "support"
+    }
+   ],
+   "source": "journaling-and-reflective-writing"
+  },
+  {
+   "id": "jrnl-gratitude-prompt-writer",
+   "concept": "jrnl-prompts",
+   "label": "Gratitude Prompt Writer",
+   "desc": "Writes gratitude and reflection journal prompts for a day, a week or a hard moment.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2002",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2001",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2000",
+     "role": "support"
+    }
+   ],
+   "source": "journaling-and-reflective-writing"
+  },
+  {
+   "id": "jrnl-year-in-review-guide",
+   "concept": "jrnl-prompts",
+   "label": "Year in Review Journal Guide",
+   "desc": "Leads an end-of-year look back with questions on what went well and what to change.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2001",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2002",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2000",
+     "role": "support"
+    }
+   ],
+   "source": "journaling-and-reflective-writing"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2000",
+   "name": "Bullet Journal Agent",
+   "legacy_key": "journaling-and-reflective-writing-planner",
+   "mcp": [
+    "6af8b52b-d60e-4b61-8403-d8931590921e"
+   ]
+  },
+  {
+   "key": "Maxey2001",
+   "name": "Prompt and Privacy Checker Agent",
+   "legacy_key": "journaling-and-reflective-writing-checker",
+   "mcp": [
+    "6af8b52b-d60e-4b61-8403-d8931590921e"
+   ]
+  },
+  {
+   "key": "Maxey2002",
+   "name": "Journaling Coach Agent",
+   "legacy_key": "journaling-and-reflective-writing-coach",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "6af8b52b-d60e-4b61-8403-d8931590921e",
+   "name": "solstone",
+   "desc": "solstone connector: lets Claude work from a person's solstone journal (people, projects and conversations), kept on their own computer.",
+   "tools": [
+    "fetch",
+    "get_activity_sources",
+    "get_entity",
+    "get_transcript",
+    "get_week",
+    "list_activities",
+    "list_entities",
+    "list_facets"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "6af8b52b-d60e-4b61-8403-d8931590921e",
+   "origins": [
+    "journaling-and-reflective-writing"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "6af8b52b-d60e-4b61-8403-d8931590921e"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2000",
+   "mcp": "6af8b52b-d60e-4b61-8403-d8931590921e",
+   "topic": "journaling-and-reflective-writing",
+   "score": 0.1107,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "journaling-and-reflective-writing"
+  },
+  {
+   "agent": "Maxey2001",
+   "mcp": "6af8b52b-d60e-4b61-8403-d8931590921e",
+   "topic": "journaling-and-reflective-writing",
+   "score": 0.1107,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2000",
+    "skill": "jrnl-bullet-journal-spread-designer"
+   },
+   "source_topic": "journaling-and-reflective-writing"
+  }
+ ],
+ "lexicon": {
+  "jrnlhabit": "journal journaling journals diary daily write writing entry entries nightly bed morning pages notebook habit start every night",
+  "jrnlprompts": "gratitude grateful prompts prompt reflection reflect reflective feelings emotions thankful review journal journaling",
+  "jrnlbulletjournals": "bullet bujo spreads spread tracker trackers planner planners mood doodle doodles dotted monthly journal"
+ },
+ "sources": [
+  "journaling-and-reflective-writing"
+ ]
+}

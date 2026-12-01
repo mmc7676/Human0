@@ -1,0 +1,211 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "home-food-living",
+ "topic": {
+  "id": "photo-organizing-and-digital-archives",
+  "label": "Photo Organizing and Digital Archives",
+  "desc": "Photo Organizing and Digital Archives: Scanning Prints, Slides and Negatives, Sorting and Tagging a Photo Library and Backing Up Family Photos."
+ },
+ "concepts": [
+  {
+   "id": "phar-backup",
+   "label": "Backing Up Family Photos",
+   "desc": "Keeping family photos safe for decades: the 3-2-1 backup rule, cloud photo storage, external drives, and sharing albums with relatives.",
+   "keywords": [
+    "backup",
+    "backups",
+    "backing",
+    "cloud",
+    "external",
+    "drives",
+    "safe",
+    "lose",
+    "decades",
+    "family",
+    "photos",
+    "relatives",
+    "sharing"
+   ],
+   "topic": "photo-organizing-and-digital-archives",
+   "source": "photo-organizing-and-digital-archives",
+   "source_topic": "photo-organizing-and-digital-archives",
+   "related": [
+    "ptss-storage"
+   ]
+  },
+  {
+   "id": "phar-organizing",
+   "label": "Sorting and Tagging a Photo Library",
+   "desc": "Organizing thousands of digital photos into digital albums: folders by year, names, dates and places, tagging faces, removing duplicates and blurry shots.",
+   "keywords": [
+    "organize",
+    "organizing",
+    "sort",
+    "sorting",
+    "library",
+    "thousands",
+    "folders",
+    "tag",
+    "tagging",
+    "faces",
+    "duplicates",
+    "duplicate",
+    "blurry",
+    "photos",
+    "pictures",
+    "digital",
+    "albums"
+   ],
+   "topic": "photo-organizing-and-digital-archives",
+   "source": "photo-organizing-and-digital-archives",
+   "source_topic": "photo-organizing-and-digital-archives",
+   "related": []
+  },
+  {
+   "id": "phar-scanning",
+   "label": "Scanning Prints, Slides and Negatives",
+   "desc": "Digitizing old photo prints, slides, negatives and albums: a flatbed or photo scanner, a scanning service, phone scanning apps and resolution.",
+   "keywords": [
+    "scan",
+    "scanning",
+    "scanner",
+    "digitize",
+    "digitizing",
+    "prints",
+    "slides",
+    "negatives",
+    "film",
+    "albums",
+    "album",
+    "old",
+    "grandparents",
+    "dpi",
+    "resolution",
+    "shoebox",
+    "photos"
+   ],
+   "topic": "photo-organizing-and-digital-archives",
+   "source": "photo-organizing-and-digital-archives",
+   "source_topic": "photo-organizing-and-digital-archives",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "phar-photo-backup-planner",
+   "concept": "phar-backup",
+   "label": "Family Photo Backup Planner",
+   "desc": "Plans 3-2-1 backups for a family photo collection across cloud storage and drives, with a yearly test restore.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2067",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2068",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2069",
+     "role": "support"
+    }
+   ],
+   "source": "photo-organizing-and-digital-archives"
+  },
+  {
+   "id": "phar-photo-library-organizer",
+   "concept": "phar-organizing",
+   "label": "Photo Library Organizer",
+   "desc": "Lays out a folder and naming scheme by year and event, and a plan to tag faces and clear duplicates.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2069",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2067",
+     "role": "checker"
+    }
+   ],
+   "source": "photo-organizing-and-digital-archives"
+  },
+  {
+   "id": "phar-photo-scanning-planner",
+   "concept": "phar-scanning",
+   "label": "Photo Scanning Planner",
+   "desc": "Plans digitizing a box of prints, slides or negatives: do it yourself or use a service, the scanner and the resolution.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2068",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2067",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2069",
+     "role": "support"
+    }
+   ],
+   "source": "photo-organizing-and-digital-archives"
+  },
+  {
+   "id": "phar-scanning-service-comparer",
+   "concept": "phar-scanning",
+   "label": "Scanning Service Comparer",
+   "desc": "Compares photo scanning services by price per print, turnaround and how they handle originals.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2067",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2068",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2069",
+     "role": "support"
+    }
+   ],
+   "source": "photo-organizing-and-digital-archives"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2067",
+   "name": "Backup and Duplicate Checker Agent",
+   "legacy_key": "photo-organizing-and-digital-archives-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2068",
+   "name": "Photo Archivist Agent",
+   "legacy_key": "photo-organizing-and-digital-archives-archivist",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2069",
+   "name": "Photo Library Organizer Agent",
+   "legacy_key": "photo-organizing-and-digital-archives-organizer",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "pharscanning": "scan scanning scanner digitize digitizing prints slides negatives film albums album old grandparents dpi resolution shoebox photos",
+  "pharorganizing": "organize organizing sort sorting library thousands folders tag tagging faces duplicates duplicate blurry photos pictures digital albums",
+  "pharbackup": "backup backups backing cloud external drives safe lose decades family photos relatives sharing"
+ },
+ "sources": [
+  "photo-organizing-and-digital-archives"
+ ]
+}

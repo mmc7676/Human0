@@ -1,0 +1,310 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "languages-communication",
+ "topic": {
+  "id": "language-learning-and-practice",
+  "label": "Language Learning and Practice",
+  "desc": "Language Learning and Practice: Study Plans, Vocabulary and Memorizing, Speaking and Pronunciation, Grammar Practice and Immersion and Exams."
+ },
+ "concepts": [
+  {
+   "id": "lglp-grammar-practice",
+   "label": "Grammar Practice",
+   "desc": "Verb conjugation, tenses, sentence drills and correcting written practice.",
+   "keywords": [
+    "grammar",
+    "verb",
+    "verbs",
+    "conjugation",
+    "tense",
+    "tenses",
+    "drills",
+    "exercises",
+    "mistakes",
+    "correct",
+    "sentences"
+   ],
+   "topic": "language-learning-and-practice",
+   "source": "language-learning-and-practice",
+   "source_topic": "language-learning-and-practice",
+   "related": [
+    "jpn-grammar",
+    "kor-grammar"
+   ]
+  },
+  {
+   "id": "lglp-immersion",
+   "label": "Immersion and Exams",
+   "desc": "Learning with podcasts, shows, music and reading, preparing for travel, and language exams such as the DELE, DELF or JLPT.",
+   "keywords": [
+    "immersion",
+    "podcasts",
+    "shows",
+    "movies",
+    "music",
+    "reading",
+    "books",
+    "travel",
+    "exam",
+    "exams",
+    "dele",
+    "delf",
+    "jlpt",
+    "test"
+   ],
+   "topic": "language-learning-and-practice",
+   "source": "language-learning-and-practice",
+   "source_topic": "language-learning-and-practice",
+   "related": []
+  },
+  {
+   "id": "lglp-speaking",
+   "label": "Speaking and Pronunciation",
+   "desc": "Speaking practice with or without a partner, pronunciation and accent, shadowing, conversation and listening.",
+   "keywords": [
+    "speaking",
+    "speak",
+    "pronunciation",
+    "pronounce",
+    "accent",
+    "conversation",
+    "conversations",
+    "partner",
+    "tutor",
+    "shadowing",
+    "listening",
+    "practice"
+   ],
+   "topic": "language-learning-and-practice",
+   "source": "language-learning-and-practice",
+   "source_topic": "language-learning-and-practice",
+   "related": []
+  },
+  {
+   "id": "lglp-study-plans",
+   "label": "Study Plans",
+   "desc": "Week-by-week plans to learn Spanish, French, Japanese, German, Italian, Korean or Mandarin with a set number of minutes a day.",
+   "keywords": [
+    "learn",
+    "learning",
+    "language",
+    "languages",
+    "fluent",
+    "fluency",
+    "months",
+    "minutes",
+    "plan",
+    "beginner",
+    "study",
+    "spanish",
+    "french",
+    "japanese",
+    "german",
+    "italian",
+    "korean",
+    "mandarin"
+   ],
+   "topic": "language-learning-and-practice",
+   "source": "language-learning-and-practice",
+   "source_topic": "language-learning-and-practice",
+   "related": []
+  },
+  {
+   "id": "lglp-vocabulary",
+   "label": "Vocabulary and Memorizing",
+   "desc": "Flashcards, spaced repetition, Anki decks, kanji and characters, and remembering new words.",
+   "keywords": [
+    "vocabulary",
+    "words",
+    "flashcards",
+    "flashcard",
+    "anki",
+    "spaced",
+    "repetition",
+    "memorize",
+    "memorizing",
+    "kanji",
+    "characters",
+    "remember"
+   ],
+   "topic": "language-learning-and-practice",
+   "source": "language-learning-and-practice",
+   "source_topic": "language-learning-and-practice",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "lglp-grammar-drill-builder",
+   "concept": "lglp-grammar-practice",
+   "label": "Grammar Drill Builder",
+   "desc": "Writes short grammar drills on a tense or verb pattern and corrects the answers.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2006",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2007",
+     "role": "checker"
+    }
+   ],
+   "source": "language-learning-and-practice"
+  },
+  {
+   "id": "lglp-immersion-plan-builder",
+   "concept": "lglp-immersion",
+   "label": "Immersion Plan Builder",
+   "desc": "Picks podcasts, shows and graded readers at the learner's level and builds a daily listening and reading habit.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2007",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2006",
+     "role": "checker"
+    }
+   ],
+   "source": "language-learning-and-practice"
+  },
+  {
+   "id": "lglp-language-exam-prep",
+   "concept": "lglp-immersion",
+   "label": "Language Exam Prep Planner",
+   "desc": "Plans preparation for a language exam such as the DELE, DELF or JLPT, with practice tests and weak areas.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2007",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2006",
+     "role": "checker"
+    }
+   ],
+   "source": "language-learning-and-practice"
+  },
+  {
+   "id": "lglp-conversation-partner",
+   "concept": "lglp-speaking",
+   "label": "Conversation Practice Partner",
+   "desc": "Runs a short practice conversation at the learner's level and corrects mistakes gently.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2006",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2007",
+     "role": "checker"
+    }
+   ],
+   "source": "language-learning-and-practice"
+  },
+  {
+   "id": "lglp-speaking-practice-planner",
+   "concept": "lglp-speaking",
+   "label": "Speaking Practice Planner",
+   "desc": "Plans speaking practice without a partner, through shadowing, recording yourself and role-play, and with a tutor or exchange partner.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2007",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2006",
+     "role": "checker"
+    }
+   ],
+   "source": "language-learning-and-practice"
+  },
+  {
+   "id": "lglp-language-study-plan",
+   "concept": "lglp-study-plans",
+   "label": "Language Study Plan Builder",
+   "desc": "Builds a week-by-week plan to learn a language in a set number of months with a fixed number of minutes a day, mixing vocabulary, listening, speaking and grammar.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2007",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2006",
+     "role": "checker"
+    }
+   ],
+   "source": "language-learning-and-practice"
+  },
+  {
+   "id": "lglp-flashcard-deck-builder",
+   "concept": "lglp-vocabulary",
+   "label": "Flashcard Deck Builder",
+   "desc": "Builds a flashcard deck with spaced repetition for the most common words, phrases, kanji or characters.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2007",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2006",
+     "role": "checker"
+    }
+   ],
+   "source": "language-learning-and-practice"
+  },
+  {
+   "id": "lglp-memory-technique-coach",
+   "concept": "lglp-vocabulary",
+   "label": "Memory Technique Coach",
+   "desc": "Teaches mnemonics and spaced review to memorize vocabulary, kanji or verb forms faster.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2007",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2006",
+     "role": "checker"
+    }
+   ],
+   "source": "language-learning-and-practice"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2006",
+   "name": "Language Accuracy Checker Agent",
+   "legacy_key": "language-learning-and-practice-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2007",
+   "name": "Language Tutor Agent",
+   "legacy_key": "language-learning-and-practice-tutor",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "lglpstudyplans": "learn learning language languages fluent fluency months minutes plan beginner study spanish french japanese german italian korean mandarin",
+  "lglpvocabulary": "vocabulary words flashcards flashcard anki spaced repetition memorize memorizing kanji characters remember",
+  "lglpspeaking": "speaking speak pronunciation pronounce accent conversation conversations partner tutor shadowing listening practice",
+  "lglpgrammarpractice": "grammar verb verbs conjugation tense tenses drills exercises mistakes correct sentences",
+  "lglpimmersion": "immersion podcasts shows movies music reading books travel exam exams dele delf jlpt test"
+ },
+ "sources": [
+  "language-learning-and-practice"
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "engineering",
+ "topic": {
+  "id": "car-buying-leasing-and-learning-to-drive",
+  "label": "Car Buying, Leasing and Learning to Drive",
+  "desc": "Car Buying, Leasing and Learning to Drive: Leasing or Buying a Car, Negotiating the Price and Financing and Learning to Drive and the Road Test."
+ },
+ "concepts": [
+  {
+   "id": "cbld-learning-to-drive",
+   "label": "Learning to Drive and the Road Test",
+   "desc": "A learner's permit, practice hours for a new or teen driver, parallel parking, merging onto highways, and passing the road test.",
+   "keywords": [
+    "learn",
+    "learning",
+    "permit",
+    "learner",
+    "teen",
+    "teenager",
+    "driver",
+    "driving",
+    "practice",
+    "parallel",
+    "parking",
+    "road",
+    "test",
+    "dmv",
+    "license",
+    "merge",
+    "merging",
+    "highway",
+    "lessons"
+   ],
+   "topic": "car-buying-leasing-and-learning-to-drive",
+   "source": "car-buying-leasing-and-learning-to-drive",
+   "source_topic": "car-buying-leasing-and-learning-to-drive",
+   "related": []
+  },
+  {
+   "id": "cbld-lease-or-buy",
+   "label": "Leasing or Buying a Car",
+   "desc": "Deciding whether to lease or buy a new or used car, what a lease costs over its term, money down, mileage caps and what happens at lease end.",
+   "keywords": [
+    "lease",
+    "leasing",
+    "leased",
+    "finance",
+    "financing",
+    "monthly",
+    "payment",
+    "term",
+    "residual",
+    "down",
+    "cap",
+    "end",
+    "new",
+    "next"
+   ],
+   "topic": "car-buying-leasing-and-learning-to-drive",
+   "source": "car-buying-leasing-and-learning-to-drive",
+   "source_topic": "car-buying-leasing-and-learning-to-drive",
+   "related": []
+  },
+  {
+   "id": "cbld-negotiating",
+   "label": "Negotiating the Price and Financing",
+   "desc": "Negotiating the out-the-door price at a dealership, trade-in value, dealer fees and add-ons, auto loan rates and pre-approval, and comparing listings.",
+   "keywords": [
+    "negotiate",
+    "negotiating",
+    "dealer",
+    "dealership",
+    "salesperson",
+    "price",
+    "offer",
+    "trade",
+    "fees",
+    "add",
+    "ons",
+    "door",
+    "listing",
+    "listings",
+    "msrp",
+    "auto",
+    "loan",
+    "apr",
+    "approval"
+   ],
+   "topic": "car-buying-leasing-and-learning-to-drive",
+   "source": "car-buying-leasing-and-learning-to-drive",
+   "source_topic": "car-buying-leasing-and-learning-to-drive",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cbld-parallel-parking-coach",
+   "concept": "cbld-learning-to-drive",
+   "label": "Parallel Parking Coach",
+   "desc": "Teaches parallel parking and backing up step by step with reference points.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1849",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1850",
+     "role": "checker"
+    }
+   ],
+   "source": "car-buying-leasing-and-learning-to-drive"
+  },
+  {
+   "id": "cbld-road-test-practice-plan",
+   "concept": "cbld-learning-to-drive",
+   "label": "Road Test Practice Plan",
+   "desc": "Plans practice drives for a new or teen driver, from empty parking lots to highways, and what the road test checks.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1849",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1850",
+     "role": "checker"
+    }
+   ],
+   "source": "car-buying-leasing-and-learning-to-drive"
+  },
+  {
+   "id": "cbld-lease-or-buy-calculator",
+   "concept": "cbld-lease-or-buy",
+   "label": "Lease or Buy Calculator",
+   "desc": "Compares the total cost of leasing and buying the same car over the years you plan to keep it.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1851",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1850",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1849",
+     "role": "support"
+    }
+   ],
+   "source": "car-buying-leasing-and-learning-to-drive"
+  },
+  {
+   "id": "cbld-car-listing-comparator",
+   "concept": "cbld-negotiating",
+   "label": "Car Listing Comparator",
+   "desc": "Compares car listings by price, miles, history and what similar cars sell for nearby.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey1850",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1851",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1849",
+     "role": "support"
+    }
+   ],
+   "source": "car-buying-leasing-and-learning-to-drive"
+  },
+  {
+   "id": "cbld-car-price-negotiation-script",
+   "concept": "cbld-negotiating",
+   "label": "Car Price Negotiation Script",
+   "desc": "Writes what to say to a dealer to get an out-the-door price, push back on fees and add-ons, and handle a trade-in.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey1851",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey1850",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey1849",
+     "role": "support"
+    }
+   ],
+   "source": "car-buying-leasing-and-learning-to-drive"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey1849",
+   "name": "Driving Instructor Agent",
+   "legacy_key": "car-buying-leasing-and-learning-to-drive-instructor",
+   "mcp": []
+  },
+  {
+   "key": "Maxey1850",
+   "name": "Car Deal Checker Agent",
+   "legacy_key": "car-buying-leasing-and-learning-to-drive-checker",
+   "mcp": [
+    "f78c2d49-167a-4299-9b23-94197eb4b649"
+   ]
+  },
+  {
+   "key": "Maxey1851",
+   "name": "Car Buying Agent",
+   "legacy_key": "car-buying-leasing-and-learning-to-drive-buyer",
+   "mcp": [
+    "f78c2d49-167a-4299-9b23-94197eb4b649"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "f78c2d49-167a-4299-9b23-94197eb4b649",
+   "name": "CarGurus",
+   "desc": "CarGurus connector: search car listings and read a listing's details to find, buy and research cars.",
+   "tools": [
+    "vehicle-listing-search",
+    "vehicle-listing-detail"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "f78c2d49-167a-4299-9b23-94197eb4b649",
+   "origins": [
+    "car-buying-leasing-and-learning-to-drive",
+    "van-life-and-camper-conversions"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "f78c2d49-167a-4299-9b23-94197eb4b649"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey1850",
+   "mcp": "f78c2d49-167a-4299-9b23-94197eb4b649",
+   "topic": "car-buying-leasing-and-learning-to-drive",
+   "score": 0.3557,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "car-buying-leasing-and-learning-to-drive"
+  },
+  {
+   "agent": "Maxey1851",
+   "mcp": "f78c2d49-167a-4299-9b23-94197eb4b649",
+   "topic": "car-buying-leasing-and-learning-to-drive",
+   "score": 0.3637,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "car-buying-leasing-and-learning-to-drive"
+  }
+ ],
+ "lexicon": {
+  "cbldleaseorbuy": "lease leasing leased finance financing monthly payment term residual down cap end new next",
+  "cbldnegotiating": "negotiate negotiating dealer dealership salesperson price offer trade fees add ons door listing listings msrp auto loan apr approval",
+  "cbldlearningtodrive": "learn learning permit learner teen teenager driver driving practice parallel parking road test dmv license merge merging highway lessons"
+ },
+ "sources": [
+  "car-buying-leasing-and-learning-to-drive"
+ ]
+}

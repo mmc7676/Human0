@@ -1,0 +1,203 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "anime-manga-and-comics",
+ "topic": {
+  "id": "anime-manga-and-comics",
+  "label": "Anime, Manga and Comics",
+  "desc": "Anime, manga and comics as a fan: what to watch or read next, where to start with Marvel, DC and long-running series, how manga is read, and graphic novels by taste."
+ },
+ "concepts": [
+  [
+   "amco-anime",
+   "Anime",
+   "anime-manga-and-comics",
+   "Finding anime to watch: recommendations from shows you liked, such as Attack on Titan or Studio Ghibli films, genres like shonen and slice of life, and subs or dubs.",
+   [
+    "anime",
+    "attack",
+    "titan",
+    "ghibli",
+    "studio",
+    "shonen",
+    "shojo",
+    "seinen",
+    "slice",
+    "subs",
+    "dubs",
+    "dub",
+    "crunchyroll",
+    "episodes",
+    "watch"
+   ]
+  ],
+  [
+   "amco-manga",
+   "Manga",
+   "anime-manga-and-comics",
+   "Reading manga: right to left, volumes and chapters, beginner-friendly series and webtoons.",
+   [
+    "manga",
+    "volumes",
+    "chapter",
+    "chapters",
+    "right",
+    "left",
+    "beginner",
+    "webtoon",
+    "webtoons",
+    "manhwa"
+   ]
+  ],
+  [
+   "amco-comics",
+   "Comics and Graphic Novels",
+   "anime-manga-and-comics",
+   "Getting into comics and graphic novels: where to start reading Marvel or DC, reading orders, collected editions versus single issues, and indie comics.",
+   [
+    "comics",
+    "comic",
+    "marvel",
+    "dc",
+    "graphic",
+    "novels",
+    "superhero",
+    "superheroes",
+    "issues",
+    "batman",
+    "spiderman",
+    "xmen",
+    "indie"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "amco-anime-recommender",
+   "amco-anime",
+   "Anime Recommender",
+   "Suggests anime from the shows someone already liked, by genre, length and tone.",
+   "semantic",
+   [
+    [
+     "anime-manga-and-comics-fan",
+     "primary"
+    ],
+    [
+     "anime-manga-and-comics-checker",
+     "checker"
+    ],
+    [
+     "anime-manga-and-comics-reader",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "amco-anime-watch-order",
+   "amco-anime",
+   "Anime Watch Order Guide",
+   "Puts an anime's seasons, films and specials in the order to watch them.",
+   "semantic",
+   [
+    [
+     "anime-manga-and-comics-checker",
+     "primary"
+    ],
+    [
+     "anime-manga-and-comics-fan",
+     "checker"
+    ],
+    [
+     "anime-manga-and-comics-reader",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "amco-manga-starter-guide",
+   "amco-manga",
+   "Manga Starter Guide",
+   "Explains how to read manga and picks beginner series by genre.",
+   "semantic",
+   [
+    [
+     "anime-manga-and-comics-reader",
+     "primary"
+    ],
+    [
+     "anime-manga-and-comics-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "amco-comics-reading-order-guide",
+   "amco-comics",
+   "Comics Reading Order Guide",
+   "Picks a place to start and a reading order for Marvel, DC or another comics universe.",
+   "procedural",
+   [
+    [
+     "anime-manga-and-comics-reader",
+     "primary"
+    ],
+    [
+     "anime-manga-and-comics-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "amco-graphic-novel-recommender",
+   "amco-comics",
+   "Graphic Novel Recommender",
+   "Suggests graphic novels by age and taste, from superheroes to memoirs.",
+   "semantic",
+   [
+    [
+     "anime-manga-and-comics-fan",
+     "primary"
+    ],
+    [
+     "anime-manga-and-comics-checker",
+     "checker"
+    ],
+    [
+     "anime-manga-and-comics-reader",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "anime-manga-and-comics-fan": "Anime and Comics Guide Agent",
+  "anime-manga-and-comics-checker": "Age and Content Checker Agent",
+  "anime-manga-and-comics-reader": "Reading Order Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "amcoanime": "anime attack titan ghibli studio shonen shojo seinen slice subs dubs dub crunchyroll episodes watch",
+  "amcomanga": "manga volumes chapter chapters right left beginner webtoon webtoons manhwa",
+  "amcocomics": "comics comic marvel dc graphic novels superhero superheroes issues batman spiderman xmen indie"
+ },
+ "provenance": {
+  "generated_by": "Claude, Maxey2 thread session in SCW3, gap loop batch-008, 2026-11-28",
+  "levels": {
+   "topic": "generated from a routing gap",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none verified"
+  },
+  "gap_tasks": [
+   "a24",
+   "a25"
+  ],
+  "broadened": false,
+  "proposed_domain": "humanities-arts",
+  "alternative_domain": "sports-games-recreation",
+  "mcp_checked_at": "2026-11-28",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes an action. Ratings and availability differ by country and streaming service. Check age ratings before picking titles for kids."
+ }
+}

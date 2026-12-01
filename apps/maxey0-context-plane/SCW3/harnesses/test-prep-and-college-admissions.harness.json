@@ -1,0 +1,395 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "society-governance",
+ "topic": {
+  "id": "test-prep-and-college-admissions",
+  "label": "Test Prep and College Admissions",
+  "desc": "Test Prep and College Admissions: Standardized Test Prep, College Applications and Essays, Financial Aid and Scholarships, High School Courses and Activities and Study Skills and Note Taking."
+ },
+ "concepts": [
+  {
+   "id": "tpca-applications",
+   "label": "College Applications and Essays",
+   "desc": "College lists, the Common App, personal statements and supplemental essays, early decision and early action, and recommendation letters.",
+   "keywords": [
+    "college",
+    "colleges",
+    "university",
+    "universities",
+    "application",
+    "applications",
+    "apply",
+    "applying",
+    "essay",
+    "essays",
+    "personal",
+    "statement",
+    "common",
+    "admissions",
+    "early",
+    "decision",
+    "recommendation"
+   ],
+   "topic": "test-prep-and-college-admissions",
+   "source": "test-prep-and-college-admissions",
+   "source_topic": "test-prep-and-college-admissions",
+   "related": []
+  },
+  {
+   "id": "tpca-financial-aid",
+   "label": "Financial Aid and Scholarships",
+   "desc": "The FAFSA and CSS Profile, scholarships, grants and loans, tuition, and comparing award letters by net price.",
+   "keywords": [
+    "fafsa",
+    "css",
+    "financial",
+    "aid",
+    "scholarship",
+    "scholarships",
+    "loans",
+    "tuition",
+    "award",
+    "net",
+    "price"
+   ],
+   "topic": "test-prep-and-college-admissions",
+   "source": "test-prep-and-college-admissions",
+   "source_topic": "test-prep-and-college-admissions",
+   "related": []
+  },
+  {
+   "id": "tpca-high-school",
+   "label": "High School Courses and Activities",
+   "desc": "Planning high school classes, AP and honors courses, GPA, extracurriculars, summer programs and activities toward a major.",
+   "keywords": [
+    "high",
+    "school",
+    "classes",
+    "courses",
+    "ap",
+    "honors",
+    "gpa",
+    "extracurricular",
+    "extracurriculars",
+    "activities",
+    "summer",
+    "transcript",
+    "junior",
+    "senior",
+    "sophomore",
+    "major"
+   ],
+   "topic": "test-prep-and-college-admissions",
+   "source": "test-prep-and-college-admissions",
+   "source_topic": "test-prep-and-college-admissions",
+   "related": []
+  },
+  {
+   "id": "tpca-study-skills",
+   "label": "Study Skills and Note Taking",
+   "desc": "Note taking, active recall, spaced review, focus, beating procrastination, homework routines and studying for finals.",
+   "keywords": [
+    "studying",
+    "notes",
+    "note",
+    "taking",
+    "recall",
+    "memorize",
+    "memorizing",
+    "focus",
+    "procrastination",
+    "homework",
+    "finals",
+    "cram",
+    "cramming"
+   ],
+   "topic": "test-prep-and-college-admissions",
+   "source": "test-prep-and-college-admissions",
+   "source_topic": "test-prep-and-college-admissions",
+   "related": []
+  },
+  {
+   "id": "tpca-test-prep",
+   "label": "Standardized Test Prep",
+   "desc": "Study plans for the SAT, ACT, PSAT, AP exams and the GRE, GMAT, LSAT and MCAT: diagnostics, target scores, sections and practice tests.",
+   "keywords": [
+    "sat",
+    "act",
+    "psat",
+    "gre",
+    "gmat",
+    "lsat",
+    "mcat",
+    "exam",
+    "exams",
+    "test",
+    "tests",
+    "score",
+    "scores",
+    "prep",
+    "diagnostic",
+    "section",
+    "sections"
+   ],
+   "topic": "test-prep-and-college-admissions",
+   "source": "test-prep-and-college-admissions",
+   "source_topic": "test-prep-and-college-admissions",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "tpca-college-essay-coach",
+   "concept": "tpca-applications",
+   "label": "College Essay Coach",
+   "desc": "Helps a student brainstorm, outline and revise a college essay in the student's own voice.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2156",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2157",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2158",
+     "role": "support"
+    }
+   ],
+   "source": "test-prep-and-college-admissions"
+  },
+  {
+   "id": "tpca-college-list-builder",
+   "concept": "tpca-applications",
+   "label": "College List Builder",
+   "desc": "Builds a reach, match and likely college list and an application calendar.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2157",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2156",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2158",
+     "role": "support"
+    }
+   ],
+   "source": "test-prep-and-college-admissions"
+  },
+  {
+   "id": "tpca-aid-offer-comparer",
+   "concept": "tpca-financial-aid",
+   "label": "Aid Offer Comparer",
+   "desc": "Compares financial aid award letters by net price, grants and loans.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2156",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2157",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2158",
+     "role": "support"
+    }
+   ],
+   "source": "test-prep-and-college-admissions"
+  },
+  {
+   "id": "tpca-fafsa-walkthrough",
+   "concept": "tpca-financial-aid",
+   "label": "FAFSA and Aid Form Walkthrough",
+   "desc": "Walks through the FAFSA and CSS Profile: documents, deadlines and common mistakes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2157",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2156",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2158",
+     "role": "support"
+    }
+   ],
+   "source": "test-prep-and-college-admissions"
+  },
+  {
+   "id": "tpca-course-activity-planner",
+   "concept": "tpca-high-school",
+   "label": "Course and Activity Planner",
+   "desc": "Plans high school courses, AP and honors classes and activities toward a target major.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2156",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2157",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2158",
+     "role": "support"
+    }
+   ],
+   "source": "test-prep-and-college-admissions"
+  },
+  {
+   "id": "tpca-study-skills-coach",
+   "concept": "tpca-study-skills",
+   "label": "Study Skills Coach",
+   "desc": "Teaches note taking, active recall, spaced review and a weekly study schedule for exams.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2158",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2157",
+     "role": "checker"
+    }
+   ],
+   "source": "test-prep-and-college-admissions"
+  },
+  {
+   "id": "tpca-practice-quiz-builder",
+   "concept": "tpca-test-prep",
+   "label": "Practice Quiz Builder",
+   "desc": "Builds practice question sets and review quizzes, for example in Kahoot, from weak areas.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2158",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2157",
+     "role": "checker"
+    }
+   ],
+   "source": "test-prep-and-college-admissions"
+  },
+  {
+   "id": "tpca-test-study-plan-builder",
+   "concept": "tpca-test-prep",
+   "label": "Test Study Plan Builder",
+   "desc": "Builds a week-by-week study plan for the SAT, ACT, AP or graduate exams from a diagnostic score and a target.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2158",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2157",
+     "role": "checker"
+    }
+   ],
+   "source": "test-prep-and-college-admissions"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2156",
+   "name": "College Counseling Agent",
+   "legacy_key": "test-prep-and-college-admissions-counselor",
+   "mcp": [
+    "c3c0c4f4-3c14-4105-93c9-031384607814"
+   ]
+  },
+  {
+   "key": "Maxey2157",
+   "name": "Application Checker Agent",
+   "legacy_key": "test-prep-and-college-admissions-checker",
+   "mcp": [
+    "c3c0c4f4-3c14-4105-93c9-031384607814"
+   ]
+  },
+  {
+   "key": "Maxey2158",
+   "name": "Test Prep Tutor Agent",
+   "legacy_key": "test-prep-and-college-admissions-tutor",
+   "mcp": [
+    "c3c0c4f4-3c14-4105-93c9-031384607814"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "c3c0c4f4-3c14-4105-93c9-031384607814",
+   "name": "Kahoot!",
+   "desc": "Kahoot! connector: create, update and preview quiz games for study and review.",
+   "tools": [
+    "create_or_update_kahoot",
+    "get_kahoot",
+    "preview_kahoot",
+    "get_workspaces"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-11-28)",
+   "id": "c3c0c4f4-3c14-4105-93c9-031384607814",
+   "origins": [
+    "test-prep-and-college-admissions"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "c3c0c4f4-3c14-4105-93c9-031384607814"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2156",
+   "mcp": "c3c0c4f4-3c14-4105-93c9-031384607814",
+   "topic": "test-prep-and-college-admissions",
+   "score": 0.3551,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2157",
+    "skill": "tpca-college-list-builder"
+   },
+   "source_topic": "test-prep-and-college-admissions"
+  },
+  {
+   "agent": "Maxey2157",
+   "mcp": "c3c0c4f4-3c14-4105-93c9-031384607814",
+   "topic": "test-prep-and-college-admissions",
+   "score": 0.3551,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "test-prep-and-college-admissions"
+  },
+  {
+   "agent": "Maxey2158",
+   "mcp": "c3c0c4f4-3c14-4105-93c9-031384607814",
+   "topic": "test-prep-and-college-admissions",
+   "score": 0.3345,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "test-prep-and-college-admissions"
+  }
+ ],
+ "lexicon": {
+  "tpcatestprep": "sat act psat gre gmat lsat mcat exam exams test tests score scores prep diagnostic section sections",
+  "tpcaapplications": "college colleges university universities application applications apply applying essay essays personal statement common admissions early decision recommendation",
+  "tpcafinancialaid": "fafsa css financial aid scholarship scholarships loans tuition award net price",
+  "tpcahighschool": "high school classes courses ap honors gpa extracurricular extracurriculars activities summer transcript junior senior sophomore major",
+  "tpcastudyskills": "studying notes note taking recall memorize memorizing focus procrastination homework finals cram cramming"
+ },
+ "sources": [
+  "test-prep-and-college-admissions"
+ ]
+}

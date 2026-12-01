@@ -1,0 +1,177 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "earth-environment-place",
+ "topic": {
+  "id": "public-transit-and-commuting",
+  "label": "Public Transit and Commuting",
+  "desc": "Public Transit and Commuting: Bus, Train and Subway Commutes, Transit Passes and Fares and Carpools, Park and Ride and Bike Commuting."
+ },
+ "concepts": [
+  {
+   "id": "ptco-car-free",
+   "label": "Carpools, Park and Ride and Bike Commuting",
+   "desc": "Commuting without a car of your own: carpools and vanpools, park and ride lots, bike share and walking to work.",
+   "keywords": [
+    "carpool",
+    "carpools",
+    "vanpool",
+    "lot",
+    "share",
+    "walk",
+    "walking",
+    "without",
+    "commute",
+    "commuting"
+   ],
+   "topic": "public-transit-and-commuting",
+   "source": "public-transit-and-commuting",
+   "source_topic": "public-transit-and-commuting",
+   "related": []
+  },
+  {
+   "id": "ptco-passes-fares",
+   "label": "Transit Passes and Fares",
+   "desc": "Choosing a monthly transit pass or pay-per-ride, reduced fares for students, seniors and riders with disabilities, and pretax commuter programs from an employer.",
+   "keywords": [
+    "pass",
+    "passes",
+    "monthly",
+    "fare",
+    "fares",
+    "tap",
+    "reduced",
+    "commuter",
+    "pretax",
+    "transit",
+    "ride",
+    "rides"
+   ],
+   "topic": "public-transit-and-commuting",
+   "source": "public-transit-and-commuting",
+   "source_topic": "public-transit-and-commuting",
+   "related": []
+  },
+  {
+   "id": "ptco-transit-trips",
+   "label": "Bus, Train and Subway Commutes",
+   "desc": "Planning a daily commute by bus, light rail, commuter train or subway: routes, transfers, timetables and real-time arrivals downtown.",
+   "keywords": [
+    "bus",
+    "buses",
+    "subway",
+    "metro",
+    "transit",
+    "transfer",
+    "transfers",
+    "route",
+    "stops",
+    "commute",
+    "commuting",
+    "downtown",
+    "timetable",
+    "light",
+    "commuter"
+   ],
+   "topic": "public-transit-and-commuting",
+   "source": "public-transit-and-commuting",
+   "source_topic": "public-transit-and-commuting",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "ptco-car-free-commute-planner",
+   "concept": "ptco-car-free",
+   "label": "Car-Free Commute Planner",
+   "desc": "Compares carpools, park and ride, bike share and walking for a commute, by time and cost.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2080",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2081",
+     "role": "checker"
+    }
+   ],
+   "source": "public-transit-and-commuting"
+  },
+  {
+   "id": "ptco-transit-pass-calculator",
+   "concept": "ptco-passes-fares",
+   "label": "Transit Pass Calculator",
+   "desc": "Works out whether a monthly transit pass, a weekly pass or paying per ride costs less for a commute.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2081",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2082",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2080",
+     "role": "support"
+    }
+   ],
+   "source": "public-transit-and-commuting"
+  },
+  {
+   "id": "ptco-commute-route-planner",
+   "concept": "ptco-transit-trips",
+   "label": "Transit Commute Planner",
+   "desc": "Plans a bus, train or subway commute with transfers and a backup route.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2082",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2081",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2080",
+     "role": "support"
+    }
+   ],
+   "source": "public-transit-and-commuting"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2080",
+   "name": "Car-Free Commute Agent",
+   "legacy_key": "public-transit-and-commuting-commute",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2081",
+   "name": "Fare and Schedule Checker Agent",
+   "legacy_key": "public-transit-and-commuting-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2082",
+   "name": "Transit Navigator Agent",
+   "legacy_key": "public-transit-and-commuting-navigator",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "ptcotransittrips": "bus buses subway metro transit transfer transfers route stops commute commuting downtown timetable light commuter",
+  "ptcopassesfares": "pass passes monthly fare fares tap reduced commuter pretax transit ride rides",
+  "ptcocarfree": "carpool carpools vanpool lot share walk walking without commute commuting"
+ },
+ "sources": [
+  "public-transit-and-commuting"
+ ]
+}
