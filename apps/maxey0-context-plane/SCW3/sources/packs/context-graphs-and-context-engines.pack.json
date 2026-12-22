@@ -1,0 +1,435 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "context-graphs-and-context-engines",
+ "topic": {
+  "id": "context-graphs-and-context-engines",
+  "label": "Context Graphs and Context Engines",
+  "desc": "The governed layer that tells agents what enterprise data means before they act: context graphs of metadata, lineage, business definitions and policies, context engines that assemble context packets for agents, active metadata and decision traces, and exposing context to agents over MCP."
+ },
+ "concepts": [
+  [
+   "cxeng-context-graph",
+   "Context Graphs",
+   "context-graphs-and-context-engines",
+   "A graph of tables, columns, business terms, metrics, policies and lineage that describes what data means, separate from the data itself.",
+   [
+    "context",
+    "graph",
+    "metadata",
+    "term",
+    "column",
+    "lineage",
+    "policy",
+    "meaning"
+   ]
+  ],
+  [
+   "cxeng-active-metadata",
+   "Active Metadata and Catalog Harvesting",
+   "context-graphs-and-context-engines",
+   "Harvesting metadata, lineage and usage from databases, dbt, BI tools and catalogs, and keeping it current as systems change.",
+   [
+    "harvest",
+    "catalog",
+    "active",
+    "metadata",
+    "usage",
+    "dbt",
+    "looker",
+    "crawl"
+   ]
+  ],
+  [
+   "cxeng-context-packets",
+   "Context Packets",
+   "context-graphs-and-context-engines",
+   "What a context engine returns to an agent: the matched term, governed definition, approved query template, usable columns, held-back columns, policies, provenance and graph version.",
+   [
+    "packet",
+    "definition",
+    "template",
+    "columns",
+    "provenance",
+    "version",
+    "agent"
+   ]
+  ],
+  [
+   "cxeng-decision-traces",
+   "Decision Traces and Operational Memory",
+   "context-graphs-and-context-engines",
+   "Recording what agents chose, why and under which approvals, so a run can be replayed and audited and the context can learn.",
+   [
+    "decision",
+    "trace",
+    "replay",
+    "audit",
+    "operational",
+    "memory",
+    "approval"
+   ]
+  ],
+  [
+   "cxeng-mcp-exposure",
+   "Serving Context to Agents over MCP",
+   "context-graphs-and-context-engines",
+   "Exposing a context engine as MCP tools such as search_context, assemble_context, get_term and lineage, separate from the tools that execute queries.",
+   [
+    "mcp",
+    "tools",
+    "serve",
+    "agent",
+    "search",
+    "assemble",
+    "lineage",
+    "server"
+   ]
+  ],
+  [
+   "cxeng-feedback",
+   "Context Feedback Loops",
+   "context-graphs-and-context-engines",
+   "Turning user corrections and steward decisions into proposed mappings so the context graph learns without silent edits.",
+   [
+    "feedback",
+    "correction",
+    "steward",
+    "proposal",
+    "learning",
+    "loop"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "cxeng-context-graph-designer",
+   "cxeng-context-graph",
+   "Context Graph Designer",
+   "Designs a context graph with tables, columns, business terms, metrics, policies and lineage as nodes and typed edges.",
+   "procedural",
+   [
+    [
+     "cxeng-architect",
+     "primary"
+    ],
+    [
+     "cxeng-checker",
+     "checker"
+    ],
+    [
+     "cxeng-metadata",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxeng-context-coverage-auditor",
+   "cxeng-context-graph",
+   "Context Coverage Auditor",
+   "Measures how many columns and tables have a mapped term, owner and policy, and lists the biggest gaps.",
+   "procedural",
+   [
+    [
+     "cxeng-architect",
+     "primary"
+    ],
+    [
+     "cxeng-checker",
+     "checker"
+    ],
+    [
+     "cxeng-metadata",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxeng-metadata-harvester-planner",
+   "cxeng-active-metadata",
+   "Metadata Harvester Planner",
+   "Plans connectors that harvest schemas, lineage and usage from warehouses, dbt and BI tools into the context graph.",
+   "procedural",
+   [
+    [
+     "cxeng-metadata",
+     "primary"
+    ],
+    [
+     "cxeng-checker",
+     "checker"
+    ],
+    [
+     "cxeng-packet",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxeng-schema-change-watcher",
+   "cxeng-active-metadata",
+   "Schema Change Watcher",
+   "Detects schema changes in source systems and lists the context graph nodes and agents they affect.",
+   "procedural",
+   [
+    [
+     "cxeng-metadata",
+     "primary"
+    ],
+    [
+     "cxeng-checker",
+     "checker"
+    ],
+    [
+     "cxeng-packet",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxeng-context-packet-assembler",
+   "cxeng-context-packets",
+   "Context Packet Assembler",
+   "Assembles a context packet for a question with the term, definition, approved query, usable columns, policies, provenance and graph version.",
+   "procedural",
+   [
+    [
+     "cxeng-packet",
+     "primary"
+    ],
+    [
+     "cxeng-checker",
+     "checker"
+    ],
+    [
+     "cxeng-traces",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxeng-ask-a-steward-fallback",
+   "cxeng-context-packets",
+   "Ask a Steward Fallback",
+   "Returns an ask-a-steward answer with the closest candidates when no context matches above the threshold, instead of a guess.",
+   "semantic",
+   [
+    [
+     "cxeng-packet",
+     "primary"
+    ],
+    [
+     "cxeng-checker",
+     "checker"
+    ],
+    [
+     "cxeng-traces",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxeng-decision-trace-recorder",
+   "cxeng-decision-traces",
+   "Decision Trace Recorder",
+   "Records each agent step's chosen term, columns, query and approval as a trace linked to the context graph.",
+   "procedural",
+   [
+    [
+     "cxeng-traces",
+     "primary"
+    ],
+    [
+     "cxeng-checker",
+     "checker"
+    ],
+    [
+     "cxeng-architect",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxeng-run-replayer",
+   "cxeng-decision-traces",
+   "Run Replayer",
+   "Replays a recorded agent run against the graph version it used and reports what would differ today.",
+   "semantic",
+   [
+    [
+     "cxeng-traces",
+     "primary"
+    ],
+    [
+     "cxeng-checker",
+     "checker"
+    ],
+    [
+     "cxeng-architect",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxeng-context-mcp-tool-designer",
+   "cxeng-mcp-exposure",
+   "Context MCP Tool Designer",
+   "Designs the MCP tools a context engine exposes and keeps meaning tools separate from execution tools.",
+   "procedural",
+   [
+    [
+     "cxeng-architect",
+     "primary"
+    ],
+    [
+     "cxeng-checker",
+     "checker"
+    ],
+    [
+     "cxeng-metadata",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxeng-read-only-context-server-planner",
+   "cxeng-mcp-exposure",
+   "Read-only Context Server Planner",
+   "Plans a read-only context server that returns candidate paths with provenance, never an authorization.",
+   "procedural",
+   [
+    [
+     "cxeng-architect",
+     "primary"
+    ],
+    [
+     "cxeng-checker",
+     "checker"
+    ],
+    [
+     "cxeng-metadata",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxeng-correction-to-proposal-converter",
+   "cxeng-feedback",
+   "Correction to Proposal Converter",
+   "Turns a user's correction of an answer into a proposed mapping change queued for a steward.",
+   "semantic",
+   [
+    [
+     "cxeng-metadata",
+     "primary"
+    ],
+    [
+     "cxeng-checker",
+     "checker"
+    ],
+    [
+     "cxeng-architect",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "cxeng-architect": "Context Engine Architect Agent",
+  "cxeng-metadata": "Active Metadata Agent",
+  "cxeng-packet": "Context Packet Agent",
+  "cxeng-traces": "Decision Trace Agent",
+  "cxeng-checker": "Context Engine Checker Agent"
+ },
+ "mcp": [
+  [
+   "Dremio Cloud",
+   "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+   "Dremio Cloud connector: lakehouse SQL, table schemas, table and view lineage and semantic search over the catalog.",
+   [
+    "GetFailedJobDetails",
+    "BuildUsageReport",
+    "GetRelevantMetrics",
+    "RunSqlQuery",
+    "GetSchemaOfTable",
+    "GetTableOrViewLineage",
+    "SemanticSearch"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-12-22)"
+  ],
+  [
+   "dbt",
+   "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+   "dbt connector: explore, query and build dbt projects, including the dbt Semantic Layer metrics, dimensions and entities.",
+   [
+    "execute_sql",
+    "text_to_sql",
+    "get_dimension_values",
+    "get_dimensions",
+    "get_entities",
+    "get_metrics_compiled_sql",
+    "list_metrics",
+    "list_saved_queries"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-12-22)"
+  ],
+  [
+   "Teradata MCP Server",
+   null,
+   "Teradata MCP server: connects AI agents to a Teradata database with enterprise security; tool groups for queries, administration, data quality, vector store and feature store, plus semantic layers defined in YAML.",
+   [],
+   "web-listed",
+   "https://github.com/Teradata/teradata-mcp-server"
+  ],
+  [
+   "WisdomAI",
+   "e17dcc6c-22e7-4321-af6f-876135866c93",
+   "WisdomAI connector: answers from governed enterprise data, with domain knowledge, metrics, relationships and synonym sets that define business meaning.",
+   [
+    "create_domain_draft",
+    "delete_domain_knowledge",
+    "delete_domain_metric",
+    "delete_domain_relationship",
+    "delete_domain_synonym_set",
+    "delete_reviewed_query",
+    "get_chat_result",
+    "cancel_chat"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-12-22)"
+  ]
+ ],
+ "lexicon": {
+  "cxengcontextgraph": "context graph metadata term column lineage policy meaning",
+  "cxengactivemetadata": "harvest catalog active metadata usage dbt looker crawl",
+  "cxengcontextpackets": "packet definition template columns provenance version agent",
+  "cxengdecisiontraces": "decision trace replay audit operational memory approval",
+  "cxengmcpexposure": "mcp tools serve agent search assemble lineage server",
+  "cxengfeedback": "feedback correction steward proposal learning loop"
+ },
+ "provenance": {
+  "generated_by": "Claude (claude-opus-5-5), teradata-interview channel thread, 2026-12-22; Human0 asked for coverage of Teradata job 220772 and his resume",
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "proposed_domain": "context-engineering",
+  "covers": [
+   "Teradata Context Engine, Native Context Graph (role product)",
+   "Maxey0 Context Plane served over MCP (resume)",
+   "Decision Traces Graph (Futurum)"
+  ],
+  "mcp_checked_at": "2026-12-22",
+  "mcp_notes": {
+   "Dremio Cloud": "directory hit, Anthropic connector directory (SearchMcpRegistry, 2026-12-22)",
+   "dbt": "directory hit, Anthropic connector directory (SearchMcpRegistry, 2026-12-22)",
+   "Teradata MCP Server": "repository exists (git ls-remote https://github.com/Teradata/teradata-mcp-server, 2026-12-22); README read 2026-12-22; tool names live in its docs folder, not the README; not copied",
+   "WisdomAI": "directory hit, Anthropic connector directory (SearchMcpRegistry, 2026-12-22)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes a query, write or deployment."
+ }
+}

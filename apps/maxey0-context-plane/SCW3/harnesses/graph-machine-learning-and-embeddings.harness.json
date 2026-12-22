@@ -1,0 +1,374 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "knowledge-graphs",
+ "topic": {
+  "id": "graph-machine-learning-and-embeddings",
+  "label": "Graph Machine Learning and Embeddings",
+  "desc": "Graph Machine Learning and Embeddings: Node Embeddings, Graph Neural Networks, Knowledge Graph Embeddings, Link Prediction and Node Classification and Graph ML Evaluation."
+ },
+ "concepts": [
+  {
+   "id": "kgml-evaluation",
+   "label": "Graph ML Evaluation",
+   "desc": "Evaluating graph models with edge splits, negative sampling, Hits at k, MRR and AUC, and avoiding leakage between training and test edges.",
+   "keywords": [
+    "evaluation",
+    "split",
+    "negative",
+    "sampling",
+    "hits",
+    "mrr",
+    "auc",
+    "leakage"
+   ],
+   "topic": "graph-machine-learning-and-embeddings",
+   "source": "graph-machine-learning-and-embeddings",
+   "source_topic": "graph-machine-learning-and-embeddings",
+   "related": []
+  },
+  {
+   "id": "kgml-gnn",
+   "label": "Graph Neural Networks",
+   "desc": "GCN, GraphSAGE and GAT models that learn a node's representation from its neighbors, and message passing in general.",
+   "keywords": [
+    "gnn",
+    "gcn",
+    "graphsage",
+    "gat",
+    "message",
+    "passing",
+    "neighbor",
+    "aggregation"
+   ],
+   "topic": "graph-machine-learning-and-embeddings",
+   "source": "graph-machine-learning-and-embeddings",
+   "source_topic": "graph-machine-learning-and-embeddings",
+   "related": []
+  },
+  {
+   "id": "kgml-kge",
+   "label": "Knowledge Graph Embeddings",
+   "desc": "TransE, DistMult, ComplEx and RotatE models that embed entities and relation types to score missing triples.",
+   "keywords": [
+    "transe",
+    "distmult",
+    "complex",
+    "rotate",
+    "entity",
+    "relation",
+    "triple",
+    "completion"
+   ],
+   "topic": "graph-machine-learning-and-embeddings",
+   "source": "graph-machine-learning-and-embeddings",
+   "source_topic": "graph-machine-learning-and-embeddings",
+   "related": []
+  },
+  {
+   "id": "kgml-node-embeddings",
+   "label": "Node Embeddings",
+   "desc": "Random walk embeddings such as DeepWalk and node2vec, and fast random projection embeddings, that turn each node into a vector.",
+   "keywords": [
+    "node",
+    "embedding",
+    "node2vec",
+    "deepwalk",
+    "random",
+    "walk",
+    "projection",
+    "vector"
+   ],
+   "topic": "graph-machine-learning-and-embeddings",
+   "source": "graph-machine-learning-and-embeddings",
+   "source_topic": "graph-machine-learning-and-embeddings",
+   "related": []
+  },
+  {
+   "id": "kgml-tasks",
+   "label": "Link Prediction and Node Classification",
+   "desc": "Predicting missing edges, classifying nodes and predicting graph-level labels, with features from structure and attributes.",
+   "keywords": [
+    "link",
+    "prediction",
+    "node",
+    "classification",
+    "label",
+    "feature",
+    "mapping",
+    "column"
+   ],
+   "topic": "graph-machine-learning-and-embeddings",
+   "source": "graph-machine-learning-and-embeddings",
+   "source_topic": "graph-machine-learning-and-embeddings",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "kgml-leakage-auditor",
+   "concept": "kgml-evaluation",
+   "label": "Leakage Auditor",
+   "desc": "Checks a graph ML pipeline for leakage, such as test edges present in features or embeddings trained on the full graph.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2220",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2221",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2222",
+     "role": "support"
+    }
+   ],
+   "source": "graph-machine-learning-and-embeddings"
+  },
+  {
+   "id": "kgml-link-prediction-evaluator",
+   "concept": "kgml-evaluation",
+   "label": "Link Prediction Evaluator",
+   "desc": "Splits edges without leakage, samples negatives and reports Hits at 10, MRR and AUC for a link prediction model.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2220",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2221",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2222",
+     "role": "support"
+    }
+   ],
+   "source": "graph-machine-learning-and-embeddings"
+  },
+  {
+   "id": "kgml-gnn-model-planner",
+   "concept": "kgml-gnn",
+   "label": "GNN Model Planner",
+   "desc": "Plans a graph neural network for a task: architecture, features, neighbor sampling and training split.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2223",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2221",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2224",
+     "role": "support"
+    }
+   ],
+   "source": "graph-machine-learning-and-embeddings"
+  },
+  {
+   "id": "kgml-message-passing-explainer",
+   "concept": "kgml-gnn",
+   "label": "Message Passing Explainer",
+   "desc": "Explains message passing in a GNN layer and why depth causes over-smoothing.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2223",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2221",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2224",
+     "role": "support"
+    }
+   ],
+   "source": "graph-machine-learning-and-embeddings"
+  },
+  {
+   "id": "kgml-kg-completion-reviewer",
+   "concept": "kgml-kge",
+   "label": "KG Completion Reviewer",
+   "desc": "Reviews predicted missing triples and sends high-scoring but unsupported ones to a human for review.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2224",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2221",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2223",
+     "role": "support"
+    }
+   ],
+   "source": "graph-machine-learning-and-embeddings"
+  },
+  {
+   "id": "kgml-kg-embedding-trainer",
+   "concept": "kgml-kge",
+   "label": "KG Embedding Trainer",
+   "desc": "Trains a knowledge graph embedding model on triples and scores candidate missing facts by rank.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2224",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2221",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2223",
+     "role": "support"
+    }
+   ],
+   "source": "graph-machine-learning-and-embeddings"
+  },
+  {
+   "id": "kgml-embedding-dimension-tuner",
+   "concept": "kgml-node-embeddings",
+   "label": "Embedding Dimension Tuner",
+   "desc": "Tunes embedding dimension, walk length and window on a held-out link prediction task.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2222",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2221",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2223",
+     "role": "support"
+    }
+   ],
+   "source": "graph-machine-learning-and-embeddings"
+  },
+  {
+   "id": "kgml-node-embedding-builder",
+   "concept": "kgml-node-embeddings",
+   "label": "Node Embedding Builder",
+   "desc": "Builds node2vec or random projection embeddings for a graph and checks that nearby vectors are structurally similar nodes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2222",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2221",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2223",
+     "role": "support"
+    }
+   ],
+   "source": "graph-machine-learning-and-embeddings"
+  },
+  {
+   "id": "kgml-mapping-link-predictor",
+   "concept": "kgml-tasks",
+   "label": "Mapping Link Predictor",
+   "desc": "Predicts missing column-to-term or entity-to-class mappings from a node's neighbors and lineage and ranks them for a steward.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2223",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2221",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2220",
+     "role": "support"
+    }
+   ],
+   "source": "graph-machine-learning-and-embeddings"
+  },
+  {
+   "id": "kgml-node-classifier-builder",
+   "concept": "kgml-tasks",
+   "label": "Node Classifier Builder",
+   "desc": "Builds a node classifier, such as flagging columns that hold personal data, from structure and attributes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2223",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2221",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2220",
+     "role": "support"
+    }
+   ],
+   "source": "graph-machine-learning-and-embeddings"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2220",
+   "name": "Graph ML Evaluator Agent",
+   "legacy_key": "kgml-evaluator",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2221",
+   "name": "Graph ML Checker Agent",
+   "legacy_key": "kgml-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2222",
+   "name": "Graph Embedding Agent",
+   "legacy_key": "kgml-embedder",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2223",
+   "name": "Graph Neural Network Agent",
+   "legacy_key": "kgml-gnn",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2224",
+   "name": "Knowledge Graph Embedding Agent",
+   "legacy_key": "kgml-kge",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "kgmlnodeembeddings": "node embedding node2vec deepwalk random walk projection vector",
+  "kgmlgnn": "gnn gcn graphsage gat message passing neighbor aggregation",
+  "kgmlkge": "transe distmult complex rotate entity relation triple completion",
+  "kgmltasks": "link prediction node classification label feature mapping column",
+  "kgmlevaluation": "evaluation split negative sampling hits mrr auc leakage"
+ },
+ "sources": [
+  "graph-machine-learning-and-embeddings"
+ ]
+}

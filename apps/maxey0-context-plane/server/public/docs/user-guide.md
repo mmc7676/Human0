@@ -54,7 +54,7 @@ Topics, concepts and skills each have exactly one parent. Agents and MCP servers
 
 ### The fourteen domains
 
-Domains were written from the concepts up: topics were formed from what their concepts, skills, agents and servers have in common, and domains from what their topics have in common. The Claude domain was added later as 21 topic packs, filed under it with `regroup.pack_domains`. v1.5.0 added 137 more topic packs the same way: 135 everyday topics found by routing real requests that had no good route (the gap loop), the Human0 Skills Library and Storytelling and Narrative, and two new domains for them.
+Domains were written from the concepts up: topics were formed from what their concepts, skills, agents and servers have in common, and domains from what their topics have in common. The Claude domain was added later as 21 topic packs, filed under it with `regroup.pack_domains`. v1.5.0 added 137 more topic packs the same way: 135 everyday topics found by routing real requests that had no good route (the gap loop), the Human0 Skills Library and Storytelling and Narrative, and two new domains for them. v1.6.0 added 22 topic packs in three new domains, Knowledge Graphs and Graph Data, Semantics and Ontology, and Context Engineering, written to cover the Teradata Context Engine principal engineer role and Human0's own graph and ontology work.
 
 | Domain | Topics | Holds |
 |---|---|---|
@@ -394,7 +394,7 @@ Install it from the plugin directory when listed, or from this repository (see t
 ## Part 15 — App 1.5 additions
 - **Edge toggles.** The toolbar has one button per link level: Domain→Topic, Topic→Concept, Concept→Skill, Skill→Agent, Agent→MCP, plus Related (dashed lines between related concepts, off by default). A path that stops at skills means the Skill→Agent or Agent→MCP toggle is off.
 - **Selecting a domain** shows its topics and their concepts. Skills, agents and servers appear when you select a concept or skill, or route a task.
-- **Domains tab** lists all 14 domains; click one to select it.
+- **Domains tab** lists all 17 domains; click one to select it.
 - **Generated topics** get a suggested domain from the nearest existing topic. When you publish a pack, set `pack_domains` so the server files it under that domain.
 - **Saved state** now includes router mode (flat/lens), the field view, the domain filter, every edge toggle and the browse filters.
 

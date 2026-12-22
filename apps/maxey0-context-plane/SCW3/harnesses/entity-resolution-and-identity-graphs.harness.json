@@ -1,0 +1,479 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "knowledge-graphs",
+ "topic": {
+  "id": "entity-resolution-and-identity-graphs",
+  "label": "Entity Resolution and Identity Graphs",
+  "desc": "Entity Resolution and Identity Graphs: Normalization and Standardization, Blocking and Candidate Generation, Pairwise Matching, Clustering and Golden Records, Identity Graphs and Human Review and Evaluation."
+ },
+ "concepts": [
+  {
+   "id": "kger-blocking",
+   "label": "Blocking and Candidate Generation",
+   "desc": "Cutting the number of comparisons with blocking keys, sorted neighborhoods and locality sensitive hashing.",
+   "keywords": [
+    "blocking",
+    "candidate",
+    "key",
+    "sorted",
+    "neighborhood",
+    "lsh",
+    "comparison",
+    "pairs"
+   ],
+   "topic": "entity-resolution-and-identity-graphs",
+   "source": "entity-resolution-and-identity-graphs",
+   "source_topic": "entity-resolution-and-identity-graphs",
+   "related": []
+  },
+  {
+   "id": "kger-clustering",
+   "label": "Clustering and Golden Records",
+   "desc": "Turning matched pairs into entity clusters with transitive closure or correlation clustering, and building a golden record with survivorship rules.",
+   "keywords": [
+    "cluster",
+    "transitive",
+    "golden",
+    "record",
+    "survivorship",
+    "merge",
+    "entity"
+   ],
+   "topic": "entity-resolution-and-identity-graphs",
+   "source": "entity-resolution-and-identity-graphs",
+   "source_topic": "entity-resolution-and-identity-graphs",
+   "related": []
+  },
+  {
+   "id": "kger-identity-graph",
+   "label": "Identity Graphs",
+   "desc": "One node per real-world entity linked to every record and identifier about it, across systems, with confidence and provenance on each link.",
+   "keywords": [
+    "identity",
+    "graph",
+    "link",
+    "identifier",
+    "crosssystem",
+    "confidence",
+    "provenance"
+   ],
+   "topic": "entity-resolution-and-identity-graphs",
+   "source": "entity-resolution-and-identity-graphs",
+   "source_topic": "entity-resolution-and-identity-graphs",
+   "related": []
+  },
+  {
+   "id": "kger-matching",
+   "label": "Pairwise Matching",
+   "desc": "Scoring record pairs with rules, probabilistic Fellegi-Sunter weights, string similarity and learned classifiers or embeddings.",
+   "keywords": [
+    "matching",
+    "pairwise",
+    "fellegi",
+    "sunter",
+    "probabilistic",
+    "similarity",
+    "classifier",
+    "threshold"
+   ],
+   "topic": "entity-resolution-and-identity-graphs",
+   "source": "entity-resolution-and-identity-graphs",
+   "source_topic": "entity-resolution-and-identity-graphs",
+   "related": []
+  },
+  {
+   "id": "kger-normalization",
+   "label": "Normalization and Standardization",
+   "desc": "Cleaning names, addresses, dates and identifiers into comparable forms before matching.",
+   "keywords": [
+    "normalize",
+    "standardize",
+    "clean",
+    "name",
+    "address",
+    "identifier",
+    "format"
+   ],
+   "topic": "entity-resolution-and-identity-graphs",
+   "source": "entity-resolution-and-identity-graphs",
+   "source_topic": "entity-resolution-and-identity-graphs",
+   "related": []
+  },
+  {
+   "id": "kger-review",
+   "label": "Human Review and Evaluation",
+   "desc": "Steward queues for uncertain matches, labeled pair sets, precision and recall of matching, and learning from steward decisions.",
+   "keywords": [
+    "review",
+    "steward",
+    "queue",
+    "precision",
+    "recall",
+    "label",
+    "feedback"
+   ],
+   "topic": "entity-resolution-and-identity-graphs",
+   "source": "entity-resolution-and-identity-graphs",
+   "source_topic": "entity-resolution-and-identity-graphs",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "kger-blocking-key-designer",
+   "concept": "kger-blocking",
+   "label": "Blocking Key Designer",
+   "desc": "Designs blocking keys that keep true matches together while cutting comparisons, and measures pairs completeness.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2205",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2206",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2207",
+     "role": "support"
+    }
+   ],
+   "source": "entity-resolution-and-identity-graphs"
+  },
+  {
+   "id": "kger-entity-clusterer",
+   "concept": "kger-clustering",
+   "label": "Entity Clusterer",
+   "desc": "Groups matched pairs into entities and flags clusters held together by one weak link.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2208",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2206",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2207",
+     "role": "support"
+    }
+   ],
+   "source": "entity-resolution-and-identity-graphs"
+  },
+  {
+   "id": "kger-survivorship-rule-writer",
+   "concept": "kger-clustering",
+   "label": "Survivorship Rule Writer",
+   "desc": "Writes survivorship rules that pick each field of the golden record from the most trusted source.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2208",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2206",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2207",
+     "role": "support"
+    }
+   ],
+   "source": "entity-resolution-and-identity-graphs"
+  },
+  {
+   "id": "kger-identity-graph-designer",
+   "concept": "kger-identity-graph",
+   "label": "Identity Graph Designer",
+   "desc": "Designs an identity graph with entity nodes, record nodes and scored link edges that carry source and method.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2208",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2206",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2209",
+     "role": "support"
+    }
+   ],
+   "source": "entity-resolution-and-identity-graphs"
+  },
+  {
+   "id": "kger-identity-split-planner",
+   "concept": "kger-identity-graph",
+   "label": "Identity Split Planner",
+   "desc": "Plans how to split an entity wrongly merged in the identity graph and repair the links that depended on it.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2208",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2206",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2209",
+     "role": "support"
+    }
+   ],
+   "source": "entity-resolution-and-identity-graphs"
+  },
+  {
+   "id": "kger-match-explanation-writer",
+   "concept": "kger-matching",
+   "label": "Match Explanation Writer",
+   "desc": "Explains why two records were matched or kept apart, field by field, so a steward can trust the decision.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2205",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2206",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2208",
+     "role": "support"
+    }
+   ],
+   "source": "entity-resolution-and-identity-graphs"
+  },
+  {
+   "id": "kger-match-rule-writer",
+   "concept": "kger-matching",
+   "label": "Match Rule Writer",
+   "desc": "Writes deterministic match rules with explanations for each field comparison.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2205",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2206",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2208",
+     "role": "support"
+    }
+   ],
+   "source": "entity-resolution-and-identity-graphs"
+  },
+  {
+   "id": "kger-probabilistic-matcher",
+   "concept": "kger-matching",
+   "label": "Probabilistic Matcher",
+   "desc": "Fits Fellegi-Sunter match and non-match weights and sets thresholds for match, review and non-match.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2205",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2206",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2208",
+     "role": "support"
+    }
+   ],
+   "source": "entity-resolution-and-identity-graphs"
+  },
+  {
+   "id": "kger-column-name-normalizer",
+   "concept": "kger-normalization",
+   "label": "Column Name Normalizer",
+   "desc": "Normalizes column and table names, such as Cust_ID and customer_number, into tokens that can be matched across systems.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2207",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2206",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2205",
+     "role": "support"
+    }
+   ],
+   "source": "entity-resolution-and-identity-graphs"
+  },
+  {
+   "id": "kger-record-normalizer",
+   "concept": "kger-normalization",
+   "label": "Record Normalizer",
+   "desc": "Normalizes names, addresses, phone numbers and identifiers into standard forms and records every change made.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2207",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2206",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2205",
+     "role": "support"
+    }
+   ],
+   "source": "entity-resolution-and-identity-graphs"
+  },
+  {
+   "id": "kger-match-review-queue-designer",
+   "concept": "kger-review",
+   "label": "Match Review Queue Designer",
+   "desc": "Designs a steward review queue for matches between the review thresholds, with the evidence shown for each pair.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2209",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2206",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2207",
+     "role": "support"
+    }
+   ],
+   "source": "entity-resolution-and-identity-graphs"
+  },
+  {
+   "id": "kger-resolution-quality-evaluator",
+   "concept": "kger-review",
+   "label": "Resolution Quality Evaluator",
+   "desc": "Measures pairwise precision and recall and cluster quality on a labeled set and reports the worst errors.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2209",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2206",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2207",
+     "role": "support"
+    }
+   ],
+   "source": "entity-resolution-and-identity-graphs"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2205",
+   "name": "Record Matching Agent",
+   "legacy_key": "kger-matcher",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2206",
+   "name": "Entity Resolution Checker Agent",
+   "legacy_key": "kger-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2207",
+   "name": "Record Normalization Agent",
+   "legacy_key": "kger-normalizer",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2208",
+   "name": "Entity Clustering Agent",
+   "legacy_key": "kger-clusterer",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2209",
+   "name": "Identity Steward Agent",
+   "legacy_key": "kger-steward",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Neo4j Cypher MCP",
+   "desc": "Neo4j MCP server for Cypher: read the graph schema, run read Cypher queries and run write Cypher queries against a Neo4j database.",
+   "tools": [
+    "get_neo4j_schema",
+    "read_neo4j_cypher",
+    "write_neo4j_cypher"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher",
+   "id": "local:neo4j-cypher-mcp",
+   "origins": [
+    "entity-resolution-and-identity-graphs",
+    "graph-algorithms-and-network-analytics",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "graphrag-and-hybrid-graph-retrieval",
+    "information-extraction-and-text-to-graph",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Teradata MCP Server",
+   "desc": "Teradata MCP server: connects AI agents to a Teradata database with enterprise security; tool groups for queries, administration, data quality, vector store and feature store, plus semantic layers defined in YAML.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/Teradata/teradata-mcp-server",
+   "id": "local:teradata-mcp-server",
+   "origins": [
+    "context-governance-lineage-and-provenance",
+    "context-graphs-and-context-engines",
+    "entity-resolution-and-identity-graphs",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "industry-ontologies-and-semantic-interoperability",
+    "semantic-layers-and-business-metrics",
+    "vector-databases-and-embedding-stores"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:neo4j-cypher-mcp",
+  "local:teradata-mcp-server"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "kgernormalization": "normalize standardize clean name address identifier format",
+  "kgerblocking": "blocking candidate key sorted neighborhood lsh comparison pairs",
+  "kgermatching": "matching pairwise fellegi sunter probabilistic similarity classifier threshold",
+  "kgerclustering": "cluster transitive golden record survivorship merge entity",
+  "kgeridentitygraph": "identity graph link identifier crosssystem confidence provenance",
+  "kgerreview": "review steward queue precision recall label feedback"
+ },
+ "sources": [
+  "entity-resolution-and-identity-graphs"
+ ]
+}

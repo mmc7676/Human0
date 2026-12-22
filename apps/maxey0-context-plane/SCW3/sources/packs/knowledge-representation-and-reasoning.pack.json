@@ -1,0 +1,385 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "knowledge-representation-and-reasoning",
+ "topic": {
+  "id": "knowledge-representation-and-reasoning",
+  "label": "Knowledge Representation and Reasoning",
+  "desc": "How meaning is represented so machines can reason: description logics, rules and Datalog, frames and events, upper ontologies such as BFO, DOLCE and Cyc, neurosymbolic AI that pairs models with symbolic checks, and explainable graph-based reasoning."
+ },
+ "concepts": [
+  [
+   "smkrr-description-logic",
+   "Description Logics",
+   "knowledge-representation-and-reasoning",
+   "The logics under OWL: concepts, roles, constructors, subsumption, satisfiability and decidability.",
+   [
+    "description",
+    "logic",
+    "subsumption",
+    "satisfiability",
+    "concept",
+    "role",
+    "decidability"
+   ]
+  ],
+  [
+   "smkrr-rules",
+   "Rules, Datalog and SWRL",
+   "knowledge-representation-and-reasoning",
+   "Forward and backward chaining rules, Datalog, SWRL and SPARQL CONSTRUCT rules, and when rules beat OWL axioms.",
+   [
+    "rule",
+    "datalog",
+    "swrl",
+    "chaining",
+    "forward",
+    "backward",
+    "construct"
+   ]
+  ],
+  [
+   "smkrr-events-frames",
+   "Frames, Events and N-ary Facts",
+   "knowledge-representation-and-reasoning",
+   "Frame semantics, neo-Davidsonian events with role predicates, the W3C n-ary relation pattern, and modeling verbs and their qualifiers.",
+   [
+    "frame",
+    "event",
+    "role",
+    "nary",
+    "davidsonian",
+    "verb",
+    "qualifier"
+   ]
+  ],
+  [
+   "smkrr-upper-ontologies",
+   "Upper Ontologies",
+   "knowledge-representation-and-reasoning",
+   "BFO, DOLCE, Cyc and schema.org as top layers that domain ontologies hang under so domains line up.",
+   [
+    "upper",
+    "bfo",
+    "dolce",
+    "cyc",
+    "foundational",
+    "toplevel",
+    "alignment"
+   ]
+  ],
+  [
+   "smkrr-neurosymbolic",
+   "Neurosymbolic AI",
+   "knowledge-representation-and-reasoning",
+   "Pairing learned models that propose mappings or answers with symbolic structures that anchor, constrain and check them.",
+   [
+    "neurosymbolic",
+    "symbolic",
+    "neural",
+    "propose",
+    "check",
+    "anchor",
+    "constrain",
+    "hybrid"
+   ]
+  ],
+  [
+   "smkrr-explainable",
+   "Explainable Graph Reasoning",
+   "knowledge-representation-and-reasoning",
+   "Answers that carry their reasoning path: proof traces, provenance of each step and graph paths as explanations for AI outputs.",
+   [
+    "explainable",
+    "proof",
+    "trace",
+    "path",
+    "explanation",
+    "provenance",
+    "justification"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "smkrr-subsumption-explainer",
+   "smkrr-description-logic",
+   "Subsumption Explainer",
+   "Explains a subsumption or satisfiability result in description logic terms for a pair of classes.",
+   "semantic",
+   [
+    [
+     "smkrr-logician",
+     "primary"
+    ],
+    [
+     "smkrr-checker",
+     "checker"
+    ],
+    [
+     "smkrr-rules",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smkrr-dl-expressiveness-analyst",
+   "smkrr-description-logic",
+   "DL Expressiveness Analyst",
+   "Names the description logic an ontology needs and what reasoning cost that implies.",
+   "semantic",
+   [
+    [
+     "smkrr-logician",
+     "primary"
+    ],
+    [
+     "smkrr-checker",
+     "checker"
+    ],
+    [
+     "smkrr-rules",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smkrr-inference-rule-writer",
+   "smkrr-rules",
+   "Inference Rule Writer",
+   "Writes a business inference as a Datalog or SPARQL CONSTRUCT rule and tests it on sample data.",
+   "procedural",
+   [
+    [
+     "smkrr-rules",
+     "primary"
+    ],
+    [
+     "smkrr-checker",
+     "checker"
+    ],
+    [
+     "smkrr-upper",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smkrr-rule-versus-axiom-chooser",
+   "smkrr-rules",
+   "Rule versus Axiom Chooser",
+   "Decides whether a piece of knowledge belongs in a rule or an OWL axiom.",
+   "semantic",
+   [
+    [
+     "smkrr-rules",
+     "primary"
+    ],
+    [
+     "smkrr-checker",
+     "checker"
+    ],
+    [
+     "smkrr-upper",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smkrr-event-pattern-modeler",
+   "smkrr-events-frames",
+   "Event Pattern Modeler",
+   "Models an action as an event individual with agent, object, time and manner roles.",
+   "semantic",
+   [
+    [
+     "smkrr-upper",
+     "primary"
+    ],
+    [
+     "smkrr-checker",
+     "checker"
+    ],
+    [
+     "smkrr-logician",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smkrr-part-of-speech-graph-mapper",
+   "smkrr-events-frames",
+   "Part-of-Speech Graph Mapper",
+   "Maps a nouns, verbs, adjectives and adverbs graph to entities, relations, attributes and qualifiers in RDF and property graphs.",
+   "procedural",
+   [
+    [
+     "smkrr-upper",
+     "primary"
+    ],
+    [
+     "smkrr-checker",
+     "checker"
+    ],
+    [
+     "smkrr-logician",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smkrr-upper-ontology-aligner",
+   "smkrr-upper-ontologies",
+   "Upper Ontology Aligner",
+   "Places a domain ontology's top classes under BFO or DOLCE categories and flags classes that fit none.",
+   "semantic",
+   [
+    [
+     "smkrr-upper",
+     "primary"
+    ],
+    [
+     "smkrr-checker",
+     "checker"
+    ],
+    [
+     "smkrr-neurosymbolic",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smkrr-neurosymbolic-pipeline-designer",
+   "smkrr-neurosymbolic",
+   "Neurosymbolic Pipeline Designer",
+   "Designs a pipeline where a model proposes mappings or triples and ontology rules and validation accept or reject them.",
+   "procedural",
+   [
+    [
+     "smkrr-neurosymbolic",
+     "primary"
+    ],
+    [
+     "smkrr-checker",
+     "checker"
+    ],
+    [
+     "smkrr-logician",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smkrr-generated-knowledge-auditor",
+   "smkrr-neurosymbolic",
+   "Generated Knowledge Auditor",
+   "Audits model-generated concepts or triples against shapes, counts and sources, and marks each as accepted, held or rejected.",
+   "procedural",
+   [
+    [
+     "smkrr-neurosymbolic",
+     "primary"
+    ],
+    [
+     "smkrr-checker",
+     "checker"
+    ],
+    [
+     "smkrr-logician",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smkrr-reasoning-path-explainer",
+   "smkrr-explainable",
+   "Reasoning Path Explainer",
+   "Turns a graph path or rule chain behind an answer into a plain explanation with each step's source.",
+   "semantic",
+   [
+    [
+     "smkrr-neurosymbolic",
+     "primary"
+    ],
+    [
+     "smkrr-checker",
+     "checker"
+    ],
+    [
+     "smkrr-logician",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smkrr-justification-checker",
+   "smkrr-explainable",
+   "Justification Checker",
+   "Checks that every step of an explanation is backed by an asserted fact or a named rule.",
+   "procedural",
+   [
+    [
+     "smkrr-neurosymbolic",
+     "primary"
+    ],
+    [
+     "smkrr-checker",
+     "checker"
+    ],
+    [
+     "smkrr-logician",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "smkrr-logician": "Description Logic Agent",
+  "smkrr-rules": "Rule Engine Agent",
+  "smkrr-upper": "Upper Ontology Agent",
+  "smkrr-neurosymbolic": "Neurosymbolic Agent",
+  "smkrr-checker": "Reasoning Checker Agent"
+ },
+ "mcp": [
+  [
+   "Stardog Cloud MCP",
+   null,
+   "Stardog Cloud MCP server: natural language questions over a Stardog knowledge graph through Voicebox, with generated SPARQL, reasoning chain and provenance.",
+   [
+    "voicebox_settings",
+    "voicebox_ask",
+    "voicebox_generate_query"
+   ],
+   "web-listed",
+   "https://github.com/stardog-union/stardog-cloud-mcp"
+  ]
+ ],
+ "lexicon": {
+  "smkrrdescriptionlogic": "description logic subsumption satisfiability concept role decidability",
+  "smkrrrules": "rule datalog swrl chaining forward backward construct",
+  "smkrreventsframes": "frame event role nary davidsonian verb qualifier",
+  "smkrrupperontologies": "upper bfo dolce cyc foundational toplevel alignment",
+  "smkrrneurosymbolic": "neurosymbolic symbolic neural propose check anchor constrain hybrid",
+  "smkrrexplainable": "explainable proof trace path explanation provenance justification"
+ },
+ "provenance": {
+  "generated_by": "Claude (claude-opus-5-5), teradata-interview channel thread, 2026-12-22; Human0 asked for coverage of Teradata job 220772 and his resume",
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "proposed_domain": "semantics-and-ontology",
+  "covers": [
+   "graph-based reasoning, explainable AI (posting)",
+   "neurosymbolic models (Teradata Context Engine)",
+   "part-of-speech semantic graph (lexicon map)"
+  ],
+  "mcp_checked_at": "2026-12-22",
+  "mcp_notes": {
+   "Stardog Cloud MCP": "repository exists (git ls-remote https://github.com/stardog-union/stardog-cloud-mcp, 2026-12-22); README read 2026-12-22"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes a query, write or deployment."
+ }
+}

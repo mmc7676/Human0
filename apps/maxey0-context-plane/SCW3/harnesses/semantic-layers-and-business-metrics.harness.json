@@ -1,0 +1,545 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "semantics-and-ontology",
+ "topic": {
+  "id": "semantic-layers-and-business-metrics",
+  "label": "Semantic Layers and Business Metrics",
+  "desc": "Semantic Layers and Business Metrics: Semantic Models, Governed Metric Definitions, dbt Semantic Layer, LookML and Cube, Ontology to Data Model Mapping and Data Products."
+ },
+ "concepts": [
+  {
+   "id": "smlyr-data-products",
+   "label": "Data Products",
+   "desc": "Packaged, owned data sets with a contract, semantics, quality checks and access rules.",
+   "keywords": [
+    "data",
+    "product",
+    "contract",
+    "owner",
+    "quality",
+    "access",
+    "mesh"
+   ],
+   "topic": "semantic-layers-and-business-metrics",
+   "source": "semantic-layers-and-business-metrics",
+   "source_topic": "semantic-layers-and-business-metrics",
+   "related": []
+  },
+  {
+   "id": "smlyr-metrics",
+   "label": "Governed Metric Definitions",
+   "desc": "Metric definitions such as net revenue on a fiscal year, with owner, filters, time grain and version, reused by every query.",
+   "keywords": [
+    "metric",
+    "definition",
+    "governed",
+    "revenue",
+    "fiscal",
+    "grain",
+    "owner",
+    "version"
+   ],
+   "topic": "semantic-layers-and-business-metrics",
+   "source": "semantic-layers-and-business-metrics",
+   "source_topic": "semantic-layers-and-business-metrics",
+   "related": []
+  },
+  {
+   "id": "smlyr-ontology-mapping",
+   "label": "Ontology to Data Model Mapping",
+   "desc": "Mapping ontology classes and properties to tables and columns (R2RML, OBDA, virtual knowledge graphs) so data can be queried by meaning.",
+   "keywords": [
+    "r2rml",
+    "obda",
+    "virtual",
+    "mapping",
+    "ontology",
+    "table",
+    "column"
+   ],
+   "topic": "semantic-layers-and-business-metrics",
+   "source": "semantic-layers-and-business-metrics",
+   "source_topic": "semantic-layers-and-business-metrics",
+   "related": []
+  },
+  {
+   "id": "smlyr-semantic-models",
+   "label": "Semantic Models",
+   "desc": "Entities, dimensions, measures and relationships declared once over warehouse tables so every tool computes them the same way.",
+   "keywords": [
+    "semantic",
+    "model",
+    "entity",
+    "dimension",
+    "measure",
+    "relationship",
+    "warehouse"
+   ],
+   "topic": "semantic-layers-and-business-metrics",
+   "source": "semantic-layers-and-business-metrics",
+   "source_topic": "semantic-layers-and-business-metrics",
+   "related": []
+  },
+  {
+   "id": "smlyr-tools",
+   "label": "dbt Semantic Layer, LookML and Cube",
+   "desc": "MetricFlow in dbt, Looker's LookML, Cube and headless BI, and querying them from agents.",
+   "keywords": [
+    "dbt",
+    "metricflow",
+    "lookml",
+    "looker",
+    "cube",
+    "headless",
+    "bi"
+   ],
+   "topic": "semantic-layers-and-business-metrics",
+   "source": "semantic-layers-and-business-metrics",
+   "source_topic": "semantic-layers-and-business-metrics",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "smlyr-data-product-spec-writer",
+   "concept": "smlyr-data-products",
+   "label": "Data Product Spec Writer",
+   "desc": "Writes a data product spec with owner, schema contract, semantics, quality checks and access rules.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2266",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2267",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2268",
+     "role": "support"
+    }
+   ],
+   "source": "semantic-layers-and-business-metrics"
+  },
+  {
+   "id": "smlyr-metric-change-impact-analyst",
+   "concept": "smlyr-metrics",
+   "label": "Metric Change Impact Analyst",
+   "desc": "Finds every report, query and agent that uses a metric and what changes when its definition changes.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2268",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2267",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2266",
+     "role": "support"
+    }
+   ],
+   "source": "semantic-layers-and-business-metrics"
+  },
+  {
+   "id": "smlyr-metric-definition-writer",
+   "concept": "smlyr-metrics",
+   "label": "Metric Definition Writer",
+   "desc": "Writes a governed metric definition with formula, filters, time grain, owner and version.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2268",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2267",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2266",
+     "role": "support"
+    }
+   ],
+   "source": "semantic-layers-and-business-metrics"
+  },
+  {
+   "id": "smlyr-column-to-term-mapper",
+   "concept": "smlyr-ontology-mapping",
+   "label": "Column to Term Mapper",
+   "desc": "Maps warehouse columns to business terms with declared or derived basis and a score, and queues low scores for a steward.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2269",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2267",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2266",
+     "role": "support"
+    }
+   ],
+   "source": "semantic-layers-and-business-metrics"
+  },
+  {
+   "id": "smlyr-ontology-to-table-mapper",
+   "concept": "smlyr-ontology-mapping",
+   "label": "Ontology to Table Mapper",
+   "desc": "Maps ontology classes and properties to tables and columns and writes the mapping as R2RML or a declarative config.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2269",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2267",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2266",
+     "role": "support"
+    }
+   ],
+   "source": "semantic-layers-and-business-metrics"
+  },
+  {
+   "id": "smlyr-join-path-reviewer",
+   "concept": "smlyr-semantic-models",
+   "label": "Join Path Reviewer",
+   "desc": "Reviews the join paths in a semantic model for fan-out that double counts measures.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2266",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2267",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2268",
+     "role": "support"
+    }
+   ],
+   "source": "semantic-layers-and-business-metrics"
+  },
+  {
+   "id": "smlyr-semantic-model-writer",
+   "concept": "smlyr-semantic-models",
+   "label": "Semantic Model Writer",
+   "desc": "Writes a semantic model with entities, dimensions and measures over warehouse tables.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2266",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2267",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2268",
+     "role": "support"
+    }
+   ],
+   "source": "semantic-layers-and-business-metrics"
+  },
+  {
+   "id": "smlyr-metric-query-builder",
+   "concept": "smlyr-tools",
+   "label": "Metric Query Builder",
+   "desc": "Builds a metric query with dimensions and filters through the semantic layer instead of raw SQL.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2268",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2267",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2269",
+     "role": "support"
+    }
+   ],
+   "source": "semantic-layers-and-business-metrics"
+  },
+  {
+   "id": "smlyr-semantic-layer-tool-chooser",
+   "concept": "smlyr-tools",
+   "label": "Semantic Layer Tool Chooser",
+   "desc": "Compares the dbt Semantic Layer, LookML and Cube for a stack and the agents that will query it.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2268",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2267",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2269",
+     "role": "support"
+    }
+   ],
+   "source": "semantic-layers-and-business-metrics"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2266",
+   "name": "Semantic Model Agent",
+   "legacy_key": "smlyr-modeler",
+   "mcp": [
+    "e17dcc6c-22e7-4321-af6f-876135866c93",
+    "ed26cc20-7ac4-465b-8e99-1093d76a1730"
+   ]
+  },
+  {
+   "key": "Maxey2267",
+   "name": "Semantic Layer Checker Agent",
+   "legacy_key": "smlyr-checker",
+   "mcp": [
+    "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+    "e17dcc6c-22e7-4321-af6f-876135866c93",
+    "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+    "local:teradata-mcp-server"
+   ]
+  },
+  {
+   "key": "Maxey2268",
+   "name": "Metric Definition Agent",
+   "legacy_key": "smlyr-metrics",
+   "mcp": [
+    "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+    "e17dcc6c-22e7-4321-af6f-876135866c93",
+    "local:teradata-mcp-server"
+   ]
+  },
+  {
+   "key": "Maxey2269",
+   "name": "Ontology to Data Mapper Agent",
+   "legacy_key": "smlyr-mapper",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+   "name": "dbt",
+   "desc": "dbt connector: explore, query and build dbt projects, including the dbt Semantic Layer metrics, dimensions and entities.",
+   "tools": [
+    "execute_sql",
+    "text_to_sql",
+    "get_dimension_values",
+    "get_dimensions",
+    "get_entities",
+    "get_metrics_compiled_sql",
+    "list_metrics",
+    "list_saved_queries"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-12-22)",
+   "id": "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+   "origins": [
+    "context-graphs-and-context-engines",
+    "semantic-layers-and-business-metrics",
+    "taxonomies-thesauri-and-lexicons"
+   ]
+  },
+  {
+   "uuid": "e17dcc6c-22e7-4321-af6f-876135866c93",
+   "name": "WisdomAI",
+   "desc": "WisdomAI connector: answers from governed enterprise data, with domain knowledge, metrics, relationships and synonym sets that define business meaning.",
+   "tools": [
+    "create_domain_draft",
+    "delete_domain_knowledge",
+    "delete_domain_metric",
+    "delete_domain_relationship",
+    "delete_domain_synonym_set",
+    "delete_reviewed_query",
+    "get_chat_result",
+    "cancel_chat"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-12-22)",
+   "id": "e17dcc6c-22e7-4321-af6f-876135866c93",
+   "origins": [
+    "context-graphs-and-context-engines",
+    "semantic-layers-and-business-metrics",
+    "taxonomies-thesauri-and-lexicons"
+   ]
+  },
+  {
+   "uuid": "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+   "name": "Dremio Cloud",
+   "desc": "Dremio Cloud connector: lakehouse SQL, table schemas, table and view lineage and semantic search over the catalog.",
+   "tools": [
+    "GetFailedJobDetails",
+    "BuildUsageReport",
+    "GetRelevantMetrics",
+    "RunSqlQuery",
+    "GetSchemaOfTable",
+    "GetTableOrViewLineage",
+    "SemanticSearch"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-12-22)",
+   "id": "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+   "origins": [
+    "context-governance-lineage-and-provenance",
+    "context-graphs-and-context-engines",
+    "semantic-layers-and-business-metrics"
+   ]
+  },
+  {
+   "uuid": "ee49809c-50e1-4b24-bc17-17ce8887bfdf",
+   "name": "Snowflake",
+   "desc": "Retrieve both structured and unstructured data",
+   "tools": [
+    "Cortex Agents",
+    "Cortex Search"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-10-23)",
+   "id": "ee49809c-50e1-4b24-bc17-17ce8887bfdf",
+   "origins": [
+    "data",
+    "data-science",
+    "demand-forecasting-and-time-series",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "semantic-layers-and-business-metrics"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Teradata MCP Server",
+   "desc": "Teradata MCP server: connects AI agents to a Teradata database with enterprise security; tool groups for queries, administration, data quality, vector store and feature store, plus semantic layers defined in YAML.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/Teradata/teradata-mcp-server",
+   "id": "local:teradata-mcp-server",
+   "origins": [
+    "context-governance-lineage-and-provenance",
+    "context-graphs-and-context-engines",
+    "entity-resolution-and-identity-graphs",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "industry-ontologies-and-semantic-interoperability",
+    "semantic-layers-and-business-metrics",
+    "vector-databases-and-embedding-stores"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+  "e17dcc6c-22e7-4321-af6f-876135866c93",
+  "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+  "local:teradata-mcp-server",
+  "ee49809c-50e1-4b24-bc17-17ce8887bfdf"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2266",
+   "mcp": "e17dcc6c-22e7-4321-af6f-876135866c93",
+   "topic": "semantic-layers-and-business-metrics",
+   "score": 0.1358,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "semantic-layers-and-business-metrics"
+  },
+  {
+   "agent": "Maxey2266",
+   "mcp": "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+   "topic": "semantic-layers-and-business-metrics",
+   "score": 0.1584,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "semantic-layers-and-business-metrics"
+  },
+  {
+   "agent": "Maxey2267",
+   "mcp": "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+   "topic": "semantic-layers-and-business-metrics",
+   "score": 0.4474,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "semantic-layers-and-business-metrics"
+  },
+  {
+   "agent": "Maxey2267",
+   "mcp": "e17dcc6c-22e7-4321-af6f-876135866c93",
+   "topic": "semantic-layers-and-business-metrics",
+   "score": 0.1358,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2266",
+    "skill": "smlyr-data-product-spec-writer"
+   },
+   "source_topic": "semantic-layers-and-business-metrics"
+  },
+  {
+   "agent": "Maxey2267",
+   "mcp": "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+   "topic": "semantic-layers-and-business-metrics",
+   "score": 0.1528,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "semantic-layers-and-business-metrics"
+  },
+  {
+   "agent": "Maxey2267",
+   "mcp": "local:teradata-mcp-server",
+   "topic": "semantic-layers-and-business-metrics",
+   "score": 0.2137,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "semantic-layers-and-business-metrics"
+  },
+  {
+   "agent": "Maxey2268",
+   "mcp": "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+   "topic": "semantic-layers-and-business-metrics",
+   "score": 0.4516,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "semantic-layers-and-business-metrics"
+  },
+  {
+   "agent": "Maxey2268",
+   "mcp": "e17dcc6c-22e7-4321-af6f-876135866c93",
+   "topic": "semantic-layers-and-business-metrics",
+   "score": 0.1497,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "semantic-layers-and-business-metrics"
+  },
+  {
+   "agent": "Maxey2268",
+   "mcp": "local:teradata-mcp-server",
+   "topic": "semantic-layers-and-business-metrics",
+   "score": 0.1913,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "semantic-layers-and-business-metrics"
+  }
+ ],
+ "lexicon": {
+  "smlyrsemanticmodels": "semantic model entity dimension measure relationship warehouse",
+  "smlyrmetrics": "metric definition governed revenue fiscal grain owner version",
+  "smlyrtools": "dbt metricflow lookml looker cube headless bi",
+  "smlyrontologymapping": "r2rml obda virtual mapping ontology table column",
+  "smlyrdataproducts": "data product contract owner quality access mesh"
+ },
+ "sources": [
+  "semantic-layers-and-business-metrics"
+ ]
+}

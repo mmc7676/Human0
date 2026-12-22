@@ -1,0 +1,587 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "semantics-and-ontology",
+ "topic": {
+  "id": "owl-ontology-engineering",
+  "label": "OWL Ontology Engineering",
+  "desc": "OWL Ontology Engineering: Classes, Properties and Individuals, Subclass and Part-of Hierarchies, Restrictions and Cardinality, OWL 2 Profiles, Reasoners and Inference, Ontology Builds in Code and Imports, Modules and Design Patterns."
+ },
+ "concepts": [
+  {
+   "id": "smowl-build",
+   "label": "Ontology Builds in Code",
+   "desc": "Generating ontologies from source data with rdflib, versioned and deterministic builds, round-trip parity checks and ontology documentation.",
+   "keywords": [
+    "rdflib",
+    "build",
+    "generate",
+    "deterministic",
+    "parity",
+    "version",
+    "documentation",
+    "python"
+   ],
+   "topic": "owl-ontology-engineering",
+   "source": "owl-ontology-engineering",
+   "source_topic": "owl-ontology-engineering",
+   "related": []
+  },
+  {
+   "id": "smowl-classes-properties",
+   "label": "Classes, Properties and Individuals",
+   "desc": "OWL classes, object and datatype properties, individuals, domain and range, and the split between the TBox (schema) and the ABox (instances).",
+   "keywords": [
+    "owl",
+    "class",
+    "property",
+    "individual",
+    "tbox",
+    "abox",
+    "domain",
+    "range",
+    "datatype",
+    "object"
+   ],
+   "topic": "owl-ontology-engineering",
+   "source": "owl-ontology-engineering",
+   "source_topic": "owl-ontology-engineering",
+   "related": []
+  },
+  {
+   "id": "smowl-hierarchies",
+   "label": "Subclass and Part-of Hierarchies",
+   "desc": "is-a hierarchies with rdfs:subClassOf versus part-of relations, transitive properties, subproperties and why mixing them breaks inference.",
+   "keywords": [
+    "subclass",
+    "isa",
+    "partof",
+    "transitive",
+    "subproperty",
+    "hierarchy",
+    "taxonomy"
+   ],
+   "topic": "owl-ontology-engineering",
+   "source": "owl-ontology-engineering",
+   "source_topic": "owl-ontology-engineering",
+   "related": []
+  },
+  {
+   "id": "smowl-modularity",
+   "label": "Imports, Modules and Design Patterns",
+   "desc": "owl:imports, modular ontologies, ontology design patterns and reuse of standard vocabularies instead of new terms.",
+   "keywords": [
+    "imports",
+    "module",
+    "pattern",
+    "reuse",
+    "vocabulary",
+    "odp",
+    "alignment"
+   ],
+   "topic": "owl-ontology-engineering",
+   "source": "owl-ontology-engineering",
+   "source_topic": "owl-ontology-engineering",
+   "related": []
+  },
+  {
+   "id": "smowl-profiles",
+   "label": "OWL 2 Profiles",
+   "desc": "OWL 2 EL for large class hierarchies, QL for query rewriting over databases, RL for rule-based reasoning, and full DL, with their trade-offs in expressiveness and speed.",
+   "keywords": [
+    "profile",
+    "el",
+    "ql",
+    "rl",
+    "dl",
+    "expressiveness",
+    "complexity",
+    "rule"
+   ],
+   "topic": "owl-ontology-engineering",
+   "source": "owl-ontology-engineering",
+   "source_topic": "owl-ontology-engineering",
+   "related": []
+  },
+  {
+   "id": "smowl-reasoning",
+   "label": "Reasoners and Inference",
+   "desc": "Running HermiT, ELK, Pellet or OWL-RL closure: classification, consistency checks, materialized inferences and explaining why a triple was inferred.",
+   "keywords": [
+    "reasoner",
+    "hermit",
+    "elk",
+    "pellet",
+    "owlrl",
+    "closure",
+    "classification",
+    "consistency",
+    "inference"
+   ],
+   "topic": "owl-ontology-engineering",
+   "source": "owl-ontology-engineering",
+   "source_topic": "owl-ontology-engineering",
+   "related": []
+  },
+  {
+   "id": "smowl-restrictions",
+   "label": "Restrictions and Cardinality",
+   "desc": "Existential and universal restrictions, qualified cardinality such as exactly one, disjointness and equivalence axioms.",
+   "keywords": [
+    "restriction",
+    "cardinality",
+    "qualified",
+    "exactly",
+    "disjoint",
+    "equivalent",
+    "someValuesFrom",
+    "allValuesFrom"
+   ],
+   "topic": "owl-ontology-engineering",
+   "source": "owl-ontology-engineering",
+   "source_topic": "owl-ontology-engineering",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "smowl-ontology-build-script-planner",
+   "concept": "smowl-build",
+   "label": "Ontology Build Script Planner",
+   "desc": "Plans a deterministic Python build that writes an OWL ontology and instances in Turtle from source JSON with rdflib.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2257",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2259",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  },
+  {
+   "id": "smowl-round-trip-parity-checker",
+   "concept": "smowl-build",
+   "label": "Round Trip Parity Checker",
+   "desc": "Checks that every node and edge of a source graph appears in the generated ontology and back, by count and by sample.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2257",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2259",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  },
+  {
+   "id": "smowl-domain-and-range-reviewer",
+   "concept": "smowl-classes-properties",
+   "label": "Domain and Range Reviewer",
+   "desc": "Reviews property domains and ranges and explains the inferences each one will cause in an open world.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2259",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2260",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  },
+  {
+   "id": "smowl-ontology-class-designer",
+   "concept": "smowl-classes-properties",
+   "label": "Ontology Class Designer",
+   "desc": "Designs the OWL classes, object properties and datatype properties for a domain and marks which belong to the TBox and which data is ABox.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2259",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2260",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  },
+  {
+   "id": "smowl-is-a-versus-part-of-checker",
+   "concept": "smowl-hierarchies",
+   "label": "Is-a versus Part-of Checker",
+   "desc": "Checks a hierarchy for part-of links modeled as subclass links and the reverse, and rewrites them.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2259",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2260",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  },
+  {
+   "id": "smowl-transitive-property-modeler",
+   "concept": "smowl-hierarchies",
+   "label": "Transitive Property Modeler",
+   "desc": "Models a transitive part-of property with subproperties such as inDomain and inTopic so a reasoner infers every ancestor.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2259",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2260",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  },
+  {
+   "id": "smowl-ontology-module-planner",
+   "concept": "smowl-modularity",
+   "label": "Ontology Module Planner",
+   "desc": "Splits a large ontology into imported modules with clear ownership and dependency order.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2259",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2260",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  },
+  {
+   "id": "smowl-vocabulary-reuse-advisor",
+   "concept": "smowl-modularity",
+   "label": "Vocabulary Reuse Advisor",
+   "desc": "Finds standard vocabularies (schema.org, SKOS, PROV-O, Dublin Core) to reuse before minting new terms.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2259",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2260",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  },
+  {
+   "id": "smowl-owl-profile-chooser",
+   "concept": "smowl-profiles",
+   "label": "OWL Profile Chooser",
+   "desc": "Chooses OWL 2 EL, QL, RL or DL for an ontology and its workload and lists the axioms the choice forbids.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2261",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2259",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  },
+  {
+   "id": "smowl-profile-violation-finder",
+   "concept": "smowl-profiles",
+   "label": "Profile Violation Finder",
+   "desc": "Finds axioms that push an ontology outside its intended OWL 2 profile.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2261",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2259",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  },
+  {
+   "id": "smowl-inference-explainer",
+   "concept": "smowl-reasoning",
+   "label": "Inference Explainer",
+   "desc": "Explains which axioms produced an inferred triple, such as a skill being part of its domain.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2261",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2257",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  },
+  {
+   "id": "smowl-owl-rl-closure-runner",
+   "concept": "smowl-reasoning",
+   "label": "OWL-RL Closure Runner",
+   "desc": "Runs an OWL 2 RL closure with the owlrl library, counts inferred triples and checks the graph stays consistent.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2261",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2257",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  },
+  {
+   "id": "smowl-cardinality-axiom-writer",
+   "concept": "smowl-restrictions",
+   "label": "Cardinality Axiom Writer",
+   "desc": "Writes qualified cardinality axioms such as exactly one primary agent per skill and explains what OWL can and cannot conclude from them.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2260",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2261",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  },
+  {
+   "id": "smowl-disjointness-planner",
+   "concept": "smowl-restrictions",
+   "label": "Disjointness Planner",
+   "desc": "Plans disjointness axioms between sibling classes and shows the inconsistency a wrong instance would cause.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2260",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2258",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2261",
+     "role": "support"
+    }
+   ],
+   "source": "owl-ontology-engineering"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2257",
+   "name": "Ontology Build Agent",
+   "legacy_key": "smowl-builder",
+   "mcp": [
+    "local:neo4j-data-modeling-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2258",
+   "name": "Ontology Checker Agent",
+   "legacy_key": "smowl-checker",
+   "mcp": [
+    "local:neo4j-data-modeling-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2259",
+   "name": "Ontology Designer Agent",
+   "legacy_key": "smowl-designer",
+   "mcp": [
+    "local:neo4j-data-modeling-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2260",
+   "name": "Axiom Writer Agent",
+   "legacy_key": "smowl-axioms",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2261",
+   "name": "Reasoner Agent",
+   "legacy_key": "smowl-reasoner",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Neo4j Data Modeling MCP",
+   "desc": "Neo4j MCP server for graph data modeling: validate nodes, relationships and whole models, export to OWL Turtle, Arrows JSON or Mermaid, and generate constraint and ingest Cypher.",
+   "tools": [
+    "validate_node",
+    "validate_relationship",
+    "validate_data_model",
+    "export_to_owl_turtle",
+    "load_from_owl_turtle",
+    "export_to_arrows_json",
+    "get_mermaid_config_str",
+    "get_constraints_cypher_queries"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-data-modeling",
+   "id": "local:neo4j-data-modeling-mcp",
+   "origins": [
+    "graph-databases-and-database-types",
+    "graph-visualization-and-exploration",
+    "owl-ontology-engineering",
+    "shacl-and-graph-data-validation"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Stardog Cloud MCP",
+   "desc": "Stardog Cloud MCP server: natural language questions over a Stardog knowledge graph through Voicebox, with generated SPARQL, reasoning chain and provenance.",
+   "tools": [
+    "voicebox_settings",
+    "voicebox_ask",
+    "voicebox_generate_query"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/stardog-union/stardog-cloud-mcp",
+   "id": "local:stardog-cloud-mcp",
+   "origins": [
+    "graphrag-and-hybrid-graph-retrieval",
+    "industry-ontologies-and-semantic-interoperability",
+    "knowledge-representation-and-reasoning",
+    "owl-ontology-engineering",
+    "rdf-and-linked-data",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:neo4j-data-modeling-mcp",
+  "local:stardog-cloud-mcp"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2257",
+   "mcp": "local:neo4j-data-modeling-mcp",
+   "topic": "owl-ontology-engineering",
+   "score": 0.1997,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "owl-ontology-engineering"
+  },
+  {
+   "agent": "Maxey2258",
+   "mcp": "local:neo4j-data-modeling-mcp",
+   "topic": "owl-ontology-engineering",
+   "score": 0.1994,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2259",
+    "skill": "smowl-domain-and-range-reviewer"
+   },
+   "source_topic": "owl-ontology-engineering"
+  },
+  {
+   "agent": "Maxey2259",
+   "mcp": "local:neo4j-data-modeling-mcp",
+   "topic": "owl-ontology-engineering",
+   "score": 0.1994,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "owl-ontology-engineering"
+  }
+ ],
+ "lexicon": {
+  "smowlclassesproperties": "owl class property individual tbox abox domain range datatype object",
+  "smowlhierarchies": "subclass isa partof transitive subproperty hierarchy taxonomy",
+  "smowlrestrictions": "restriction cardinality qualified exactly disjoint equivalent someValuesFrom allValuesFrom",
+  "smowlprofiles": "profile el ql rl dl expressiveness complexity rule",
+  "smowlreasoning": "reasoner hermit elk pellet owlrl closure classification consistency inference",
+  "smowlbuild": "rdflib build generate deterministic parity version documentation python",
+  "smowlmodularity": "imports module pattern reuse vocabulary odp alignment"
+ },
+ "sources": [
+  "owl-ontology-engineering"
+ ]
+}

@@ -1,0 +1,462 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "knowledge-graphs",
+ "topic": {
+  "id": "graph-algorithms-and-network-analytics",
+  "label": "Graph Algorithms and Network Analytics",
+  "desc": "Graph Algorithms and Network Analytics: Traversal and Shortest Paths, Centrality and Importance, Community Detection, Node Similarity and Link Analysis and Graph Data Science Libraries."
+ },
+ "concepts": [
+  {
+   "id": "kgalg-centrality",
+   "label": "Centrality and Importance",
+   "desc": "Degree, betweenness, closeness, eigenvector and PageRank centrality, and what each says about a node's importance.",
+   "keywords": [
+    "centrality",
+    "pagerank",
+    "betweenness",
+    "closeness",
+    "eigenvector",
+    "degree",
+    "importance",
+    "influence"
+   ],
+   "topic": "graph-algorithms-and-network-analytics",
+   "source": "graph-algorithms-and-network-analytics",
+   "source_topic": "graph-algorithms-and-network-analytics",
+   "related": []
+  },
+  {
+   "id": "kgalg-community",
+   "label": "Community Detection",
+   "desc": "Louvain, Leiden, label propagation (LPA), connected components and modularity for finding clusters of densely linked nodes.",
+   "keywords": [
+    "community",
+    "louvain",
+    "leiden",
+    "label",
+    "propagation",
+    "lpa",
+    "modularity",
+    "cluster",
+    "components"
+   ],
+   "topic": "graph-algorithms-and-network-analytics",
+   "source": "graph-algorithms-and-network-analytics",
+   "source_topic": "graph-algorithms-and-network-analytics",
+   "related": []
+  },
+  {
+   "id": "kgalg-gds",
+   "label": "Graph Data Science Libraries",
+   "desc": "Running algorithms in Neo4j Graph Data Science, NetworkX, igraph and Spark GraphFrames: projections, memory estimates and writing results back.",
+   "keywords": [
+    "gds",
+    "networkx",
+    "igraph",
+    "graphframes",
+    "projection",
+    "estimate",
+    "library",
+    "algorithm"
+   ],
+   "topic": "graph-algorithms-and-network-analytics",
+   "source": "graph-algorithms-and-network-analytics",
+   "source_topic": "graph-algorithms-and-network-analytics",
+   "related": []
+  },
+  {
+   "id": "kgalg-similarity",
+   "label": "Node Similarity and Link Analysis",
+   "desc": "Jaccard and overlap similarity, common neighbors, Adamic-Adar and other link prediction scores computed from structure alone.",
+   "keywords": [
+    "similarity",
+    "jaccard",
+    "overlap",
+    "common",
+    "neighbors",
+    "adamic",
+    "link",
+    "prediction",
+    "score"
+   ],
+   "topic": "graph-algorithms-and-network-analytics",
+   "source": "graph-algorithms-and-network-analytics",
+   "source_topic": "graph-algorithms-and-network-analytics",
+   "related": []
+  },
+  {
+   "id": "kgalg-traversal",
+   "label": "Traversal and Shortest Paths",
+   "desc": "Breadth first and depth first search, Dijkstra, A star and all-pairs shortest paths, and k-hop neighborhoods.",
+   "keywords": [
+    "traversal",
+    "bfs",
+    "dfs",
+    "shortest",
+    "path",
+    "dijkstra",
+    "astar",
+    "hop",
+    "neighborhood"
+   ],
+   "topic": "graph-algorithms-and-network-analytics",
+   "source": "graph-algorithms-and-network-analytics",
+   "source_topic": "graph-algorithms-and-network-analytics",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "kgalg-bridge-node-finder",
+   "concept": "kgalg-centrality",
+   "label": "Bridge Node Finder",
+   "desc": "Finds nodes with high betweenness that connect otherwise separate parts of the graph.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2210",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2211",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2212",
+     "role": "support"
+    }
+   ],
+   "source": "graph-algorithms-and-network-analytics"
+  },
+  {
+   "id": "kgalg-pagerank-runner",
+   "concept": "kgalg-centrality",
+   "label": "PageRank Runner",
+   "desc": "Runs PageRank on a graph, reports the top nodes and checks the result against degree to explain surprises.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2210",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2211",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2212",
+     "role": "support"
+    }
+   ],
+   "source": "graph-algorithms-and-network-analytics"
+  },
+  {
+   "id": "kgalg-community-detector",
+   "concept": "kgalg-community",
+   "label": "Community Detector",
+   "desc": "Runs Louvain or label propagation, reports communities with their sizes and modularity, and names each by its most central members.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2212",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2211",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2213",
+     "role": "support"
+    }
+   ],
+   "source": "graph-algorithms-and-network-analytics"
+  },
+  {
+   "id": "kgalg-connected-components-checker",
+   "concept": "kgalg-community",
+   "label": "Connected Components Checker",
+   "desc": "Finds weakly and strongly connected components and lists isolated islands that should be linked or removed.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2212",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2211",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2213",
+     "role": "support"
+    }
+   ],
+   "source": "graph-algorithms-and-network-analytics"
+  },
+  {
+   "id": "kgalg-algorithm-library-chooser",
+   "concept": "kgalg-gds",
+   "label": "Algorithm Library Chooser",
+   "desc": "Chooses between Neo4j GDS, NetworkX, igraph and Spark GraphFrames for an algorithm and a graph size.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2212",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2211",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2214",
+     "role": "support"
+    }
+   ],
+   "source": "graph-algorithms-and-network-analytics"
+  },
+  {
+   "id": "kgalg-graph-projection-planner",
+   "concept": "kgalg-gds",
+   "label": "Graph Projection Planner",
+   "desc": "Plans an in-memory graph projection of the labels and relationships an algorithm needs and estimates its memory.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2212",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2211",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2214",
+     "role": "support"
+    }
+   ],
+   "source": "graph-algorithms-and-network-analytics"
+  },
+  {
+   "id": "kgalg-node-similarity-scorer",
+   "concept": "kgalg-similarity",
+   "label": "Node Similarity Scorer",
+   "desc": "Scores node pairs by Jaccard or common neighbors and lists the most similar pairs with their shared neighbors.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2213",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2211",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2212",
+     "role": "support"
+    }
+   ],
+   "source": "graph-algorithms-and-network-analytics"
+  },
+  {
+   "id": "kgalg-structural-link-predictor",
+   "concept": "kgalg-similarity",
+   "label": "Structural Link Predictor",
+   "desc": "Predicts likely missing links from Adamic-Adar or preferential attachment and holds back low-confidence ones for review.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2213",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2211",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2212",
+     "role": "support"
+    }
+   ],
+   "source": "graph-algorithms-and-network-analytics"
+  },
+  {
+   "id": "kgalg-k-hop-neighborhood-extractor",
+   "concept": "kgalg-traversal",
+   "label": "K-hop Neighborhood Extractor",
+   "desc": "Extracts the k-hop neighborhood around a node with a cap on fan-out so a query stays bounded.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2214",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2211",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2210",
+     "role": "support"
+    }
+   ],
+   "source": "graph-algorithms-and-network-analytics"
+  },
+  {
+   "id": "kgalg-shortest-path-finder",
+   "concept": "kgalg-traversal",
+   "label": "Shortest Path Finder",
+   "desc": "Finds the shortest or cheapest path between two nodes with Dijkstra or A star and explains each hop.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2214",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2211",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2210",
+     "role": "support"
+    }
+   ],
+   "source": "graph-algorithms-and-network-analytics"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2210",
+   "name": "Centrality Agent",
+   "legacy_key": "kgalg-centrality",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2211",
+   "name": "Graph Analytics Checker Agent",
+   "legacy_key": "kgalg-checker",
+   "mcp": [
+    "local:falkordb-mcp-server",
+    "local:neo4j-cypher-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2212",
+   "name": "Community Detection Agent",
+   "legacy_key": "kgalg-community",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2213",
+   "name": "Graph Similarity Agent",
+   "legacy_key": "kgalg-similarity",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2214",
+   "name": "Pathfinding Agent",
+   "legacy_key": "kgalg-pathfinder",
+   "mcp": [
+    "local:falkordb-mcp-server",
+    "local:neo4j-cypher-mcp"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "FalkorDB MCP Server",
+   "desc": "FalkorDB MCP server: graph schema, node and relationship schemas, and Cypher queries (read only or read write) against FalkorDB graphs.",
+   "tools": [
+    "query_graph",
+    "query_graph_readonly",
+    "get_graph_schema",
+    "get_node_schema",
+    "get_relationship_schema"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/FalkorDB/FalkorDB-MCPServer",
+   "id": "local:falkordb-mcp-server",
+   "origins": [
+    "graph-algorithms-and-network-analytics",
+    "graph-databases-and-database-types",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Neo4j Cypher MCP",
+   "desc": "Neo4j MCP server for Cypher: read the graph schema, run read Cypher queries and run write Cypher queries against a Neo4j database.",
+   "tools": [
+    "get_neo4j_schema",
+    "read_neo4j_cypher",
+    "write_neo4j_cypher"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher",
+   "id": "local:neo4j-cypher-mcp",
+   "origins": [
+    "entity-resolution-and-identity-graphs",
+    "graph-algorithms-and-network-analytics",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "graphrag-and-hybrid-graph-retrieval",
+    "information-extraction-and-text-to-graph",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:neo4j-cypher-mcp",
+  "local:falkordb-mcp-server"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2211",
+   "mcp": "local:falkordb-mcp-server",
+   "topic": "graph-algorithms-and-network-analytics",
+   "score": 0.2006,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-algorithms-and-network-analytics"
+  },
+  {
+   "agent": "Maxey2211",
+   "mcp": "local:neo4j-cypher-mcp",
+   "topic": "graph-algorithms-and-network-analytics",
+   "score": 0.1583,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-algorithms-and-network-analytics"
+  },
+  {
+   "agent": "Maxey2214",
+   "mcp": "local:falkordb-mcp-server",
+   "topic": "graph-algorithms-and-network-analytics",
+   "score": 0.1936,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-algorithms-and-network-analytics"
+  },
+  {
+   "agent": "Maxey2214",
+   "mcp": "local:neo4j-cypher-mcp",
+   "topic": "graph-algorithms-and-network-analytics",
+   "score": 0.1545,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-algorithms-and-network-analytics"
+  }
+ ],
+ "lexicon": {
+  "kgalgtraversal": "traversal bfs dfs shortest path dijkstra astar hop neighborhood",
+  "kgalgcentrality": "centrality pagerank betweenness closeness eigenvector degree importance influence",
+  "kgalgcommunity": "community louvain leiden label propagation lpa modularity cluster components",
+  "kgalgsimilarity": "similarity jaccard overlap common neighbors adamic link prediction score",
+  "kgalggds": "gds networkx igraph graphframes projection estimate library algorithm"
+ },
+ "sources": [
+  "graph-algorithms-and-network-analytics"
+ ]
+}

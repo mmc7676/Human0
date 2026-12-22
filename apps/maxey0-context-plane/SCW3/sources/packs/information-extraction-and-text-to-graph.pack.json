@@ -1,0 +1,343 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "information-extraction-and-text-to-graph",
+ "topic": {
+  "id": "information-extraction-and-text-to-graph",
+  "label": "Information Extraction and Text to Graph",
+  "desc": "Turning text into graph facts: named entity recognition, relation extraction, open information extraction, semantic role labeling and AMR, LLM-based triple extraction with schemas, keyword extraction such as TextRank, and enrichment from ConceptNet and other knowledge bases."
+ },
+ "concepts": [
+  [
+   "smext-ner",
+   "Named Entity Recognition",
+   "information-extraction-and-text-to-graph",
+   "Finding people, organizations, drugs, genes and other entities in text with models such as Stanford NER, spaCy or transformers.",
+   [
+    "ner",
+    "entity",
+    "recognition",
+    "stanford",
+    "spacy",
+    "transformer",
+    "mention"
+   ]
+  ],
+  [
+   "smext-relations",
+   "Relation Extraction",
+   "information-extraction-and-text-to-graph",
+   "Finding relations between entities, co-occurrence graphs, distant supervision and supervised relation classifiers.",
+   [
+    "relation",
+    "extraction",
+    "cooccurrence",
+    "supervision",
+    "classifier",
+    "pair"
+   ]
+  ],
+  [
+   "smext-semantic-parsing",
+   "Semantic Role Labeling, AMR and Open IE",
+   "information-extraction-and-text-to-graph",
+   "Semantic role labeling, abstract meaning representation and open information extraction that pull who did what to whom from sentences.",
+   [
+    "srl",
+    "amr",
+    "openie",
+    "semantic",
+    "parsing",
+    "role",
+    "frame"
+   ]
+  ],
+  [
+   "smext-llm-extraction",
+   "LLM Triple Extraction",
+   "information-extraction-and-text-to-graph",
+   "Using LLMs to extract entities and relations into a fixed schema, with structured outputs, grounding to source spans and confidence.",
+   [
+    "llm",
+    "extraction",
+    "schema",
+    "structured",
+    "output",
+    "grounding",
+    "span",
+    "confidence"
+   ]
+  ],
+  [
+   "smext-enrichment",
+   "Keyword Extraction and Graph Enrichment",
+   "information-extraction-and-text-to-graph",
+   "TextRank keywords and enrichment of entities with ConceptNet relations (IsA, PartOf, UsedFor) and other knowledge bases.",
+   [
+    "textrank",
+    "keyword",
+    "conceptnet",
+    "enrichment",
+    "isa",
+    "partof",
+    "usedfor"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "smext-entity-recognizer-setup",
+   "smext-ner",
+   "Entity Recognizer Setup",
+   "Sets up named entity recognition for a domain, with the entity types, model choice and a labeled test set.",
+   "procedural",
+   [
+    [
+     "smext-ner",
+     "primary"
+    ],
+    [
+     "smext-checker",
+     "checker"
+    ],
+    [
+     "smext-relations",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smext-entity-linker",
+   "smext-ner",
+   "Entity Linker",
+   "Links recognized mentions to graph nodes or ontology classes and reports unlinked mentions.",
+   "procedural",
+   [
+    [
+     "smext-ner",
+     "primary"
+    ],
+    [
+     "smext-checker",
+     "checker"
+    ],
+    [
+     "smext-relations",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smext-co-occurrence-graph-builder",
+   "smext-relations",
+   "Co-occurrence Graph Builder",
+   "Builds an entity co-occurrence graph from sentences or abstracts with edge weights by frequency.",
+   "procedural",
+   [
+    [
+     "smext-relations",
+     "primary"
+    ],
+    [
+     "smext-checker",
+     "checker"
+    ],
+    [
+     "smext-ner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smext-relation-classifier-planner",
+   "smext-relations",
+   "Relation Classifier Planner",
+   "Plans a relation classifier with labeled examples for the relation types a graph needs.",
+   "procedural",
+   [
+    [
+     "smext-relations",
+     "primary"
+    ],
+    [
+     "smext-checker",
+     "checker"
+    ],
+    [
+     "smext-ner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smext-open-ie-triple-extractor",
+   "smext-semantic-parsing",
+   "Open IE Triple Extractor",
+   "Extracts subject, relation and object triples from sentences with open information extraction and normalizes the relations.",
+   "procedural",
+   [
+    [
+     "smext-relations",
+     "primary"
+    ],
+    [
+     "smext-checker",
+     "checker"
+    ],
+    [
+     "smext-llm",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smext-schema-guided-extractor",
+   "smext-llm-extraction",
+   "Schema-guided Extractor",
+   "Extracts entities and relations with an LLM into a given schema and keeps the source span for each fact.",
+   "procedural",
+   [
+    [
+     "smext-llm",
+     "primary"
+    ],
+    [
+     "smext-checker",
+     "checker"
+    ],
+    [
+     "smext-enricher",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smext-extraction-precision-checker",
+   "smext-llm-extraction",
+   "Extraction Precision Checker",
+   "Samples LLM-extracted triples, checks each against its source span and reports precision.",
+   "semantic",
+   [
+    [
+     "smext-llm",
+     "primary"
+    ],
+    [
+     "smext-checker",
+     "checker"
+    ],
+    [
+     "smext-enricher",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smext-keyword-extractor",
+   "smext-enrichment",
+   "Keyword Extractor",
+   "Extracts keywords with TextRank and links them to graph concepts.",
+   "procedural",
+   [
+    [
+     "smext-enricher",
+     "primary"
+    ],
+    [
+     "smext-checker",
+     "checker"
+    ],
+    [
+     "smext-ner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smext-conceptnet-enricher",
+   "smext-enrichment",
+   "ConceptNet Enricher",
+   "Adds ConceptNet relations such as IsA, PartOf and UsedFor to entities and marks them as enrichment, not source facts.",
+   "semantic",
+   [
+    [
+     "smext-enricher",
+     "primary"
+    ],
+    [
+     "smext-checker",
+     "checker"
+    ],
+    [
+     "smext-ner",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "smext-ner": "Entity Recognition Agent",
+  "smext-relations": "Relation Extraction Agent",
+  "smext-llm": "LLM Extraction Agent",
+  "smext-enricher": "Graph Enrichment Agent",
+  "smext-checker": "Extraction Checker Agent"
+ },
+ "mcp": [
+  [
+   "Neo4j Cypher MCP",
+   null,
+   "Neo4j MCP server for Cypher: read the graph schema, run read Cypher queries and run write Cypher queries against a Neo4j database.",
+   [
+    "get_neo4j_schema",
+    "read_neo4j_cypher",
+    "write_neo4j_cypher"
+   ],
+   "web-listed",
+   "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher"
+  ],
+  [
+   "Graphiti MCP Server",
+   null,
+   "Graphiti MCP server: temporal knowledge graph memory for agents; add episodes, search entity nodes and facts with validity times, and manage the graph on Neo4j or FalkorDB.",
+   [
+    "add_memory",
+    "search_nodes",
+    "search_memory_facts",
+    "get_episodes",
+    "delete_entity_edge",
+    "delete_episode",
+    "clear_graph",
+    "get_status"
+   ],
+   "web-listed",
+   "https://github.com/getzep/graphiti/tree/main/mcp_server"
+  ]
+ ],
+ "lexicon": {
+  "smextner": "ner entity recognition stanford spacy transformer mention",
+  "smextrelations": "relation extraction cooccurrence supervision classifier pair",
+  "smextsemanticparsing": "srl amr openie semantic parsing role frame",
+  "smextllmextraction": "llm extraction schema structured output grounding span confidence",
+  "smextenrichment": "textrank keyword conceptnet enrichment isa partof usedfor"
+ },
+ "provenance": {
+  "generated_by": "Claude (claude-opus-5-5), teradata-interview channel thread, 2026-12-22; Human0 asked for coverage of Teradata job 220772 and his resume",
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "proposed_domain": "semantics-and-ontology",
+  "covers": [
+   "structured and unstructured data into graphs, LLM-generated artifacts (posting)",
+   "Stanford NER, ConceptNet, TextRank (resume, Neo4jNLP)"
+  ],
+  "mcp_checked_at": "2026-12-22",
+  "mcp_notes": {
+   "Neo4j Cypher MCP": "repository exists (git ls-remote https://github.com/neo4j-contrib/mcp-neo4j, 2026-12-22); README read 2026-12-22; write tool mutates the database: context only here",
+   "Graphiti MCP Server": "repository exists (git ls-remote https://github.com/getzep/graphiti, 2026-12-22); README read 2026-12-22"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes a query, write or deployment."
+ }
+}

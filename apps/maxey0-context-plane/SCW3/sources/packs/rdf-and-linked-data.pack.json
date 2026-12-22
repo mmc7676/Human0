@@ -1,0 +1,405 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "rdf-and-linked-data",
+ "topic": {
+  "id": "rdf-and-linked-data",
+  "label": "RDF and Linked Data",
+  "desc": "The RDF data model and linked data: triples of subject, predicate and object, IRIs and namespace prefixes, literals and datatypes, blank nodes, named graphs and quads, RDF-star statements about statements, and the serializations Turtle, N-Triples, JSON-LD and RDF/XML."
+ },
+ "concepts": [
+  [
+   "kgrdf-triples",
+   "Triples, IRIs and Namespaces",
+   "rdf-and-linked-data",
+   "Every fact as a subject, predicate and object; resources named by IRIs, shortened by namespace prefixes such as mx: or rdfs:, with literals, datatypes and language tags.",
+   [
+    "rdf",
+    "triple",
+    "subject",
+    "predicate",
+    "object",
+    "iri",
+    "namespace",
+    "prefix",
+    "literal",
+    "datatype"
+   ]
+  ],
+  [
+   "kgrdf-serialization",
+   "RDF Serializations",
+   "rdf-and-linked-data",
+   "The same graph written as Turtle, N-Triples, N-Quads, TriG, JSON-LD or RDF/XML, and converting between them without losing triples.",
+   [
+    "turtle",
+    "ntriples",
+    "nquads",
+    "trig",
+    "jsonld",
+    "rdfxml",
+    "serialization",
+    "format",
+    "parse"
+   ]
+  ],
+  [
+   "kgrdf-named-graphs",
+   "Named Graphs, Quads and Datasets",
+   "rdf-and-linked-data",
+   "Grouping triples into named graphs inside a dataset so each graph can carry its source, version or access rule.",
+   [
+    "named",
+    "graph",
+    "quad",
+    "dataset",
+    "context",
+    "source",
+    "version",
+    "partition"
+   ]
+  ],
+  [
+   "kgrdf-rdf-star",
+   "RDF-star and Statement Qualifiers",
+   "rdf-and-linked-data",
+   "Saying something about a triple (who asserted it, when, with what confidence) with RDF-star, RDF 1.2 triple terms or classic reification, and how this compares with edge properties in a property graph.",
+   [
+    "rdfstar",
+    "reification",
+    "qualifier",
+    "statement",
+    "annotation",
+    "confidence",
+    "edge",
+    "property"
+   ]
+  ],
+  [
+   "kgrdf-linked-data",
+   "Linked Data Publishing",
+   "rdf-and-linked-data",
+   "Publishing resources on the web so their IRIs dereference to descriptions, linking to outside datasets such as Wikidata or DBpedia with owl:sameAs or skos:exactMatch.",
+   [
+    "linked",
+    "dereference",
+    "publish",
+    "sameas",
+    "wikidata",
+    "dbpedia",
+    "link",
+    "http"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "kgrdf-triple-modeler",
+   "kgrdf-triples",
+   "Triple Modeler",
+   "Turns a set of facts or a table row into RDF triples with IRIs, a namespace prefix plan and typed literals.",
+   "semantic",
+   [
+    [
+     "kgrdf-modeler",
+     "primary"
+    ],
+    [
+     "kgrdf-checker",
+     "checker"
+    ],
+    [
+     "kgrdf-serializer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgrdf-namespace-plan-writer",
+   "kgrdf-triples",
+   "Namespace Plan Writer",
+   "Designs the base IRI, namespace prefixes and IRI minting rules for a new vocabulary so identifiers stay stable across builds.",
+   "procedural",
+   [
+    [
+     "kgrdf-modeler",
+     "primary"
+    ],
+    [
+     "kgrdf-checker",
+     "checker"
+    ],
+    [
+     "kgrdf-serializer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgrdf-blank-node-reviewer",
+   "kgrdf-triples",
+   "Blank Node Reviewer",
+   "Reviews where blank nodes are used and recommends minted IRIs where a node must be referenced, merged or linked later.",
+   "procedural",
+   [
+    [
+     "kgrdf-modeler",
+     "primary"
+    ],
+    [
+     "kgrdf-checker",
+     "checker"
+    ],
+    [
+     "kgrdf-serializer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgrdf-rdf-format-converter",
+   "kgrdf-serialization",
+   "RDF Format Converter",
+   "Converts a graph between Turtle, JSON-LD, N-Triples and RDF/XML and checks that the triple count is unchanged after the round trip.",
+   "procedural",
+   [
+    [
+     "kgrdf-serializer",
+     "primary"
+    ],
+    [
+     "kgrdf-checker",
+     "checker"
+    ],
+    [
+     "kgrdf-modeler",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgrdf-json-ld-context-writer",
+   "kgrdf-serialization",
+   "JSON-LD Context Writer",
+   "Writes a JSON-LD context that maps plain JSON keys to vocabulary IRIs so existing JSON becomes linked data.",
+   "procedural",
+   [
+    [
+     "kgrdf-serializer",
+     "primary"
+    ],
+    [
+     "kgrdf-checker",
+     "checker"
+    ],
+    [
+     "kgrdf-modeler",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgrdf-turtle-syntax-debugger",
+   "kgrdf-serialization",
+   "Turtle Syntax Debugger",
+   "Finds the line and cause of a Turtle parse error, such as a missing prefix, an unescaped literal or a stray period.",
+   "semantic",
+   [
+    [
+     "kgrdf-serializer",
+     "primary"
+    ],
+    [
+     "kgrdf-checker",
+     "checker"
+    ],
+    [
+     "kgrdf-modeler",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgrdf-named-graph-planner",
+   "kgrdf-named-graphs",
+   "Named Graph Planner",
+   "Plans which triples go into which named graph, by source, version or tenant, and how queries select them.",
+   "procedural",
+   [
+    [
+     "kgrdf-modeler",
+     "primary"
+    ],
+    [
+     "kgrdf-checker",
+     "checker"
+    ],
+    [
+     "kgrdf-serializer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgrdf-dataset-provenance-tagger",
+   "kgrdf-named-graphs",
+   "Dataset Provenance Tagger",
+   "Records the source, load time and version of each named graph so a fact can be traced to where it came from.",
+   "procedural",
+   [
+    [
+     "kgrdf-modeler",
+     "primary"
+    ],
+    [
+     "kgrdf-checker",
+     "checker"
+    ],
+    [
+     "kgrdf-serializer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgrdf-statement-qualifier-modeler",
+   "kgrdf-rdf-star",
+   "Statement Qualifier Modeler",
+   "Models confidence, source or time on individual facts with RDF-star or reification and shows the equivalent property graph edge properties.",
+   "semantic",
+   [
+    [
+     "kgrdf-modeler",
+     "primary"
+    ],
+    [
+     "kgrdf-checker",
+     "checker"
+    ],
+    [
+     "kgrdf-publisher",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgrdf-reification-pattern-chooser",
+   "kgrdf-rdf-star",
+   "Reification Pattern Chooser",
+   "Compares RDF-star, singleton properties, n-ary relations and named graphs for qualifying statements and recommends one with its query cost.",
+   "semantic",
+   [
+    [
+     "kgrdf-modeler",
+     "primary"
+    ],
+    [
+     "kgrdf-checker",
+     "checker"
+    ],
+    [
+     "kgrdf-publisher",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgrdf-linked-data-publisher",
+   "kgrdf-linked-data",
+   "Linked Data Publisher",
+   "Plans how vocabulary and instance IRIs resolve over HTTP, with content negotiation between HTML, Turtle and JSON-LD.",
+   "procedural",
+   [
+    [
+     "kgrdf-publisher",
+     "primary"
+    ],
+    [
+     "kgrdf-checker",
+     "checker"
+    ],
+    [
+     "kgrdf-modeler",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgrdf-external-link-mapper",
+   "kgrdf-linked-data",
+   "External Link Mapper",
+   "Links local entities to Wikidata or DBpedia identifiers with sameAs or exactMatch and records how each link was decided.",
+   "procedural",
+   [
+    [
+     "kgrdf-publisher",
+     "primary"
+    ],
+    [
+     "kgrdf-checker",
+     "checker"
+    ],
+    [
+     "kgrdf-modeler",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "kgrdf-modeler": "RDF Modeler Agent",
+  "kgrdf-serializer": "RDF Serialization Agent",
+  "kgrdf-publisher": "Linked Data Publisher Agent",
+  "kgrdf-checker": "RDF Checker Agent"
+ },
+ "mcp": [
+  [
+   "Stardog Cloud MCP",
+   null,
+   "Stardog Cloud MCP server: natural language questions over a Stardog knowledge graph through Voicebox, with generated SPARQL, reasoning chain and provenance.",
+   [
+    "voicebox_settings",
+    "voicebox_ask",
+    "voicebox_generate_query"
+   ],
+   "web-listed",
+   "https://github.com/stardog-union/stardog-cloud-mcp"
+  ],
+  [
+   "Memory (reference server)",
+   null,
+   "Reference MCP server: knowledge graph-based persistent memory system",
+   [],
+   "web-listed",
+   "https://github.com/modelcontextprotocol/servers"
+  ]
+ ],
+ "lexicon": {
+  "kgrdftriples": "rdf triple subject predicate object iri namespace prefix literal datatype",
+  "kgrdfserialization": "turtle ntriples nquads trig jsonld rdfxml serialization format parse",
+  "kgrdfnamedgraphs": "named graph quad dataset context source version partition",
+  "kgrdfrdfstar": "rdfstar reification qualifier statement annotation confidence edge property",
+  "kgrdflinkeddata": "linked dereference publish sameas wikidata dbpedia link http"
+ },
+ "provenance": {
+  "generated_by": "Claude (claude-opus-5-5), teradata-interview channel thread, 2026-12-22; Human0 asked for coverage of Teradata job 220772 and his resume",
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "proposed_domain": "knowledge-graphs",
+  "covers": [
+   "RDF (posting)",
+   "RDF, Turtle, RDF/XML (resume)",
+   "mx: Turtle ontology (build_owl.py)"
+  ],
+  "mcp_checked_at": "2026-12-22",
+  "mcp_notes": {
+   "Stardog Cloud MCP": "repository exists (git ls-remote https://github.com/stardog-union/stardog-cloud-mcp, 2026-12-22); README read 2026-12-22",
+   "Memory (reference server)": "repository exists (git ls-remote https://github.com/modelcontextprotocol/servers, 2026-12-22); README read 2026-12-22; reference server; row copied from the existing graph (its src/memory/README.md lists create_entities, create_relations, add_observations, read_graph, search_nodes, open_nodes)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes a query, write or deployment."
+ }
+}

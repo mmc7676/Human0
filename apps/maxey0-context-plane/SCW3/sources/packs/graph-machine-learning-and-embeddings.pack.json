@@ -1,0 +1,336 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "graph-machine-learning-and-embeddings",
+ "topic": {
+  "id": "graph-machine-learning-and-embeddings",
+  "label": "Graph Machine Learning and Embeddings",
+  "desc": "Learning from graph structure: node embeddings such as node2vec, graph neural networks (GCN, GraphSAGE, GAT), knowledge graph embeddings (TransE, RotatE), link prediction and node classification tasks, and evaluating them without leakage."
+ },
+ "concepts": [
+  [
+   "kgml-node-embeddings",
+   "Node Embeddings",
+   "graph-machine-learning-and-embeddings",
+   "Random walk embeddings such as DeepWalk and node2vec, and fast random projection embeddings, that turn each node into a vector.",
+   [
+    "node",
+    "embedding",
+    "node2vec",
+    "deepwalk",
+    "random",
+    "walk",
+    "projection",
+    "vector"
+   ]
+  ],
+  [
+   "kgml-gnn",
+   "Graph Neural Networks",
+   "graph-machine-learning-and-embeddings",
+   "GCN, GraphSAGE and GAT models that learn a node's representation from its neighbors, and message passing in general.",
+   [
+    "gnn",
+    "gcn",
+    "graphsage",
+    "gat",
+    "message",
+    "passing",
+    "neighbor",
+    "aggregation"
+   ]
+  ],
+  [
+   "kgml-kge",
+   "Knowledge Graph Embeddings",
+   "graph-machine-learning-and-embeddings",
+   "TransE, DistMult, ComplEx and RotatE models that embed entities and relation types to score missing triples.",
+   [
+    "transe",
+    "distmult",
+    "complex",
+    "rotate",
+    "entity",
+    "relation",
+    "triple",
+    "completion"
+   ]
+  ],
+  [
+   "kgml-tasks",
+   "Link Prediction and Node Classification",
+   "graph-machine-learning-and-embeddings",
+   "Predicting missing edges, classifying nodes and predicting graph-level labels, with features from structure and attributes.",
+   [
+    "link",
+    "prediction",
+    "node",
+    "classification",
+    "label",
+    "feature",
+    "mapping",
+    "column"
+   ]
+  ],
+  [
+   "kgml-evaluation",
+   "Graph ML Evaluation",
+   "graph-machine-learning-and-embeddings",
+   "Evaluating graph models with edge splits, negative sampling, Hits at k, MRR and AUC, and avoiding leakage between training and test edges.",
+   [
+    "evaluation",
+    "split",
+    "negative",
+    "sampling",
+    "hits",
+    "mrr",
+    "auc",
+    "leakage"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "kgml-node-embedding-builder",
+   "kgml-node-embeddings",
+   "Node Embedding Builder",
+   "Builds node2vec or random projection embeddings for a graph and checks that nearby vectors are structurally similar nodes.",
+   "procedural",
+   [
+    [
+     "kgml-embedder",
+     "primary"
+    ],
+    [
+     "kgml-checker",
+     "checker"
+    ],
+    [
+     "kgml-gnn",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgml-embedding-dimension-tuner",
+   "kgml-node-embeddings",
+   "Embedding Dimension Tuner",
+   "Tunes embedding dimension, walk length and window on a held-out link prediction task.",
+   "procedural",
+   [
+    [
+     "kgml-embedder",
+     "primary"
+    ],
+    [
+     "kgml-checker",
+     "checker"
+    ],
+    [
+     "kgml-gnn",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgml-gnn-model-planner",
+   "kgml-gnn",
+   "GNN Model Planner",
+   "Plans a graph neural network for a task: architecture, features, neighbor sampling and training split.",
+   "procedural",
+   [
+    [
+     "kgml-gnn",
+     "primary"
+    ],
+    [
+     "kgml-checker",
+     "checker"
+    ],
+    [
+     "kgml-kge",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgml-message-passing-explainer",
+   "kgml-gnn",
+   "Message Passing Explainer",
+   "Explains message passing in a GNN layer and why depth causes over-smoothing.",
+   "semantic",
+   [
+    [
+     "kgml-gnn",
+     "primary"
+    ],
+    [
+     "kgml-checker",
+     "checker"
+    ],
+    [
+     "kgml-kge",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgml-kg-embedding-trainer",
+   "kgml-kge",
+   "KG Embedding Trainer",
+   "Trains a knowledge graph embedding model on triples and scores candidate missing facts by rank.",
+   "procedural",
+   [
+    [
+     "kgml-kge",
+     "primary"
+    ],
+    [
+     "kgml-checker",
+     "checker"
+    ],
+    [
+     "kgml-gnn",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgml-kg-completion-reviewer",
+   "kgml-kge",
+   "KG Completion Reviewer",
+   "Reviews predicted missing triples and sends high-scoring but unsupported ones to a human for review.",
+   "procedural",
+   [
+    [
+     "kgml-kge",
+     "primary"
+    ],
+    [
+     "kgml-checker",
+     "checker"
+    ],
+    [
+     "kgml-gnn",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgml-mapping-link-predictor",
+   "kgml-tasks",
+   "Mapping Link Predictor",
+   "Predicts missing column-to-term or entity-to-class mappings from a node's neighbors and lineage and ranks them for a steward.",
+   "semantic",
+   [
+    [
+     "kgml-gnn",
+     "primary"
+    ],
+    [
+     "kgml-checker",
+     "checker"
+    ],
+    [
+     "kgml-evaluator",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgml-node-classifier-builder",
+   "kgml-tasks",
+   "Node Classifier Builder",
+   "Builds a node classifier, such as flagging columns that hold personal data, from structure and attributes.",
+   "procedural",
+   [
+    [
+     "kgml-gnn",
+     "primary"
+    ],
+    [
+     "kgml-checker",
+     "checker"
+    ],
+    [
+     "kgml-evaluator",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgml-link-prediction-evaluator",
+   "kgml-evaluation",
+   "Link Prediction Evaluator",
+   "Splits edges without leakage, samples negatives and reports Hits at 10, MRR and AUC for a link prediction model.",
+   "semantic",
+   [
+    [
+     "kgml-evaluator",
+     "primary"
+    ],
+    [
+     "kgml-checker",
+     "checker"
+    ],
+    [
+     "kgml-embedder",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgml-leakage-auditor",
+   "kgml-evaluation",
+   "Leakage Auditor",
+   "Checks a graph ML pipeline for leakage, such as test edges present in features or embeddings trained on the full graph.",
+   "procedural",
+   [
+    [
+     "kgml-evaluator",
+     "primary"
+    ],
+    [
+     "kgml-checker",
+     "checker"
+    ],
+    [
+     "kgml-embedder",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "kgml-embedder": "Graph Embedding Agent",
+  "kgml-gnn": "Graph Neural Network Agent",
+  "kgml-kge": "Knowledge Graph Embedding Agent",
+  "kgml-evaluator": "Graph ML Evaluator Agent",
+  "kgml-checker": "Graph ML Checker Agent"
+ },
+ "mcp": [],
+ "lexicon": {
+  "kgmlnodeembeddings": "node embedding node2vec deepwalk random walk projection vector",
+  "kgmlgnn": "gnn gcn graphsage gat message passing neighbor aggregation",
+  "kgmlkge": "transe distmult complex rotate entity relation triple completion",
+  "kgmltasks": "link prediction node classification label feature mapping column",
+  "kgmlevaluation": "evaluation split negative sampling hits mrr auc leakage"
+ },
+ "provenance": {
+  "generated_by": "Claude (claude-opus-5-5), teradata-interview channel thread, 2026-12-22; Human0 asked for coverage of Teradata job 220772 and his resume",
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "none"
+  },
+  "proposed_domain": "knowledge-graphs",
+  "covers": [
+   "graph ML, GNNs, graph embeddings (posting)",
+   "gap: GNN in production (claims-and-gaps)"
+  ],
+  "mcp_checked_at": "2026-12-22",
+  "mcp_notes": {},
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes a query, write or deployment."
+ }
+}

@@ -1,0 +1,396 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "semantics-and-ontology",
+ "topic": {
+  "id": "industry-ontologies-and-semantic-interoperability",
+  "label": "Industry Ontologies and Semantic Interoperability",
+  "desc": "Industry Ontologies and Semantic Interoperability: Financial Industry Ontologies, Health and Biomedical Ontologies, Insurance, Telecom and Retail Standards, Ontology Alignment and Matching and Semantic Interoperability."
+ },
+ "concepts": [
+  {
+   "id": "smint-alignment",
+   "label": "Ontology Alignment and Matching",
+   "desc": "Finding equivalent and related classes across ontologies with lexical, structural and embedding matchers, and OAEI-style evaluation.",
+   "keywords": [
+    "alignment",
+    "matching",
+    "equivalent",
+    "lexical",
+    "structural",
+    "embedding",
+    "oaei",
+    "correspondence"
+   ],
+   "topic": "industry-ontologies-and-semantic-interoperability",
+   "source": "industry-ontologies-and-semantic-interoperability",
+   "source_topic": "industry-ontologies-and-semantic-interoperability",
+   "related": []
+  },
+  {
+   "id": "smint-finance",
+   "label": "Financial Industry Ontologies",
+   "desc": "FIBO and related financial standards for parties, accounts, instruments, contracts and regulatory reporting.",
+   "keywords": [
+    "fibo",
+    "finance",
+    "party",
+    "account",
+    "instrument",
+    "contract",
+    "regulatory",
+    "bank"
+   ],
+   "topic": "industry-ontologies-and-semantic-interoperability",
+   "source": "industry-ontologies-and-semantic-interoperability",
+   "source_topic": "industry-ontologies-and-semantic-interoperability",
+   "related": []
+  },
+  {
+   "id": "smint-health",
+   "label": "Health and Biomedical Ontologies",
+   "desc": "FHIR resources, SNOMED CT, ICD, MedDRA adverse events, Gene Ontology and Human Phenotype Ontology.",
+   "keywords": [
+    "fhir",
+    "snomed",
+    "icd",
+    "meddra",
+    "gene",
+    "ontology",
+    "hpo",
+    "phenotype",
+    "biomedical"
+   ],
+   "topic": "industry-ontologies-and-semantic-interoperability",
+   "source": "industry-ontologies-and-semantic-interoperability",
+   "source_topic": "industry-ontologies-and-semantic-interoperability",
+   "related": []
+  },
+  {
+   "id": "smint-interoperability",
+   "label": "Semantic Interoperability",
+   "desc": "Making systems exchange data with shared meaning: canonical models, crosswalks, identifiers and versioned mappings.",
+   "keywords": [
+    "interoperability",
+    "canonical",
+    "crosswalk",
+    "exchange",
+    "identifier",
+    "shared",
+    "meaning"
+   ],
+   "topic": "industry-ontologies-and-semantic-interoperability",
+   "source": "industry-ontologies-and-semantic-interoperability",
+   "source_topic": "industry-ontologies-and-semantic-interoperability",
+   "related": []
+  },
+  {
+   "id": "smint-other-industries",
+   "label": "Insurance, Telecom and Retail Standards",
+   "desc": "ACORD for insurance, TM Forum for telecom, ARTS for retail and schema.org for the web.",
+   "keywords": [
+    "acord",
+    "tmforum",
+    "arts",
+    "schemaorg",
+    "insurance",
+    "telecom",
+    "retail",
+    "standard"
+   ],
+   "topic": "industry-ontologies-and-semantic-interoperability",
+   "source": "industry-ontologies-and-semantic-interoperability",
+   "source_topic": "industry-ontologies-and-semantic-interoperability",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "smint-alignment-reviewer",
+   "concept": "smint-alignment",
+   "label": "Alignment Reviewer",
+   "desc": "Reviews proposed correspondences, rejects ones that cause inconsistency, and records the decision.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2242",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2243",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2244",
+     "role": "support"
+    }
+   ],
+   "source": "industry-ontologies-and-semantic-interoperability"
+  },
+  {
+   "id": "smint-ontology-matcher",
+   "concept": "smint-alignment",
+   "label": "Ontology Matcher",
+   "desc": "Matches classes between two ontologies by label, structure and embeddings and outputs scored correspondences.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2242",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2243",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2244",
+     "role": "support"
+    }
+   ],
+   "source": "industry-ontologies-and-semantic-interoperability"
+  },
+  {
+   "id": "smint-fibo-mapper",
+   "concept": "smint-finance",
+   "label": "FIBO Mapper",
+   "desc": "Maps a bank's customer, account and instrument tables to FIBO classes and lists the gaps.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2245",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2243",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2246",
+     "role": "support"
+    }
+   ],
+   "source": "industry-ontologies-and-semantic-interoperability"
+  },
+  {
+   "id": "smint-regulatory-term-linker",
+   "concept": "smint-finance",
+   "label": "Regulatory Term Linker",
+   "desc": "Links regulatory reporting terms to FIBO concepts and to the columns that feed them.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2245",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2243",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2246",
+     "role": "support"
+    }
+   ],
+   "source": "industry-ontologies-and-semantic-interoperability"
+  },
+  {
+   "id": "smint-biomedical-entity-mapper",
+   "concept": "smint-health",
+   "label": "Biomedical Entity Mapper",
+   "desc": "Maps extracted biomedical entities to MedDRA, Gene Ontology or HPO classes with the matching evidence.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2246",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2243",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2244",
+     "role": "support"
+    }
+   ],
+   "source": "industry-ontologies-and-semantic-interoperability"
+  },
+  {
+   "id": "smint-fhir-resource-mapper",
+   "concept": "smint-health",
+   "label": "FHIR Resource Mapper",
+   "desc": "Maps clinical tables to FHIR resources and coded terminologies.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2246",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2243",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2244",
+     "role": "support"
+    }
+   ],
+   "source": "industry-ontologies-and-semantic-interoperability"
+  },
+  {
+   "id": "smint-canonical-model-planner",
+   "concept": "smint-interoperability",
+   "label": "Canonical Model Planner",
+   "desc": "Plans a canonical model and crosswalks so several source systems exchange data with one meaning.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2244",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2243",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2245",
+     "role": "support"
+    }
+   ],
+   "source": "industry-ontologies-and-semantic-interoperability"
+  },
+  {
+   "id": "smint-industry-standard-finder",
+   "concept": "smint-other-industries",
+   "label": "Industry Standard Finder",
+   "desc": "Finds the industry standard vocabulary for a domain and summarizes its core classes.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2244",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2243",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2242",
+     "role": "support"
+    }
+   ],
+   "source": "industry-ontologies-and-semantic-interoperability"
+  },
+  {
+   "id": "smint-standard-extension-planner",
+   "concept": "smint-other-industries",
+   "label": "Standard Extension Planner",
+   "desc": "Plans a company extension to an industry ontology without breaking alignment with the standard.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2244",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2243",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2242",
+     "role": "support"
+    }
+   ],
+   "source": "industry-ontologies-and-semantic-interoperability"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2242",
+   "name": "Ontology Alignment Agent",
+   "legacy_key": "smint-aligner",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2243",
+   "name": "Interoperability Checker Agent",
+   "legacy_key": "smint-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2244",
+   "name": "Standards Agent",
+   "legacy_key": "smint-standards",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2245",
+   "name": "Finance Ontology Agent",
+   "legacy_key": "smint-finance",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2246",
+   "name": "Health Ontology Agent",
+   "legacy_key": "smint-health",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Stardog Cloud MCP",
+   "desc": "Stardog Cloud MCP server: natural language questions over a Stardog knowledge graph through Voicebox, with generated SPARQL, reasoning chain and provenance.",
+   "tools": [
+    "voicebox_settings",
+    "voicebox_ask",
+    "voicebox_generate_query"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/stardog-union/stardog-cloud-mcp",
+   "id": "local:stardog-cloud-mcp",
+   "origins": [
+    "graphrag-and-hybrid-graph-retrieval",
+    "industry-ontologies-and-semantic-interoperability",
+    "knowledge-representation-and-reasoning",
+    "owl-ontology-engineering",
+    "rdf-and-linked-data",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Teradata MCP Server",
+   "desc": "Teradata MCP server: connects AI agents to a Teradata database with enterprise security; tool groups for queries, administration, data quality, vector store and feature store, plus semantic layers defined in YAML.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/Teradata/teradata-mcp-server",
+   "id": "local:teradata-mcp-server",
+   "origins": [
+    "context-governance-lineage-and-provenance",
+    "context-graphs-and-context-engines",
+    "entity-resolution-and-identity-graphs",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "industry-ontologies-and-semantic-interoperability",
+    "semantic-layers-and-business-metrics",
+    "vector-databases-and-embedding-stores"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:teradata-mcp-server",
+  "local:stardog-cloud-mcp"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "smintfinance": "fibo finance party account instrument contract regulatory bank",
+  "sminthealth": "fhir snomed icd meddra gene ontology hpo phenotype biomedical",
+  "smintotherindustries": "acord tmforum arts schemaorg insurance telecom retail standard",
+  "smintalignment": "alignment matching equivalent lexical structural embedding oaei correspondence",
+  "smintinteroperability": "interoperability canonical crosswalk exchange identifier shared meaning"
+ },
+ "sources": [
+  "industry-ontologies-and-semantic-interoperability"
+ ]
+}

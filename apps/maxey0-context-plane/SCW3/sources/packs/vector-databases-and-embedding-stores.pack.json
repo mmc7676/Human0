@@ -1,0 +1,343 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "vector-databases-and-embedding-stores",
+ "topic": {
+  "id": "vector-databases-and-embedding-stores",
+  "label": "Vector Databases and Embedding Stores",
+  "desc": "Storing and searching embeddings: embedding models and dimensions, approximate nearest neighbor indexes such as HNSW and IVF, vector databases and extensions (pgvector, Qdrant, Milvus, Pinecone, Chroma, Weaviate, Teradata Enterprise Vector Store), metadata filtering, multimodal vectors and keeping vectors in sync with their sources."
+ },
+ "concepts": [
+  [
+   "cxvec-models",
+   "Embedding Models",
+   "vector-databases-and-embedding-stores",
+   "Choosing text, code and multimodal embedding models such as bge-m3 by language, dimension, cost and retrieval quality.",
+   [
+    "embedding",
+    "model",
+    "bge",
+    "dimension",
+    "multilingual",
+    "multimodal",
+    "cost"
+   ]
+  ],
+  [
+   "cxvec-ann",
+   "Approximate Nearest Neighbor Indexes",
+   "vector-databases-and-embedding-stores",
+   "HNSW, IVF, product quantization and their recall, latency and memory trade-offs.",
+   [
+    "ann",
+    "hnsw",
+    "ivf",
+    "quantization",
+    "recall",
+    "latency",
+    "memory",
+    "index"
+   ]
+  ],
+  [
+   "cxvec-stores",
+   "Vector Databases",
+   "vector-databases-and-embedding-stores",
+   "pgvector, Qdrant, Milvus, Pinecone, Chroma, Weaviate and vector features in warehouses, and how to choose.",
+   [
+    "pgvector",
+    "qdrant",
+    "milvus",
+    "pinecone",
+    "chroma",
+    "weaviate",
+    "vector",
+    "database"
+   ]
+  ],
+  [
+   "cxvec-filtering",
+   "Metadata Filtering and Hybrid Vector Search",
+   "vector-databases-and-embedding-stores",
+   "Combining vector similarity with metadata filters, sparse vectors and keyword scores in one query.",
+   [
+    "filter",
+    "metadata",
+    "sparse",
+    "hybrid",
+    "keyword",
+    "payload"
+   ]
+  ],
+  [
+   "cxvec-sync",
+   "Embedding Pipelines and Sync",
+   "vector-databases-and-embedding-stores",
+   "Chunking, embedding, upserting and re-embedding when sources or models change, with versioned vectors.",
+   [
+    "chunking",
+    "upsert",
+    "reembed",
+    "sync",
+    "version",
+    "pipeline"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "cxvec-embedding-model-benchmark",
+   "cxvec-models",
+   "Embedding Model Benchmark",
+   "Benchmarks embedding models on the workload's own labeled queries for recall and cost per million tokens.",
+   "procedural",
+   [
+    [
+     "cxvec-embed",
+     "primary"
+    ],
+    [
+     "cxvec-checker",
+     "checker"
+    ],
+    [
+     "cxvec-index",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxvec-ann-index-tuner",
+   "cxvec-ann",
+   "ANN Index Tuner",
+   "Tunes HNSW or IVF parameters for a recall target and measures latency and memory at that setting.",
+   "procedural",
+   [
+    [
+     "cxvec-index",
+     "primary"
+    ],
+    [
+     "cxvec-checker",
+     "checker"
+    ],
+    [
+     "cxvec-store",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxvec-vector-database-chooser",
+   "cxvec-stores",
+   "Vector Database Chooser",
+   "Compares vector databases on scale, filtering, hybrid search, hosting and cost for a workload.",
+   "semantic",
+   [
+    [
+     "cxvec-store",
+     "primary"
+    ],
+    [
+     "cxvec-checker",
+     "checker"
+    ],
+    [
+     "cxvec-index",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxvec-vector-collection-designer",
+   "cxvec-stores",
+   "Vector Collection Designer",
+   "Designs collections, payload fields and metadata filters for a vector store.",
+   "procedural",
+   [
+    [
+     "cxvec-store",
+     "primary"
+    ],
+    [
+     "cxvec-checker",
+     "checker"
+    ],
+    [
+     "cxvec-index",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxvec-filtered-search-planner",
+   "cxvec-filtering",
+   "Filtered Search Planner",
+   "Plans vector search with metadata filters such as tenant or access level applied before similarity.",
+   "procedural",
+   [
+    [
+     "cxvec-store",
+     "primary"
+    ],
+    [
+     "cxvec-checker",
+     "checker"
+    ],
+    [
+     "cxvec-embed",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxvec-embedding-pipeline-builder",
+   "cxvec-sync",
+   "Embedding Pipeline Builder",
+   "Builds a pipeline that chunks sources, embeds them, upserts vectors with source ids and re-embeds on change.",
+   "procedural",
+   [
+    [
+     "cxvec-embed",
+     "primary"
+    ],
+    [
+     "cxvec-checker",
+     "checker"
+    ],
+    [
+     "cxvec-store",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxvec-vector-drift-checker",
+   "cxvec-sync",
+   "Vector Drift Checker",
+   "Detects vectors out of date with their source or built with an older model version.",
+   "procedural",
+   [
+    [
+     "cxvec-embed",
+     "primary"
+    ],
+    [
+     "cxvec-checker",
+     "checker"
+    ],
+    [
+     "cxvec-store",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "cxvec-store": "Vector Store Agent",
+  "cxvec-index": "ANN Index Agent",
+  "cxvec-embed": "Embedding Pipeline Agent",
+  "cxvec-checker": "Vector Store Checker Agent"
+ },
+ "mcp": [
+  [
+   "Qdrant MCP Server",
+   null,
+   "Qdrant official MCP server: store text with metadata in a Qdrant collection and find it again by semantic vector search.",
+   [
+    "qdrant-store",
+    "qdrant-find"
+   ],
+   "web-listed",
+   "https://github.com/qdrant/mcp-server-qdrant"
+  ],
+  [
+   "Chroma MCP",
+   null,
+   "Chroma MCP server: create and manage Chroma collections, add, update and delete documents, and query them by embedding similarity with metadata filters.",
+   [
+    "chroma_list_collections",
+    "chroma_create_collection",
+    "chroma_add_documents",
+    "chroma_query_documents",
+    "chroma_get_documents",
+    "chroma_update_documents",
+    "chroma_delete_documents"
+   ],
+   "web-listed",
+   "https://github.com/chroma-core/chroma-mcp"
+  ],
+  [
+   "Pinecone MCP",
+   null,
+   "Pinecone MCP server: search Pinecone documentation, create indexes with integrated embedding models, upsert and search records, cascading search and reranking.",
+   [
+    "search-docs",
+    "list-indexes",
+    "describe-index",
+    "create-index-for-model",
+    "upsert-records",
+    "search-records",
+    "cascading-search",
+    "rerank-documents"
+   ],
+   "web-listed",
+   "https://github.com/pinecone-io/pinecone-mcp"
+  ],
+  [
+   "Milvus MCP Server",
+   null,
+   "Milvus MCP server: create and load collections, insert data, and run vector, full text, hybrid and filtered queries against Milvus.",
+   [
+    "milvus_list_collections",
+    "milvus_create_collection",
+    "milvus_insert_data",
+    "milvus_vector_search",
+    "milvus_text_search",
+    "milvus_hybrid_search",
+    "milvus_query"
+   ],
+   "web-listed",
+   "https://github.com/zilliztech/mcp-server-milvus"
+  ],
+  [
+   "Teradata MCP Server",
+   null,
+   "Teradata MCP server: connects AI agents to a Teradata database with enterprise security; tool groups for queries, administration, data quality, vector store and feature store, plus semantic layers defined in YAML.",
+   [],
+   "web-listed",
+   "https://github.com/Teradata/teradata-mcp-server"
+  ]
+ ],
+ "lexicon": {
+  "cxvecmodels": "embedding model bge dimension multilingual multimodal cost",
+  "cxvecann": "ann hnsw ivf quantization recall latency memory index",
+  "cxvecstores": "pgvector qdrant milvus pinecone chroma weaviate vector database",
+  "cxvecfiltering": "filter metadata sparse hybrid keyword payload",
+  "cxvecsync": "chunking upsert reembed sync version pipeline"
+ },
+ "provenance": {
+  "generated_by": "Claude (claude-opus-5-5), teradata-interview channel thread, 2026-12-22; Human0 asked for coverage of Teradata job 220772 and his resume",
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "proposed_domain": "context-engineering",
+  "covers": [
+   "vector databases, graph embeddings (posting)",
+   "bge-m3 dense signal (resume, dense.ts)",
+   "Enterprise Vector Store (Teradata)"
+  ],
+  "mcp_checked_at": "2026-12-22",
+  "mcp_notes": {
+   "Qdrant MCP Server": "repository exists (git ls-remote https://github.com/qdrant/mcp-server-qdrant, 2026-12-22); README read 2026-12-22",
+   "Chroma MCP": "repository exists (git ls-remote https://github.com/chroma-core/chroma-mcp, 2026-12-22); README read 2026-12-22",
+   "Pinecone MCP": "repository exists (git ls-remote https://github.com/pinecone-io/pinecone-mcp, 2026-12-22); README read 2026-12-22",
+   "Milvus MCP Server": "repository exists (git ls-remote https://github.com/zilliztech/mcp-server-milvus, 2026-12-22); README read 2026-12-22",
+   "Teradata MCP Server": "repository exists (git ls-remote https://github.com/Teradata/teradata-mcp-server, 2026-12-22); README read 2026-12-22; tool names live in its docs folder, not the README; not copied"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes a query, write or deployment."
+ }
+}

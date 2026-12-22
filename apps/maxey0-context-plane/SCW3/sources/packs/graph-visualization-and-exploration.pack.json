@@ -1,0 +1,354 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "graph-visualization-and-exploration",
+ "topic": {
+  "id": "graph-visualization-and-exploration",
+  "label": "Graph Visualization and Exploration",
+  "desc": "Seeing a graph: force-directed, hierarchical and radial layouts, 2D and 3D rendering with WebGL and Three.js, rendering very large graphs, interactive exploration with filtering and focus, and tools such as Cytoscape, Gephi, Neo4j Bloom and Arrows."
+ },
+ "concepts": [
+  [
+   "kgviz-layouts",
+   "Graph Layouts",
+   "graph-visualization-and-exploration",
+   "Force-directed, hierarchical (layered), radial, circular and tree layouts, and which shape a reader needs for a question.",
+   [
+    "layout",
+    "force",
+    "directed",
+    "hierarchical",
+    "layered",
+    "radial",
+    "circular",
+    "tree"
+   ]
+  ],
+  [
+   "kgviz-3d",
+   "3D and WebGL Graph Rendering",
+   "graph-visualization-and-exploration",
+   "Rendering graphs in 3D with WebGL, Three.js and 3d-force-graph: camera, level of detail, labels and performance.",
+   [
+    "threejs",
+    "webgl",
+    "3d",
+    "render",
+    "camera",
+    "level",
+    "detail",
+    "force",
+    "graph"
+   ]
+  ],
+  [
+   "kgviz-large-graphs",
+   "Visualizing Large Graphs",
+   "graph-visualization-and-exploration",
+   "Showing graphs too big to draw whole: sampling, aggregation into super nodes, edge bundling, and progressive loading.",
+   [
+    "large",
+    "sampling",
+    "aggregation",
+    "bundling",
+    "progressive",
+    "cluster",
+    "supernode"
+   ]
+  ],
+  [
+   "kgviz-exploration",
+   "Interactive Graph Exploration",
+   "graph-visualization-and-exploration",
+   "Search, filter, expand neighbors, path highlighting, and linked views between a graph and a table or detail panel.",
+   [
+    "interactive",
+    "explore",
+    "filter",
+    "expand",
+    "highlight",
+    "panel",
+    "search"
+   ]
+  ],
+  [
+   "kgviz-tools",
+   "Graph Visualization Tools",
+   "graph-visualization-and-exploration",
+   "Cytoscape and Cytoscape.js, Gephi, Neo4j Bloom, Arrows, Graphviz and Mermaid, and when each fits.",
+   [
+    "cytoscape",
+    "gephi",
+    "bloom",
+    "arrows",
+    "graphviz",
+    "mermaid",
+    "tool",
+    "diagram"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "kgviz-layout-chooser",
+   "kgviz-layouts",
+   "Layout Chooser",
+   "Chooses a force-directed, hierarchical or radial layout for a graph and a question, with node and edge encodings.",
+   "semantic",
+   [
+    [
+     "kgviz-designer",
+     "primary"
+    ],
+    [
+     "kgviz-checker",
+     "checker"
+    ],
+    [
+     "kgviz-renderer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgviz-hierarchy-layout-builder",
+   "kgviz-layouts",
+   "Hierarchy Layout Builder",
+   "Lays out a domain, topic, concept and skill hierarchy as a layered or radial tree with labels that do not overlap.",
+   "procedural",
+   [
+    [
+     "kgviz-designer",
+     "primary"
+    ],
+    [
+     "kgviz-checker",
+     "checker"
+    ],
+    [
+     "kgviz-renderer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgviz-3d-graph-scene-builder",
+   "kgviz-3d",
+   "3D Graph Scene Builder",
+   "Builds a Three.js or 3d-force-graph scene for a graph with color by type, size by importance and camera focus on selection.",
+   "procedural",
+   [
+    [
+     "kgviz-renderer",
+     "primary"
+    ],
+    [
+     "kgviz-checker",
+     "checker"
+    ],
+    [
+     "kgviz-designer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgviz-render-performance-tuner",
+   "kgviz-3d",
+   "Render Performance Tuner",
+   "Measures frame rate on a large graph and tunes level of detail, instancing and label culling until it stays smooth.",
+   "procedural",
+   [
+    [
+     "kgviz-renderer",
+     "primary"
+    ],
+    [
+     "kgviz-checker",
+     "checker"
+    ],
+    [
+     "kgviz-designer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgviz-large-graph-summarizer",
+   "kgviz-large-graphs",
+   "Large Graph Summarizer",
+   "Aggregates a large graph into community super nodes and lets the reader expand one at a time.",
+   "semantic",
+   [
+    [
+     "kgviz-renderer",
+     "primary"
+    ],
+    [
+     "kgviz-checker",
+     "checker"
+    ],
+    [
+     "kgviz-explorer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgviz-edge-bundling-planner",
+   "kgviz-large-graphs",
+   "Edge Bundling Planner",
+   "Plans edge bundling or filtering so a dense graph shows its structure instead of a hairball.",
+   "procedural",
+   [
+    [
+     "kgviz-renderer",
+     "primary"
+    ],
+    [
+     "kgviz-checker",
+     "checker"
+    ],
+    [
+     "kgviz-explorer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgviz-graph-explorer-designer",
+   "kgviz-exploration",
+   "Graph Explorer Designer",
+   "Designs the search, filter, expand and detail panel interactions for exploring a knowledge graph in a browser.",
+   "procedural",
+   [
+    [
+     "kgviz-explorer",
+     "primary"
+    ],
+    [
+     "kgviz-checker",
+     "checker"
+    ],
+    [
+     "kgviz-designer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgviz-path-highlighter",
+   "kgviz-exploration",
+   "Path Highlighter",
+   "Highlights the path between two selected nodes and shows each hop's relationship and source.",
+   "semantic",
+   [
+    [
+     "kgviz-explorer",
+     "primary"
+    ],
+    [
+     "kgviz-checker",
+     "checker"
+    ],
+    [
+     "kgviz-designer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgviz-graph-viz-tool-chooser",
+   "kgviz-tools",
+   "Graph Viz Tool Chooser",
+   "Chooses a graph visualization tool for an audience and data size, and exports the graph in the format it reads.",
+   "semantic",
+   [
+    [
+     "kgviz-designer",
+     "primary"
+    ],
+    [
+     "kgviz-checker",
+     "checker"
+    ],
+    [
+     "kgviz-renderer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgviz-data-model-diagrammer",
+   "kgviz-tools",
+   "Data Model Diagrammer",
+   "Draws a graph data model as an Arrows or Mermaid diagram from its node labels and relationship types.",
+   "semantic",
+   [
+    [
+     "kgviz-designer",
+     "primary"
+    ],
+    [
+     "kgviz-checker",
+     "checker"
+    ],
+    [
+     "kgviz-renderer",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "kgviz-designer": "Graph Visualization Designer Agent",
+  "kgviz-renderer": "Graph Rendering Agent",
+  "kgviz-explorer": "Graph Exploration Agent",
+  "kgviz-checker": "Graph Visualization Checker Agent"
+ },
+ "mcp": [
+  [
+   "Neo4j Data Modeling MCP",
+   null,
+   "Neo4j MCP server for graph data modeling: validate nodes, relationships and whole models, export to OWL Turtle, Arrows JSON or Mermaid, and generate constraint and ingest Cypher.",
+   [
+    "validate_node",
+    "validate_relationship",
+    "validate_data_model",
+    "export_to_owl_turtle",
+    "load_from_owl_turtle",
+    "export_to_arrows_json",
+    "get_mermaid_config_str",
+    "get_constraints_cypher_queries"
+   ],
+   "web-listed",
+   "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-data-modeling"
+  ]
+ ],
+ "lexicon": {
+  "kgvizlayouts": "layout force directed hierarchical layered radial circular tree",
+  "kgviz3d": "threejs webgl 3d render camera level detail force graph",
+  "kgvizlargegraphs": "large sampling aggregation bundling progressive cluster supernode",
+  "kgvizexploration": "interactive explore filter expand highlight panel search",
+  "kgviztools": "cytoscape gephi bloom arrows graphviz mermaid tool diagram"
+ },
+ "provenance": {
+  "generated_by": "Claude (claude-opus-5-5), teradata-interview channel thread, 2026-12-22; Human0 asked for coverage of Teradata job 220772 and his resume",
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "proposed_domain": "knowledge-graphs",
+  "covers": [
+   "graph and graph viz (Human0's ask)",
+   "inline 3D graph app (resume)"
+  ],
+  "mcp_checked_at": "2026-12-22",
+  "mcp_notes": {
+   "Neo4j Data Modeling MCP": "repository exists (git ls-remote https://github.com/neo4j-contrib/mcp-neo4j, 2026-12-22); README read 2026-12-22"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes a query, write or deployment."
+ }
+}

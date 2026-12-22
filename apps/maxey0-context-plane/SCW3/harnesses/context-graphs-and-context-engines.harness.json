@@ -1,0 +1,563 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "context-engineering",
+ "topic": {
+  "id": "context-graphs-and-context-engines",
+  "label": "Context Graphs and Context Engines",
+  "desc": "Context Graphs and Context Engines: Context Graphs, Active Metadata and Catalog Harvesting, Context Packets, Decision Traces and Operational Memory, Serving Context to Agents over MCP and Context Feedback Loops."
+ },
+ "concepts": [
+  {
+   "id": "cxeng-active-metadata",
+   "label": "Active Metadata and Catalog Harvesting",
+   "desc": "Harvesting metadata, lineage and usage from databases, dbt, BI tools and catalogs, and keeping it current as systems change.",
+   "keywords": [
+    "harvest",
+    "catalog",
+    "active",
+    "metadata",
+    "usage",
+    "dbt",
+    "looker",
+    "crawl"
+   ],
+   "topic": "context-graphs-and-context-engines",
+   "source": "context-graphs-and-context-engines",
+   "source_topic": "context-graphs-and-context-engines",
+   "related": []
+  },
+  {
+   "id": "cxeng-context-graph",
+   "label": "Context Graphs",
+   "desc": "A graph of tables, columns, business terms, metrics, policies and lineage that describes what data means, separate from the data itself.",
+   "keywords": [
+    "context",
+    "graph",
+    "metadata",
+    "term",
+    "column",
+    "lineage",
+    "policy",
+    "meaning"
+   ],
+   "topic": "context-graphs-and-context-engines",
+   "source": "context-graphs-and-context-engines",
+   "source_topic": "context-graphs-and-context-engines",
+   "related": []
+  },
+  {
+   "id": "cxeng-context-packets",
+   "label": "Context Packets",
+   "desc": "What a context engine returns to an agent: the matched term, governed definition, approved query template, usable columns, held-back columns, policies, provenance and graph version.",
+   "keywords": [
+    "packet",
+    "definition",
+    "template",
+    "columns",
+    "provenance",
+    "version",
+    "agent"
+   ],
+   "topic": "context-graphs-and-context-engines",
+   "source": "context-graphs-and-context-engines",
+   "source_topic": "context-graphs-and-context-engines",
+   "related": []
+  },
+  {
+   "id": "cxeng-decision-traces",
+   "label": "Decision Traces and Operational Memory",
+   "desc": "Recording what agents chose, why and under which approvals, so a run can be replayed and audited and the context can learn.",
+   "keywords": [
+    "decision",
+    "trace",
+    "replay",
+    "audit",
+    "operational",
+    "memory",
+    "approval"
+   ],
+   "topic": "context-graphs-and-context-engines",
+   "source": "context-graphs-and-context-engines",
+   "source_topic": "context-graphs-and-context-engines",
+   "related": []
+  },
+  {
+   "id": "cxeng-feedback",
+   "label": "Context Feedback Loops",
+   "desc": "Turning user corrections and steward decisions into proposed mappings so the context graph learns without silent edits.",
+   "keywords": [
+    "feedback",
+    "correction",
+    "steward",
+    "proposal",
+    "learning",
+    "loop"
+   ],
+   "topic": "context-graphs-and-context-engines",
+   "source": "context-graphs-and-context-engines",
+   "source_topic": "context-graphs-and-context-engines",
+   "related": []
+  },
+  {
+   "id": "cxeng-mcp-exposure",
+   "label": "Serving Context to Agents over MCP",
+   "desc": "Exposing a context engine as MCP tools such as search_context, assemble_context, get_term and lineage, separate from the tools that execute queries.",
+   "keywords": [
+    "mcp",
+    "tools",
+    "serve",
+    "agent",
+    "search",
+    "assemble",
+    "lineage",
+    "server"
+   ],
+   "topic": "context-graphs-and-context-engines",
+   "source": "context-graphs-and-context-engines",
+   "source_topic": "context-graphs-and-context-engines",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cxeng-metadata-harvester-planner",
+   "concept": "cxeng-active-metadata",
+   "label": "Metadata Harvester Planner",
+   "desc": "Plans connectors that harvest schemas, lineage and usage from warehouses, dbt and BI tools into the context graph.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2200",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2201",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2202",
+     "role": "support"
+    }
+   ],
+   "source": "context-graphs-and-context-engines"
+  },
+  {
+   "id": "cxeng-schema-change-watcher",
+   "concept": "cxeng-active-metadata",
+   "label": "Schema Change Watcher",
+   "desc": "Detects schema changes in source systems and lists the context graph nodes and agents they affect.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2200",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2201",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2202",
+     "role": "support"
+    }
+   ],
+   "source": "context-graphs-and-context-engines"
+  },
+  {
+   "id": "cxeng-context-coverage-auditor",
+   "concept": "cxeng-context-graph",
+   "label": "Context Coverage Auditor",
+   "desc": "Measures how many columns and tables have a mapped term, owner and policy, and lists the biggest gaps.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2203",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2201",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2200",
+     "role": "support"
+    }
+   ],
+   "source": "context-graphs-and-context-engines"
+  },
+  {
+   "id": "cxeng-context-graph-designer",
+   "concept": "cxeng-context-graph",
+   "label": "Context Graph Designer",
+   "desc": "Designs a context graph with tables, columns, business terms, metrics, policies and lineage as nodes and typed edges.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2203",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2201",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2200",
+     "role": "support"
+    }
+   ],
+   "source": "context-graphs-and-context-engines"
+  },
+  {
+   "id": "cxeng-ask-a-steward-fallback",
+   "concept": "cxeng-context-packets",
+   "label": "Ask a Steward Fallback",
+   "desc": "Returns an ask-a-steward answer with the closest candidates when no context matches above the threshold, instead of a guess.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2202",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2201",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2204",
+     "role": "support"
+    }
+   ],
+   "source": "context-graphs-and-context-engines"
+  },
+  {
+   "id": "cxeng-context-packet-assembler",
+   "concept": "cxeng-context-packets",
+   "label": "Context Packet Assembler",
+   "desc": "Assembles a context packet for a question with the term, definition, approved query, usable columns, policies, provenance and graph version.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2202",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2201",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2204",
+     "role": "support"
+    }
+   ],
+   "source": "context-graphs-and-context-engines"
+  },
+  {
+   "id": "cxeng-decision-trace-recorder",
+   "concept": "cxeng-decision-traces",
+   "label": "Decision Trace Recorder",
+   "desc": "Records each agent step's chosen term, columns, query and approval as a trace linked to the context graph.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2204",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2201",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2203",
+     "role": "support"
+    }
+   ],
+   "source": "context-graphs-and-context-engines"
+  },
+  {
+   "id": "cxeng-run-replayer",
+   "concept": "cxeng-decision-traces",
+   "label": "Run Replayer",
+   "desc": "Replays a recorded agent run against the graph version it used and reports what would differ today.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2204",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2201",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2203",
+     "role": "support"
+    }
+   ],
+   "source": "context-graphs-and-context-engines"
+  },
+  {
+   "id": "cxeng-correction-to-proposal-converter",
+   "concept": "cxeng-feedback",
+   "label": "Correction to Proposal Converter",
+   "desc": "Turns a user's correction of an answer into a proposed mapping change queued for a steward.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2200",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2201",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2203",
+     "role": "support"
+    }
+   ],
+   "source": "context-graphs-and-context-engines"
+  },
+  {
+   "id": "cxeng-context-mcp-tool-designer",
+   "concept": "cxeng-mcp-exposure",
+   "label": "Context MCP Tool Designer",
+   "desc": "Designs the MCP tools a context engine exposes and keeps meaning tools separate from execution tools.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2203",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2201",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2200",
+     "role": "support"
+    }
+   ],
+   "source": "context-graphs-and-context-engines"
+  },
+  {
+   "id": "cxeng-read-only-context-server-planner",
+   "concept": "cxeng-mcp-exposure",
+   "label": "Read-only Context Server Planner",
+   "desc": "Plans a read-only context server that returns candidate paths with provenance, never an authorization.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2203",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2201",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2200",
+     "role": "support"
+    }
+   ],
+   "source": "context-graphs-and-context-engines"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2200",
+   "name": "Active Metadata Agent",
+   "legacy_key": "cxeng-metadata",
+   "mcp": [
+    "local:teradata-mcp-server"
+   ]
+  },
+  {
+   "key": "Maxey2201",
+   "name": "Context Engine Checker Agent",
+   "legacy_key": "cxeng-checker",
+   "mcp": [
+    "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+    "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+    "local:teradata-mcp-server"
+   ]
+  },
+  {
+   "key": "Maxey2202",
+   "name": "Context Packet Agent",
+   "legacy_key": "cxeng-packet",
+   "mcp": [
+    "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+    "ed26cc20-7ac4-465b-8e99-1093d76a1730"
+   ]
+  },
+  {
+   "key": "Maxey2203",
+   "name": "Context Engine Architect Agent",
+   "legacy_key": "cxeng-architect",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2204",
+   "name": "Decision Trace Agent",
+   "legacy_key": "cxeng-traces",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+   "name": "dbt",
+   "desc": "dbt connector: explore, query and build dbt projects, including the dbt Semantic Layer metrics, dimensions and entities.",
+   "tools": [
+    "execute_sql",
+    "text_to_sql",
+    "get_dimension_values",
+    "get_dimensions",
+    "get_entities",
+    "get_metrics_compiled_sql",
+    "list_metrics",
+    "list_saved_queries"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-12-22)",
+   "id": "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+   "origins": [
+    "context-graphs-and-context-engines",
+    "semantic-layers-and-business-metrics",
+    "taxonomies-thesauri-and-lexicons"
+   ]
+  },
+  {
+   "uuid": "e17dcc6c-22e7-4321-af6f-876135866c93",
+   "name": "WisdomAI",
+   "desc": "WisdomAI connector: answers from governed enterprise data, with domain knowledge, metrics, relationships and synonym sets that define business meaning.",
+   "tools": [
+    "create_domain_draft",
+    "delete_domain_knowledge",
+    "delete_domain_metric",
+    "delete_domain_relationship",
+    "delete_domain_synonym_set",
+    "delete_reviewed_query",
+    "get_chat_result",
+    "cancel_chat"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-12-22)",
+   "id": "e17dcc6c-22e7-4321-af6f-876135866c93",
+   "origins": [
+    "context-graphs-and-context-engines",
+    "semantic-layers-and-business-metrics",
+    "taxonomies-thesauri-and-lexicons"
+   ]
+  },
+  {
+   "uuid": "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+   "name": "Dremio Cloud",
+   "desc": "Dremio Cloud connector: lakehouse SQL, table schemas, table and view lineage and semantic search over the catalog.",
+   "tools": [
+    "GetFailedJobDetails",
+    "BuildUsageReport",
+    "GetRelevantMetrics",
+    "RunSqlQuery",
+    "GetSchemaOfTable",
+    "GetTableOrViewLineage",
+    "SemanticSearch"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-12-22)",
+   "id": "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+   "origins": [
+    "context-governance-lineage-and-provenance",
+    "context-graphs-and-context-engines",
+    "semantic-layers-and-business-metrics"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Teradata MCP Server",
+   "desc": "Teradata MCP server: connects AI agents to a Teradata database with enterprise security; tool groups for queries, administration, data quality, vector store and feature store, plus semantic layers defined in YAML.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/Teradata/teradata-mcp-server",
+   "id": "local:teradata-mcp-server",
+   "origins": [
+    "context-governance-lineage-and-provenance",
+    "context-graphs-and-context-engines",
+    "entity-resolution-and-identity-graphs",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "industry-ontologies-and-semantic-interoperability",
+    "semantic-layers-and-business-metrics",
+    "vector-databases-and-embedding-stores"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+  "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+  "local:teradata-mcp-server",
+  "e17dcc6c-22e7-4321-af6f-876135866c93"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2200",
+   "mcp": "local:teradata-mcp-server",
+   "topic": "context-graphs-and-context-engines",
+   "score": 0.1468,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "context-graphs-and-context-engines"
+  },
+  {
+   "agent": "Maxey2201",
+   "mcp": "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+   "topic": "context-graphs-and-context-engines",
+   "score": 0.1577,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "context-graphs-and-context-engines"
+  },
+  {
+   "agent": "Maxey2201",
+   "mcp": "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+   "topic": "context-graphs-and-context-engines",
+   "score": 0.1111,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "context-graphs-and-context-engines"
+  },
+  {
+   "agent": "Maxey2201",
+   "mcp": "local:teradata-mcp-server",
+   "topic": "context-graphs-and-context-engines",
+   "score": 0.1408,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "context-graphs-and-context-engines"
+  },
+  {
+   "agent": "Maxey2202",
+   "mcp": "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+   "topic": "context-graphs-and-context-engines",
+   "score": 0.159,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "context-graphs-and-context-engines"
+  },
+  {
+   "agent": "Maxey2202",
+   "mcp": "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+   "topic": "context-graphs-and-context-engines",
+   "score": 0.112,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "context-graphs-and-context-engines"
+  }
+ ],
+ "lexicon": {
+  "cxengcontextgraph": "context graph metadata term column lineage policy meaning",
+  "cxengactivemetadata": "harvest catalog active metadata usage dbt looker crawl",
+  "cxengcontextpackets": "packet definition template columns provenance version agent",
+  "cxengdecisiontraces": "decision trace replay audit operational memory approval",
+  "cxengmcpexposure": "mcp tools serve agent search assemble lineage server",
+  "cxengfeedback": "feedback correction steward proposal learning loop"
+ },
+ "sources": [
+  "context-graphs-and-context-engines"
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "semantics-and-ontology",
+ "topic": {
+  "id": "shacl-and-graph-data-validation",
+  "label": "SHACL and Graph Data Validation",
+  "desc": "SHACL and Graph Data Validation: Node and Property Shapes, SHACL-SPARQL Constraints, Open World and Closed World, Validation Reports and Repair, Validation in Builds and CI and ShEx and Other Schema Languages."
+ },
+ "concepts": [
+  {
+   "id": "smshc-ci",
+   "label": "Validation in Builds and CI",
+   "desc": "Running pySHACL or a triplestore validator on every build and failing the build on violations.",
+   "keywords": [
+    "pyshacl",
+    "ci",
+    "build",
+    "pipeline",
+    "fail",
+    "gate",
+    "automation"
+   ],
+   "topic": "shacl-and-graph-data-validation",
+   "source": "shacl-and-graph-data-validation",
+   "source_topic": "shacl-and-graph-data-validation",
+   "related": []
+  },
+  {
+   "id": "smshc-open-closed",
+   "label": "Open World and Closed World",
+   "desc": "Why OWL concludes unknown where SHACL reports a violation, and stating one rule in both for inference and validation.",
+   "keywords": [
+    "open",
+    "closed",
+    "world",
+    "assumption",
+    "owl",
+    "shacl",
+    "inference",
+    "validation",
+    "missing"
+   ],
+   "topic": "shacl-and-graph-data-validation",
+   "source": "shacl-and-graph-data-validation",
+   "source_topic": "shacl-and-graph-data-validation",
+   "related": []
+  },
+  {
+   "id": "smshc-reports",
+   "label": "Validation Reports and Repair",
+   "desc": "Reading SHACL validation reports, grouping violations by shape and focus node, and planning repairs.",
+   "keywords": [
+    "report",
+    "violation",
+    "focus",
+    "node",
+    "severity",
+    "repair",
+    "message"
+   ],
+   "topic": "shacl-and-graph-data-validation",
+   "source": "shacl-and-graph-data-validation",
+   "source_topic": "shacl-and-graph-data-validation",
+   "related": []
+  },
+  {
+   "id": "smshc-shapes",
+   "label": "Node and Property Shapes",
+   "desc": "sh:NodeShape and sh:PropertyShape with targets, sh:minCount, sh:maxCount, sh:datatype, sh:class and sh:pattern.",
+   "keywords": [
+    "shacl",
+    "nodeshape",
+    "propertyshape",
+    "target",
+    "mincount",
+    "maxcount",
+    "datatype",
+    "pattern"
+   ],
+   "topic": "shacl-and-graph-data-validation",
+   "source": "shacl-and-graph-data-validation",
+   "source_topic": "shacl-and-graph-data-validation",
+   "related": []
+  },
+  {
+   "id": "smshc-shex",
+   "label": "ShEx and Other Schema Languages",
+   "desc": "Shape Expressions (ShEx), JSON Schema for JSON-LD and property graph schema constraints, compared with SHACL.",
+   "keywords": [
+    "shex",
+    "shape",
+    "expressions",
+    "jsonschema",
+    "constraint",
+    "schema",
+    "language"
+   ],
+   "topic": "shacl-and-graph-data-validation",
+   "source": "shacl-and-graph-data-validation",
+   "source_topic": "shacl-and-graph-data-validation",
+   "related": []
+  },
+  {
+   "id": "smshc-sparql-constraints",
+   "label": "SHACL-SPARQL Constraints",
+   "desc": "Rules too rich for core SHACL written as SPARQL constraints, such as a level cannot pass on more task than it received.",
+   "keywords": [
+    "sparql",
+    "constraint",
+    "shacl",
+    "rule",
+    "select",
+    "violation"
+   ],
+   "topic": "shacl-and-graph-data-validation",
+   "source": "shacl-and-graph-data-validation",
+   "source_topic": "shacl-and-graph-data-validation",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "smshc-validation-gate-builder",
+   "concept": "smshc-ci",
+   "label": "Validation Gate Builder",
+   "desc": "Adds a pySHACL validation step to a build that fails on any violation and prints a short report.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2270",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2271",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2272",
+     "role": "support"
+    }
+   ],
+   "source": "shacl-and-graph-data-validation"
+  },
+  {
+   "id": "smshc-dual-rule-planner",
+   "concept": "smshc-open-closed",
+   "label": "Dual Rule Planner",
+   "desc": "Plans which rules belong in OWL axioms, which in SHACL shapes and which in both.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2272",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2271",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2270",
+     "role": "support"
+    }
+   ],
+   "source": "shacl-and-graph-data-validation"
+  },
+  {
+   "id": "smshc-open-versus-closed-world-explainer",
+   "concept": "smshc-open-closed",
+   "label": "Open versus Closed World Explainer",
+   "desc": "Explains for a given rule what an OWL reasoner concludes and what a SHACL validator reports when data is missing.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2272",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2271",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2270",
+     "role": "support"
+    }
+   ],
+   "source": "shacl-and-graph-data-validation"
+  },
+  {
+   "id": "smshc-negative-test-builder",
+   "concept": "smshc-reports",
+   "label": "Negative Test Builder",
+   "desc": "Builds invalid example graphs, such as a skill with two primary agents, and checks that validation rejects each one.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2270",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2271",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2272",
+     "role": "support"
+    }
+   ],
+   "source": "shacl-and-graph-data-validation"
+  },
+  {
+   "id": "smshc-validation-report-reader",
+   "concept": "smshc-reports",
+   "label": "Validation Report Reader",
+   "desc": "Groups a SHACL validation report by shape and severity and names the source records behind each violation.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2270",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2271",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2272",
+     "role": "support"
+    }
+   ],
+   "source": "shacl-and-graph-data-validation"
+  },
+  {
+   "id": "smshc-shacl-shape-writer",
+   "concept": "smshc-shapes",
+   "label": "SHACL Shape Writer",
+   "desc": "Writes SHACL node and property shapes for a class's required properties, cardinality and datatypes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2272",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2271",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2273",
+     "role": "support"
+    }
+   ],
+   "source": "shacl-and-graph-data-validation"
+  },
+  {
+   "id": "smshc-shape-coverage-checker",
+   "concept": "smshc-shapes",
+   "label": "Shape Coverage Checker",
+   "desc": "Checks that every class in an ontology has a shape and lists properties no shape constrains.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2272",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2271",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2273",
+     "role": "support"
+    }
+   ],
+   "source": "shacl-and-graph-data-validation"
+  },
+  {
+   "id": "smshc-schema-language-comparer",
+   "concept": "smshc-shex",
+   "label": "Schema Language Comparer",
+   "desc": "Compares SHACL, ShEx and property graph constraints for a validation need and recommends one.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2272",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2271",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2273",
+     "role": "support"
+    }
+   ],
+   "source": "shacl-and-graph-data-validation"
+  },
+  {
+   "id": "smshc-sparql-constraint-writer",
+   "concept": "smshc-sparql-constraints",
+   "label": "SPARQL Constraint Writer",
+   "desc": "Writes a SHACL-SPARQL constraint for a business rule and a test graph that should fail it.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2273",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2271",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2272",
+     "role": "support"
+    }
+   ],
+   "source": "shacl-and-graph-data-validation"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2270",
+   "name": "Validation Runner Agent",
+   "legacy_key": "smshc-runner",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2271",
+   "name": "Validation Checker Agent",
+   "legacy_key": "smshc-checker",
+   "mcp": [
+    "local:neo4j-data-modeling-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2272",
+   "name": "Shape Writer Agent",
+   "legacy_key": "smshc-shapes",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2273",
+   "name": "Constraint Query Agent",
+   "legacy_key": "smshc-sparql",
+   "mcp": [
+    "local:neo4j-data-modeling-mcp"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Neo4j Data Modeling MCP",
+   "desc": "Neo4j MCP server for graph data modeling: validate nodes, relationships and whole models, export to OWL Turtle, Arrows JSON or Mermaid, and generate constraint and ingest Cypher.",
+   "tools": [
+    "validate_node",
+    "validate_relationship",
+    "validate_data_model",
+    "export_to_owl_turtle",
+    "load_from_owl_turtle",
+    "export_to_arrows_json",
+    "get_mermaid_config_str",
+    "get_constraints_cypher_queries"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-data-modeling",
+   "id": "local:neo4j-data-modeling-mcp",
+   "origins": [
+    "graph-databases-and-database-types",
+    "graph-visualization-and-exploration",
+    "owl-ontology-engineering",
+    "shacl-and-graph-data-validation"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:neo4j-data-modeling-mcp"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2271",
+   "mcp": "local:neo4j-data-modeling-mcp",
+   "topic": "shacl-and-graph-data-validation",
+   "score": 0.1091,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "shacl-and-graph-data-validation"
+  },
+  {
+   "agent": "Maxey2273",
+   "mcp": "local:neo4j-data-modeling-mcp",
+   "topic": "shacl-and-graph-data-validation",
+   "score": 0.1292,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "shacl-and-graph-data-validation"
+  }
+ ],
+ "lexicon": {
+  "smshcshapes": "shacl nodeshape propertyshape target mincount maxcount datatype pattern",
+  "smshcsparqlconstraints": "sparql constraint shacl rule select violation",
+  "smshcopenclosed": "open closed world assumption owl shacl inference validation missing",
+  "smshcreports": "report violation focus node severity repair message",
+  "smshcci": "pyshacl ci build pipeline fail gate automation",
+  "smshcshex": "shex shape expressions jsonschema constraint schema language"
+ },
+ "sources": [
+  "shacl-and-graph-data-validation"
+ ]
+}

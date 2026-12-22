@@ -62,11 +62,11 @@ The papers behind Maxey0 (the Context Plane, Structured Context Worlds, System O
 
 | | |
 |---|---|
-| **14 domains** | Agentic Systems and Software Engineering · Data Science and Quantitative Methods · Mathematical and Physical Sciences · Engineering · Life, Health and Mind Sciences · Earth, Environment and Place · Business, Finance and Economics · Society, Governance and Ethics · Languages, Literatures and Communication · Area and Identity Studies · Humanities and Arts · Claude · Home, Food and Everyday Living · Sports, Games and Recreation |
-| **286 topics** | formed from the concepts up, from Agent Harnesses and MCP Contracts to Derivatives, Quantum Physics and Translation Studies; the Claude domain's topics come from the Claude, Claude Code, Claude Platform and Claude Duet docs; 137 everyday topics, from cooking and car care to tenant rights and camping, were added in v1.5.0 |
-| **1,421 concepts · 3,778 skills** | 3–8 concepts per topic, 1–46 skills per concept (a Claude skill is one docs page); 3 skills are runnable: a full `SKILL.md` with steps, checks and sources, served by `get_skill` |
-| **1,445 agents** | every one a permanent **MaxeyN** key (Maxey0 is the orchestrator); each skill has a primary, a checker and support agents |
-| **169 MCP servers · 699 links** | real, existence-checked servers, linked to the agents whose skills they fit |
+| **17 domains** | Agentic Systems and Software Engineering · Data Science and Quantitative Methods · Mathematical and Physical Sciences · Engineering · Life, Health and Mind Sciences · Earth, Environment and Place · Business, Finance and Economics · Society, Governance and Ethics · Languages, Literatures and Communication · Area and Identity Studies · Humanities and Arts · Claude · Home, Food and Everyday Living · Sports, Games and Recreation · Knowledge Graphs and Graph Data · Semantics and Ontology · Context Engineering |
+| **308 topics** | formed from the concepts up, from Agent Harnesses and MCP Contracts to Derivatives, Quantum Physics and Translation Studies; the Claude domain's topics come from the Claude, Claude Code, Claude Platform and Claude Duet docs; 137 everyday topics, from cooking and car care to tenant rights and camping, were added in v1.5.0; 22 knowledge graph, semantics and context engineering topics, from RDF and SPARQL to GraphRAG and context engines, in v1.6.0 |
+| **1,541 concepts · 4,005 skills** | 3–8 concepts per topic, 1–46 skills per concept (a Claude skill is one docs page); 3 skills are runnable: a full `SKILL.md` with steps, checks and sources, served by `get_skill` |
+| **1,545 agents** | every one a permanent **MaxeyN** key (Maxey0 is the orchestrator); each skill has a primary, a checker and support agents |
+| **185 MCP servers · 782 links** | real, existence-checked servers, linked to the agents whose skills they fit |
 
 Agents in the map are **context records**: a role, the skills it serves and the tools it would hold. They are not running agents.
 

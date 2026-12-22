@@ -1,0 +1,431 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "context-engineering",
+ "topic": {
+  "id": "context-governance-lineage-and-provenance",
+  "label": "Context Governance, Lineage and Provenance",
+  "desc": "Context Governance, Lineage and Provenance: Column-level Lineage, Provenance and PROV-O, Policy-aware Retrieval, Governed Write-back and Audit, Stewardship and Regulated Deployment."
+ },
+ "concepts": [
+  {
+   "id": "cxgov-audit",
+   "label": "Audit, Stewardship and Regulated Deployment",
+   "desc": "Audit trails of agent context use, stewardship roles, and running context services on-premises or air-gapped for regulated industries.",
+   "keywords": [
+    "audit",
+    "stewardship",
+    "regulated",
+    "airgapped",
+    "onprem",
+    "compliance",
+    "trail"
+   ],
+   "topic": "context-governance-lineage-and-provenance",
+   "source": "context-governance-lineage-and-provenance",
+   "source_topic": "context-governance-lineage-and-provenance",
+   "related": []
+  },
+  {
+   "id": "cxgov-lineage",
+   "label": "Column-level Lineage",
+   "desc": "Tracing which columns feed which, through pipelines and BI, with OpenLineage events, and impact analysis for changes.",
+   "keywords": [
+    "lineage",
+    "column",
+    "openlineage",
+    "impact",
+    "upstream",
+    "downstream"
+   ],
+   "topic": "context-governance-lineage-and-provenance",
+   "source": "context-governance-lineage-and-provenance",
+   "source_topic": "context-governance-lineage-and-provenance",
+   "related": []
+  },
+  {
+   "id": "cxgov-policy",
+   "label": "Policy-aware Retrieval",
+   "desc": "Running every retrieval as the end user so row-level security, masking and access policies filter context before the model sees it.",
+   "keywords": [
+    "policy",
+    "rowlevel",
+    "security",
+    "masking",
+    "access",
+    "identity",
+    "enduser"
+   ],
+   "topic": "context-governance-lineage-and-provenance",
+   "source": "context-governance-lineage-and-provenance",
+   "source_topic": "context-governance-lineage-and-provenance",
+   "related": []
+  },
+  {
+   "id": "cxgov-provenance",
+   "label": "Provenance and PROV-O",
+   "desc": "Recording where each fact came from, who vouched for it and how it was derived, with W3C PROV-O and gate bases such as declared, derived or inherited.",
+   "keywords": [
+    "provenance",
+    "prov",
+    "derived",
+    "declared",
+    "inherited",
+    "source",
+    "steward"
+   ],
+   "topic": "context-governance-lineage-and-provenance",
+   "source": "context-governance-lineage-and-provenance",
+   "source_topic": "context-governance-lineage-and-provenance",
+   "related": []
+  },
+  {
+   "id": "cxgov-writeback",
+   "label": "Governed Write-back",
+   "desc": "Agents propose changes, stewards approve them, and every applied change carries its rollback and lands in the audit trail.",
+   "keywords": [
+    "writeback",
+    "proposal",
+    "approve",
+    "rollback",
+    "steward",
+    "change"
+   ],
+   "topic": "context-governance-lineage-and-provenance",
+   "source": "context-governance-lineage-and-provenance",
+   "source_topic": "context-governance-lineage-and-provenance",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cxgov-air-gapped-deployment-planner",
+   "concept": "cxgov-audit",
+   "label": "Air-gapped Deployment Planner",
+   "desc": "Plans a context service deployment for an air-gapped or on-premises regulated environment.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2195",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2196",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2197",
+     "role": "support"
+    }
+   ],
+   "source": "context-governance-lineage-and-provenance"
+  },
+  {
+   "id": "cxgov-context-audit-trail-designer",
+   "concept": "cxgov-audit",
+   "label": "Context Audit Trail Designer",
+   "desc": "Designs an audit trail that records which context each agent answer used, by graph version.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2195",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2196",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2197",
+     "role": "support"
+    }
+   ],
+   "source": "context-governance-lineage-and-provenance"
+  },
+  {
+   "id": "cxgov-change-impact-analyzer",
+   "concept": "cxgov-lineage",
+   "label": "Change Impact Analyzer",
+   "desc": "Lists every downstream column, metric and agent affected by a change such as moving revenue to a fiscal year.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2197",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2196",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2198",
+     "role": "support"
+    }
+   ],
+   "source": "context-governance-lineage-and-provenance"
+  },
+  {
+   "id": "cxgov-column-lineage-mapper",
+   "concept": "cxgov-lineage",
+   "label": "Column Lineage Mapper",
+   "desc": "Maps column-level lineage from pipeline and query logs and stores it as graph edges.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2197",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2196",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2198",
+     "role": "support"
+    }
+   ],
+   "source": "context-governance-lineage-and-provenance"
+  },
+  {
+   "id": "cxgov-pii-policy-checker",
+   "concept": "cxgov-policy",
+   "label": "PII Policy Checker",
+   "desc": "Checks that every column holding personal data has a policy and flags context packets that would expose it.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2195",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2196",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2199",
+     "role": "support"
+    }
+   ],
+   "source": "context-governance-lineage-and-provenance"
+  },
+  {
+   "id": "cxgov-policy-aware-retrieval-planner",
+   "concept": "cxgov-policy",
+   "label": "Policy-aware Retrieval Planner",
+   "desc": "Plans retrieval that runs as the end user and filters context by row-level security and masking before it reaches the model.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2195",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2196",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2199",
+     "role": "support"
+    }
+   ],
+   "source": "context-governance-lineage-and-provenance"
+  },
+  {
+   "id": "cxgov-provenance-annotator",
+   "concept": "cxgov-provenance",
+   "label": "Provenance Annotator",
+   "desc": "Annotates facts and mappings with source, steward and basis (declared, derived with score, or inherited) using PROV-O terms.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2198",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2196",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2195",
+     "role": "support"
+    }
+   ],
+   "source": "context-governance-lineage-and-provenance"
+  },
+  {
+   "id": "cxgov-provenance-gap-finder",
+   "concept": "cxgov-provenance",
+   "label": "Provenance Gap Finder",
+   "desc": "Finds facts with no source or steward and ranks them by how often agents use them.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2198",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2196",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2195",
+     "role": "support"
+    }
+   ],
+   "source": "context-governance-lineage-and-provenance"
+  },
+  {
+   "id": "cxgov-rollback-verifier",
+   "concept": "cxgov-writeback",
+   "label": "Rollback Verifier",
+   "desc": "Applies a change in a test copy, applies its rollback and checks the graph is identical to before.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2199",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2196",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2195",
+     "role": "support"
+    }
+   ],
+   "source": "context-governance-lineage-and-provenance"
+  },
+  {
+   "id": "cxgov-write-back-proposal-drafter",
+   "concept": "cxgov-writeback",
+   "label": "Write-back Proposal Drafter",
+   "desc": "Drafts a proposed change to a catalog or mapping with its rollback and the steward who must approve it.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2199",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2196",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2195",
+     "role": "support"
+    }
+   ],
+   "source": "context-governance-lineage-and-provenance"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2195",
+   "name": "Policy Enforcement Agent",
+   "legacy_key": "cxgov-policy",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2196",
+   "name": "Governance Checker Agent",
+   "legacy_key": "cxgov-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2197",
+   "name": "Lineage Agent",
+   "legacy_key": "cxgov-lineage",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2198",
+   "name": "Provenance Agent",
+   "legacy_key": "cxgov-provenance",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2199",
+   "name": "Write-back Agent",
+   "legacy_key": "cxgov-writeback",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "a12a9e90-4b84-4dcc-a2c3-146f91e46f25",
+   "name": "JupiterOne",
+   "desc": "Ask questions about your JupiterOne agentic security and it asset graph and manage alerts, rules, and dashboards",
+   "tools": [
+    "execute-j1ql-query",
+    "get-active-alerts",
+    "create-dashboard",
+    "evaluate-rule"
+   ],
+   "state": "registry",
+   "source": "Maxey0 base graph MCP table",
+   "id": "a12a9e90-4b84-4dcc-a2c3-146f91e46f25",
+   "origins": [
+    "context-governance-lineage-and-provenance",
+    "maxey0_base"
+   ]
+  },
+  {
+   "uuid": "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+   "name": "Dremio Cloud",
+   "desc": "Dremio Cloud connector: lakehouse SQL, table schemas, table and view lineage and semantic search over the catalog.",
+   "tools": [
+    "GetFailedJobDetails",
+    "BuildUsageReport",
+    "GetRelevantMetrics",
+    "RunSqlQuery",
+    "GetSchemaOfTable",
+    "GetTableOrViewLineage",
+    "SemanticSearch"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-12-22)",
+   "id": "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+   "origins": [
+    "context-governance-lineage-and-provenance",
+    "context-graphs-and-context-engines",
+    "semantic-layers-and-business-metrics"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Teradata MCP Server",
+   "desc": "Teradata MCP server: connects AI agents to a Teradata database with enterprise security; tool groups for queries, administration, data quality, vector store and feature store, plus semantic layers defined in YAML.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/Teradata/teradata-mcp-server",
+   "id": "local:teradata-mcp-server",
+   "origins": [
+    "context-governance-lineage-and-provenance",
+    "context-graphs-and-context-engines",
+    "entity-resolution-and-identity-graphs",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "industry-ontologies-and-semantic-interoperability",
+    "semantic-layers-and-business-metrics",
+    "vector-databases-and-embedding-stores"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "ed26cc20-7ac4-465b-8e99-1093d76a1730",
+  "a12a9e90-4b84-4dcc-a2c3-146f91e46f25",
+  "local:teradata-mcp-server"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "cxgovlineage": "lineage column openlineage impact upstream downstream",
+  "cxgovprovenance": "provenance prov derived declared inherited source steward",
+  "cxgovpolicy": "policy rowlevel security masking access identity enduser",
+  "cxgovwriteback": "writeback proposal approve rollback steward change",
+  "cxgovaudit": "audit stewardship regulated airgapped onprem compliance trail"
+ },
+ "sources": [
+  "context-governance-lineage-and-provenance"
+ ]
+}

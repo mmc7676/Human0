@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.6.0 - Prefederation — 2026-12-22
+
+- **Three new domains, 22 new topics.** 286 → 308 topics, 1,421 → 1,541 concepts, 3,778 → 4,005 skills (3 runnable), 1,445 → 1,545 agents, 169 → 185 MCP servers, 699 → 782 links.
+  - **Knowledge Graphs and Graph Data** (9 topics): RDF and linked data; SPARQL, Cypher, Gremlin and graph query languages; graph databases and database types; graph types and graph theory; graph algorithms; graph machine learning and embeddings; graph visualization; graph platforms at scale; entity resolution and identity graphs.
+  - **Semantics and Ontology** (7 topics): OWL ontology engineering; SHACL validation; knowledge representation and reasoning; taxonomies, thesauri and lexicons; semantic layers and business metrics; industry ontologies and interoperability; information extraction and text to graph.
+  - **Context Engineering** (6 topics): context graphs and context engines; GraphRAG and hybrid graph retrieval; vector databases and embedding stores; context assembly and progressive disclosure; agent memory and temporal knowledge graphs; context governance, lineage and provenance.
+  - Written to cover Teradata job 220772 (Principal Engineer, Semantic Platforms and Graph Intelligence) and Human0's resume; the requirement map is `docs/KG_SEMANTICS_CONTEXT_MAP.md` and the generator is `tools/kg_semantics_context_packs.py`.
+  - 16 new MCP servers, all real: dbt, Dremio Cloud and WisdomAI from the connector directory; Neo4j (Cypher, data modeling, memory), Teradata, Amazon Neptune, Stardog Cloud, FalkorDB, Memgraph, Graphiti, Qdrant, Chroma, Pinecone and Milvus from their repositories (existence checked with git ls-remote and the README read on 2026-12-22). Rows already in the graph (Snowflake, BigQuery, JupiterOne, Memory reference server) are copied exactly, so the existing rows do not change.
+  - Every pack is filed with `regroup.pack_domains`; every existing topic, concept and skill is unchanged. TF-IDF weights are shared, so derived scores shift: 12 agent-server links are lost and 95 gained; Canva and JupiterOne no longer reach the link threshold with any agent; related links 48 → 46.
+- **Checks (run 2026-12-22, local, TF-IDF only).** 47/47 server tests, tsc clean, two builds byte-identical. The 20 author-written routing tasks in `tools/dense_eval/tasks.json`: top-1 unchanged (flat 12, lens 15), and the 10 negatives route as before. 22 interview-style queries (billion-node graphs, entity resolution, semantic layer, GraphRAG, SPARQL, SHACL, OWL 2 RL, FIBO, context packets and more) each route to a new topic in the top two.
+- The lens fixture was regenerated on the new map: 3 of its 8 tasks route differently ("speed up a data pipeline" gains Graph Ingestion Pipelines at the concept level; "make the login flow faster" ends on Authentication Options instead of Security in Claude Code administration; "detect anomalies in server logs" swaps its first two concepts). The tests that list the domains now list all 17.
+- The dense (bge-m3) index is per graph digest, so it is rebuilt after deploy; routing is TF-IDF only until it is complete.
+
 ## v1.5.0 - Prefederation — 2026-12-01
 
 - **137 new topics, 14 domains.** 149 → 286 topics, 844 → 1,421 concepts, 2,845 → 3,778 skills (3 runnable), 1,064 → 1,445 agents, 116 → 169 MCP servers, 562 → 699 links.

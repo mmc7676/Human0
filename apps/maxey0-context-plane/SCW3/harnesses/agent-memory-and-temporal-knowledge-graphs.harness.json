@@ -1,0 +1,505 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "context-engineering",
+ "topic": {
+  "id": "agent-memory-and-temporal-knowledge-graphs",
+  "label": "Agent Memory and Temporal Knowledge Graphs",
+  "desc": "Agent Memory and Temporal Knowledge Graphs: Episodic and Semantic Memory, Knowledge Graph Memory, Temporal Knowledge Graphs, Bitemporal Modeling and Updating and Forgetting."
+ },
+ "concepts": [
+  {
+   "id": "cxmem-bitemporal",
+   "label": "Bitemporal Modeling",
+   "desc": "Separating when a fact was true in the world from when the system recorded it.",
+   "keywords": [
+    "bitemporal",
+    "valid",
+    "transaction",
+    "time",
+    "recorded",
+    "audit"
+   ],
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "source": "agent-memory-and-temporal-knowledge-graphs",
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs",
+   "related": []
+  },
+  {
+   "id": "cxmem-forgetting",
+   "label": "Updating and Forgetting",
+   "desc": "Merging duplicate memories, resolving contradictions, and deleting facts on request.",
+   "keywords": [
+    "update",
+    "forget",
+    "merge",
+    "contradiction",
+    "delete"
+   ],
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "source": "agent-memory-and-temporal-knowledge-graphs",
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs",
+   "related": []
+  },
+  {
+   "id": "cxmem-kg-memory",
+   "label": "Knowledge Graph Memory",
+   "desc": "Storing what an agent learns as entities, relations and observations in a graph that later sessions can query.",
+   "keywords": [
+    "entities",
+    "relations",
+    "observations",
+    "graph",
+    "memory",
+    "session"
+   ],
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "source": "agent-memory-and-temporal-knowledge-graphs",
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs",
+   "related": []
+  },
+  {
+   "id": "cxmem-temporal-kg",
+   "label": "Temporal Knowledge Graphs",
+   "desc": "Facts with valid-from and valid-to times, invalidation instead of deletion, and as-of queries, as in Graphiti.",
+   "keywords": [
+    "temporal",
+    "validity",
+    "invalidation",
+    "asof",
+    "graphiti",
+    "zep",
+    "time"
+   ],
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "source": "agent-memory-and-temporal-knowledge-graphs",
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs",
+   "related": []
+  },
+  {
+   "id": "cxmem-types",
+   "label": "Episodic and Semantic Memory",
+   "desc": "Episodes of what happened versus distilled facts, and how agents move from one to the other.",
+   "keywords": [
+    "episodic",
+    "semantic",
+    "memory",
+    "episode",
+    "fact",
+    "distill"
+   ],
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "source": "agent-memory-and-temporal-knowledge-graphs",
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cxmem-bitemporal-model-planner",
+   "concept": "cxmem-bitemporal",
+   "label": "Bitemporal Model Planner",
+   "desc": "Plans valid time and transaction time fields so corrections keep the audit history.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2188",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2189",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2190",
+     "role": "support"
+    }
+   ],
+   "source": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "id": "cxmem-forget-request-handler",
+   "concept": "cxmem-forgetting",
+   "label": "Forget Request Handler",
+   "desc": "Removes a fact and anything derived only from it when a person asks to forget it.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2190",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2189",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2188",
+     "role": "support"
+    }
+   ],
+   "source": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "id": "cxmem-memory-contradiction-resolver",
+   "concept": "cxmem-forgetting",
+   "label": "Memory Contradiction Resolver",
+   "desc": "Finds contradictory stored facts and proposes which to keep from recency and source.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2190",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2189",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2188",
+     "role": "support"
+    }
+   ],
+   "source": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "id": "cxmem-graph-memory-schema-designer",
+   "concept": "cxmem-kg-memory",
+   "label": "Graph Memory Schema Designer",
+   "desc": "Designs the entity and relation types an agent's graph memory uses and how observations attach.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2190",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2189",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2188",
+     "role": "support"
+    }
+   ],
+   "source": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "id": "cxmem-memory-recall-tester",
+   "concept": "cxmem-kg-memory",
+   "label": "Memory Recall Tester",
+   "desc": "Tests whether an agent recalls stored facts correctly across sessions and finds stale ones.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2190",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2189",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2188",
+     "role": "support"
+    }
+   ],
+   "source": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "id": "cxmem-as-of-query-writer",
+   "concept": "cxmem-temporal-kg",
+   "label": "As-of Query Writer",
+   "desc": "Writes queries that return what the graph believed at a given time.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2188",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2189",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2190",
+     "role": "support"
+    }
+   ],
+   "source": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "id": "cxmem-temporal-fact-modeler",
+   "concept": "cxmem-temporal-kg",
+   "label": "Temporal Fact Modeler",
+   "desc": "Models facts with validity intervals and invalidates superseded facts instead of deleting them.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2188",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2189",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2190",
+     "role": "support"
+    }
+   ],
+   "source": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "id": "cxmem-memory-type-planner",
+   "concept": "cxmem-types",
+   "label": "Memory Type Planner",
+   "desc": "Plans what an agent keeps as episodes and what it distills into facts, with retention rules.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2190",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2189",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2188",
+     "role": "support"
+    }
+   ],
+   "source": "agent-memory-and-temporal-knowledge-graphs"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2188",
+   "name": "Temporal Graph Memory Agent",
+   "legacy_key": "cxmem-temporal",
+   "mcp": [
+    "local:graphiti-mcp-server",
+    "local:mcp-memgraph",
+    "local:memory-reference-server-",
+    "local:neo4j-memory-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2189",
+   "name": "Memory Checker Agent",
+   "legacy_key": "cxmem-checker",
+   "mcp": [
+    "local:graphiti-mcp-server",
+    "local:mcp-memgraph",
+    "local:memory-reference-server-",
+    "local:neo4j-memory-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2190",
+   "name": "Agent Memory Agent",
+   "legacy_key": "cxmem-memory",
+   "mcp": [
+    "local:graphiti-mcp-server",
+    "local:mcp-memgraph",
+    "local:memory-reference-server-",
+    "local:neo4j-memory-mcp"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Graphiti MCP Server",
+   "desc": "Graphiti MCP server: temporal knowledge graph memory for agents; add episodes, search entity nodes and facts with validity times, and manage the graph on Neo4j or FalkorDB.",
+   "tools": [
+    "add_memory",
+    "search_nodes",
+    "search_memory_facts",
+    "get_episodes",
+    "delete_entity_edge",
+    "delete_episode",
+    "clear_graph",
+    "get_status"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/getzep/graphiti/tree/main/mcp_server",
+   "id": "local:graphiti-mcp-server",
+   "origins": [
+    "agent-memory-and-temporal-knowledge-graphs",
+    "graphrag-and-hybrid-graph-retrieval",
+    "information-extraction-and-text-to-graph"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "mcp-memgraph",
+   "desc": "Memgraph MCP server for database queries and schema tools, part of the Memgraph AI Toolkit with a context graph for agent memory.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/memgraph/ai-toolkit/tree/main/integrations/mcp-memgraph",
+   "id": "local:mcp-memgraph",
+   "origins": [
+    "agent-memory-and-temporal-knowledge-graphs",
+    "graph-databases-and-database-types"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Memory (reference server)",
+   "desc": "Reference MCP server: knowledge graph-based persistent memory system",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/modelcontextprotocol/servers",
+   "id": "local:memory-reference-server-",
+   "origins": [
+    "agent-memory-and-temporal-knowledge-graphs",
+    "context-assembly-and-progressive-disclosure",
+    "knowledge",
+    "rdf-and-linked-data"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Neo4j Memory MCP",
+   "desc": "Neo4j MCP server that keeps knowledge graph memory of entities and relations in Neo4j.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-memory",
+   "id": "local:neo4j-memory-mcp",
+   "origins": [
+    "agent-memory-and-temporal-knowledge-graphs"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:graphiti-mcp-server",
+  "local:memory-reference-server-",
+  "local:neo4j-memory-mcp",
+  "local:mcp-memgraph"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2188",
+   "mcp": "local:graphiti-mcp-server",
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "score": 0.4021,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "agent": "Maxey2188",
+   "mcp": "local:mcp-memgraph",
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "score": 0.2374,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "agent": "Maxey2188",
+   "mcp": "local:memory-reference-server-",
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "score": 0.2796,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "agent": "Maxey2188",
+   "mcp": "local:neo4j-memory-mcp",
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "score": 0.3087,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "agent": "Maxey2189",
+   "mcp": "local:graphiti-mcp-server",
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "score": 0.4021,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2188",
+    "skill": "cxmem-as-of-query-writer"
+   },
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "agent": "Maxey2189",
+   "mcp": "local:mcp-memgraph",
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "score": 0.2374,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2188",
+    "skill": "cxmem-as-of-query-writer"
+   },
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "agent": "Maxey2189",
+   "mcp": "local:memory-reference-server-",
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "score": 0.2796,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2188",
+    "skill": "cxmem-as-of-query-writer"
+   },
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "agent": "Maxey2189",
+   "mcp": "local:neo4j-memory-mcp",
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "score": 0.3087,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2188",
+    "skill": "cxmem-as-of-query-writer"
+   },
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "agent": "Maxey2190",
+   "mcp": "local:graphiti-mcp-server",
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "score": 0.3284,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "agent": "Maxey2190",
+   "mcp": "local:mcp-memgraph",
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "score": 0.2468,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "agent": "Maxey2190",
+   "mcp": "local:memory-reference-server-",
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "score": 0.2752,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs"
+  },
+  {
+   "agent": "Maxey2190",
+   "mcp": "local:neo4j-memory-mcp",
+   "topic": "agent-memory-and-temporal-knowledge-graphs",
+   "score": 0.308,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "agent-memory-and-temporal-knowledge-graphs"
+  }
+ ],
+ "lexicon": {
+  "cxmemtypes": "episodic semantic memory episode fact distill",
+  "cxmemkgmemory": "entities relations observations graph memory session",
+  "cxmemtemporalkg": "temporal validity invalidation asof graphiti zep time",
+  "cxmembitemporal": "bitemporal valid transaction time recorded audit",
+  "cxmemforgetting": "update forget merge contradiction delete"
+ },
+ "sources": [
+  "agent-memory-and-temporal-knowledge-graphs"
+ ]
+}

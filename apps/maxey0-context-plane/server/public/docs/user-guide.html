@@ -91,7 +91,7 @@ dl.qa dt{font-weight:700;margin-top:12px}dl.qa dd{margin:4px 0 0;color:var(--dim
 </table>
 <p>Topics, concepts and skills each have exactly one parent. Agents and MCP servers are shared: one agent can serve skills in several concepts, and one server can be held by several agents.</p>
 <h3 id="the-fourteen-domains">The fourteen domains</h3>
-<p>Domains were written from the concepts up: topics were formed from what their concepts, skills, agents and servers have in common, and domains from what their topics have in common. The Claude domain was added later as 21 topic packs, filed under it with <code>regroup.pack_domains</code>. v1.5.0 added 137 more topic packs the same way: 135 everyday topics found by routing real requests that had no good route (the gap loop), the Human0 Skills Library and Storytelling and Narrative, and two new domains for them.</p>
+<p>Domains were written from the concepts up: topics were formed from what their concepts, skills, agents and servers have in common, and domains from what their topics have in common. The Claude domain was added later as 21 topic packs, filed under it with <code>regroup.pack_domains</code>. v1.5.0 added 137 more topic packs the same way: 135 everyday topics found by routing real requests that had no good route (the gap loop), the Human0 Skills Library and Storytelling and Narrative, and two new domains for them. v1.6.0 added 22 topic packs in three new domains, Knowledge Graphs and Graph Data, Semantics and Ontology, and Context Engineering, written to cover the Teradata Context Engine principal engineer role and Human0's own graph and ontology work.</p>
 <table>
 <thead>
 <tr>
@@ -678,7 +678,7 @@ dl.qa dt{font-weight:700;margin-top:12px}dl.qa dd{margin:4px 0 0;color:var(--dim
 <ul>
 <li><strong>Edge toggles.</strong> The toolbar has one button per link level: Domain→Topic, Topic→Concept, Concept→Skill, Skill→Agent, Agent→MCP, plus Related (dashed lines between related concepts, off by default). A path that stops at skills means the Skill→Agent or Agent→MCP toggle is off.</li>
 <li><strong>Selecting a domain</strong> shows its topics and their concepts. Skills, agents and servers appear when you select a concept or skill, or route a task.</li>
-<li><strong>Domains tab</strong> lists all 14 domains; click one to select it.</li>
+<li><strong>Domains tab</strong> lists all 17 domains; click one to select it.</li>
 <li><strong>Generated topics</strong> get a suggested domain from the nearest existing topic. When you publish a pack, set <code>pack_domains</code> so the server files it under that domain.</li>
 <li><strong>Saved state</strong> now includes router mode (flat/lens), the field view, the domain filter, every edge toggle and the browse filters.</li>
 </ul>

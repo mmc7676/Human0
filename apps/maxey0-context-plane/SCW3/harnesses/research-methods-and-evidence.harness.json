@@ -946,7 +946,6 @@
    "name": "Evidence Appraiser Agent",
    "legacy_key": "rs-appraiser",
    "mcp": [
-    "fa0fb2e1-c3ba-4486-b576-0881432c5a4e",
     "ff091334-0f12-4d0e-a973-c00467dd3818"
    ]
   },
@@ -1006,7 +1005,6 @@
    "name": "Scholarly Writer Agent",
    "legacy_key": "rs-writer",
    "mcp": [
-    "fa0fb2e1-c3ba-4486-b576-0881432c5a4e",
     "ff091334-0f12-4d0e-a973-c00467dd3818"
    ]
   },
@@ -1014,7 +1012,9 @@
    "key": "Maxey961",
    "name": "Evidence Synthesizer Agent",
    "legacy_key": "rs-synthesizer",
-   "mcp": []
+   "mcp": [
+    "fa0fb2e1-c3ba-4486-b576-0881432c5a4e"
+   ]
   },
   {
    "key": "Maxey962",
@@ -1201,7 +1201,7 @@
    "agent": "Maxey950",
    "mcp": "43edc307-1d33-44f5-94a2-6e9c3e64a538",
    "topic": "research-methods-and-evidence",
-   "score": 0.2644,
+   "score": 0.2688,
    "basis": "derived:tfidf-cosine",
    "source_topic": "research"
   },
@@ -1209,7 +1209,7 @@
    "agent": "Maxey950",
    "mcp": "7f750eb6-c3cb-47d7-9269-d35c43fe9925",
    "topic": "research-methods-and-evidence",
-   "score": 0.1562,
+   "score": 0.1565,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey957",
@@ -1221,11 +1221,11 @@
    "agent": "Maxey950",
    "mcp": "fa0fb2e1-c3ba-4486-b576-0881432c5a4e",
    "topic": "research-methods-and-evidence",
-   "score": 0.1489,
+   "score": 0.1192,
    "basis": "inherited:checker-of-primary",
    "via": {
-    "primary": "Maxey957",
-    "skill": "rs-paper-screener"
+    "primary": "Maxey961",
+    "skill": "rs-confidence-grader"
    },
    "source_topic": "research"
   },
@@ -1233,7 +1233,7 @@
    "agent": "Maxey950",
    "mcp": "ff091334-0f12-4d0e-a973-c00467dd3818",
    "topic": "research-methods-and-evidence",
-   "score": 0.1249,
+   "score": 0.1276,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey960",
@@ -1243,21 +1243,9 @@
   },
   {
    "agent": "Maxey952",
-   "mcp": "fa0fb2e1-c3ba-4486-b576-0881432c5a4e",
-   "topic": "research-methods-and-evidence",
-   "score": 0.1204,
-   "basis": "inherited:checker-of-primary",
-   "via": {
-    "primary": "Maxey956",
-    "skill": "rs-preprint-status-checker"
-   },
-   "source_topic": "research"
-  },
-  {
-   "agent": "Maxey952",
    "mcp": "ff091334-0f12-4d0e-a973-c00467dd3818",
    "topic": "research-methods-and-evidence",
-   "score": 0.117,
+   "score": 0.1119,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey956",
@@ -1269,7 +1257,7 @@
    "agent": "Maxey956",
    "mcp": "7f750eb6-c3cb-47d7-9269-d35c43fe9925",
    "topic": "research-methods-and-evidence",
-   "score": 0.1562,
+   "score": 0.1565,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey957",
@@ -1281,15 +1269,19 @@
    "agent": "Maxey956",
    "mcp": "fa0fb2e1-c3ba-4486-b576-0881432c5a4e",
    "topic": "research-methods-and-evidence",
-   "score": 0.1204,
-   "basis": "derived:tfidf-cosine",
+   "score": 0.1515,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey957",
+    "skill": "rs-annotated-bibliography"
+   },
    "source_topic": "research"
   },
   {
    "agent": "Maxey956",
    "mcp": "ff091334-0f12-4d0e-a973-c00467dd3818",
    "topic": "research-methods-and-evidence",
-   "score": 0.117,
+   "score": 0.1119,
    "basis": "derived:tfidf-cosine",
    "source_topic": "research"
   },
@@ -1297,7 +1289,7 @@
    "agent": "Maxey957",
    "mcp": "7f750eb6-c3cb-47d7-9269-d35c43fe9925",
    "topic": "research-methods-and-evidence",
-   "score": 0.1562,
+   "score": 0.1565,
    "basis": "derived:tfidf-cosine",
    "source_topic": "research"
   },
@@ -1305,7 +1297,7 @@
    "agent": "Maxey957",
    "mcp": "fa0fb2e1-c3ba-4486-b576-0881432c5a4e",
    "topic": "research-methods-and-evidence",
-   "score": 0.1489,
+   "score": 0.1515,
    "basis": "derived:tfidf-cosine",
    "source_topic": "research"
   },
@@ -1313,27 +1305,23 @@
    "agent": "Maxey959",
    "mcp": "43edc307-1d33-44f5-94a2-6e9c3e64a538",
    "topic": "research-methods-and-evidence",
-   "score": 0.1719,
+   "score": 0.1754,
    "basis": "derived:tfidf-cosine",
-   "source_topic": "research"
-  },
-  {
-   "agent": "Maxey960",
-   "mcp": "fa0fb2e1-c3ba-4486-b576-0881432c5a4e",
-   "topic": "research-methods-and-evidence",
-   "score": 0.1204,
-   "basis": "inherited:checker-of-primary",
-   "via": {
-    "primary": "Maxey956",
-    "skill": "rs-citation-formatter"
-   },
    "source_topic": "research"
   },
   {
    "agent": "Maxey960",
    "mcp": "ff091334-0f12-4d0e-a973-c00467dd3818",
    "topic": "research-methods-and-evidence",
-   "score": 0.1249,
+   "score": 0.1276,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "research"
+  },
+  {
+   "agent": "Maxey961",
+   "mcp": "fa0fb2e1-c3ba-4486-b576-0881432c5a4e",
+   "topic": "research-methods-and-evidence",
+   "score": 0.1192,
    "basis": "derived:tfidf-cosine",
    "source_topic": "research"
   }

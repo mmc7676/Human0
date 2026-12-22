@@ -1,0 +1,348 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "shacl-and-graph-data-validation",
+ "topic": {
+  "id": "shacl-and-graph-data-validation",
+  "label": "SHACL and Graph Data Validation",
+  "desc": "Checking graph data against rules: SHACL node and property shapes, SHACL-SPARQL constraints, ShEx, closed-world validation versus open-world OWL inference, validation reports and running validation in CI."
+ },
+ "concepts": [
+  [
+   "smshc-shapes",
+   "Node and Property Shapes",
+   "shacl-and-graph-data-validation",
+   "sh:NodeShape and sh:PropertyShape with targets, sh:minCount, sh:maxCount, sh:datatype, sh:class and sh:pattern.",
+   [
+    "shacl",
+    "nodeshape",
+    "propertyshape",
+    "target",
+    "mincount",
+    "maxcount",
+    "datatype",
+    "pattern"
+   ]
+  ],
+  [
+   "smshc-sparql-constraints",
+   "SHACL-SPARQL Constraints",
+   "shacl-and-graph-data-validation",
+   "Rules too rich for core SHACL written as SPARQL constraints, such as a level cannot pass on more task than it received.",
+   [
+    "sparql",
+    "constraint",
+    "shacl",
+    "rule",
+    "select",
+    "violation"
+   ]
+  ],
+  [
+   "smshc-open-closed",
+   "Open World and Closed World",
+   "shacl-and-graph-data-validation",
+   "Why OWL concludes unknown where SHACL reports a violation, and stating one rule in both for inference and validation.",
+   [
+    "open",
+    "closed",
+    "world",
+    "assumption",
+    "owl",
+    "shacl",
+    "inference",
+    "validation",
+    "missing"
+   ]
+  ],
+  [
+   "smshc-reports",
+   "Validation Reports and Repair",
+   "shacl-and-graph-data-validation",
+   "Reading SHACL validation reports, grouping violations by shape and focus node, and planning repairs.",
+   [
+    "report",
+    "violation",
+    "focus",
+    "node",
+    "severity",
+    "repair",
+    "message"
+   ]
+  ],
+  [
+   "smshc-ci",
+   "Validation in Builds and CI",
+   "shacl-and-graph-data-validation",
+   "Running pySHACL or a triplestore validator on every build and failing the build on violations.",
+   [
+    "pyshacl",
+    "ci",
+    "build",
+    "pipeline",
+    "fail",
+    "gate",
+    "automation"
+   ]
+  ],
+  [
+   "smshc-shex",
+   "ShEx and Other Schema Languages",
+   "shacl-and-graph-data-validation",
+   "Shape Expressions (ShEx), JSON Schema for JSON-LD and property graph schema constraints, compared with SHACL.",
+   [
+    "shex",
+    "shape",
+    "expressions",
+    "jsonschema",
+    "constraint",
+    "schema",
+    "language"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "smshc-shacl-shape-writer",
+   "smshc-shapes",
+   "SHACL Shape Writer",
+   "Writes SHACL node and property shapes for a class's required properties, cardinality and datatypes.",
+   "procedural",
+   [
+    [
+     "smshc-shapes",
+     "primary"
+    ],
+    [
+     "smshc-checker",
+     "checker"
+    ],
+    [
+     "smshc-sparql",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smshc-shape-coverage-checker",
+   "smshc-shapes",
+   "Shape Coverage Checker",
+   "Checks that every class in an ontology has a shape and lists properties no shape constrains.",
+   "procedural",
+   [
+    [
+     "smshc-shapes",
+     "primary"
+    ],
+    [
+     "smshc-checker",
+     "checker"
+    ],
+    [
+     "smshc-sparql",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smshc-sparql-constraint-writer",
+   "smshc-sparql-constraints",
+   "SPARQL Constraint Writer",
+   "Writes a SHACL-SPARQL constraint for a business rule and a test graph that should fail it.",
+   "procedural",
+   [
+    [
+     "smshc-sparql",
+     "primary"
+    ],
+    [
+     "smshc-checker",
+     "checker"
+    ],
+    [
+     "smshc-shapes",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smshc-open-versus-closed-world-explainer",
+   "smshc-open-closed",
+   "Open versus Closed World Explainer",
+   "Explains for a given rule what an OWL reasoner concludes and what a SHACL validator reports when data is missing.",
+   "semantic",
+   [
+    [
+     "smshc-shapes",
+     "primary"
+    ],
+    [
+     "smshc-checker",
+     "checker"
+    ],
+    [
+     "smshc-runner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smshc-dual-rule-planner",
+   "smshc-open-closed",
+   "Dual Rule Planner",
+   "Plans which rules belong in OWL axioms, which in SHACL shapes and which in both.",
+   "procedural",
+   [
+    [
+     "smshc-shapes",
+     "primary"
+    ],
+    [
+     "smshc-checker",
+     "checker"
+    ],
+    [
+     "smshc-runner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smshc-validation-report-reader",
+   "smshc-reports",
+   "Validation Report Reader",
+   "Groups a SHACL validation report by shape and severity and names the source records behind each violation.",
+   "semantic",
+   [
+    [
+     "smshc-runner",
+     "primary"
+    ],
+    [
+     "smshc-checker",
+     "checker"
+    ],
+    [
+     "smshc-shapes",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smshc-negative-test-builder",
+   "smshc-reports",
+   "Negative Test Builder",
+   "Builds invalid example graphs, such as a skill with two primary agents, and checks that validation rejects each one.",
+   "procedural",
+   [
+    [
+     "smshc-runner",
+     "primary"
+    ],
+    [
+     "smshc-checker",
+     "checker"
+    ],
+    [
+     "smshc-shapes",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smshc-validation-gate-builder",
+   "smshc-ci",
+   "Validation Gate Builder",
+   "Adds a pySHACL validation step to a build that fails on any violation and prints a short report.",
+   "semantic",
+   [
+    [
+     "smshc-runner",
+     "primary"
+    ],
+    [
+     "smshc-checker",
+     "checker"
+    ],
+    [
+     "smshc-shapes",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smshc-schema-language-comparer",
+   "smshc-shex",
+   "Schema Language Comparer",
+   "Compares SHACL, ShEx and property graph constraints for a validation need and recommends one.",
+   "semantic",
+   [
+    [
+     "smshc-shapes",
+     "primary"
+    ],
+    [
+     "smshc-checker",
+     "checker"
+    ],
+    [
+     "smshc-sparql",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "smshc-shapes": "Shape Writer Agent",
+  "smshc-sparql": "Constraint Query Agent",
+  "smshc-runner": "Validation Runner Agent",
+  "smshc-checker": "Validation Checker Agent"
+ },
+ "mcp": [
+  [
+   "Neo4j Data Modeling MCP",
+   null,
+   "Neo4j MCP server for graph data modeling: validate nodes, relationships and whole models, export to OWL Turtle, Arrows JSON or Mermaid, and generate constraint and ingest Cypher.",
+   [
+    "validate_node",
+    "validate_relationship",
+    "validate_data_model",
+    "export_to_owl_turtle",
+    "load_from_owl_turtle",
+    "export_to_arrows_json",
+    "get_mermaid_config_str",
+    "get_constraints_cypher_queries"
+   ],
+   "web-listed",
+   "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-data-modeling"
+  ]
+ ],
+ "lexicon": {
+  "smshcshapes": "shacl nodeshape propertyshape target mincount maxcount datatype pattern",
+  "smshcsparqlconstraints": "sparql constraint shacl rule select violation",
+  "smshcopenclosed": "open closed world assumption owl shacl inference validation missing",
+  "smshcreports": "report violation focus node severity repair message",
+  "smshcci": "pyshacl ci build pipeline fail gate automation",
+  "smshcshex": "shex shape expressions jsonschema constraint schema language"
+ },
+ "provenance": {
+  "generated_by": "Claude (claude-opus-5-5), teradata-interview channel thread, 2026-12-22; Human0 asked for coverage of Teradata job 220772 and his resume",
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "proposed_domain": "semantics-and-ontology",
+  "covers": [
+   "SHACL (resume)",
+   "pySHACL (resume)",
+   "maxey0-context-plane.shapes.ttl (repo)"
+  ],
+  "mcp_checked_at": "2026-12-22",
+  "mcp_notes": {
+   "Neo4j Data Modeling MCP": "repository exists (git ls-remote https://github.com/neo4j-contrib/mcp-neo4j, 2026-12-22); README read 2026-12-22"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes a query, write or deployment."
+ }
+}

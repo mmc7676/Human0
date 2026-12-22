@@ -1,0 +1,539 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "context-engineering",
+ "topic": {
+  "id": "graphrag-and-hybrid-graph-retrieval",
+  "label": "GraphRAG and Hybrid Graph Retrieval",
+  "desc": "GraphRAG and Hybrid Graph Retrieval: GraphRAG, Subgraph Retrieval for Generation, Text to Cypher and Text to SPARQL, Hybrid Graph, Vector and Full-text Retrieval and Grounded Answer Evaluation."
+ },
+ "concepts": [
+  {
+   "id": "cxrag-evaluation",
+   "label": "Grounded Answer Evaluation",
+   "desc": "Measuring retrieval recall at k and MRR, answer faithfulness to retrieved context, and cost per solved task, with and without the graph.",
+   "keywords": [
+    "evaluation",
+    "recall",
+    "mrr",
+    "faithfulness",
+    "grounded",
+    "cost",
+    "task"
+   ],
+   "topic": "graphrag-and-hybrid-graph-retrieval",
+   "source": "graphrag-and-hybrid-graph-retrieval",
+   "source_topic": "graphrag-and-hybrid-graph-retrieval",
+   "related": []
+  },
+  {
+   "id": "cxrag-graphrag",
+   "label": "GraphRAG",
+   "desc": "Building a graph from documents, summarizing communities, and answering with local entity search or global community search.",
+   "keywords": [
+    "graphrag",
+    "community",
+    "summary",
+    "local",
+    "global",
+    "search",
+    "document"
+   ],
+   "topic": "graphrag-and-hybrid-graph-retrieval",
+   "source": "graphrag-and-hybrid-graph-retrieval",
+   "source_topic": "graphrag-and-hybrid-graph-retrieval",
+   "related": []
+  },
+  {
+   "id": "cxrag-hybrid",
+   "label": "Hybrid Graph, Vector and Full-text Retrieval",
+   "desc": "Running graph traversal, vector similarity and keyword search together and fusing scores with weights or reciprocal rank fusion.",
+   "keywords": [
+    "hybrid",
+    "fusion",
+    "vector",
+    "keyword",
+    "fulltext",
+    "traversal",
+    "reciprocal",
+    "rank"
+   ],
+   "topic": "graphrag-and-hybrid-graph-retrieval",
+   "source": "graphrag-and-hybrid-graph-retrieval",
+   "source_topic": "graphrag-and-hybrid-graph-retrieval",
+   "related": [
+    "irsr-hybrid"
+   ]
+  },
+  {
+   "id": "cxrag-subgraph",
+   "label": "Subgraph Retrieval for Generation",
+   "desc": "Retrieving the relevant subgraph around matched entities, pruning it and serializing it into model context.",
+   "keywords": [
+    "subgraph",
+    "retrieval",
+    "prune",
+    "serialize",
+    "neighborhood",
+    "generation"
+   ],
+   "topic": "graphrag-and-hybrid-graph-retrieval",
+   "source": "graphrag-and-hybrid-graph-retrieval",
+   "source_topic": "graphrag-and-hybrid-graph-retrieval",
+   "related": []
+  },
+  {
+   "id": "cxrag-text2query",
+   "label": "Text to Cypher and Text to SPARQL",
+   "desc": "Generating graph queries from questions with the schema in context, few-shot examples and validation before running.",
+   "keywords": [
+    "text2cypher",
+    "text2sparql",
+    "generation",
+    "schema",
+    "fewshot",
+    "validation"
+   ],
+   "topic": "graphrag-and-hybrid-graph-retrieval",
+   "source": "graphrag-and-hybrid-graph-retrieval",
+   "source_topic": "graphrag-and-hybrid-graph-retrieval",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cxrag-faithfulness-checker",
+   "concept": "cxrag-evaluation",
+   "label": "Faithfulness Checker",
+   "desc": "Checks that each claim in an answer is supported by the retrieved context and flags unsupported ones.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2237",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2238",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2239",
+     "role": "support"
+    }
+   ],
+   "source": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "id": "cxrag-graphrag-evaluator",
+   "concept": "cxrag-evaluation",
+   "label": "GraphRAG Evaluator",
+   "desc": "Compares answers with and without graph context on a labeled set for recall, faithfulness and cost per solved task.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2237",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2238",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2239",
+     "role": "support"
+    }
+   ],
+   "source": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "id": "cxrag-graphrag-index-builder",
+   "concept": "cxrag-graphrag",
+   "label": "GraphRAG Index Builder",
+   "desc": "Builds a GraphRAG index: extracts entities and relations, detects communities and writes community summaries.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2239",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2238",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2240",
+     "role": "support"
+    }
+   ],
+   "source": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "id": "cxrag-local-versus-global-search-router",
+   "concept": "cxrag-graphrag",
+   "label": "Local versus Global Search Router",
+   "desc": "Decides whether a question needs local entity search or global community search in a GraphRAG index.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2239",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2238",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2240",
+     "role": "support"
+    }
+   ],
+   "source": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "id": "cxrag-hybrid-retriever-designer",
+   "concept": "cxrag-hybrid",
+   "label": "Hybrid Retriever Designer",
+   "desc": "Designs retrieval that runs graph, vector and keyword search and fuses them by tuned weights or reciprocal rank fusion.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2241",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2238",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2237",
+     "role": "support"
+    }
+   ],
+   "source": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "id": "cxrag-lens-routing-explainer",
+   "concept": "cxrag-hybrid",
+   "label": "Lens Routing Explainer",
+   "desc": "Explains level-by-level routing that narrows domain, topic, concept and skill with TF-IDF and dense signals.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2241",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2238",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2237",
+     "role": "support"
+    }
+   ],
+   "source": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "id": "cxrag-graph-context-serializer",
+   "concept": "cxrag-subgraph",
+   "label": "Graph Context Serializer",
+   "desc": "Chooses how to serialize a subgraph for a model (triples, adjacency text or JSON) and measures answer quality for each.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2239",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2238",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2240",
+     "role": "support"
+    }
+   ],
+   "source": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "id": "cxrag-subgraph-retriever",
+   "concept": "cxrag-subgraph",
+   "label": "Subgraph Retriever",
+   "desc": "Retrieves and prunes the subgraph around matched entities to a size budget and serializes it as triples or text.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2239",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2238",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2240",
+     "role": "support"
+    }
+   ],
+   "source": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "id": "cxrag-text-to-cypher-generator",
+   "concept": "cxrag-text2query",
+   "label": "Text to Cypher Generator",
+   "desc": "Generates a Cypher query from a question using the graph schema and validates it read-only before running.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2240",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2238",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2241",
+     "role": "support"
+    }
+   ],
+   "source": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "id": "cxrag-text-to-sparql-generator",
+   "concept": "cxrag-text2query",
+   "label": "Text to SPARQL Generator",
+   "desc": "Generates a SPARQL query from a question with the ontology's prefixes and checks it parses and returns rows.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2240",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2238",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2241",
+     "role": "support"
+    }
+   ],
+   "source": "graphrag-and-hybrid-graph-retrieval"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2237",
+   "name": "Grounded Answer Evaluator Agent",
+   "legacy_key": "cxrag-evaluator",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2238",
+   "name": "Retrieval Checker Agent",
+   "legacy_key": "cxrag-checker",
+   "mcp": [
+    "local:graphiti-mcp-server",
+    "local:milvus-mcp-server",
+    "local:neo4j-cypher-mcp",
+    "local:stardog-cloud-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2239",
+   "name": "GraphRAG Agent",
+   "legacy_key": "cxrag-graphrag",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2240",
+   "name": "Text to Graph Query Agent",
+   "legacy_key": "cxrag-text2query",
+   "mcp": [
+    "local:graphiti-mcp-server",
+    "local:neo4j-cypher-mcp",
+    "local:stardog-cloud-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2241",
+   "name": "Hybrid Retrieval Agent",
+   "legacy_key": "cxrag-hybrid",
+   "mcp": [
+    "local:milvus-mcp-server"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Graphiti MCP Server",
+   "desc": "Graphiti MCP server: temporal knowledge graph memory for agents; add episodes, search entity nodes and facts with validity times, and manage the graph on Neo4j or FalkorDB.",
+   "tools": [
+    "add_memory",
+    "search_nodes",
+    "search_memory_facts",
+    "get_episodes",
+    "delete_entity_edge",
+    "delete_episode",
+    "clear_graph",
+    "get_status"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/getzep/graphiti/tree/main/mcp_server",
+   "id": "local:graphiti-mcp-server",
+   "origins": [
+    "agent-memory-and-temporal-knowledge-graphs",
+    "graphrag-and-hybrid-graph-retrieval",
+    "information-extraction-and-text-to-graph"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Milvus MCP Server",
+   "desc": "Milvus MCP server: create and load collections, insert data, and run vector, full text, hybrid and filtered queries against Milvus.",
+   "tools": [
+    "milvus_list_collections",
+    "milvus_create_collection",
+    "milvus_insert_data",
+    "milvus_vector_search",
+    "milvus_text_search",
+    "milvus_hybrid_search",
+    "milvus_query"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/zilliztech/mcp-server-milvus",
+   "id": "local:milvus-mcp-server",
+   "origins": [
+    "graphrag-and-hybrid-graph-retrieval",
+    "vector-databases-and-embedding-stores"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Neo4j Cypher MCP",
+   "desc": "Neo4j MCP server for Cypher: read the graph schema, run read Cypher queries and run write Cypher queries against a Neo4j database.",
+   "tools": [
+    "get_neo4j_schema",
+    "read_neo4j_cypher",
+    "write_neo4j_cypher"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher",
+   "id": "local:neo4j-cypher-mcp",
+   "origins": [
+    "entity-resolution-and-identity-graphs",
+    "graph-algorithms-and-network-analytics",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "graphrag-and-hybrid-graph-retrieval",
+    "information-extraction-and-text-to-graph",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Stardog Cloud MCP",
+   "desc": "Stardog Cloud MCP server: natural language questions over a Stardog knowledge graph through Voicebox, with generated SPARQL, reasoning chain and provenance.",
+   "tools": [
+    "voicebox_settings",
+    "voicebox_ask",
+    "voicebox_generate_query"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/stardog-union/stardog-cloud-mcp",
+   "id": "local:stardog-cloud-mcp",
+   "origins": [
+    "graphrag-and-hybrid-graph-retrieval",
+    "industry-ontologies-and-semantic-interoperability",
+    "knowledge-representation-and-reasoning",
+    "owl-ontology-engineering",
+    "rdf-and-linked-data",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:neo4j-cypher-mcp",
+  "local:stardog-cloud-mcp",
+  "local:graphiti-mcp-server",
+  "local:milvus-mcp-server"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2238",
+   "mcp": "local:graphiti-mcp-server",
+   "topic": "graphrag-and-hybrid-graph-retrieval",
+   "score": 0.1393,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "agent": "Maxey2238",
+   "mcp": "local:milvus-mcp-server",
+   "topic": "graphrag-and-hybrid-graph-retrieval",
+   "score": 0.1538,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "agent": "Maxey2238",
+   "mcp": "local:neo4j-cypher-mcp",
+   "topic": "graphrag-and-hybrid-graph-retrieval",
+   "score": 0.3793,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "agent": "Maxey2238",
+   "mcp": "local:stardog-cloud-mcp",
+   "topic": "graphrag-and-hybrid-graph-retrieval",
+   "score": 0.1886,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "agent": "Maxey2240",
+   "mcp": "local:graphiti-mcp-server",
+   "topic": "graphrag-and-hybrid-graph-retrieval",
+   "score": 0.1753,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "agent": "Maxey2240",
+   "mcp": "local:neo4j-cypher-mcp",
+   "topic": "graphrag-and-hybrid-graph-retrieval",
+   "score": 0.3775,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "agent": "Maxey2240",
+   "mcp": "local:stardog-cloud-mcp",
+   "topic": "graphrag-and-hybrid-graph-retrieval",
+   "score": 0.2247,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graphrag-and-hybrid-graph-retrieval"
+  },
+  {
+   "agent": "Maxey2241",
+   "mcp": "local:milvus-mcp-server",
+   "topic": "graphrag-and-hybrid-graph-retrieval",
+   "score": 0.1908,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graphrag-and-hybrid-graph-retrieval"
+  }
+ ],
+ "lexicon": {
+  "cxraggraphrag": "graphrag community summary local global search document",
+  "cxragsubgraph": "subgraph retrieval prune serialize neighborhood generation",
+  "cxragtext2query": "text2cypher text2sparql generation schema fewshot validation",
+  "cxraghybrid": "hybrid fusion vector keyword fulltext traversal reciprocal rank",
+  "cxragevaluation": "evaluation recall mrr faithfulness grounded cost task"
+ },
+ "sources": [
+  "graphrag-and-hybrid-graph-retrieval"
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "graphrag-and-hybrid-graph-retrieval",
+ "topic": {
+  "id": "graphrag-and-hybrid-graph-retrieval",
+  "label": "GraphRAG and Hybrid Graph Retrieval",
+  "desc": "Retrieval that uses graphs: GraphRAG with community summaries and local and global search, knowledge-graph-augmented generation, subgraph retrieval, text-to-Cypher and text-to-SPARQL, hybrid retrieval that fuses graph, vector and full-text search, and evaluating grounded answers."
+ },
+ "concepts": [
+  [
+   "cxrag-graphrag",
+   "GraphRAG",
+   "graphrag-and-hybrid-graph-retrieval",
+   "Building a graph from documents, summarizing communities, and answering with local entity search or global community search.",
+   [
+    "graphrag",
+    "community",
+    "summary",
+    "local",
+    "global",
+    "search",
+    "document"
+   ]
+  ],
+  [
+   "cxrag-subgraph",
+   "Subgraph Retrieval for Generation",
+   "graphrag-and-hybrid-graph-retrieval",
+   "Retrieving the relevant subgraph around matched entities, pruning it and serializing it into model context.",
+   [
+    "subgraph",
+    "retrieval",
+    "prune",
+    "serialize",
+    "neighborhood",
+    "generation"
+   ]
+  ],
+  [
+   "cxrag-text2query",
+   "Text to Cypher and Text to SPARQL",
+   "graphrag-and-hybrid-graph-retrieval",
+   "Generating graph queries from questions with the schema in context, few-shot examples and validation before running.",
+   [
+    "text2cypher",
+    "text2sparql",
+    "generation",
+    "schema",
+    "fewshot",
+    "validation"
+   ]
+  ],
+  [
+   "cxrag-hybrid",
+   "Hybrid Graph, Vector and Full-text Retrieval",
+   "graphrag-and-hybrid-graph-retrieval",
+   "Running graph traversal, vector similarity and keyword search together and fusing scores with weights or reciprocal rank fusion.",
+   [
+    "hybrid",
+    "fusion",
+    "vector",
+    "keyword",
+    "fulltext",
+    "traversal",
+    "reciprocal",
+    "rank"
+   ]
+  ],
+  [
+   "cxrag-evaluation",
+   "Grounded Answer Evaluation",
+   "graphrag-and-hybrid-graph-retrieval",
+   "Measuring retrieval recall at k and MRR, answer faithfulness to retrieved context, and cost per solved task, with and without the graph.",
+   [
+    "evaluation",
+    "recall",
+    "mrr",
+    "faithfulness",
+    "grounded",
+    "cost",
+    "task"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "cxrag-graphrag-index-builder",
+   "cxrag-graphrag",
+   "GraphRAG Index Builder",
+   "Builds a GraphRAG index: extracts entities and relations, detects communities and writes community summaries.",
+   "procedural",
+   [
+    [
+     "cxrag-graphrag",
+     "primary"
+    ],
+    [
+     "cxrag-checker",
+     "checker"
+    ],
+    [
+     "cxrag-text2query",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxrag-local-versus-global-search-router",
+   "cxrag-graphrag",
+   "Local versus Global Search Router",
+   "Decides whether a question needs local entity search or global community search in a GraphRAG index.",
+   "semantic",
+   [
+    [
+     "cxrag-graphrag",
+     "primary"
+    ],
+    [
+     "cxrag-checker",
+     "checker"
+    ],
+    [
+     "cxrag-text2query",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxrag-subgraph-retriever",
+   "cxrag-subgraph",
+   "Subgraph Retriever",
+   "Retrieves and prunes the subgraph around matched entities to a size budget and serializes it as triples or text.",
+   "semantic",
+   [
+    [
+     "cxrag-graphrag",
+     "primary"
+    ],
+    [
+     "cxrag-checker",
+     "checker"
+    ],
+    [
+     "cxrag-text2query",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxrag-graph-context-serializer",
+   "cxrag-subgraph",
+   "Graph Context Serializer",
+   "Chooses how to serialize a subgraph for a model (triples, adjacency text or JSON) and measures answer quality for each.",
+   "semantic",
+   [
+    [
+     "cxrag-graphrag",
+     "primary"
+    ],
+    [
+     "cxrag-checker",
+     "checker"
+    ],
+    [
+     "cxrag-text2query",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxrag-text-to-cypher-generator",
+   "cxrag-text2query",
+   "Text to Cypher Generator",
+   "Generates a Cypher query from a question using the graph schema and validates it read-only before running.",
+   "procedural",
+   [
+    [
+     "cxrag-text2query",
+     "primary"
+    ],
+    [
+     "cxrag-checker",
+     "checker"
+    ],
+    [
+     "cxrag-hybrid",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxrag-text-to-sparql-generator",
+   "cxrag-text2query",
+   "Text to SPARQL Generator",
+   "Generates a SPARQL query from a question with the ontology's prefixes and checks it parses and returns rows.",
+   "procedural",
+   [
+    [
+     "cxrag-text2query",
+     "primary"
+    ],
+    [
+     "cxrag-checker",
+     "checker"
+    ],
+    [
+     "cxrag-hybrid",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxrag-hybrid-retriever-designer",
+   "cxrag-hybrid",
+   "Hybrid Retriever Designer",
+   "Designs retrieval that runs graph, vector and keyword search and fuses them by tuned weights or reciprocal rank fusion.",
+   "procedural",
+   [
+    [
+     "cxrag-hybrid",
+     "primary"
+    ],
+    [
+     "cxrag-checker",
+     "checker"
+    ],
+    [
+     "cxrag-evaluator",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxrag-lens-routing-explainer",
+   "cxrag-hybrid",
+   "Lens Routing Explainer",
+   "Explains level-by-level routing that narrows domain, topic, concept and skill with TF-IDF and dense signals.",
+   "semantic",
+   [
+    [
+     "cxrag-hybrid",
+     "primary"
+    ],
+    [
+     "cxrag-checker",
+     "checker"
+    ],
+    [
+     "cxrag-evaluator",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxrag-graphrag-evaluator",
+   "cxrag-evaluation",
+   "GraphRAG Evaluator",
+   "Compares answers with and without graph context on a labeled set for recall, faithfulness and cost per solved task.",
+   "semantic",
+   [
+    [
+     "cxrag-evaluator",
+     "primary"
+    ],
+    [
+     "cxrag-checker",
+     "checker"
+    ],
+    [
+     "cxrag-graphrag",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "cxrag-faithfulness-checker",
+   "cxrag-evaluation",
+   "Faithfulness Checker",
+   "Checks that each claim in an answer is supported by the retrieved context and flags unsupported ones.",
+   "procedural",
+   [
+    [
+     "cxrag-evaluator",
+     "primary"
+    ],
+    [
+     "cxrag-checker",
+     "checker"
+    ],
+    [
+     "cxrag-graphrag",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "cxrag-graphrag": "GraphRAG Agent",
+  "cxrag-text2query": "Text to Graph Query Agent",
+  "cxrag-hybrid": "Hybrid Retrieval Agent",
+  "cxrag-evaluator": "Grounded Answer Evaluator Agent",
+  "cxrag-checker": "Retrieval Checker Agent"
+ },
+ "mcp": [
+  [
+   "Neo4j Cypher MCP",
+   null,
+   "Neo4j MCP server for Cypher: read the graph schema, run read Cypher queries and run write Cypher queries against a Neo4j database.",
+   [
+    "get_neo4j_schema",
+    "read_neo4j_cypher",
+    "write_neo4j_cypher"
+   ],
+   "web-listed",
+   "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher"
+  ],
+  [
+   "Stardog Cloud MCP",
+   null,
+   "Stardog Cloud MCP server: natural language questions over a Stardog knowledge graph through Voicebox, with generated SPARQL, reasoning chain and provenance.",
+   [
+    "voicebox_settings",
+    "voicebox_ask",
+    "voicebox_generate_query"
+   ],
+   "web-listed",
+   "https://github.com/stardog-union/stardog-cloud-mcp"
+  ],
+  [
+   "Graphiti MCP Server",
+   null,
+   "Graphiti MCP server: temporal knowledge graph memory for agents; add episodes, search entity nodes and facts with validity times, and manage the graph on Neo4j or FalkorDB.",
+   [
+    "add_memory",
+    "search_nodes",
+    "search_memory_facts",
+    "get_episodes",
+    "delete_entity_edge",
+    "delete_episode",
+    "clear_graph",
+    "get_status"
+   ],
+   "web-listed",
+   "https://github.com/getzep/graphiti/tree/main/mcp_server"
+  ],
+  [
+   "Milvus MCP Server",
+   null,
+   "Milvus MCP server: create and load collections, insert data, and run vector, full text, hybrid and filtered queries against Milvus.",
+   [
+    "milvus_list_collections",
+    "milvus_create_collection",
+    "milvus_insert_data",
+    "milvus_vector_search",
+    "milvus_text_search",
+    "milvus_hybrid_search",
+    "milvus_query"
+   ],
+   "web-listed",
+   "https://github.com/zilliztech/mcp-server-milvus"
+  ]
+ ],
+ "lexicon": {
+  "cxraggraphrag": "graphrag community summary local global search document",
+  "cxragsubgraph": "subgraph retrieval prune serialize neighborhood generation",
+  "cxragtext2query": "text2cypher text2sparql generation schema fewshot validation",
+  "cxraghybrid": "hybrid fusion vector keyword fulltext traversal reciprocal rank",
+  "cxragevaluation": "evaluation recall mrr faithfulness grounded cost task"
+ },
+ "provenance": {
+  "generated_by": "Claude (claude-opus-5-5), teradata-interview channel thread, 2026-12-22; Human0 asked for coverage of Teradata job 220772 and his resume",
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "proposed_domain": "context-engineering",
+  "covers": [
+   "GraphRAG, hybrid retrieval (posting)",
+   "GraphRAG, hybrid TF-IDF + dense bge-m3 retrieval, task routing (resume)",
+   "93.3% to 98.7% skill recovery (resume)"
+  ],
+  "mcp_checked_at": "2026-12-22",
+  "mcp_notes": {
+   "Neo4j Cypher MCP": "repository exists (git ls-remote https://github.com/neo4j-contrib/mcp-neo4j, 2026-12-22); README read 2026-12-22; write tool mutates the database: context only here",
+   "Stardog Cloud MCP": "repository exists (git ls-remote https://github.com/stardog-union/stardog-cloud-mcp, 2026-12-22); README read 2026-12-22",
+   "Graphiti MCP Server": "repository exists (git ls-remote https://github.com/getzep/graphiti, 2026-12-22); README read 2026-12-22",
+   "Milvus MCP Server": "repository exists (git ls-remote https://github.com/zilliztech/mcp-server-milvus, 2026-12-22); README read 2026-12-22"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes a query, write or deployment."
+ }
+}

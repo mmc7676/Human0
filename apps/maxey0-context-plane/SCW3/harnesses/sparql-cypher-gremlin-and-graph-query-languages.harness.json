@@ -1,0 +1,651 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "knowledge-graphs",
+ "topic": {
+  "id": "sparql-cypher-gremlin-and-graph-query-languages",
+  "label": "SPARQL, Cypher, Gremlin and Graph Query Languages",
+  "desc": "SPARQL, Cypher, Gremlin and Graph Query Languages: SPARQL Querying, SPARQL Update and Graph Store Protocol, Cypher and openCypher, Gremlin Traversals, GQL and GraphQL over Graphs and Graph Query Performance."
+ },
+ "concepts": [
+  {
+   "id": "kgqry-cypher",
+   "label": "Cypher and openCypher",
+   "desc": "Cypher pattern matching over labeled property graphs: MATCH, OPTIONAL MATCH, WHERE, MERGE, path patterns, aggregation and APOC procedures in Neo4j.",
+   "keywords": [
+    "cypher",
+    "opencypher",
+    "match",
+    "merge",
+    "where",
+    "path",
+    "apoc",
+    "neo4j",
+    "pattern"
+   ],
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "source": "sparql-cypher-gremlin-and-graph-query-languages",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "related": []
+  },
+  {
+   "id": "kgqry-gql-graphql",
+   "label": "GQL and GraphQL over Graphs",
+   "desc": "The ISO GQL graph query standard and GraphQL APIs that expose graph data to applications with typed schemas and resolvers.",
+   "keywords": [
+    "gql",
+    "graphql",
+    "schema",
+    "resolver",
+    "api",
+    "standard",
+    "iso",
+    "typed"
+   ],
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "source": "sparql-cypher-gremlin-and-graph-query-languages",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "related": []
+  },
+  {
+   "id": "kgqry-gremlin",
+   "label": "Gremlin Traversals",
+   "desc": "Imperative graph traversals in Apache TinkerPop Gremlin, used by JanusGraph, Amazon Neptune and others.",
+   "keywords": [
+    "gremlin",
+    "tinkerpop",
+    "traversal",
+    "janusgraph",
+    "neptune",
+    "step",
+    "vertex"
+   ],
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "source": "sparql-cypher-gremlin-and-graph-query-languages",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "related": []
+  },
+  {
+   "id": "kgqry-optimization",
+   "label": "Graph Query Performance",
+   "desc": "Making graph queries fast: indexes and constraints, query plans, cardinality, avoiding Cartesian products and unbounded paths, and caching.",
+   "keywords": [
+    "index",
+    "constraint",
+    "plan",
+    "profile",
+    "explain",
+    "cardinality",
+    "cartesian",
+    "performance",
+    "cache"
+   ],
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "source": "sparql-cypher-gremlin-and-graph-query-languages",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "related": []
+  },
+  {
+   "id": "kgqry-sparql",
+   "label": "SPARQL Querying",
+   "desc": "SPARQL SELECT, CONSTRUCT, ASK and DESCRIBE over RDF: basic graph patterns, OPTIONAL, FILTER, property paths, aggregates and federated SERVICE calls.",
+   "keywords": [
+    "sparql",
+    "select",
+    "construct",
+    "ask",
+    "optional",
+    "filter",
+    "property",
+    "path",
+    "service",
+    "federated"
+   ],
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "source": "sparql-cypher-gremlin-and-graph-query-languages",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "related": []
+  },
+  {
+   "id": "kgqry-sparql-update",
+   "label": "SPARQL Update and Graph Store Protocol",
+   "desc": "Changing RDF data with INSERT DATA, DELETE WHERE and graph management operations, and loading data through the graph store protocol.",
+   "keywords": [
+    "insert",
+    "delete",
+    "update",
+    "load",
+    "graph",
+    "store",
+    "protocol",
+    "mutation"
+   ],
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "source": "sparql-cypher-gremlin-and-graph-query-languages",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "kgqry-apoc-procedure-chooser",
+   "concept": "kgqry-cypher",
+   "label": "APOC Procedure Chooser",
+   "desc": "Picks the APOC procedure for a job such as path expansion, batching or import, and shows the call.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2274",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2276",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "id": "kgqry-cypher-query-writer",
+   "concept": "kgqry-cypher",
+   "label": "Cypher Query Writer",
+   "desc": "Writes a Cypher query for a question from the graph schema, with MATCH patterns, WHERE filters and RETURN shape.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2274",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2276",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "id": "kgqry-cypher-to-sparql-translator",
+   "concept": "kgqry-cypher",
+   "label": "Cypher to SPARQL Translator",
+   "desc": "Translates a Cypher pattern into the equivalent SPARQL query over an RDF version of the same data and notes what changes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2274",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2276",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "id": "kgqry-gql-standard-explainer",
+   "concept": "kgqry-gql-graphql",
+   "label": "GQL Standard Explainer",
+   "desc": "Explains how ISO GQL relates to Cypher and SQL property graph queries and what it means for portability.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2277",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2278",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "id": "kgqry-graphql-schema-designer",
+   "concept": "kgqry-gql-graphql",
+   "label": "GraphQL Schema Designer",
+   "desc": "Designs a GraphQL schema over a knowledge graph with types, relations and pagination, and maps each field to a graph query.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2277",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2278",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "id": "kgqry-gremlin-traversal-writer",
+   "concept": "kgqry-gremlin",
+   "label": "Gremlin Traversal Writer",
+   "desc": "Writes a Gremlin traversal for a question and shows the equivalent Cypher pattern.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2276",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2277",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "id": "kgqry-traversal-explainer",
+   "concept": "kgqry-gremlin",
+   "label": "Traversal Explainer",
+   "desc": "Explains a Gremlin traversal step by step and where it fans out across many vertices.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2276",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2277",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "id": "kgqry-graph-index-planner",
+   "concept": "kgqry-optimization",
+   "label": "Graph Index Planner",
+   "desc": "Plans indexes and uniqueness constraints for the lookups a workload uses and checks they are used by the plan.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2278",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2279",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "id": "kgqry-graph-query-profiler",
+   "concept": "kgqry-optimization",
+   "label": "Graph Query Profiler",
+   "desc": "Profiles a slow Cypher or SPARQL query, reads the plan and names the step that explodes in rows.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2278",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2279",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "id": "kgqry-federated-sparql-planner",
+   "concept": "kgqry-sparql",
+   "label": "Federated SPARQL Planner",
+   "desc": "Plans SERVICE calls that join a local graph with a remote endpoint such as Wikidata and limits what each endpoint returns.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2279",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2274",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "id": "kgqry-sparql-property-path-builder",
+   "concept": "kgqry-sparql",
+   "label": "SPARQL Property Path Builder",
+   "desc": "Writes SPARQL property paths such as rdfs:subClassOf* to walk class or part-of hierarchies of any depth.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2279",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2274",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "id": "kgqry-sparql-query-writer",
+   "concept": "kgqry-sparql",
+   "label": "SPARQL Query Writer",
+   "desc": "Writes a SPARQL query for a question, with prefixes, graph patterns, OPTIONAL and FILTER, and explains each pattern.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2279",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2274",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "id": "kgqry-bulk-load-planner",
+   "concept": "kgqry-sparql-update",
+   "label": "Bulk Load Planner",
+   "desc": "Plans a bulk RDF load into a triplestore by named graph, batch size and rollback point.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2279",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2274",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "id": "kgqry-sparql-update-writer",
+   "concept": "kgqry-sparql-update",
+   "label": "SPARQL Update Writer",
+   "desc": "Writes SPARQL INSERT and DELETE operations for a change and a dry-run SELECT that shows which triples it would touch.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2279",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2275",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2274",
+     "role": "support"
+    }
+   ],
+   "source": "sparql-cypher-gremlin-and-graph-query-languages"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2274",
+   "name": "Cypher Agent",
+   "legacy_key": "kgqry-cypher",
+   "mcp": [
+    "local:falkordb-mcp-server",
+    "local:neo4j-cypher-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2275",
+   "name": "Graph Query Checker Agent",
+   "legacy_key": "kgqry-checker",
+   "mcp": [
+    "local:amazon-neptune-mcp-server",
+    "local:falkordb-mcp-server",
+    "local:neo4j-cypher-mcp",
+    "local:stardog-cloud-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2276",
+   "name": "Gremlin Agent",
+   "legacy_key": "kgqry-gremlin",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2277",
+   "name": "Graph API Agent",
+   "legacy_key": "kgqry-api",
+   "mcp": [
+    "local:amazon-neptune-mcp-server"
+   ]
+  },
+  {
+   "key": "Maxey2278",
+   "name": "Graph Query Tuner Agent",
+   "legacy_key": "kgqry-tuner",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2279",
+   "name": "SPARQL Agent",
+   "legacy_key": "kgqry-sparql",
+   "mcp": [
+    "local:stardog-cloud-mcp"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Amazon Neptune MCP Server",
+   "desc": "AWS Labs Amazon Neptune MCP server: database status, graph schema, and openCypher and Gremlin queries for Neptune Database and Neptune Analytics.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/awslabs/mcp/tree/main/src/amazon-neptune-mcp-server",
+   "id": "local:amazon-neptune-mcp-server",
+   "origins": [
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "FalkorDB MCP Server",
+   "desc": "FalkorDB MCP server: graph schema, node and relationship schemas, and Cypher queries (read only or read write) against FalkorDB graphs.",
+   "tools": [
+    "query_graph",
+    "query_graph_readonly",
+    "get_graph_schema",
+    "get_node_schema",
+    "get_relationship_schema"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/FalkorDB/FalkorDB-MCPServer",
+   "id": "local:falkordb-mcp-server",
+   "origins": [
+    "graph-algorithms-and-network-analytics",
+    "graph-databases-and-database-types",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Neo4j Cypher MCP",
+   "desc": "Neo4j MCP server for Cypher: read the graph schema, run read Cypher queries and run write Cypher queries against a Neo4j database.",
+   "tools": [
+    "get_neo4j_schema",
+    "read_neo4j_cypher",
+    "write_neo4j_cypher"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher",
+   "id": "local:neo4j-cypher-mcp",
+   "origins": [
+    "entity-resolution-and-identity-graphs",
+    "graph-algorithms-and-network-analytics",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "graphrag-and-hybrid-graph-retrieval",
+    "information-extraction-and-text-to-graph",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Stardog Cloud MCP",
+   "desc": "Stardog Cloud MCP server: natural language questions over a Stardog knowledge graph through Voicebox, with generated SPARQL, reasoning chain and provenance.",
+   "tools": [
+    "voicebox_settings",
+    "voicebox_ask",
+    "voicebox_generate_query"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/stardog-union/stardog-cloud-mcp",
+   "id": "local:stardog-cloud-mcp",
+   "origins": [
+    "graphrag-and-hybrid-graph-retrieval",
+    "industry-ontologies-and-semantic-interoperability",
+    "knowledge-representation-and-reasoning",
+    "owl-ontology-engineering",
+    "rdf-and-linked-data",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:neo4j-cypher-mcp",
+  "local:stardog-cloud-mcp",
+  "local:amazon-neptune-mcp-server",
+  "local:falkordb-mcp-server"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2274",
+   "mcp": "local:falkordb-mcp-server",
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "score": 0.3537,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "agent": "Maxey2274",
+   "mcp": "local:neo4j-cypher-mcp",
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "score": 0.4203,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "agent": "Maxey2275",
+   "mcp": "local:amazon-neptune-mcp-server",
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "score": 0.149,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "agent": "Maxey2275",
+   "mcp": "local:falkordb-mcp-server",
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "score": 0.3821,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "agent": "Maxey2275",
+   "mcp": "local:neo4j-cypher-mcp",
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "score": 0.3666,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "agent": "Maxey2275",
+   "mcp": "local:stardog-cloud-mcp",
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "score": 0.204,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "agent": "Maxey2277",
+   "mcp": "local:amazon-neptune-mcp-server",
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "score": 0.1531,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages"
+  },
+  {
+   "agent": "Maxey2279",
+   "mcp": "local:stardog-cloud-mcp",
+   "topic": "sparql-cypher-gremlin-and-graph-query-languages",
+   "score": 0.2027,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "sparql-cypher-gremlin-and-graph-query-languages"
+  }
+ ],
+ "lexicon": {
+  "kgqrysparql": "sparql select construct ask optional filter property path service federated",
+  "kgqrysparqlupdate": "insert delete update load graph store protocol mutation",
+  "kgqrycypher": "cypher opencypher match merge where path apoc neo4j pattern",
+  "kgqrygremlin": "gremlin tinkerpop traversal janusgraph neptune step vertex",
+  "kgqrygqlgraphql": "gql graphql schema resolver api standard iso typed",
+  "kgqryoptimization": "index constraint plan profile explain cardinality cartesian performance cache"
+ },
+ "sources": [
+  "sparql-cypher-gremlin-and-graph-query-languages"
+ ]
+}

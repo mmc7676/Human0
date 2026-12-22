@@ -1,0 +1,503 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "graph-databases-and-database-types",
+ "topic": {
+  "id": "graph-databases-and-database-types",
+  "label": "Graph Databases and Database Types",
+  "desc": "Choosing and running a data store: labeled property graph databases (Neo4j, Memgraph, FalkorDB, TigerGraph), RDF triplestores (Stardog, GraphDB, Virtuoso, Neptune), multi-model and distributed graph stores (JanusGraph), and how graphs compare with relational, document, key value, columnar MPP and vector databases."
+ },
+ "concepts": [
+  [
+   "kgdb-lpg",
+   "Labeled Property Graphs",
+   "graph-databases-and-database-types",
+   "Nodes with labels, relationships with types, and key value properties on both; how Neo4j, Memgraph and FalkorDB store and index them.",
+   [
+    "property",
+    "graph",
+    "label",
+    "relationship",
+    "node",
+    "neo4j",
+    "memgraph",
+    "falkordb",
+    "lpg"
+   ]
+  ],
+  [
+   "kgdb-triplestores",
+   "RDF Triplestores",
+   "graph-databases-and-database-types",
+   "Databases built for RDF and SPARQL, with reasoning support: Stardog, Ontotext GraphDB, Virtuoso, Apache Jena Fuseki and Amazon Neptune.",
+   [
+    "triplestore",
+    "stardog",
+    "graphdb",
+    "virtuoso",
+    "jena",
+    "fuseki",
+    "neptune",
+    "reasoning"
+   ]
+  ],
+  [
+   "kgdb-lpg-vs-rdf",
+   "Property Graph versus RDF",
+   "graph-databases-and-database-types",
+   "When to use a labeled property graph and when to use RDF: edge properties versus RDF-star, schema-optional versus ontology-first, Cypher versus SPARQL, and bridges such as neosemantics (n10s) between them.",
+   [
+    "rdf",
+    "property",
+    "graph",
+    "neosemantics",
+    "n10s",
+    "bridge",
+    "mapping",
+    "tradeoff",
+    "ontology"
+   ]
+  ],
+  [
+   "kgdb-db-types",
+   "Database Types",
+   "graph-databases-and-database-types",
+   "Relational, document, key value, wide column, columnar MPP warehouse, time series, search, vector and graph databases, and which questions each answers well.",
+   [
+    "relational",
+    "document",
+    "keyvalue",
+    "columnar",
+    "mpp",
+    "warehouse",
+    "timeseries",
+    "vector",
+    "database",
+    "type"
+   ]
+  ],
+  [
+   "kgdb-distributed-graph-stores",
+   "Distributed and Multi-model Graph Stores",
+   "graph-databases-and-database-types",
+   "Graph stores that scale out across machines (JanusGraph, TigerGraph, Neptune) and multi-model stores that keep graph, document and vector data together.",
+   [
+    "janusgraph",
+    "tigergraph",
+    "distributed",
+    "multimodel",
+    "scale",
+    "shard",
+    "cluster",
+    "backend"
+   ]
+  ],
+  [
+   "kgdb-migration",
+   "Graph Migration and Interoperability",
+   "graph-databases-and-database-types",
+   "Moving a graph between stores or models: export formats, CSV and Parquet bulk import, neosemantics, and keeping identifiers stable.",
+   [
+    "migration",
+    "export",
+    "import",
+    "csv",
+    "parquet",
+    "bulk",
+    "identifier",
+    "interoperability"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "kgdb-property-graph-modeler",
+   "kgdb-lpg",
+   "Property Graph Modeler",
+   "Models a domain as nodes, labels, relationship types and properties, and lists the questions each relationship answers.",
+   "semantic",
+   [
+    [
+     "kgdb-lpg",
+     "primary"
+    ],
+    [
+     "kgdb-checker",
+     "checker"
+    ],
+    [
+     "kgdb-triplestore",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgdb-neo4j-schema-reviewer",
+   "kgdb-lpg",
+   "Neo4j Schema Reviewer",
+   "Reviews a Neo4j model for supernodes, missing constraints, overloaded labels and properties that should be nodes.",
+   "procedural",
+   [
+    [
+     "kgdb-lpg",
+     "primary"
+    ],
+    [
+     "kgdb-checker",
+     "checker"
+    ],
+    [
+     "kgdb-triplestore",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgdb-triplestore-selector",
+   "kgdb-triplestores",
+   "Triplestore Selector",
+   "Compares triplestores on SPARQL support, reasoning profile, scale, licensing and hosting for a workload.",
+   "semantic",
+   [
+    [
+     "kgdb-triplestore",
+     "primary"
+    ],
+    [
+     "kgdb-checker",
+     "checker"
+    ],
+    [
+     "kgdb-architect",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgdb-reasoning-mode-planner",
+   "kgdb-triplestores",
+   "Reasoning Mode Planner",
+   "Decides whether inference runs at load time or query time in a triplestore and what that costs in storage and latency.",
+   "semantic",
+   [
+    [
+     "kgdb-triplestore",
+     "primary"
+    ],
+    [
+     "kgdb-checker",
+     "checker"
+    ],
+    [
+     "kgdb-architect",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgdb-graph-model-tradeoff-analyst",
+   "kgdb-lpg-vs-rdf",
+   "Graph Model Tradeoff Analyst",
+   "Compares a property graph database and an RDF triplestore for one use case on modeling, querying, reasoning and tooling, and recommends which to choose.",
+   "semantic",
+   [
+    [
+     "kgdb-architect",
+     "primary"
+    ],
+    [
+     "kgdb-checker",
+     "checker"
+    ],
+    [
+     "kgdb-lpg",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgdb-rdf-to-property-graph-mapper",
+   "kgdb-lpg-vs-rdf",
+   "RDF to Property Graph Mapper",
+   "Maps RDF classes and properties to node labels, relationship types and properties, and back, and lists what does not survive the trip.",
+   "procedural",
+   [
+    [
+     "kgdb-architect",
+     "primary"
+    ],
+    [
+     "kgdb-checker",
+     "checker"
+    ],
+    [
+     "kgdb-lpg",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgdb-database-type-chooser",
+   "kgdb-db-types",
+   "Database Type Chooser",
+   "Chooses a database type for a workload from its access patterns, consistency needs, scale and query shape, and names a second choice.",
+   "semantic",
+   [
+    [
+     "kgdb-architect",
+     "primary"
+    ],
+    [
+     "kgdb-checker",
+     "checker"
+    ],
+    [
+     "kgdb-lpg",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgdb-polyglot-persistence-planner",
+   "kgdb-db-types",
+   "Polyglot Persistence Planner",
+   "Plans which data lives in a warehouse, a graph store and a vector index, and how identifiers keep them joined.",
+   "procedural",
+   [
+    [
+     "kgdb-architect",
+     "primary"
+    ],
+    [
+     "kgdb-checker",
+     "checker"
+    ],
+    [
+     "kgdb-lpg",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgdb-distributed-graph-store-evaluator",
+   "kgdb-distributed-graph-stores",
+   "Distributed Graph Store Evaluator",
+   "Evaluates distributed graph stores for a target of hundreds of millions to billions of edges on partitioning, query language and operations.",
+   "procedural",
+   [
+    [
+     "kgdb-architect",
+     "primary"
+    ],
+    [
+     "kgdb-checker",
+     "checker"
+    ],
+    [
+     "kgdb-migrator",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgdb-graph-benchmark-planner",
+   "kgdb-distributed-graph-stores",
+   "Graph Benchmark Planner",
+   "Plans a benchmark of candidate graph stores with the real queries, data size and concurrency the workload needs.",
+   "procedural",
+   [
+    [
+     "kgdb-architect",
+     "primary"
+    ],
+    [
+     "kgdb-checker",
+     "checker"
+    ],
+    [
+     "kgdb-migrator",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgdb-graph-migration-planner",
+   "kgdb-migration",
+   "Graph Migration Planner",
+   "Plans a move from one graph store to another with export format, identifier mapping, validation counts and a rollback point.",
+   "procedural",
+   [
+    [
+     "kgdb-migrator",
+     "primary"
+    ],
+    [
+     "kgdb-checker",
+     "checker"
+    ],
+    [
+     "kgdb-lpg",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgdb-graph-round-trip-checker",
+   "kgdb-migration",
+   "Graph Round Trip Checker",
+   "Checks that a graph exported and reimported keeps every node, relationship and property, by count and by sample.",
+   "procedural",
+   [
+    [
+     "kgdb-migrator",
+     "primary"
+    ],
+    [
+     "kgdb-checker",
+     "checker"
+    ],
+    [
+     "kgdb-lpg",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "kgdb-architect": "Data Store Architect Agent",
+  "kgdb-lpg": "Property Graph Agent",
+  "kgdb-triplestore": "Triplestore Agent",
+  "kgdb-migrator": "Graph Migration Agent",
+  "kgdb-checker": "Data Store Checker Agent"
+ },
+ "mcp": [
+  [
+   "Neo4j Cypher MCP",
+   null,
+   "Neo4j MCP server for Cypher: read the graph schema, run read Cypher queries and run write Cypher queries against a Neo4j database.",
+   [
+    "get_neo4j_schema",
+    "read_neo4j_cypher",
+    "write_neo4j_cypher"
+   ],
+   "web-listed",
+   "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher"
+  ],
+  [
+   "Neo4j Data Modeling MCP",
+   null,
+   "Neo4j MCP server for graph data modeling: validate nodes, relationships and whole models, export to OWL Turtle, Arrows JSON or Mermaid, and generate constraint and ingest Cypher.",
+   [
+    "validate_node",
+    "validate_relationship",
+    "validate_data_model",
+    "export_to_owl_turtle",
+    "load_from_owl_turtle",
+    "export_to_arrows_json",
+    "get_mermaid_config_str",
+    "get_constraints_cypher_queries"
+   ],
+   "web-listed",
+   "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-data-modeling"
+  ],
+  [
+   "FalkorDB MCP Server",
+   null,
+   "FalkorDB MCP server: graph schema, node and relationship schemas, and Cypher queries (read only or read write) against FalkorDB graphs.",
+   [
+    "query_graph",
+    "query_graph_readonly",
+    "get_graph_schema",
+    "get_node_schema",
+    "get_relationship_schema"
+   ],
+   "web-listed",
+   "https://github.com/FalkorDB/FalkorDB-MCPServer"
+  ],
+  [
+   "mcp-memgraph",
+   null,
+   "Memgraph MCP server for database queries and schema tools, part of the Memgraph AI Toolkit with a context graph for agent memory.",
+   [],
+   "web-listed",
+   "https://github.com/memgraph/ai-toolkit/tree/main/integrations/mcp-memgraph"
+  ],
+  [
+   "Amazon Neptune MCP Server",
+   null,
+   "AWS Labs Amazon Neptune MCP server: database status, graph schema, and openCypher and Gremlin queries for Neptune Database and Neptune Analytics.",
+   [],
+   "web-listed",
+   "https://github.com/awslabs/mcp/tree/main/src/amazon-neptune-mcp-server"
+  ],
+  [
+   "Teradata MCP Server",
+   null,
+   "Teradata MCP server: connects AI agents to a Teradata database with enterprise security; tool groups for queries, administration, data quality, vector store and feature store, plus semantic layers defined in YAML.",
+   [],
+   "web-listed",
+   "https://github.com/Teradata/teradata-mcp-server"
+  ],
+  [
+   "Google Cloud BigQuery",
+   "7c316b77-98a0-4dbb-8b54-a96ae26a884f",
+   "BigQuery: Advanced analytical insights for agents",
+   [
+    "list_dataset_ids",
+    "get_dataset_info",
+    "list_table_ids",
+    "get_table_info",
+    "execute_sql"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-10-23)"
+  ],
+  [
+   "Snowflake",
+   "ee49809c-50e1-4b24-bc17-17ce8887bfdf",
+   "Retrieve both structured and unstructured data",
+   [
+    "Cortex Agents",
+    "Cortex Search"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-10-23)"
+  ]
+ ],
+ "lexicon": {
+  "kgdblpg": "property graph label relationship node neo4j memgraph falkordb lpg",
+  "kgdbtriplestores": "triplestore stardog graphdb virtuoso jena fuseki neptune reasoning",
+  "kgdblpgvsrdf": "rdf property graph neosemantics n10s bridge mapping tradeoff ontology",
+  "kgdbdbtypes": "relational document keyvalue columnar mpp warehouse timeseries vector database type",
+  "kgdbdistributedgraphstores": "janusgraph tigergraph distributed multimodel scale shard cluster backend",
+  "kgdbmigration": "migration export import csv parquet bulk identifier interoperability"
+ },
+ "provenance": {
+  "generated_by": "Claude (claude-opus-5-5), teradata-interview channel thread, 2026-12-22; Human0 asked for coverage of Teradata job 220772 and his resume",
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "proposed_domain": "knowledge-graphs",
+  "covers": [
+   "Neo4j, Neptune, TigerGraph, JanusGraph, Stardog (posting)",
+   "property graphs (posting)",
+   "Neo4j Certified Developer (resume)",
+   "database types (Human0's ask)"
+  ],
+  "mcp_checked_at": "2026-12-22",
+  "mcp_notes": {
+   "Neo4j Cypher MCP": "repository exists (git ls-remote https://github.com/neo4j-contrib/mcp-neo4j, 2026-12-22); README read 2026-12-22; write tool mutates the database: context only here",
+   "Neo4j Data Modeling MCP": "repository exists (git ls-remote https://github.com/neo4j-contrib/mcp-neo4j, 2026-12-22); README read 2026-12-22",
+   "FalkorDB MCP Server": "repository exists (git ls-remote https://github.com/FalkorDB/FalkorDB-MCPServer, 2026-12-22); README read 2026-12-22",
+   "mcp-memgraph": "repository exists (git ls-remote https://github.com/memgraph/ai-toolkit, 2026-12-22); README read 2026-12-22; named in the toolkit README; tool names not listed there",
+   "Amazon Neptune MCP Server": "repository exists (git ls-remote https://github.com/awslabs/mcp, 2026-12-22); README read 2026-12-22; runs any query sent, including mutations; tool names not listed in the README",
+   "Teradata MCP Server": "repository exists (git ls-remote https://github.com/Teradata/teradata-mcp-server, 2026-12-22); README read 2026-12-22; tool names live in its docs folder, not the README; not copied",
+   "Google Cloud BigQuery": "directory hit, Anthropic connector directory (SearchMcpRegistry, 2026-10-23)",
+   "Snowflake": "directory hit, Anthropic connector directory (SearchMcpRegistry, 2026-10-23)"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes a query, write or deployment."
+ }
+}

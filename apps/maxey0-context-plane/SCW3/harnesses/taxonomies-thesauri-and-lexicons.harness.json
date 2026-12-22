@@ -1,0 +1,431 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "semantics-and-ontology",
+ "topic": {
+  "id": "taxonomies-thesauri-and-lexicons",
+  "label": "Taxonomies, Thesauri and Lexicons",
+  "desc": "Taxonomies, Thesauri and Lexicons: Taxonomy Design, SKOS Concept Schemes, Controlled Vocabularies and Glossaries, Lexical Resources and Vocabulary Mapping."
+ },
+ "concepts": [
+  {
+   "id": "smtax-controlled-vocab",
+   "label": "Controlled Vocabularies and Glossaries",
+   "desc": "Agreed terms with definitions, synonyms and owners, used to tag data and keep meaning consistent across teams.",
+   "keywords": [
+    "controlled",
+    "vocabulary",
+    "glossary",
+    "term",
+    "definition",
+    "synonym",
+    "owner",
+    "tag"
+   ],
+   "topic": "taxonomies-thesauri-and-lexicons",
+   "source": "taxonomies-thesauri-and-lexicons",
+   "source_topic": "taxonomies-thesauri-and-lexicons",
+   "related": []
+  },
+  {
+   "id": "smtax-lexical",
+   "label": "Lexical Resources",
+   "desc": "WordNet, OntoLex-Lemon, LexInfo part-of-speech tags and lexicons that connect words to ontology concepts.",
+   "keywords": [
+    "wordnet",
+    "ontolex",
+    "lemon",
+    "lexinfo",
+    "lexicon",
+    "sense",
+    "word",
+    "partofspeech"
+   ],
+   "topic": "taxonomies-thesauri-and-lexicons",
+   "source": "taxonomies-thesauri-and-lexicons",
+   "source_topic": "taxonomies-thesauri-and-lexicons",
+   "related": []
+  },
+  {
+   "id": "smtax-skos",
+   "label": "SKOS Concept Schemes",
+   "desc": "skos:Concept, prefLabel and altLabel, broader and narrower, related, and concept schemes for thesauri.",
+   "keywords": [
+    "skos",
+    "concept",
+    "scheme",
+    "preflabel",
+    "altlabel",
+    "broader",
+    "narrower",
+    "related",
+    "thesaurus"
+   ],
+   "topic": "taxonomies-thesauri-and-lexicons",
+   "source": "taxonomies-thesauri-and-lexicons",
+   "source_topic": "taxonomies-thesauri-and-lexicons",
+   "related": []
+  },
+  {
+   "id": "smtax-taxonomy",
+   "label": "Taxonomy Design",
+   "desc": "Building class trees and facets: granularity, mutually exclusive siblings, depth, and bottom-up versus top-down design.",
+   "keywords": [
+    "taxonomy",
+    "facet",
+    "granularity",
+    "sibling",
+    "depth",
+    "bottomup",
+    "topdown",
+    "tree"
+   ],
+   "topic": "taxonomies-thesauri-and-lexicons",
+   "source": "taxonomies-thesauri-and-lexicons",
+   "source_topic": "taxonomies-thesauri-and-lexicons",
+   "related": []
+  },
+  {
+   "id": "smtax-vocab-mapping",
+   "label": "Vocabulary Mapping",
+   "desc": "Mapping terms between vocabularies with skos:exactMatch, closeMatch, broadMatch and narrowMatch, with confidence and evidence.",
+   "keywords": [
+    "mapping",
+    "exactmatch",
+    "closematch",
+    "broadmatch",
+    "crosswalk",
+    "confidence",
+    "evidence"
+   ],
+   "topic": "taxonomies-thesauri-and-lexicons",
+   "source": "taxonomies-thesauri-and-lexicons",
+   "source_topic": "taxonomies-thesauri-and-lexicons",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "smtax-business-glossary-writer",
+   "concept": "smtax-controlled-vocab",
+   "label": "Business Glossary Writer",
+   "desc": "Writes glossary entries with definition, synonyms, owner, examples and the data assets each term applies to.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2280",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2281",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2282",
+     "role": "support"
+    }
+   ],
+   "source": "taxonomies-thesauri-and-lexicons"
+  },
+  {
+   "id": "smtax-synonym-set-builder",
+   "concept": "smtax-controlled-vocab",
+   "label": "Synonym Set Builder",
+   "desc": "Builds synonym sets that map how different teams say the same thing to one preferred term.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2280",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2281",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2282",
+     "role": "support"
+    }
+   ],
+   "source": "taxonomies-thesauri-and-lexicons"
+  },
+  {
+   "id": "smtax-lexicon-builder",
+   "concept": "smtax-lexical",
+   "label": "Lexicon Builder",
+   "desc": "Builds an OntoLex-Lemon lexicon that links words and senses to ontology concepts.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2282",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2281",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2283",
+     "role": "support"
+    }
+   ],
+   "source": "taxonomies-thesauri-and-lexicons"
+  },
+  {
+   "id": "smtax-word-sense-linker",
+   "concept": "smtax-lexical",
+   "label": "Word Sense Linker",
+   "desc": "Links ambiguous terms to WordNet senses or ontology concepts by context.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2282",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2281",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2283",
+     "role": "support"
+    }
+   ],
+   "source": "taxonomies-thesauri-and-lexicons"
+  },
+  {
+   "id": "smtax-skos-scheme-builder",
+   "concept": "smtax-skos",
+   "label": "SKOS Scheme Builder",
+   "desc": "Builds a SKOS concept scheme from a term list with preferred and alternate labels and broader links.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2283",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2281",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2280",
+     "role": "support"
+    }
+   ],
+   "source": "taxonomies-thesauri-and-lexicons"
+  },
+  {
+   "id": "smtax-skos-versus-owl-advisor",
+   "concept": "smtax-skos",
+   "label": "SKOS versus OWL Advisor",
+   "desc": "Decides whether a vocabulary should be SKOS or OWL from how it will be used and reasoned over.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2283",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2281",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2280",
+     "role": "support"
+    }
+   ],
+   "source": "taxonomies-thesauri-and-lexicons"
+  },
+  {
+   "id": "smtax-bottom-up-topic-former",
+   "concept": "smtax-taxonomy",
+   "label": "Bottom-up Topic Former",
+   "desc": "Forms topics bottom-up by clustering concepts on their own text and names each cluster.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2280",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2281",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2283",
+     "role": "support"
+    }
+   ],
+   "source": "taxonomies-thesauri-and-lexicons"
+  },
+  {
+   "id": "smtax-taxonomy-designer",
+   "concept": "smtax-taxonomy",
+   "label": "Taxonomy Designer",
+   "desc": "Designs a taxonomy for a domain with balanced depth, clear sibling boundaries and a rule for where new items go.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2280",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2281",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2283",
+     "role": "support"
+    }
+   ],
+   "source": "taxonomies-thesauri-and-lexicons"
+  },
+  {
+   "id": "smtax-vocabulary-crosswalk-builder",
+   "concept": "smtax-vocab-mapping",
+   "label": "Vocabulary Crosswalk Builder",
+   "desc": "Builds a crosswalk between two vocabularies with SKOS match types, scores and the evidence for each pair.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2283",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2281",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2280",
+     "role": "support"
+    }
+   ],
+   "source": "taxonomies-thesauri-and-lexicons"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2280",
+   "name": "Taxonomist Agent",
+   "legacy_key": "smtax-taxonomist",
+   "mcp": [
+    "e17dcc6c-22e7-4321-af6f-876135866c93"
+   ]
+  },
+  {
+   "key": "Maxey2281",
+   "name": "Vocabulary Checker Agent",
+   "legacy_key": "smtax-checker",
+   "mcp": [
+    "e17dcc6c-22e7-4321-af6f-876135866c93"
+   ]
+  },
+  {
+   "key": "Maxey2282",
+   "name": "Lexicon Agent",
+   "legacy_key": "smtax-lexicographer",
+   "mcp": [
+    "e17dcc6c-22e7-4321-af6f-876135866c93"
+   ]
+  },
+  {
+   "key": "Maxey2283",
+   "name": "SKOS Agent",
+   "legacy_key": "smtax-skos",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+   "name": "dbt",
+   "desc": "dbt connector: explore, query and build dbt projects, including the dbt Semantic Layer metrics, dimensions and entities.",
+   "tools": [
+    "execute_sql",
+    "text_to_sql",
+    "get_dimension_values",
+    "get_dimensions",
+    "get_entities",
+    "get_metrics_compiled_sql",
+    "list_metrics",
+    "list_saved_queries"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-12-22)",
+   "id": "16e6608d-6830-48b2-b6a2-519f323bf8e3",
+   "origins": [
+    "context-graphs-and-context-engines",
+    "semantic-layers-and-business-metrics",
+    "taxonomies-thesauri-and-lexicons"
+   ]
+  },
+  {
+   "uuid": "e17dcc6c-22e7-4321-af6f-876135866c93",
+   "name": "WisdomAI",
+   "desc": "WisdomAI connector: answers from governed enterprise data, with domain knowledge, metrics, relationships and synonym sets that define business meaning.",
+   "tools": [
+    "create_domain_draft",
+    "delete_domain_knowledge",
+    "delete_domain_metric",
+    "delete_domain_relationship",
+    "delete_domain_synonym_set",
+    "delete_reviewed_query",
+    "get_chat_result",
+    "cancel_chat"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-12-22)",
+   "id": "e17dcc6c-22e7-4321-af6f-876135866c93",
+   "origins": [
+    "context-graphs-and-context-engines",
+    "semantic-layers-and-business-metrics",
+    "taxonomies-thesauri-and-lexicons"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "e17dcc6c-22e7-4321-af6f-876135866c93",
+  "16e6608d-6830-48b2-b6a2-519f323bf8e3"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2280",
+   "mcp": "e17dcc6c-22e7-4321-af6f-876135866c93",
+   "topic": "taxonomies-thesauri-and-lexicons",
+   "score": 0.2057,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "taxonomies-thesauri-and-lexicons"
+  },
+  {
+   "agent": "Maxey2281",
+   "mcp": "e17dcc6c-22e7-4321-af6f-876135866c93",
+   "topic": "taxonomies-thesauri-and-lexicons",
+   "score": 0.2057,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2280",
+    "skill": "smtax-bottom-up-topic-former"
+   },
+   "source_topic": "taxonomies-thesauri-and-lexicons"
+  },
+  {
+   "agent": "Maxey2282",
+   "mcp": "e17dcc6c-22e7-4321-af6f-876135866c93",
+   "topic": "taxonomies-thesauri-and-lexicons",
+   "score": 0.1958,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "taxonomies-thesauri-and-lexicons"
+  }
+ ],
+ "lexicon": {
+  "smtaxtaxonomy": "taxonomy facet granularity sibling depth bottomup topdown tree",
+  "smtaxskos": "skos concept scheme preflabel altlabel broader narrower related thesaurus",
+  "smtaxcontrolledvocab": "controlled vocabulary glossary term definition synonym owner tag",
+  "smtaxlexical": "wordnet ontolex lemon lexinfo lexicon sense word partofspeech",
+  "smtaxvocabmapping": "mapping exactmatch closematch broadmatch crosswalk confidence evidence"
+ },
+ "sources": [
+  "taxonomies-thesauri-and-lexicons"
+ ]
+}

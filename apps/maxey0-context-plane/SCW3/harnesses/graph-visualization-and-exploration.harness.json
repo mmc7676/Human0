@@ -1,0 +1,429 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "knowledge-graphs",
+ "topic": {
+  "id": "graph-visualization-and-exploration",
+  "label": "Graph Visualization and Exploration",
+  "desc": "Graph Visualization and Exploration: Graph Layouts, 3D and WebGL Graph Rendering, Visualizing Large Graphs, Interactive Graph Exploration and Graph Visualization Tools."
+ },
+ "concepts": [
+  {
+   "id": "kgviz-3d",
+   "label": "3D and WebGL Graph Rendering",
+   "desc": "Rendering graphs in 3D with WebGL, Three.js and 3d-force-graph: camera, level of detail, labels and performance.",
+   "keywords": [
+    "threejs",
+    "webgl",
+    "3d",
+    "render",
+    "camera",
+    "level",
+    "detail",
+    "force",
+    "graph"
+   ],
+   "topic": "graph-visualization-and-exploration",
+   "source": "graph-visualization-and-exploration",
+   "source_topic": "graph-visualization-and-exploration",
+   "related": []
+  },
+  {
+   "id": "kgviz-exploration",
+   "label": "Interactive Graph Exploration",
+   "desc": "Search, filter, expand neighbors, path highlighting, and linked views between a graph and a table or detail panel.",
+   "keywords": [
+    "interactive",
+    "explore",
+    "filter",
+    "expand",
+    "highlight",
+    "panel",
+    "search"
+   ],
+   "topic": "graph-visualization-and-exploration",
+   "source": "graph-visualization-and-exploration",
+   "source_topic": "graph-visualization-and-exploration",
+   "related": []
+  },
+  {
+   "id": "kgviz-large-graphs",
+   "label": "Visualizing Large Graphs",
+   "desc": "Showing graphs too big to draw whole: sampling, aggregation into super nodes, edge bundling, and progressive loading.",
+   "keywords": [
+    "large",
+    "sampling",
+    "aggregation",
+    "bundling",
+    "progressive",
+    "cluster",
+    "supernode"
+   ],
+   "topic": "graph-visualization-and-exploration",
+   "source": "graph-visualization-and-exploration",
+   "source_topic": "graph-visualization-and-exploration",
+   "related": []
+  },
+  {
+   "id": "kgviz-layouts",
+   "label": "Graph Layouts",
+   "desc": "Force-directed, hierarchical (layered), radial, circular and tree layouts, and which shape a reader needs for a question.",
+   "keywords": [
+    "layout",
+    "force",
+    "directed",
+    "hierarchical",
+    "layered",
+    "radial",
+    "circular",
+    "tree"
+   ],
+   "topic": "graph-visualization-and-exploration",
+   "source": "graph-visualization-and-exploration",
+   "source_topic": "graph-visualization-and-exploration",
+   "related": []
+  },
+  {
+   "id": "kgviz-tools",
+   "label": "Graph Visualization Tools",
+   "desc": "Cytoscape and Cytoscape.js, Gephi, Neo4j Bloom, Arrows, Graphviz and Mermaid, and when each fits.",
+   "keywords": [
+    "cytoscape",
+    "gephi",
+    "bloom",
+    "arrows",
+    "graphviz",
+    "mermaid",
+    "tool",
+    "diagram"
+   ],
+   "topic": "graph-visualization-and-exploration",
+   "source": "graph-visualization-and-exploration",
+   "source_topic": "graph-visualization-and-exploration",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "kgviz-3d-graph-scene-builder",
+   "concept": "kgviz-3d",
+   "label": "3D Graph Scene Builder",
+   "desc": "Builds a Three.js or 3d-force-graph scene for a graph with color by type, size by importance and camera focus on selection.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2233",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2234",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2235",
+     "role": "support"
+    }
+   ],
+   "source": "graph-visualization-and-exploration"
+  },
+  {
+   "id": "kgviz-render-performance-tuner",
+   "concept": "kgviz-3d",
+   "label": "Render Performance Tuner",
+   "desc": "Measures frame rate on a large graph and tunes level of detail, instancing and label culling until it stays smooth.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2233",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2234",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2235",
+     "role": "support"
+    }
+   ],
+   "source": "graph-visualization-and-exploration"
+  },
+  {
+   "id": "kgviz-graph-explorer-designer",
+   "concept": "kgviz-exploration",
+   "label": "Graph Explorer Designer",
+   "desc": "Designs the search, filter, expand and detail panel interactions for exploring a knowledge graph in a browser.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2236",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2234",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2235",
+     "role": "support"
+    }
+   ],
+   "source": "graph-visualization-and-exploration"
+  },
+  {
+   "id": "kgviz-path-highlighter",
+   "concept": "kgviz-exploration",
+   "label": "Path Highlighter",
+   "desc": "Highlights the path between two selected nodes and shows each hop's relationship and source.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2236",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2234",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2235",
+     "role": "support"
+    }
+   ],
+   "source": "graph-visualization-and-exploration"
+  },
+  {
+   "id": "kgviz-edge-bundling-planner",
+   "concept": "kgviz-large-graphs",
+   "label": "Edge Bundling Planner",
+   "desc": "Plans edge bundling or filtering so a dense graph shows its structure instead of a hairball.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2233",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2234",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2236",
+     "role": "support"
+    }
+   ],
+   "source": "graph-visualization-and-exploration"
+  },
+  {
+   "id": "kgviz-large-graph-summarizer",
+   "concept": "kgviz-large-graphs",
+   "label": "Large Graph Summarizer",
+   "desc": "Aggregates a large graph into community super nodes and lets the reader expand one at a time.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2233",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2234",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2236",
+     "role": "support"
+    }
+   ],
+   "source": "graph-visualization-and-exploration"
+  },
+  {
+   "id": "kgviz-hierarchy-layout-builder",
+   "concept": "kgviz-layouts",
+   "label": "Hierarchy Layout Builder",
+   "desc": "Lays out a domain, topic, concept and skill hierarchy as a layered or radial tree with labels that do not overlap.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2235",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2234",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2233",
+     "role": "support"
+    }
+   ],
+   "source": "graph-visualization-and-exploration"
+  },
+  {
+   "id": "kgviz-layout-chooser",
+   "concept": "kgviz-layouts",
+   "label": "Layout Chooser",
+   "desc": "Chooses a force-directed, hierarchical or radial layout for a graph and a question, with node and edge encodings.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2235",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2234",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2233",
+     "role": "support"
+    }
+   ],
+   "source": "graph-visualization-and-exploration"
+  },
+  {
+   "id": "kgviz-data-model-diagrammer",
+   "concept": "kgviz-tools",
+   "label": "Data Model Diagrammer",
+   "desc": "Draws a graph data model as an Arrows or Mermaid diagram from its node labels and relationship types.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2235",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2234",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2233",
+     "role": "support"
+    }
+   ],
+   "source": "graph-visualization-and-exploration"
+  },
+  {
+   "id": "kgviz-graph-viz-tool-chooser",
+   "concept": "kgviz-tools",
+   "label": "Graph Viz Tool Chooser",
+   "desc": "Chooses a graph visualization tool for an audience and data size, and exports the graph in the format it reads.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2235",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2234",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2233",
+     "role": "support"
+    }
+   ],
+   "source": "graph-visualization-and-exploration"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2233",
+   "name": "Graph Rendering Agent",
+   "legacy_key": "kgviz-renderer",
+   "mcp": [
+    "local:neo4j-data-modeling-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2234",
+   "name": "Graph Visualization Checker Agent",
+   "legacy_key": "kgviz-checker",
+   "mcp": [
+    "local:neo4j-data-modeling-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2235",
+   "name": "Graph Visualization Designer Agent",
+   "legacy_key": "kgviz-designer",
+   "mcp": [
+    "local:neo4j-data-modeling-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2236",
+   "name": "Graph Exploration Agent",
+   "legacy_key": "kgviz-explorer",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Neo4j Data Modeling MCP",
+   "desc": "Neo4j MCP server for graph data modeling: validate nodes, relationships and whole models, export to OWL Turtle, Arrows JSON or Mermaid, and generate constraint and ingest Cypher.",
+   "tools": [
+    "validate_node",
+    "validate_relationship",
+    "validate_data_model",
+    "export_to_owl_turtle",
+    "load_from_owl_turtle",
+    "export_to_arrows_json",
+    "get_mermaid_config_str",
+    "get_constraints_cypher_queries"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-data-modeling",
+   "id": "local:neo4j-data-modeling-mcp",
+   "origins": [
+    "graph-databases-and-database-types",
+    "graph-visualization-and-exploration",
+    "owl-ontology-engineering",
+    "shacl-and-graph-data-validation"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:neo4j-data-modeling-mcp"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2233",
+   "mcp": "local:neo4j-data-modeling-mcp",
+   "topic": "graph-visualization-and-exploration",
+   "score": 0.3179,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-visualization-and-exploration"
+  },
+  {
+   "agent": "Maxey2234",
+   "mcp": "local:neo4j-data-modeling-mcp",
+   "topic": "graph-visualization-and-exploration",
+   "score": 0.3179,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2233",
+    "skill": "kgviz-3d-graph-scene-builder"
+   },
+   "source_topic": "graph-visualization-and-exploration"
+  },
+  {
+   "agent": "Maxey2235",
+   "mcp": "local:neo4j-data-modeling-mcp",
+   "topic": "graph-visualization-and-exploration",
+   "score": 0.3087,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-visualization-and-exploration"
+  }
+ ],
+ "lexicon": {
+  "kgvizlayouts": "layout force directed hierarchical layered radial circular tree",
+  "kgviz3d": "threejs webgl 3d render camera level detail force graph",
+  "kgvizlargegraphs": "large sampling aggregation bundling progressive cluster supernode",
+  "kgvizexploration": "interactive explore filter expand highlight panel search",
+  "kgviztools": "cytoscape gephi bloom arrows graphviz mermaid tool diagram"
+ },
+ "sources": [
+  "graph-visualization-and-exploration"
+ ]
+}

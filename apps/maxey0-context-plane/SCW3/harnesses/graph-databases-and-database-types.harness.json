@@ -1,0 +1,747 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "knowledge-graphs",
+ "topic": {
+  "id": "graph-databases-and-database-types",
+  "label": "Graph Databases and Database Types",
+  "desc": "Graph Databases and Database Types: Labeled Property Graphs, RDF Triplestores, Property Graph versus RDF, Database Types, Distributed and Multi-model Graph Stores and Graph Migration and Interoperability."
+ },
+ "concepts": [
+  {
+   "id": "kgdb-db-types",
+   "label": "Database Types",
+   "desc": "Relational, document, key value, wide column, columnar MPP warehouse, time series, search, vector and graph databases, and which questions each answers well.",
+   "keywords": [
+    "relational",
+    "document",
+    "keyvalue",
+    "columnar",
+    "mpp",
+    "warehouse",
+    "timeseries",
+    "vector",
+    "database",
+    "type"
+   ],
+   "topic": "graph-databases-and-database-types",
+   "source": "graph-databases-and-database-types",
+   "source_topic": "graph-databases-and-database-types",
+   "related": []
+  },
+  {
+   "id": "kgdb-distributed-graph-stores",
+   "label": "Distributed and Multi-model Graph Stores",
+   "desc": "Graph stores that scale out across machines (JanusGraph, TigerGraph, Neptune) and multi-model stores that keep graph, document and vector data together.",
+   "keywords": [
+    "janusgraph",
+    "tigergraph",
+    "distributed",
+    "multimodel",
+    "scale",
+    "shard",
+    "cluster",
+    "backend"
+   ],
+   "topic": "graph-databases-and-database-types",
+   "source": "graph-databases-and-database-types",
+   "source_topic": "graph-databases-and-database-types",
+   "related": []
+  },
+  {
+   "id": "kgdb-lpg",
+   "label": "Labeled Property Graphs",
+   "desc": "Nodes with labels, relationships with types, and key value properties on both; how Neo4j, Memgraph and FalkorDB store and index them.",
+   "keywords": [
+    "property",
+    "graph",
+    "label",
+    "relationship",
+    "node",
+    "neo4j",
+    "memgraph",
+    "falkordb",
+    "lpg"
+   ],
+   "topic": "graph-databases-and-database-types",
+   "source": "graph-databases-and-database-types",
+   "source_topic": "graph-databases-and-database-types",
+   "related": []
+  },
+  {
+   "id": "kgdb-lpg-vs-rdf",
+   "label": "Property Graph versus RDF",
+   "desc": "When to use a labeled property graph and when to use RDF: edge properties versus RDF-star, schema-optional versus ontology-first, Cypher versus SPARQL, and bridges such as neosemantics (n10s) between them.",
+   "keywords": [
+    "rdf",
+    "property",
+    "graph",
+    "neosemantics",
+    "n10s",
+    "bridge",
+    "mapping",
+    "tradeoff",
+    "ontology"
+   ],
+   "topic": "graph-databases-and-database-types",
+   "source": "graph-databases-and-database-types",
+   "source_topic": "graph-databases-and-database-types",
+   "related": []
+  },
+  {
+   "id": "kgdb-migration",
+   "label": "Graph Migration and Interoperability",
+   "desc": "Moving a graph between stores or models: export formats, CSV and Parquet bulk import, neosemantics, and keeping identifiers stable.",
+   "keywords": [
+    "migration",
+    "export",
+    "import",
+    "csv",
+    "parquet",
+    "bulk",
+    "identifier",
+    "interoperability"
+   ],
+   "topic": "graph-databases-and-database-types",
+   "source": "graph-databases-and-database-types",
+   "source_topic": "graph-databases-and-database-types",
+   "related": []
+  },
+  {
+   "id": "kgdb-triplestores",
+   "label": "RDF Triplestores",
+   "desc": "Databases built for RDF and SPARQL, with reasoning support: Stardog, Ontotext GraphDB, Virtuoso, Apache Jena Fuseki and Amazon Neptune.",
+   "keywords": [
+    "triplestore",
+    "stardog",
+    "graphdb",
+    "virtuoso",
+    "jena",
+    "fuseki",
+    "neptune",
+    "reasoning"
+   ],
+   "topic": "graph-databases-and-database-types",
+   "source": "graph-databases-and-database-types",
+   "source_topic": "graph-databases-and-database-types",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "kgdb-database-type-chooser",
+   "concept": "kgdb-db-types",
+   "label": "Database Type Chooser",
+   "desc": "Chooses a database type for a workload from its access patterns, consistency needs, scale and query shape, and names a second choice.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2215",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2216",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2217",
+     "role": "support"
+    }
+   ],
+   "source": "graph-databases-and-database-types"
+  },
+  {
+   "id": "kgdb-polyglot-persistence-planner",
+   "concept": "kgdb-db-types",
+   "label": "Polyglot Persistence Planner",
+   "desc": "Plans which data lives in a warehouse, a graph store and a vector index, and how identifiers keep them joined.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2215",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2216",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2217",
+     "role": "support"
+    }
+   ],
+   "source": "graph-databases-and-database-types"
+  },
+  {
+   "id": "kgdb-distributed-graph-store-evaluator",
+   "concept": "kgdb-distributed-graph-stores",
+   "label": "Distributed Graph Store Evaluator",
+   "desc": "Evaluates distributed graph stores for a target of hundreds of millions to billions of edges on partitioning, query language and operations.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2215",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2216",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2218",
+     "role": "support"
+    }
+   ],
+   "source": "graph-databases-and-database-types"
+  },
+  {
+   "id": "kgdb-graph-benchmark-planner",
+   "concept": "kgdb-distributed-graph-stores",
+   "label": "Graph Benchmark Planner",
+   "desc": "Plans a benchmark of candidate graph stores with the real queries, data size and concurrency the workload needs.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2215",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2216",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2218",
+     "role": "support"
+    }
+   ],
+   "source": "graph-databases-and-database-types"
+  },
+  {
+   "id": "kgdb-neo4j-schema-reviewer",
+   "concept": "kgdb-lpg",
+   "label": "Neo4j Schema Reviewer",
+   "desc": "Reviews a Neo4j model for supernodes, missing constraints, overloaded labels and properties that should be nodes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2217",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2216",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2219",
+     "role": "support"
+    }
+   ],
+   "source": "graph-databases-and-database-types"
+  },
+  {
+   "id": "kgdb-property-graph-modeler",
+   "concept": "kgdb-lpg",
+   "label": "Property Graph Modeler",
+   "desc": "Models a domain as nodes, labels, relationship types and properties, and lists the questions each relationship answers.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2217",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2216",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2219",
+     "role": "support"
+    }
+   ],
+   "source": "graph-databases-and-database-types"
+  },
+  {
+   "id": "kgdb-graph-model-tradeoff-analyst",
+   "concept": "kgdb-lpg-vs-rdf",
+   "label": "Graph Model Tradeoff Analyst",
+   "desc": "Compares a property graph database and an RDF triplestore for one use case on modeling, querying, reasoning and tooling, and recommends which to choose.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2215",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2216",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2217",
+     "role": "support"
+    }
+   ],
+   "source": "graph-databases-and-database-types"
+  },
+  {
+   "id": "kgdb-rdf-to-property-graph-mapper",
+   "concept": "kgdb-lpg-vs-rdf",
+   "label": "RDF to Property Graph Mapper",
+   "desc": "Maps RDF classes and properties to node labels, relationship types and properties, and back, and lists what does not survive the trip.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2215",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2216",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2217",
+     "role": "support"
+    }
+   ],
+   "source": "graph-databases-and-database-types"
+  },
+  {
+   "id": "kgdb-graph-migration-planner",
+   "concept": "kgdb-migration",
+   "label": "Graph Migration Planner",
+   "desc": "Plans a move from one graph store to another with export format, identifier mapping, validation counts and a rollback point.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2218",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2216",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2217",
+     "role": "support"
+    }
+   ],
+   "source": "graph-databases-and-database-types"
+  },
+  {
+   "id": "kgdb-graph-round-trip-checker",
+   "concept": "kgdb-migration",
+   "label": "Graph Round Trip Checker",
+   "desc": "Checks that a graph exported and reimported keeps every node, relationship and property, by count and by sample.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2218",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2216",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2217",
+     "role": "support"
+    }
+   ],
+   "source": "graph-databases-and-database-types"
+  },
+  {
+   "id": "kgdb-reasoning-mode-planner",
+   "concept": "kgdb-triplestores",
+   "label": "Reasoning Mode Planner",
+   "desc": "Decides whether inference runs at load time or query time in a triplestore and what that costs in storage and latency.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2219",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2216",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2215",
+     "role": "support"
+    }
+   ],
+   "source": "graph-databases-and-database-types"
+  },
+  {
+   "id": "kgdb-triplestore-selector",
+   "concept": "kgdb-triplestores",
+   "label": "Triplestore Selector",
+   "desc": "Compares triplestores on SPARQL support, reasoning profile, scale, licensing and hosting for a workload.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2219",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2216",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2215",
+     "role": "support"
+    }
+   ],
+   "source": "graph-databases-and-database-types"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2215",
+   "name": "Data Store Architect Agent",
+   "legacy_key": "kgdb-architect",
+   "mcp": [
+    "local:teradata-mcp-server"
+   ]
+  },
+  {
+   "key": "Maxey2216",
+   "name": "Data Store Checker Agent",
+   "legacy_key": "kgdb-checker",
+   "mcp": [
+    "local:amazon-neptune-mcp-server",
+    "local:falkordb-mcp-server",
+    "local:mcp-memgraph",
+    "local:neo4j-cypher-mcp",
+    "local:neo4j-data-modeling-mcp",
+    "local:teradata-mcp-server"
+   ]
+  },
+  {
+   "key": "Maxey2217",
+   "name": "Property Graph Agent",
+   "legacy_key": "kgdb-lpg",
+   "mcp": [
+    "local:amazon-neptune-mcp-server",
+    "local:falkordb-mcp-server",
+    "local:mcp-memgraph",
+    "local:neo4j-cypher-mcp",
+    "local:neo4j-data-modeling-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2218",
+   "name": "Graph Migration Agent",
+   "legacy_key": "kgdb-migrator",
+   "mcp": [
+    "local:mcp-memgraph"
+   ]
+  },
+  {
+   "key": "Maxey2219",
+   "name": "Triplestore Agent",
+   "legacy_key": "kgdb-triplestore",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "7c316b77-98a0-4dbb-8b54-a96ae26a884f",
+   "name": "Google Cloud BigQuery",
+   "desc": "BigQuery: Advanced analytical insights for agents",
+   "tools": [
+    "list_dataset_ids",
+    "get_dataset_info",
+    "list_table_ids",
+    "get_table_info",
+    "execute_sql"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-10-23)",
+   "id": "7c316b77-98a0-4dbb-8b54-a96ae26a884f",
+   "origins": [
+    "atmosphere-energy",
+    "comparative-studies-in-race-and-ethnicity",
+    "data",
+    "data-science",
+    "demand-forecasting-and-time-series",
+    "earth-systems",
+    "economics",
+    "energy-science-and-engineering",
+    "graph-databases-and-database-types",
+    "management-science-and-engineering",
+    "mathematical-and-computational-science",
+    "maxey0_base",
+    "political-science",
+    "public-policy",
+    "sociology",
+    "urban-studies"
+   ]
+  },
+  {
+   "uuid": "ee49809c-50e1-4b24-bc17-17ce8887bfdf",
+   "name": "Snowflake",
+   "desc": "Retrieve both structured and unstructured data",
+   "tools": [
+    "Cortex Agents",
+    "Cortex Search"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-10-23)",
+   "id": "ee49809c-50e1-4b24-bc17-17ce8887bfdf",
+   "origins": [
+    "data",
+    "data-science",
+    "demand-forecasting-and-time-series",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "semantic-layers-and-business-metrics"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Amazon Neptune MCP Server",
+   "desc": "AWS Labs Amazon Neptune MCP server: database status, graph schema, and openCypher and Gremlin queries for Neptune Database and Neptune Analytics.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/awslabs/mcp/tree/main/src/amazon-neptune-mcp-server",
+   "id": "local:amazon-neptune-mcp-server",
+   "origins": [
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "FalkorDB MCP Server",
+   "desc": "FalkorDB MCP server: graph schema, node and relationship schemas, and Cypher queries (read only or read write) against FalkorDB graphs.",
+   "tools": [
+    "query_graph",
+    "query_graph_readonly",
+    "get_graph_schema",
+    "get_node_schema",
+    "get_relationship_schema"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/FalkorDB/FalkorDB-MCPServer",
+   "id": "local:falkordb-mcp-server",
+   "origins": [
+    "graph-algorithms-and-network-analytics",
+    "graph-databases-and-database-types",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "mcp-memgraph",
+   "desc": "Memgraph MCP server for database queries and schema tools, part of the Memgraph AI Toolkit with a context graph for agent memory.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/memgraph/ai-toolkit/tree/main/integrations/mcp-memgraph",
+   "id": "local:mcp-memgraph",
+   "origins": [
+    "agent-memory-and-temporal-knowledge-graphs",
+    "graph-databases-and-database-types"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Neo4j Cypher MCP",
+   "desc": "Neo4j MCP server for Cypher: read the graph schema, run read Cypher queries and run write Cypher queries against a Neo4j database.",
+   "tools": [
+    "get_neo4j_schema",
+    "read_neo4j_cypher",
+    "write_neo4j_cypher"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher",
+   "id": "local:neo4j-cypher-mcp",
+   "origins": [
+    "entity-resolution-and-identity-graphs",
+    "graph-algorithms-and-network-analytics",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "graphrag-and-hybrid-graph-retrieval",
+    "information-extraction-and-text-to-graph",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Neo4j Data Modeling MCP",
+   "desc": "Neo4j MCP server for graph data modeling: validate nodes, relationships and whole models, export to OWL Turtle, Arrows JSON or Mermaid, and generate constraint and ingest Cypher.",
+   "tools": [
+    "validate_node",
+    "validate_relationship",
+    "validate_data_model",
+    "export_to_owl_turtle",
+    "load_from_owl_turtle",
+    "export_to_arrows_json",
+    "get_mermaid_config_str",
+    "get_constraints_cypher_queries"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-data-modeling",
+   "id": "local:neo4j-data-modeling-mcp",
+   "origins": [
+    "graph-databases-and-database-types",
+    "graph-visualization-and-exploration",
+    "owl-ontology-engineering",
+    "shacl-and-graph-data-validation"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Teradata MCP Server",
+   "desc": "Teradata MCP server: connects AI agents to a Teradata database with enterprise security; tool groups for queries, administration, data quality, vector store and feature store, plus semantic layers defined in YAML.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/Teradata/teradata-mcp-server",
+   "id": "local:teradata-mcp-server",
+   "origins": [
+    "context-governance-lineage-and-provenance",
+    "context-graphs-and-context-engines",
+    "entity-resolution-and-identity-graphs",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "industry-ontologies-and-semantic-interoperability",
+    "semantic-layers-and-business-metrics",
+    "vector-databases-and-embedding-stores"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:neo4j-cypher-mcp",
+  "local:neo4j-data-modeling-mcp",
+  "local:falkordb-mcp-server",
+  "local:mcp-memgraph",
+  "local:amazon-neptune-mcp-server",
+  "local:teradata-mcp-server",
+  "7c316b77-98a0-4dbb-8b54-a96ae26a884f",
+  "ee49809c-50e1-4b24-bc17-17ce8887bfdf"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2215",
+   "mcp": "local:teradata-mcp-server",
+   "topic": "graph-databases-and-database-types",
+   "score": 0.1599,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-databases-and-database-types"
+  },
+  {
+   "agent": "Maxey2216",
+   "mcp": "local:amazon-neptune-mcp-server",
+   "topic": "graph-databases-and-database-types",
+   "score": 0.1365,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2217",
+    "skill": "kgdb-neo4j-schema-reviewer"
+   },
+   "source_topic": "graph-databases-and-database-types"
+  },
+  {
+   "agent": "Maxey2216",
+   "mcp": "local:falkordb-mcp-server",
+   "topic": "graph-databases-and-database-types",
+   "score": 0.2562,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-databases-and-database-types"
+  },
+  {
+   "agent": "Maxey2216",
+   "mcp": "local:mcp-memgraph",
+   "topic": "graph-databases-and-database-types",
+   "score": 0.1357,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2218",
+    "skill": "kgdb-graph-migration-planner"
+   },
+   "source_topic": "graph-databases-and-database-types"
+  },
+  {
+   "agent": "Maxey2216",
+   "mcp": "local:neo4j-cypher-mcp",
+   "topic": "graph-databases-and-database-types",
+   "score": 0.2896,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-databases-and-database-types"
+  },
+  {
+   "agent": "Maxey2216",
+   "mcp": "local:neo4j-data-modeling-mcp",
+   "topic": "graph-databases-and-database-types",
+   "score": 0.2086,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-databases-and-database-types"
+  },
+  {
+   "agent": "Maxey2216",
+   "mcp": "local:teradata-mcp-server",
+   "topic": "graph-databases-and-database-types",
+   "score": 0.1646,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-databases-and-database-types"
+  },
+  {
+   "agent": "Maxey2217",
+   "mcp": "local:amazon-neptune-mcp-server",
+   "topic": "graph-databases-and-database-types",
+   "score": 0.1365,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-databases-and-database-types"
+  },
+  {
+   "agent": "Maxey2217",
+   "mcp": "local:falkordb-mcp-server",
+   "topic": "graph-databases-and-database-types",
+   "score": 0.2875,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-databases-and-database-types"
+  },
+  {
+   "agent": "Maxey2217",
+   "mcp": "local:mcp-memgraph",
+   "topic": "graph-databases-and-database-types",
+   "score": 0.1369,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-databases-and-database-types"
+  },
+  {
+   "agent": "Maxey2217",
+   "mcp": "local:neo4j-cypher-mcp",
+   "topic": "graph-databases-and-database-types",
+   "score": 0.3125,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-databases-and-database-types"
+  },
+  {
+   "agent": "Maxey2217",
+   "mcp": "local:neo4j-data-modeling-mcp",
+   "topic": "graph-databases-and-database-types",
+   "score": 0.2244,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-databases-and-database-types"
+  },
+  {
+   "agent": "Maxey2218",
+   "mcp": "local:mcp-memgraph",
+   "topic": "graph-databases-and-database-types",
+   "score": 0.1357,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-databases-and-database-types"
+  }
+ ],
+ "lexicon": {
+  "kgdblpg": "property graph label relationship node neo4j memgraph falkordb lpg",
+  "kgdbtriplestores": "triplestore stardog graphdb virtuoso jena fuseki neptune reasoning",
+  "kgdblpgvsrdf": "rdf property graph neosemantics n10s bridge mapping tradeoff ontology",
+  "kgdbdbtypes": "relational document keyvalue columnar mpp warehouse timeseries vector database type",
+  "kgdbdistributedgraphstores": "janusgraph tigergraph distributed multimodel scale shard cluster backend",
+  "kgdbmigration": "migration export import csv parquet bulk identifier interoperability"
+ },
+ "sources": [
+  "graph-databases-and-database-types"
+ ]
+}

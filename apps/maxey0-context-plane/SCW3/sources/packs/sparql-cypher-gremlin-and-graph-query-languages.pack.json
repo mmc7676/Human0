@@ -1,0 +1,494 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "sparql-cypher-gremlin-and-graph-query-languages",
+ "topic": {
+  "id": "sparql-cypher-gremlin-and-graph-query-languages",
+  "label": "SPARQL, Cypher, Gremlin and Graph Query Languages",
+  "desc": "Querying graphs: SPARQL over RDF, Cypher and openCypher over property graphs, Gremlin traversals, the ISO GQL standard, GraphQL APIs over graph data, and making graph queries fast."
+ },
+ "concepts": [
+  [
+   "kgqry-sparql",
+   "SPARQL Querying",
+   "sparql-cypher-gremlin-and-graph-query-languages",
+   "SPARQL SELECT, CONSTRUCT, ASK and DESCRIBE over RDF: basic graph patterns, OPTIONAL, FILTER, property paths, aggregates and federated SERVICE calls.",
+   [
+    "sparql",
+    "select",
+    "construct",
+    "ask",
+    "optional",
+    "filter",
+    "property",
+    "path",
+    "service",
+    "federated"
+   ]
+  ],
+  [
+   "kgqry-sparql-update",
+   "SPARQL Update and Graph Store Protocol",
+   "sparql-cypher-gremlin-and-graph-query-languages",
+   "Changing RDF data with INSERT DATA, DELETE WHERE and graph management operations, and loading data through the graph store protocol.",
+   [
+    "insert",
+    "delete",
+    "update",
+    "load",
+    "graph",
+    "store",
+    "protocol",
+    "mutation"
+   ]
+  ],
+  [
+   "kgqry-cypher",
+   "Cypher and openCypher",
+   "sparql-cypher-gremlin-and-graph-query-languages",
+   "Cypher pattern matching over labeled property graphs: MATCH, OPTIONAL MATCH, WHERE, MERGE, path patterns, aggregation and APOC procedures in Neo4j.",
+   [
+    "cypher",
+    "opencypher",
+    "match",
+    "merge",
+    "where",
+    "path",
+    "apoc",
+    "neo4j",
+    "pattern"
+   ]
+  ],
+  [
+   "kgqry-gremlin",
+   "Gremlin Traversals",
+   "sparql-cypher-gremlin-and-graph-query-languages",
+   "Imperative graph traversals in Apache TinkerPop Gremlin, used by JanusGraph, Amazon Neptune and others.",
+   [
+    "gremlin",
+    "tinkerpop",
+    "traversal",
+    "janusgraph",
+    "neptune",
+    "step",
+    "vertex"
+   ]
+  ],
+  [
+   "kgqry-gql-graphql",
+   "GQL and GraphQL over Graphs",
+   "sparql-cypher-gremlin-and-graph-query-languages",
+   "The ISO GQL graph query standard and GraphQL APIs that expose graph data to applications with typed schemas and resolvers.",
+   [
+    "gql",
+    "graphql",
+    "schema",
+    "resolver",
+    "api",
+    "standard",
+    "iso",
+    "typed"
+   ]
+  ],
+  [
+   "kgqry-optimization",
+   "Graph Query Performance",
+   "sparql-cypher-gremlin-and-graph-query-languages",
+   "Making graph queries fast: indexes and constraints, query plans, cardinality, avoiding Cartesian products and unbounded paths, and caching.",
+   [
+    "index",
+    "constraint",
+    "plan",
+    "profile",
+    "explain",
+    "cardinality",
+    "cartesian",
+    "performance",
+    "cache"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "kgqry-sparql-query-writer",
+   "kgqry-sparql",
+   "SPARQL Query Writer",
+   "Writes a SPARQL query for a question, with prefixes, graph patterns, OPTIONAL and FILTER, and explains each pattern.",
+   "procedural",
+   [
+    [
+     "kgqry-sparql",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-cypher",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgqry-sparql-property-path-builder",
+   "kgqry-sparql",
+   "SPARQL Property Path Builder",
+   "Writes SPARQL property paths such as rdfs:subClassOf* to walk class or part-of hierarchies of any depth.",
+   "procedural",
+   [
+    [
+     "kgqry-sparql",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-cypher",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgqry-federated-sparql-planner",
+   "kgqry-sparql",
+   "Federated SPARQL Planner",
+   "Plans SERVICE calls that join a local graph with a remote endpoint such as Wikidata and limits what each endpoint returns.",
+   "procedural",
+   [
+    [
+     "kgqry-sparql",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-cypher",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgqry-sparql-update-writer",
+   "kgqry-sparql-update",
+   "SPARQL Update Writer",
+   "Writes SPARQL INSERT and DELETE operations for a change and a dry-run SELECT that shows which triples it would touch.",
+   "procedural",
+   [
+    [
+     "kgqry-sparql",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-cypher",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgqry-bulk-load-planner",
+   "kgqry-sparql-update",
+   "Bulk Load Planner",
+   "Plans a bulk RDF load into a triplestore by named graph, batch size and rollback point.",
+   "procedural",
+   [
+    [
+     "kgqry-sparql",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-cypher",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgqry-cypher-query-writer",
+   "kgqry-cypher",
+   "Cypher Query Writer",
+   "Writes a Cypher query for a question from the graph schema, with MATCH patterns, WHERE filters and RETURN shape.",
+   "procedural",
+   [
+    [
+     "kgqry-cypher",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-gremlin",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgqry-cypher-to-sparql-translator",
+   "kgqry-cypher",
+   "Cypher to SPARQL Translator",
+   "Translates a Cypher pattern into the equivalent SPARQL query over an RDF version of the same data and notes what changes.",
+   "procedural",
+   [
+    [
+     "kgqry-cypher",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-gremlin",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgqry-apoc-procedure-chooser",
+   "kgqry-cypher",
+   "APOC Procedure Chooser",
+   "Picks the APOC procedure for a job such as path expansion, batching or import, and shows the call.",
+   "semantic",
+   [
+    [
+     "kgqry-cypher",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-gremlin",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgqry-gremlin-traversal-writer",
+   "kgqry-gremlin",
+   "Gremlin Traversal Writer",
+   "Writes a Gremlin traversal for a question and shows the equivalent Cypher pattern.",
+   "procedural",
+   [
+    [
+     "kgqry-gremlin",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-api",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgqry-traversal-explainer",
+   "kgqry-gremlin",
+   "Traversal Explainer",
+   "Explains a Gremlin traversal step by step and where it fans out across many vertices.",
+   "semantic",
+   [
+    [
+     "kgqry-gremlin",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-api",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgqry-graphql-schema-designer",
+   "kgqry-gql-graphql",
+   "GraphQL Schema Designer",
+   "Designs a GraphQL schema over a knowledge graph with types, relations and pagination, and maps each field to a graph query.",
+   "procedural",
+   [
+    [
+     "kgqry-api",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-tuner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgqry-gql-standard-explainer",
+   "kgqry-gql-graphql",
+   "GQL Standard Explainer",
+   "Explains how ISO GQL relates to Cypher and SQL property graph queries and what it means for portability.",
+   "semantic",
+   [
+    [
+     "kgqry-api",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-tuner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgqry-graph-query-profiler",
+   "kgqry-optimization",
+   "Graph Query Profiler",
+   "Profiles a slow Cypher or SPARQL query, reads the plan and names the step that explodes in rows.",
+   "procedural",
+   [
+    [
+     "kgqry-tuner",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-sparql",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "kgqry-graph-index-planner",
+   "kgqry-optimization",
+   "Graph Index Planner",
+   "Plans indexes and uniqueness constraints for the lookups a workload uses and checks they are used by the plan.",
+   "procedural",
+   [
+    [
+     "kgqry-tuner",
+     "primary"
+    ],
+    [
+     "kgqry-checker",
+     "checker"
+    ],
+    [
+     "kgqry-sparql",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "kgqry-sparql": "SPARQL Agent",
+  "kgqry-cypher": "Cypher Agent",
+  "kgqry-gremlin": "Gremlin Agent",
+  "kgqry-api": "Graph API Agent",
+  "kgqry-tuner": "Graph Query Tuner Agent",
+  "kgqry-checker": "Graph Query Checker Agent"
+ },
+ "mcp": [
+  [
+   "Neo4j Cypher MCP",
+   null,
+   "Neo4j MCP server for Cypher: read the graph schema, run read Cypher queries and run write Cypher queries against a Neo4j database.",
+   [
+    "get_neo4j_schema",
+    "read_neo4j_cypher",
+    "write_neo4j_cypher"
+   ],
+   "web-listed",
+   "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher"
+  ],
+  [
+   "Stardog Cloud MCP",
+   null,
+   "Stardog Cloud MCP server: natural language questions over a Stardog knowledge graph through Voicebox, with generated SPARQL, reasoning chain and provenance.",
+   [
+    "voicebox_settings",
+    "voicebox_ask",
+    "voicebox_generate_query"
+   ],
+   "web-listed",
+   "https://github.com/stardog-union/stardog-cloud-mcp"
+  ],
+  [
+   "Amazon Neptune MCP Server",
+   null,
+   "AWS Labs Amazon Neptune MCP server: database status, graph schema, and openCypher and Gremlin queries for Neptune Database and Neptune Analytics.",
+   [],
+   "web-listed",
+   "https://github.com/awslabs/mcp/tree/main/src/amazon-neptune-mcp-server"
+  ],
+  [
+   "FalkorDB MCP Server",
+   null,
+   "FalkorDB MCP server: graph schema, node and relationship schemas, and Cypher queries (read only or read write) against FalkorDB graphs.",
+   [
+    "query_graph",
+    "query_graph_readonly",
+    "get_graph_schema",
+    "get_node_schema",
+    "get_relationship_schema"
+   ],
+   "web-listed",
+   "https://github.com/FalkorDB/FalkorDB-MCPServer"
+  ]
+ ],
+ "lexicon": {
+  "kgqrysparql": "sparql select construct ask optional filter property path service federated",
+  "kgqrysparqlupdate": "insert delete update load graph store protocol mutation",
+  "kgqrycypher": "cypher opencypher match merge where path apoc neo4j pattern",
+  "kgqrygremlin": "gremlin tinkerpop traversal janusgraph neptune step vertex",
+  "kgqrygqlgraphql": "gql graphql schema resolver api standard iso typed",
+  "kgqryoptimization": "index constraint plan profile explain cardinality cartesian performance cache"
+ },
+ "provenance": {
+  "generated_by": "Claude (claude-opus-5-5), teradata-interview channel thread, 2026-12-22; Human0 asked for coverage of Teradata job 220772 and his resume",
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "proposed_domain": "knowledge-graphs",
+  "covers": [
+   "Cypher, SPARQL, Gremlin, GraphQL (posting)",
+   "Cypher, APOC (resume)",
+   "SPARQL rule inside the SHACL file"
+  ],
+  "mcp_checked_at": "2026-12-22",
+  "mcp_notes": {
+   "Neo4j Cypher MCP": "repository exists (git ls-remote https://github.com/neo4j-contrib/mcp-neo4j, 2026-12-22); README read 2026-12-22; write tool mutates the database: context only here",
+   "Stardog Cloud MCP": "repository exists (git ls-remote https://github.com/stardog-union/stardog-cloud-mcp, 2026-12-22); README read 2026-12-22",
+   "Amazon Neptune MCP Server": "repository exists (git ls-remote https://github.com/awslabs/mcp, 2026-12-22); README read 2026-12-22; runs any query sent, including mutations; tool names not listed in the README",
+   "FalkorDB MCP Server": "repository exists (git ls-remote https://github.com/FalkorDB/FalkorDB-MCPServer, 2026-12-22); README read 2026-12-22"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes a query, write or deployment."
+ }
+}

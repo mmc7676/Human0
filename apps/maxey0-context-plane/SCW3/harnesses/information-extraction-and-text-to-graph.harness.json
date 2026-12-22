@@ -1,0 +1,440 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "semantics-and-ontology",
+ "topic": {
+  "id": "information-extraction-and-text-to-graph",
+  "label": "Information Extraction and Text to Graph",
+  "desc": "Information Extraction and Text to Graph: Named Entity Recognition, Relation Extraction, Semantic Role Labeling, AMR and Open IE, LLM Triple Extraction and Keyword Extraction and Graph Enrichment."
+ },
+ "concepts": [
+  {
+   "id": "smext-enrichment",
+   "label": "Keyword Extraction and Graph Enrichment",
+   "desc": "TextRank keywords and enrichment of entities with ConceptNet relations (IsA, PartOf, UsedFor) and other knowledge bases.",
+   "keywords": [
+    "textrank",
+    "keyword",
+    "conceptnet",
+    "enrichment",
+    "isa",
+    "partof",
+    "usedfor"
+   ],
+   "topic": "information-extraction-and-text-to-graph",
+   "source": "information-extraction-and-text-to-graph",
+   "source_topic": "information-extraction-and-text-to-graph",
+   "related": []
+  },
+  {
+   "id": "smext-llm-extraction",
+   "label": "LLM Triple Extraction",
+   "desc": "Using LLMs to extract entities and relations into a fixed schema, with structured outputs, grounding to source spans and confidence.",
+   "keywords": [
+    "llm",
+    "extraction",
+    "schema",
+    "structured",
+    "output",
+    "grounding",
+    "span",
+    "confidence"
+   ],
+   "topic": "information-extraction-and-text-to-graph",
+   "source": "information-extraction-and-text-to-graph",
+   "source_topic": "information-extraction-and-text-to-graph",
+   "related": []
+  },
+  {
+   "id": "smext-ner",
+   "label": "Named Entity Recognition",
+   "desc": "Finding people, organizations, drugs, genes and other entities in text with models such as Stanford NER, spaCy or transformers.",
+   "keywords": [
+    "ner",
+    "entity",
+    "recognition",
+    "stanford",
+    "spacy",
+    "transformer",
+    "mention"
+   ],
+   "topic": "information-extraction-and-text-to-graph",
+   "source": "information-extraction-and-text-to-graph",
+   "source_topic": "information-extraction-and-text-to-graph",
+   "related": []
+  },
+  {
+   "id": "smext-relations",
+   "label": "Relation Extraction",
+   "desc": "Finding relations between entities, co-occurrence graphs, distant supervision and supervised relation classifiers.",
+   "keywords": [
+    "relation",
+    "extraction",
+    "cooccurrence",
+    "supervision",
+    "classifier",
+    "pair"
+   ],
+   "topic": "information-extraction-and-text-to-graph",
+   "source": "information-extraction-and-text-to-graph",
+   "source_topic": "information-extraction-and-text-to-graph",
+   "related": []
+  },
+  {
+   "id": "smext-semantic-parsing",
+   "label": "Semantic Role Labeling, AMR and Open IE",
+   "desc": "Semantic role labeling, abstract meaning representation and open information extraction that pull who did what to whom from sentences.",
+   "keywords": [
+    "srl",
+    "amr",
+    "openie",
+    "semantic",
+    "parsing",
+    "role",
+    "frame"
+   ],
+   "topic": "information-extraction-and-text-to-graph",
+   "source": "information-extraction-and-text-to-graph",
+   "source_topic": "information-extraction-and-text-to-graph",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "smext-conceptnet-enricher",
+   "concept": "smext-enrichment",
+   "label": "ConceptNet Enricher",
+   "desc": "Adds ConceptNet relations such as IsA, PartOf and UsedFor to entities and marks them as enrichment, not source facts.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2247",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2248",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2249",
+     "role": "support"
+    }
+   ],
+   "source": "information-extraction-and-text-to-graph"
+  },
+  {
+   "id": "smext-keyword-extractor",
+   "concept": "smext-enrichment",
+   "label": "Keyword Extractor",
+   "desc": "Extracts keywords with TextRank and links them to graph concepts.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2247",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2248",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2249",
+     "role": "support"
+    }
+   ],
+   "source": "information-extraction-and-text-to-graph"
+  },
+  {
+   "id": "smext-extraction-precision-checker",
+   "concept": "smext-llm-extraction",
+   "label": "Extraction Precision Checker",
+   "desc": "Samples LLM-extracted triples, checks each against its source span and reports precision.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2250",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2248",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2247",
+     "role": "support"
+    }
+   ],
+   "source": "information-extraction-and-text-to-graph"
+  },
+  {
+   "id": "smext-schema-guided-extractor",
+   "concept": "smext-llm-extraction",
+   "label": "Schema-guided Extractor",
+   "desc": "Extracts entities and relations with an LLM into a given schema and keeps the source span for each fact.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2250",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2248",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2247",
+     "role": "support"
+    }
+   ],
+   "source": "information-extraction-and-text-to-graph"
+  },
+  {
+   "id": "smext-entity-linker",
+   "concept": "smext-ner",
+   "label": "Entity Linker",
+   "desc": "Links recognized mentions to graph nodes or ontology classes and reports unlinked mentions.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2249",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2248",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2251",
+     "role": "support"
+    }
+   ],
+   "source": "information-extraction-and-text-to-graph"
+  },
+  {
+   "id": "smext-entity-recognizer-setup",
+   "concept": "smext-ner",
+   "label": "Entity Recognizer Setup",
+   "desc": "Sets up named entity recognition for a domain, with the entity types, model choice and a labeled test set.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2249",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2248",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2251",
+     "role": "support"
+    }
+   ],
+   "source": "information-extraction-and-text-to-graph"
+  },
+  {
+   "id": "smext-co-occurrence-graph-builder",
+   "concept": "smext-relations",
+   "label": "Co-occurrence Graph Builder",
+   "desc": "Builds an entity co-occurrence graph from sentences or abstracts with edge weights by frequency.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2251",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2248",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2249",
+     "role": "support"
+    }
+   ],
+   "source": "information-extraction-and-text-to-graph"
+  },
+  {
+   "id": "smext-relation-classifier-planner",
+   "concept": "smext-relations",
+   "label": "Relation Classifier Planner",
+   "desc": "Plans a relation classifier with labeled examples for the relation types a graph needs.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2251",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2248",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2249",
+     "role": "support"
+    }
+   ],
+   "source": "information-extraction-and-text-to-graph"
+  },
+  {
+   "id": "smext-open-ie-triple-extractor",
+   "concept": "smext-semantic-parsing",
+   "label": "Open IE Triple Extractor",
+   "desc": "Extracts subject, relation and object triples from sentences with open information extraction and normalizes the relations.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2251",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2248",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2250",
+     "role": "support"
+    }
+   ],
+   "source": "information-extraction-and-text-to-graph"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2247",
+   "name": "Graph Enrichment Agent",
+   "legacy_key": "smext-enricher",
+   "mcp": [
+    "local:neo4j-cypher-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2248",
+   "name": "Extraction Checker Agent",
+   "legacy_key": "smext-checker",
+   "mcp": [
+    "local:graphiti-mcp-server",
+    "local:neo4j-cypher-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2249",
+   "name": "Entity Recognition Agent",
+   "legacy_key": "smext-ner",
+   "mcp": [
+    "local:graphiti-mcp-server"
+   ]
+  },
+  {
+   "key": "Maxey2250",
+   "name": "LLM Extraction Agent",
+   "legacy_key": "smext-llm",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2251",
+   "name": "Relation Extraction Agent",
+   "legacy_key": "smext-relations",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Graphiti MCP Server",
+   "desc": "Graphiti MCP server: temporal knowledge graph memory for agents; add episodes, search entity nodes and facts with validity times, and manage the graph on Neo4j or FalkorDB.",
+   "tools": [
+    "add_memory",
+    "search_nodes",
+    "search_memory_facts",
+    "get_episodes",
+    "delete_entity_edge",
+    "delete_episode",
+    "clear_graph",
+    "get_status"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/getzep/graphiti/tree/main/mcp_server",
+   "id": "local:graphiti-mcp-server",
+   "origins": [
+    "agent-memory-and-temporal-knowledge-graphs",
+    "graphrag-and-hybrid-graph-retrieval",
+    "information-extraction-and-text-to-graph"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Neo4j Cypher MCP",
+   "desc": "Neo4j MCP server for Cypher: read the graph schema, run read Cypher queries and run write Cypher queries against a Neo4j database.",
+   "tools": [
+    "get_neo4j_schema",
+    "read_neo4j_cypher",
+    "write_neo4j_cypher"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher",
+   "id": "local:neo4j-cypher-mcp",
+   "origins": [
+    "entity-resolution-and-identity-graphs",
+    "graph-algorithms-and-network-analytics",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "graphrag-and-hybrid-graph-retrieval",
+    "information-extraction-and-text-to-graph",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:neo4j-cypher-mcp",
+  "local:graphiti-mcp-server"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2247",
+   "mcp": "local:neo4j-cypher-mcp",
+   "topic": "information-extraction-and-text-to-graph",
+   "score": 0.1183,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "information-extraction-and-text-to-graph"
+  },
+  {
+   "agent": "Maxey2248",
+   "mcp": "local:graphiti-mcp-server",
+   "topic": "information-extraction-and-text-to-graph",
+   "score": 0.1789,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "information-extraction-and-text-to-graph"
+  },
+  {
+   "agent": "Maxey2248",
+   "mcp": "local:neo4j-cypher-mcp",
+   "topic": "information-extraction-and-text-to-graph",
+   "score": 0.1183,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2247",
+    "skill": "smext-conceptnet-enricher"
+   },
+   "source_topic": "information-extraction-and-text-to-graph"
+  },
+  {
+   "agent": "Maxey2249",
+   "mcp": "local:graphiti-mcp-server",
+   "topic": "information-extraction-and-text-to-graph",
+   "score": 0.214,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "information-extraction-and-text-to-graph"
+  }
+ ],
+ "lexicon": {
+  "smextner": "ner entity recognition stanford spacy transformer mention",
+  "smextrelations": "relation extraction cooccurrence supervision classifier pair",
+  "smextsemanticparsing": "srl amr openie semantic parsing role frame",
+  "smextllmextraction": "llm extraction schema structured output grounding span confidence",
+  "smextenrichment": "textrank keyword conceptnet enrichment isa partof usedfor"
+ },
+ "sources": [
+  "information-extraction-and-text-to-graph"
+ ]
+}

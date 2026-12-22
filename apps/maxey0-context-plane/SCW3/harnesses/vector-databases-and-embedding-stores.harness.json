@@ -1,0 +1,521 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "context-engineering",
+ "topic": {
+  "id": "vector-databases-and-embedding-stores",
+  "label": "Vector Databases and Embedding Stores",
+  "desc": "Vector Databases and Embedding Stores: Embedding Models, Approximate Nearest Neighbor Indexes, Vector Databases, Metadata Filtering and Hybrid Vector Search and Embedding Pipelines and Sync."
+ },
+ "concepts": [
+  {
+   "id": "cxvec-ann",
+   "label": "Approximate Nearest Neighbor Indexes",
+   "desc": "HNSW, IVF, product quantization and their recall, latency and memory trade-offs.",
+   "keywords": [
+    "ann",
+    "hnsw",
+    "ivf",
+    "quantization",
+    "recall",
+    "latency",
+    "memory",
+    "index"
+   ],
+   "topic": "vector-databases-and-embedding-stores",
+   "source": "vector-databases-and-embedding-stores",
+   "source_topic": "vector-databases-and-embedding-stores",
+   "related": []
+  },
+  {
+   "id": "cxvec-filtering",
+   "label": "Metadata Filtering and Hybrid Vector Search",
+   "desc": "Combining vector similarity with metadata filters, sparse vectors and keyword scores in one query.",
+   "keywords": [
+    "filter",
+    "metadata",
+    "sparse",
+    "hybrid",
+    "keyword",
+    "payload"
+   ],
+   "topic": "vector-databases-and-embedding-stores",
+   "source": "vector-databases-and-embedding-stores",
+   "source_topic": "vector-databases-and-embedding-stores",
+   "related": []
+  },
+  {
+   "id": "cxvec-models",
+   "label": "Embedding Models",
+   "desc": "Choosing text, code and multimodal embedding models such as bge-m3 by language, dimension, cost and retrieval quality.",
+   "keywords": [
+    "embedding",
+    "model",
+    "bge",
+    "dimension",
+    "multilingual",
+    "multimodal",
+    "cost"
+   ],
+   "topic": "vector-databases-and-embedding-stores",
+   "source": "vector-databases-and-embedding-stores",
+   "source_topic": "vector-databases-and-embedding-stores",
+   "related": []
+  },
+  {
+   "id": "cxvec-stores",
+   "label": "Vector Databases",
+   "desc": "pgvector, Qdrant, Milvus, Pinecone, Chroma, Weaviate and vector features in warehouses, and how to choose.",
+   "keywords": [
+    "pgvector",
+    "qdrant",
+    "milvus",
+    "pinecone",
+    "chroma",
+    "weaviate",
+    "vector",
+    "database"
+   ],
+   "topic": "vector-databases-and-embedding-stores",
+   "source": "vector-databases-and-embedding-stores",
+   "source_topic": "vector-databases-and-embedding-stores",
+   "related": []
+  },
+  {
+   "id": "cxvec-sync",
+   "label": "Embedding Pipelines and Sync",
+   "desc": "Chunking, embedding, upserting and re-embedding when sources or models change, with versioned vectors.",
+   "keywords": [
+    "chunking",
+    "upsert",
+    "reembed",
+    "sync",
+    "version",
+    "pipeline"
+   ],
+   "topic": "vector-databases-and-embedding-stores",
+   "source": "vector-databases-and-embedding-stores",
+   "source_topic": "vector-databases-and-embedding-stores",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cxvec-ann-index-tuner",
+   "concept": "cxvec-ann",
+   "label": "ANN Index Tuner",
+   "desc": "Tunes HNSW or IVF parameters for a recall target and measures latency and memory at that setting.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2284",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2285",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2286",
+     "role": "support"
+    }
+   ],
+   "source": "vector-databases-and-embedding-stores"
+  },
+  {
+   "id": "cxvec-filtered-search-planner",
+   "concept": "cxvec-filtering",
+   "label": "Filtered Search Planner",
+   "desc": "Plans vector search with metadata filters such as tenant or access level applied before similarity.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2286",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2285",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2287",
+     "role": "support"
+    }
+   ],
+   "source": "vector-databases-and-embedding-stores"
+  },
+  {
+   "id": "cxvec-embedding-model-benchmark",
+   "concept": "cxvec-models",
+   "label": "Embedding Model Benchmark",
+   "desc": "Benchmarks embedding models on the workload's own labeled queries for recall and cost per million tokens.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2287",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2285",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2284",
+     "role": "support"
+    }
+   ],
+   "source": "vector-databases-and-embedding-stores"
+  },
+  {
+   "id": "cxvec-vector-collection-designer",
+   "concept": "cxvec-stores",
+   "label": "Vector Collection Designer",
+   "desc": "Designs collections, payload fields and metadata filters for a vector store.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2286",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2285",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2284",
+     "role": "support"
+    }
+   ],
+   "source": "vector-databases-and-embedding-stores"
+  },
+  {
+   "id": "cxvec-vector-database-chooser",
+   "concept": "cxvec-stores",
+   "label": "Vector Database Chooser",
+   "desc": "Compares vector databases on scale, filtering, hybrid search, hosting and cost for a workload.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2286",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2285",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2284",
+     "role": "support"
+    }
+   ],
+   "source": "vector-databases-and-embedding-stores"
+  },
+  {
+   "id": "cxvec-embedding-pipeline-builder",
+   "concept": "cxvec-sync",
+   "label": "Embedding Pipeline Builder",
+   "desc": "Builds a pipeline that chunks sources, embeds them, upserts vectors with source ids and re-embeds on change.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2287",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2285",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2286",
+     "role": "support"
+    }
+   ],
+   "source": "vector-databases-and-embedding-stores"
+  },
+  {
+   "id": "cxvec-vector-drift-checker",
+   "concept": "cxvec-sync",
+   "label": "Vector Drift Checker",
+   "desc": "Detects vectors out of date with their source or built with an older model version.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2287",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2285",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2286",
+     "role": "support"
+    }
+   ],
+   "source": "vector-databases-and-embedding-stores"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2284",
+   "name": "ANN Index Agent",
+   "legacy_key": "cxvec-index",
+   "mcp": [
+    "local:chroma-mcp",
+    "local:pinecone-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2285",
+   "name": "Vector Store Checker Agent",
+   "legacy_key": "cxvec-checker",
+   "mcp": [
+    "local:chroma-mcp",
+    "local:milvus-mcp-server",
+    "local:pinecone-mcp",
+    "local:qdrant-mcp-server",
+    "local:teradata-mcp-server"
+   ]
+  },
+  {
+   "key": "Maxey2286",
+   "name": "Vector Store Agent",
+   "legacy_key": "cxvec-store",
+   "mcp": [
+    "local:chroma-mcp",
+    "local:milvus-mcp-server",
+    "local:qdrant-mcp-server",
+    "local:teradata-mcp-server"
+   ]
+  },
+  {
+   "key": "Maxey2287",
+   "name": "Embedding Pipeline Agent",
+   "legacy_key": "cxvec-embed",
+   "mcp": [
+    "local:pinecone-mcp"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Chroma MCP",
+   "desc": "Chroma MCP server: create and manage Chroma collections, add, update and delete documents, and query them by embedding similarity with metadata filters.",
+   "tools": [
+    "chroma_list_collections",
+    "chroma_create_collection",
+    "chroma_add_documents",
+    "chroma_query_documents",
+    "chroma_get_documents",
+    "chroma_update_documents",
+    "chroma_delete_documents"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/chroma-core/chroma-mcp",
+   "id": "local:chroma-mcp",
+   "origins": [
+    "vector-databases-and-embedding-stores"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Milvus MCP Server",
+   "desc": "Milvus MCP server: create and load collections, insert data, and run vector, full text, hybrid and filtered queries against Milvus.",
+   "tools": [
+    "milvus_list_collections",
+    "milvus_create_collection",
+    "milvus_insert_data",
+    "milvus_vector_search",
+    "milvus_text_search",
+    "milvus_hybrid_search",
+    "milvus_query"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/zilliztech/mcp-server-milvus",
+   "id": "local:milvus-mcp-server",
+   "origins": [
+    "graphrag-and-hybrid-graph-retrieval",
+    "vector-databases-and-embedding-stores"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Pinecone MCP",
+   "desc": "Pinecone MCP server: search Pinecone documentation, create indexes with integrated embedding models, upsert and search records, cascading search and reranking.",
+   "tools": [
+    "search-docs",
+    "list-indexes",
+    "describe-index",
+    "create-index-for-model",
+    "upsert-records",
+    "search-records",
+    "cascading-search",
+    "rerank-documents"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/pinecone-io/pinecone-mcp",
+   "id": "local:pinecone-mcp",
+   "origins": [
+    "vector-databases-and-embedding-stores"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Qdrant MCP Server",
+   "desc": "Qdrant official MCP server: store text with metadata in a Qdrant collection and find it again by semantic vector search.",
+   "tools": [
+    "qdrant-store",
+    "qdrant-find"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/qdrant/mcp-server-qdrant",
+   "id": "local:qdrant-mcp-server",
+   "origins": [
+    "vector-databases-and-embedding-stores"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Teradata MCP Server",
+   "desc": "Teradata MCP server: connects AI agents to a Teradata database with enterprise security; tool groups for queries, administration, data quality, vector store and feature store, plus semantic layers defined in YAML.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/Teradata/teradata-mcp-server",
+   "id": "local:teradata-mcp-server",
+   "origins": [
+    "context-governance-lineage-and-provenance",
+    "context-graphs-and-context-engines",
+    "entity-resolution-and-identity-graphs",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "industry-ontologies-and-semantic-interoperability",
+    "semantic-layers-and-business-metrics",
+    "vector-databases-and-embedding-stores"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:qdrant-mcp-server",
+  "local:chroma-mcp",
+  "local:pinecone-mcp",
+  "local:milvus-mcp-server",
+  "local:teradata-mcp-server"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2284",
+   "mcp": "local:chroma-mcp",
+   "topic": "vector-databases-and-embedding-stores",
+   "score": 0.2174,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "vector-databases-and-embedding-stores"
+  },
+  {
+   "agent": "Maxey2284",
+   "mcp": "local:pinecone-mcp",
+   "topic": "vector-databases-and-embedding-stores",
+   "score": 0.1488,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "vector-databases-and-embedding-stores"
+  },
+  {
+   "agent": "Maxey2285",
+   "mcp": "local:chroma-mcp",
+   "topic": "vector-databases-and-embedding-stores",
+   "score": 0.2174,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2284",
+    "skill": "cxvec-ann-index-tuner"
+   },
+   "source_topic": "vector-databases-and-embedding-stores"
+  },
+  {
+   "agent": "Maxey2285",
+   "mcp": "local:milvus-mcp-server",
+   "topic": "vector-databases-and-embedding-stores",
+   "score": 0.2636,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "vector-databases-and-embedding-stores"
+  },
+  {
+   "agent": "Maxey2285",
+   "mcp": "local:pinecone-mcp",
+   "topic": "vector-databases-and-embedding-stores",
+   "score": 0.1488,
+   "basis": "inherited:checker-of-primary",
+   "via": {
+    "primary": "Maxey2284",
+    "skill": "cxvec-ann-index-tuner"
+   },
+   "source_topic": "vector-databases-and-embedding-stores"
+  },
+  {
+   "agent": "Maxey2285",
+   "mcp": "local:qdrant-mcp-server",
+   "topic": "vector-databases-and-embedding-stores",
+   "score": 0.3401,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "vector-databases-and-embedding-stores"
+  },
+  {
+   "agent": "Maxey2285",
+   "mcp": "local:teradata-mcp-server",
+   "topic": "vector-databases-and-embedding-stores",
+   "score": 0.2432,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "vector-databases-and-embedding-stores"
+  },
+  {
+   "agent": "Maxey2286",
+   "mcp": "local:chroma-mcp",
+   "topic": "vector-databases-and-embedding-stores",
+   "score": 0.2182,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "vector-databases-and-embedding-stores"
+  },
+  {
+   "agent": "Maxey2286",
+   "mcp": "local:milvus-mcp-server",
+   "topic": "vector-databases-and-embedding-stores",
+   "score": 0.2698,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "vector-databases-and-embedding-stores"
+  },
+  {
+   "agent": "Maxey2286",
+   "mcp": "local:qdrant-mcp-server",
+   "topic": "vector-databases-and-embedding-stores",
+   "score": 0.3482,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "vector-databases-and-embedding-stores"
+  },
+  {
+   "agent": "Maxey2286",
+   "mcp": "local:teradata-mcp-server",
+   "topic": "vector-databases-and-embedding-stores",
+   "score": 0.2487,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "vector-databases-and-embedding-stores"
+  },
+  {
+   "agent": "Maxey2287",
+   "mcp": "local:pinecone-mcp",
+   "topic": "vector-databases-and-embedding-stores",
+   "score": 0.1326,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "vector-databases-and-embedding-stores"
+  }
+ ],
+ "lexicon": {
+  "cxvecmodels": "embedding model bge dimension multilingual multimodal cost",
+  "cxvecann": "ann hnsw ivf quantization recall latency memory index",
+  "cxvecstores": "pgvector qdrant milvus pinecone chroma weaviate vector database",
+  "cxvecfiltering": "filter metadata sparse hybrid keyword payload",
+  "cxvecsync": "chunking upsert reembed sync version pipeline"
+ },
+ "sources": [
+  "vector-databases-and-embedding-stores"
+ ]
+}

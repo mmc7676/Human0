@@ -1,0 +1,455 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "knowledge-graphs",
+ "topic": {
+  "id": "rdf-and-linked-data",
+  "label": "RDF and Linked Data",
+  "desc": "RDF and Linked Data: Triples, IRIs and Namespaces, RDF Serializations, Named Graphs, Quads and Datasets, RDF-star and Statement Qualifiers and Linked Data Publishing."
+ },
+ "concepts": [
+  {
+   "id": "kgrdf-linked-data",
+   "label": "Linked Data Publishing",
+   "desc": "Publishing resources on the web so their IRIs dereference to descriptions, linking to outside datasets such as Wikidata or DBpedia with owl:sameAs or skos:exactMatch.",
+   "keywords": [
+    "linked",
+    "dereference",
+    "publish",
+    "sameas",
+    "wikidata",
+    "dbpedia",
+    "link",
+    "http"
+   ],
+   "topic": "rdf-and-linked-data",
+   "source": "rdf-and-linked-data",
+   "source_topic": "rdf-and-linked-data",
+   "related": []
+  },
+  {
+   "id": "kgrdf-named-graphs",
+   "label": "Named Graphs, Quads and Datasets",
+   "desc": "Grouping triples into named graphs inside a dataset so each graph can carry its source, version or access rule.",
+   "keywords": [
+    "named",
+    "graph",
+    "quad",
+    "dataset",
+    "context",
+    "source",
+    "version",
+    "partition"
+   ],
+   "topic": "rdf-and-linked-data",
+   "source": "rdf-and-linked-data",
+   "source_topic": "rdf-and-linked-data",
+   "related": []
+  },
+  {
+   "id": "kgrdf-rdf-star",
+   "label": "RDF-star and Statement Qualifiers",
+   "desc": "Saying something about a triple (who asserted it, when, with what confidence) with RDF-star, RDF 1.2 triple terms or classic reification, and how this compares with edge properties in a property graph.",
+   "keywords": [
+    "rdfstar",
+    "reification",
+    "qualifier",
+    "statement",
+    "annotation",
+    "confidence",
+    "edge",
+    "property"
+   ],
+   "topic": "rdf-and-linked-data",
+   "source": "rdf-and-linked-data",
+   "source_topic": "rdf-and-linked-data",
+   "related": []
+  },
+  {
+   "id": "kgrdf-serialization",
+   "label": "RDF Serializations",
+   "desc": "The same graph written as Turtle, N-Triples, N-Quads, TriG, JSON-LD or RDF/XML, and converting between them without losing triples.",
+   "keywords": [
+    "turtle",
+    "ntriples",
+    "nquads",
+    "trig",
+    "jsonld",
+    "rdfxml",
+    "serialization",
+    "format",
+    "parse"
+   ],
+   "topic": "rdf-and-linked-data",
+   "source": "rdf-and-linked-data",
+   "source_topic": "rdf-and-linked-data",
+   "related": []
+  },
+  {
+   "id": "kgrdf-triples",
+   "label": "Triples, IRIs and Namespaces",
+   "desc": "Every fact as a subject, predicate and object; resources named by IRIs, shortened by namespace prefixes such as mx: or rdfs:, with literals, datatypes and language tags.",
+   "keywords": [
+    "rdf",
+    "triple",
+    "subject",
+    "predicate",
+    "object",
+    "iri",
+    "namespace",
+    "prefix",
+    "literal",
+    "datatype"
+   ],
+   "topic": "rdf-and-linked-data",
+   "source": "rdf-and-linked-data",
+   "source_topic": "rdf-and-linked-data",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "kgrdf-external-link-mapper",
+   "concept": "kgrdf-linked-data",
+   "label": "External Link Mapper",
+   "desc": "Links local entities to Wikidata or DBpedia identifiers with sameAs or exactMatch and records how each link was decided.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2262",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2263",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2264",
+     "role": "support"
+    }
+   ],
+   "source": "rdf-and-linked-data"
+  },
+  {
+   "id": "kgrdf-linked-data-publisher",
+   "concept": "kgrdf-linked-data",
+   "label": "Linked Data Publisher",
+   "desc": "Plans how vocabulary and instance IRIs resolve over HTTP, with content negotiation between HTML, Turtle and JSON-LD.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2262",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2263",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2264",
+     "role": "support"
+    }
+   ],
+   "source": "rdf-and-linked-data"
+  },
+  {
+   "id": "kgrdf-dataset-provenance-tagger",
+   "concept": "kgrdf-named-graphs",
+   "label": "Dataset Provenance Tagger",
+   "desc": "Records the source, load time and version of each named graph so a fact can be traced to where it came from.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2264",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2263",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2265",
+     "role": "support"
+    }
+   ],
+   "source": "rdf-and-linked-data"
+  },
+  {
+   "id": "kgrdf-named-graph-planner",
+   "concept": "kgrdf-named-graphs",
+   "label": "Named Graph Planner",
+   "desc": "Plans which triples go into which named graph, by source, version or tenant, and how queries select them.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2264",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2263",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2265",
+     "role": "support"
+    }
+   ],
+   "source": "rdf-and-linked-data"
+  },
+  {
+   "id": "kgrdf-reification-pattern-chooser",
+   "concept": "kgrdf-rdf-star",
+   "label": "Reification Pattern Chooser",
+   "desc": "Compares RDF-star, singleton properties, n-ary relations and named graphs for qualifying statements and recommends one with its query cost.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2264",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2263",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2262",
+     "role": "support"
+    }
+   ],
+   "source": "rdf-and-linked-data"
+  },
+  {
+   "id": "kgrdf-statement-qualifier-modeler",
+   "concept": "kgrdf-rdf-star",
+   "label": "Statement Qualifier Modeler",
+   "desc": "Models confidence, source or time on individual facts with RDF-star or reification and shows the equivalent property graph edge properties.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2264",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2263",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2262",
+     "role": "support"
+    }
+   ],
+   "source": "rdf-and-linked-data"
+  },
+  {
+   "id": "kgrdf-json-ld-context-writer",
+   "concept": "kgrdf-serialization",
+   "label": "JSON-LD Context Writer",
+   "desc": "Writes a JSON-LD context that maps plain JSON keys to vocabulary IRIs so existing JSON becomes linked data.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2265",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2263",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2264",
+     "role": "support"
+    }
+   ],
+   "source": "rdf-and-linked-data"
+  },
+  {
+   "id": "kgrdf-rdf-format-converter",
+   "concept": "kgrdf-serialization",
+   "label": "RDF Format Converter",
+   "desc": "Converts a graph between Turtle, JSON-LD, N-Triples and RDF/XML and checks that the triple count is unchanged after the round trip.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2265",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2263",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2264",
+     "role": "support"
+    }
+   ],
+   "source": "rdf-and-linked-data"
+  },
+  {
+   "id": "kgrdf-turtle-syntax-debugger",
+   "concept": "kgrdf-serialization",
+   "label": "Turtle Syntax Debugger",
+   "desc": "Finds the line and cause of a Turtle parse error, such as a missing prefix, an unescaped literal or a stray period.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2265",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2263",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2264",
+     "role": "support"
+    }
+   ],
+   "source": "rdf-and-linked-data"
+  },
+  {
+   "id": "kgrdf-blank-node-reviewer",
+   "concept": "kgrdf-triples",
+   "label": "Blank Node Reviewer",
+   "desc": "Reviews where blank nodes are used and recommends minted IRIs where a node must be referenced, merged or linked later.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2264",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2263",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2265",
+     "role": "support"
+    }
+   ],
+   "source": "rdf-and-linked-data"
+  },
+  {
+   "id": "kgrdf-namespace-plan-writer",
+   "concept": "kgrdf-triples",
+   "label": "Namespace Plan Writer",
+   "desc": "Designs the base IRI, namespace prefixes and IRI minting rules for a new vocabulary so identifiers stay stable across builds.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2264",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2263",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2265",
+     "role": "support"
+    }
+   ],
+   "source": "rdf-and-linked-data"
+  },
+  {
+   "id": "kgrdf-triple-modeler",
+   "concept": "kgrdf-triples",
+   "label": "Triple Modeler",
+   "desc": "Turns a set of facts or a table row into RDF triples with IRIs, a namespace prefix plan and typed literals.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2264",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2263",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2265",
+     "role": "support"
+    }
+   ],
+   "source": "rdf-and-linked-data"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2262",
+   "name": "Linked Data Publisher Agent",
+   "legacy_key": "kgrdf-publisher",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2263",
+   "name": "RDF Checker Agent",
+   "legacy_key": "kgrdf-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2264",
+   "name": "RDF Modeler Agent",
+   "legacy_key": "kgrdf-modeler",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2265",
+   "name": "RDF Serialization Agent",
+   "legacy_key": "kgrdf-serializer",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Memory (reference server)",
+   "desc": "Reference MCP server: knowledge graph-based persistent memory system",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/modelcontextprotocol/servers",
+   "id": "local:memory-reference-server-",
+   "origins": [
+    "agent-memory-and-temporal-knowledge-graphs",
+    "context-assembly-and-progressive-disclosure",
+    "knowledge",
+    "rdf-and-linked-data"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Stardog Cloud MCP",
+   "desc": "Stardog Cloud MCP server: natural language questions over a Stardog knowledge graph through Voicebox, with generated SPARQL, reasoning chain and provenance.",
+   "tools": [
+    "voicebox_settings",
+    "voicebox_ask",
+    "voicebox_generate_query"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/stardog-union/stardog-cloud-mcp",
+   "id": "local:stardog-cloud-mcp",
+   "origins": [
+    "graphrag-and-hybrid-graph-retrieval",
+    "industry-ontologies-and-semantic-interoperability",
+    "knowledge-representation-and-reasoning",
+    "owl-ontology-engineering",
+    "rdf-and-linked-data",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:stardog-cloud-mcp",
+  "local:memory-reference-server-"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "kgrdftriples": "rdf triple subject predicate object iri namespace prefix literal datatype",
+  "kgrdfserialization": "turtle ntriples nquads trig jsonld rdfxml serialization format parse",
+  "kgrdfnamedgraphs": "named graph quad dataset context source version partition",
+  "kgrdfrdfstar": "rdfstar reification qualifier statement annotation confidence edge property",
+  "kgrdflinkeddata": "linked dereference publish sameas wikidata dbpedia link http"
+ },
+ "sources": [
+  "rdf-and-linked-data"
+ ]
+}

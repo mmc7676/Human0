@@ -1,0 +1,562 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "knowledge-graphs",
+ "topic": {
+  "id": "graph-platforms-at-scale",
+  "label": "Graph Platforms at Scale",
+  "desc": "Graph Platforms at Scale: Partitioning and Sharding Graphs, Graph Ingestion Pipelines, Incremental Updates and Freshness, Distributed Graph Processing, Graph Service APIs and Deployment and Graph Platform Observability."
+ },
+ "concepts": [
+  {
+   "id": "kgscl-incremental",
+   "label": "Incremental Updates and Freshness",
+   "desc": "Keeping a large graph current without rebuilds: change data capture, versioned snapshots, digests and freshness metrics.",
+   "keywords": [
+    "incremental",
+    "cdc",
+    "change",
+    "capture",
+    "snapshot",
+    "digest",
+    "freshness",
+    "version"
+   ],
+   "topic": "graph-platforms-at-scale",
+   "source": "graph-platforms-at-scale",
+   "source_topic": "graph-platforms-at-scale",
+   "related": []
+  },
+  {
+   "id": "kgscl-ingestion",
+   "label": "Graph Ingestion Pipelines",
+   "desc": "Loading structured, semi-structured and unstructured data, event streams, APIs and LLM outputs into a graph with batch and streaming pipelines.",
+   "keywords": [
+    "ingestion",
+    "pipeline",
+    "batch",
+    "streaming",
+    "kafka",
+    "spark",
+    "load",
+    "upsert",
+    "idempotent"
+   ],
+   "topic": "graph-platforms-at-scale",
+   "source": "graph-platforms-at-scale",
+   "source_topic": "graph-platforms-at-scale",
+   "related": []
+  },
+  {
+   "id": "kgscl-observability",
+   "label": "Graph Platform Observability",
+   "desc": "Latency, throughput, memory and query error metrics for a graph platform, slow query logs and capacity planning.",
+   "keywords": [
+    "observability",
+    "latency",
+    "throughput",
+    "memory",
+    "metrics",
+    "slow",
+    "query",
+    "capacity"
+   ],
+   "topic": "graph-platforms-at-scale",
+   "source": "graph-platforms-at-scale",
+   "source_topic": "graph-platforms-at-scale",
+   "related": []
+  },
+  {
+   "id": "kgscl-partitioning",
+   "label": "Partitioning and Sharding Graphs",
+   "desc": "Splitting a large graph across machines by tenant, source or community, edge-cut versus vertex-cut, and keeping most queries inside one partition.",
+   "keywords": [
+    "partition",
+    "shard",
+    "edgecut",
+    "vertexcut",
+    "tenant",
+    "locality",
+    "billions",
+    "scale"
+   ],
+   "topic": "graph-platforms-at-scale",
+   "source": "graph-platforms-at-scale",
+   "source_topic": "graph-platforms-at-scale",
+   "related": []
+  },
+  {
+   "id": "kgscl-processing",
+   "label": "Distributed Graph Processing",
+   "desc": "Bulk synchronous parallel processing in the Pregel model, Spark GraphX and GraphFrames, and running algorithms over graphs that do not fit on one machine.",
+   "keywords": [
+    "pregel",
+    "graphx",
+    "graphframes",
+    "spark",
+    "distributed",
+    "bsp",
+    "superstep"
+   ],
+   "topic": "graph-platforms-at-scale",
+   "source": "graph-platforms-at-scale",
+   "source_topic": "graph-platforms-at-scale",
+   "related": []
+  },
+  {
+   "id": "kgscl-serving",
+   "label": "Graph Service APIs and Deployment",
+   "desc": "Serving graph queries behind an API: query timeouts, pagination, caching, containers, Kubernetes, CI/CD and multi-tenant isolation.",
+   "keywords": [
+    "api",
+    "service",
+    "kubernetes",
+    "container",
+    "cicd",
+    "timeout",
+    "cache",
+    "tenant"
+   ],
+   "topic": "graph-platforms-at-scale",
+   "source": "graph-platforms-at-scale",
+   "source_topic": "graph-platforms-at-scale",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "kgscl-graph-freshness-monitor",
+   "concept": "kgscl-incremental",
+   "label": "Graph Freshness Monitor",
+   "desc": "Measures how far each source in the graph lags its system of record and alerts when a threshold is passed.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2225",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2226",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2227",
+     "role": "support"
+    }
+   ],
+   "source": "graph-platforms-at-scale"
+  },
+  {
+   "id": "kgscl-snapshot-version-planner",
+   "concept": "kgscl-incremental",
+   "label": "Snapshot Version Planner",
+   "desc": "Plans versioned graph snapshots with a digest per build so any answer can name the graph version it used.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2225",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2226",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2227",
+     "role": "support"
+    }
+   ],
+   "source": "graph-platforms-at-scale"
+  },
+  {
+   "id": "kgscl-batch-graph-load-planner",
+   "concept": "kgscl-ingestion",
+   "label": "Batch Graph Load Planner",
+   "desc": "Plans a Spark batch job that builds nodes and edges from tables and files and bulk loads them with validation counts.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2225",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2226",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2228",
+     "role": "support"
+    }
+   ],
+   "source": "graph-platforms-at-scale"
+  },
+  {
+   "id": "kgscl-llm-output-ingest-gate",
+   "concept": "kgscl-ingestion",
+   "label": "LLM Output Ingest Gate",
+   "desc": "Plans how LLM-extracted entities and relations enter the graph only after confidence thresholds and review.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2225",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2226",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2228",
+     "role": "support"
+    }
+   ],
+   "source": "graph-platforms-at-scale"
+  },
+  {
+   "id": "kgscl-streaming-graph-ingest-designer",
+   "concept": "kgscl-ingestion",
+   "label": "Streaming Graph Ingest Designer",
+   "desc": "Designs a Kafka-fed pipeline that turns change events into idempotent graph upserts with ordering and retries.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2225",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2226",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2228",
+     "role": "support"
+    }
+   ],
+   "source": "graph-platforms-at-scale"
+  },
+  {
+   "id": "kgscl-capacity-planner",
+   "concept": "kgscl-observability",
+   "label": "Capacity Planner",
+   "desc": "Projects graph growth in nodes and edges and plans memory, storage and machine count ahead of it.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2229",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2226",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2228",
+     "role": "support"
+    }
+   ],
+   "source": "graph-platforms-at-scale"
+  },
+  {
+   "id": "kgscl-graph-slo-writer",
+   "concept": "kgscl-observability",
+   "label": "Graph SLO Writer",
+   "desc": "Writes latency and availability targets for graph queries and the dashboards and alerts that track them.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2229",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2226",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2228",
+     "role": "support"
+    }
+   ],
+   "source": "graph-platforms-at-scale"
+  },
+  {
+   "id": "kgscl-graph-partition-planner",
+   "concept": "kgscl-partitioning",
+   "label": "Graph Partition Planner",
+   "desc": "Plans how to partition a billion-edge graph by tenant, source or community and estimates how many queries cross partitions.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2228",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2226",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2225",
+     "role": "support"
+    }
+   ],
+   "source": "graph-platforms-at-scale"
+  },
+  {
+   "id": "kgscl-supernode-mitigation-planner",
+   "concept": "kgscl-partitioning",
+   "label": "Supernode Mitigation Planner",
+   "desc": "Finds supernodes with millions of edges and plans how to split or index them so traversals stay fast.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2228",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2226",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2225",
+     "role": "support"
+    }
+   ],
+   "source": "graph-platforms-at-scale"
+  },
+  {
+   "id": "kgscl-graphframes-job-builder",
+   "concept": "kgscl-processing",
+   "label": "GraphFrames Job Builder",
+   "desc": "Builds a Spark GraphFrames job from vertex and edge tables and runs motif finding or label propagation.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2227",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2226",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2229",
+     "role": "support"
+    }
+   ],
+   "source": "graph-platforms-at-scale"
+  },
+  {
+   "id": "kgscl-pregel-job-designer",
+   "concept": "kgscl-processing",
+   "label": "Pregel Job Designer",
+   "desc": "Designs a Pregel-style job for an algorithm such as PageRank or connected components on a distributed graph.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2227",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2226",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2229",
+     "role": "support"
+    }
+   ],
+   "source": "graph-platforms-at-scale"
+  },
+  {
+   "id": "kgscl-graph-api-designer",
+   "concept": "kgscl-serving",
+   "label": "Graph API Designer",
+   "desc": "Designs a graph query API with timeouts, pagination, caching and per-tenant limits.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2229",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2226",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2228",
+     "role": "support"
+    }
+   ],
+   "source": "graph-platforms-at-scale"
+  },
+  {
+   "id": "kgscl-graph-service-deployment-planner",
+   "concept": "kgscl-serving",
+   "label": "Graph Service Deployment Planner",
+   "desc": "Plans container images, Kubernetes resources, health checks and a CI/CD pipeline for a graph service.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2229",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2226",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2228",
+     "role": "support"
+    }
+   ],
+   "source": "graph-platforms-at-scale"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2225",
+   "name": "Graph Ingestion Agent",
+   "legacy_key": "kgscl-ingest",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2226",
+   "name": "Graph Platform Checker Agent",
+   "legacy_key": "kgscl-checker",
+   "mcp": [
+    "local:neo4j-cypher-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2227",
+   "name": "Distributed Graph Processing Agent",
+   "legacy_key": "kgscl-processing",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2228",
+   "name": "Graph Platform Architect Agent",
+   "legacy_key": "kgscl-architect",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2229",
+   "name": "Graph Platform Operations Agent",
+   "legacy_key": "kgscl-ops",
+   "mcp": [
+    "local:neo4j-cypher-mcp"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "ee49809c-50e1-4b24-bc17-17ce8887bfdf",
+   "name": "Snowflake",
+   "desc": "Retrieve both structured and unstructured data",
+   "tools": [
+    "Cortex Agents",
+    "Cortex Search"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-10-23)",
+   "id": "ee49809c-50e1-4b24-bc17-17ce8887bfdf",
+   "origins": [
+    "data",
+    "data-science",
+    "demand-forecasting-and-time-series",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "semantic-layers-and-business-metrics"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Amazon Neptune MCP Server",
+   "desc": "AWS Labs Amazon Neptune MCP server: database status, graph schema, and openCypher and Gremlin queries for Neptune Database and Neptune Analytics.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/awslabs/mcp/tree/main/src/amazon-neptune-mcp-server",
+   "id": "local:amazon-neptune-mcp-server",
+   "origins": [
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Neo4j Cypher MCP",
+   "desc": "Neo4j MCP server for Cypher: read the graph schema, run read Cypher queries and run write Cypher queries against a Neo4j database.",
+   "tools": [
+    "get_neo4j_schema",
+    "read_neo4j_cypher",
+    "write_neo4j_cypher"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher",
+   "id": "local:neo4j-cypher-mcp",
+   "origins": [
+    "entity-resolution-and-identity-graphs",
+    "graph-algorithms-and-network-analytics",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "graphrag-and-hybrid-graph-retrieval",
+    "information-extraction-and-text-to-graph",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  },
+  {
+   "uuid": null,
+   "name": "Teradata MCP Server",
+   "desc": "Teradata MCP server: connects AI agents to a Teradata database with enterprise security; tool groups for queries, administration, data quality, vector store and feature store, plus semantic layers defined in YAML.",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/Teradata/teradata-mcp-server",
+   "id": "local:teradata-mcp-server",
+   "origins": [
+    "context-governance-lineage-and-provenance",
+    "context-graphs-and-context-engines",
+    "entity-resolution-and-identity-graphs",
+    "graph-databases-and-database-types",
+    "graph-platforms-at-scale",
+    "industry-ontologies-and-semantic-interoperability",
+    "semantic-layers-and-business-metrics",
+    "vector-databases-and-embedding-stores"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:amazon-neptune-mcp-server",
+  "local:neo4j-cypher-mcp",
+  "local:teradata-mcp-server",
+  "ee49809c-50e1-4b24-bc17-17ce8887bfdf"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2226",
+   "mcp": "local:neo4j-cypher-mcp",
+   "topic": "graph-platforms-at-scale",
+   "score": 0.1481,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-platforms-at-scale"
+  },
+  {
+   "agent": "Maxey2229",
+   "mcp": "local:neo4j-cypher-mcp",
+   "topic": "graph-platforms-at-scale",
+   "score": 0.1462,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "graph-platforms-at-scale"
+  }
+ ],
+ "lexicon": {
+  "kgsclpartitioning": "partition shard edgecut vertexcut tenant locality billions scale",
+  "kgsclingestion": "ingestion pipeline batch streaming kafka spark load upsert idempotent",
+  "kgsclincremental": "incremental cdc change capture snapshot digest freshness version",
+  "kgsclprocessing": "pregel graphx graphframes spark distributed bsp superstep",
+  "kgsclserving": "api service kubernetes container cicd timeout cache tenant",
+  "kgsclobservability": "observability latency throughput memory metrics slow query capacity"
+ },
+ "sources": [
+  "graph-platforms-at-scale"
+ ]
+}

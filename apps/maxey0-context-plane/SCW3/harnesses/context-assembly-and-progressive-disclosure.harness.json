@@ -1,0 +1,336 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "context-engineering",
+ "topic": {
+  "id": "context-assembly-and-progressive-disclosure",
+  "label": "Context Assembly and Progressive Disclosure",
+  "desc": "Context Assembly and Progressive Disclosure: Context Window Budgets, Progressive Disclosure, Compaction and Summaries, Deterministic Retrieval and Query Reuse and Inference Cost and Prompt Caching."
+ },
+ "concepts": [
+  {
+   "id": "cxasm-budgets",
+   "label": "Context Window Budgets",
+   "desc": "Splitting a context window between instructions, retrieved facts, tool schemas and history, and measuring what each step uses.",
+   "keywords": [
+    "context",
+    "window",
+    "budget",
+    "token",
+    "instructions",
+    "history",
+    "schema"
+   ],
+   "topic": "context-assembly-and-progressive-disclosure",
+   "source": "context-assembly-and-progressive-disclosure",
+   "source_topic": "context-assembly-and-progressive-disclosure",
+   "related": []
+  },
+  {
+   "id": "cxasm-compaction",
+   "label": "Compaction and Summaries",
+   "desc": "Summarizing history and results to keep long runs inside the window without losing decisions and open items.",
+   "keywords": [
+    "compaction",
+    "summary",
+    "history",
+    "long",
+    "run",
+    "decision"
+   ],
+   "topic": "context-assembly-and-progressive-disclosure",
+   "source": "context-assembly-and-progressive-disclosure",
+   "source_topic": "context-assembly-and-progressive-disclosure",
+   "related": []
+  },
+  {
+   "id": "cxasm-cost",
+   "label": "Inference Cost and Prompt Caching",
+   "desc": "Prompt caching, batching, model choice per step and measuring cost per solved task.",
+   "keywords": [
+    "cost",
+    "caching",
+    "batching",
+    "model",
+    "choice",
+    "solved",
+    "task"
+   ],
+   "topic": "context-assembly-and-progressive-disclosure",
+   "source": "context-assembly-and-progressive-disclosure",
+   "source_topic": "context-assembly-and-progressive-disclosure",
+   "related": []
+  },
+  {
+   "id": "cxasm-deterministic",
+   "label": "Deterministic Retrieval and Query Reuse",
+   "desc": "Reusing governed definitions and approved query templates instead of re-reasoning, so the same question gets the same answer for fewer tokens.",
+   "keywords": [
+    "deterministic",
+    "reuse",
+    "template",
+    "governed",
+    "same",
+    "answer",
+    "tokens"
+   ],
+   "topic": "context-assembly-and-progressive-disclosure",
+   "source": "context-assembly-and-progressive-disclosure",
+   "source_topic": "context-assembly-and-progressive-disclosure",
+   "related": []
+  },
+  {
+   "id": "cxasm-disclosure",
+   "label": "Progressive Disclosure",
+   "desc": "Giving each sub-task only the definitions, tool schemas and skills it needs, narrowing step by step.",
+   "keywords": [
+    "progressive",
+    "disclosure",
+    "subtask",
+    "narrow",
+    "load",
+    "skill",
+    "schema"
+   ],
+   "topic": "context-assembly-and-progressive-disclosure",
+   "source": "context-assembly-and-progressive-disclosure",
+   "source_topic": "context-assembly-and-progressive-disclosure",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "cxasm-context-budget-planner",
+   "concept": "cxasm-budgets",
+   "label": "Context Budget Planner",
+   "desc": "Plans a token budget per agent step across instructions, retrieved context, tool schemas and history.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2191",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2192",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2193",
+     "role": "support"
+    }
+   ],
+   "source": "context-assembly-and-progressive-disclosure"
+  },
+  {
+   "id": "cxasm-context-utilization-analyst",
+   "concept": "cxasm-budgets",
+   "label": "Context Utilization Analyst",
+   "desc": "Measures how much of the loaded context a step actually used and what could be dropped.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2191",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2192",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2193",
+     "role": "support"
+    }
+   ],
+   "source": "context-assembly-and-progressive-disclosure"
+  },
+  {
+   "id": "cxasm-compaction-rule-writer",
+   "concept": "cxasm-compaction",
+   "label": "Compaction Rule Writer",
+   "desc": "Writes rules for what a summary must keep (decisions, open items, versions) when a long run is compacted.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2191",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2192",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2194",
+     "role": "support"
+    }
+   ],
+   "source": "context-assembly-and-progressive-disclosure"
+  },
+  {
+   "id": "cxasm-cost-per-task-analyst",
+   "concept": "cxasm-cost",
+   "label": "Cost per Task Analyst",
+   "desc": "Measures tokens, steps and cost per solved task and finds the steps that waste the most.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2194",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2192",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2191",
+     "role": "support"
+    }
+   ],
+   "source": "context-assembly-and-progressive-disclosure"
+  },
+  {
+   "id": "cxasm-prompt-cache-planner",
+   "concept": "cxasm-cost",
+   "label": "Prompt Cache Planner",
+   "desc": "Orders stable context first so prompt caching applies, and estimates the saving.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2194",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2192",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2191",
+     "role": "support"
+    }
+   ],
+   "source": "context-assembly-and-progressive-disclosure"
+  },
+  {
+   "id": "cxasm-query-template-reuse-planner",
+   "concept": "cxasm-deterministic",
+   "label": "Query Template Reuse Planner",
+   "desc": "Plans which recurring questions get approved query templates and how agents fill their parameters.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2194",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2192",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2191",
+     "role": "support"
+    }
+   ],
+   "source": "context-assembly-and-progressive-disclosure"
+  },
+  {
+   "id": "cxasm-progressive-disclosure-designer",
+   "concept": "cxasm-disclosure",
+   "label": "Progressive Disclosure Designer",
+   "desc": "Designs step-by-step context loading where each sub-task fetches only the definitions and tools it needs.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2193",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2192",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2191",
+     "role": "support"
+    }
+   ],
+   "source": "context-assembly-and-progressive-disclosure"
+  },
+  {
+   "id": "cxasm-skill-loading-planner",
+   "concept": "cxasm-disclosure",
+   "label": "Skill Loading Planner",
+   "desc": "Plans which Agent Skills load for which tasks, from their descriptions, so unused skills stay out of context.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2193",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2192",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2191",
+     "role": "support"
+    }
+   ],
+   "source": "context-assembly-and-progressive-disclosure"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2191",
+   "name": "Context Budget Agent",
+   "legacy_key": "cxasm-budget",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2192",
+   "name": "Context Assembly Checker Agent",
+   "legacy_key": "cxasm-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2193",
+   "name": "Progressive Disclosure Agent",
+   "legacy_key": "cxasm-disclosure",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2194",
+   "name": "Inference Cost Agent",
+   "legacy_key": "cxasm-cost",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Memory (reference server)",
+   "desc": "Reference MCP server: knowledge graph-based persistent memory system",
+   "tools": [],
+   "state": "web-listed",
+   "source": "https://github.com/modelcontextprotocol/servers",
+   "id": "local:memory-reference-server-",
+   "origins": [
+    "agent-memory-and-temporal-knowledge-graphs",
+    "context-assembly-and-progressive-disclosure",
+    "knowledge",
+    "rdf-and-linked-data"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:memory-reference-server-"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "cxasmbudgets": "context window budget token instructions history schema",
+  "cxasmdisclosure": "progressive disclosure subtask narrow load skill schema",
+  "cxasmcompaction": "compaction summary history long run decision",
+  "cxasmdeterministic": "deterministic reuse template governed same answer tokens",
+  "cxasmcost": "cost caching batching model choice solved task"
+ },
+ "sources": [
+  "context-assembly-and-progressive-disclosure"
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "knowledge-graphs",
+ "topic": {
+  "id": "graph-types-and-graph-theory",
+  "label": "Graph Types and Graph Theory",
+  "desc": "Graph Types and Graph Theory: Directed, Weighted and Multigraphs, Trees, DAGs and Hierarchies, Bipartite and Heterogeneous Graphs, Hypergraphs and N-ary Relations, Temporal and Dynamic Graphs and Graph Representations."
+ },
+ "concepts": [
+  {
+   "id": "kgtyp-basic-types",
+   "label": "Directed, Weighted and Multigraphs",
+   "desc": "Directed versus undirected edges, weighted edges, self loops and multiple edges between the same pair of nodes.",
+   "keywords": [
+    "directed",
+    "undirected",
+    "weighted",
+    "multigraph",
+    "loop",
+    "edge",
+    "vertex",
+    "degree"
+   ],
+   "topic": "graph-types-and-graph-theory",
+   "source": "graph-types-and-graph-theory",
+   "source_topic": "graph-types-and-graph-theory",
+   "related": []
+  },
+  {
+   "id": "kgtyp-heterogeneous",
+   "label": "Bipartite and Heterogeneous Graphs",
+   "desc": "Bipartite graphs of two node kinds, heterogeneous graphs with many node and edge types, and knowledge graphs as typed multi-relational graphs.",
+   "keywords": [
+    "bipartite",
+    "heterogeneous",
+    "typed",
+    "multirelational",
+    "knowledge",
+    "schema",
+    "projection"
+   ],
+   "topic": "graph-types-and-graph-theory",
+   "source": "graph-types-and-graph-theory",
+   "source_topic": "graph-types-and-graph-theory",
+   "related": []
+  },
+  {
+   "id": "kgtyp-hypergraphs",
+   "label": "Hypergraphs and N-ary Relations",
+   "desc": "Edges that join more than two nodes, and how hypergraphs are modeled with event nodes or reification in property graphs and RDF.",
+   "keywords": [
+    "hypergraph",
+    "hyperedge",
+    "nary",
+    "relation",
+    "event",
+    "node",
+    "reification"
+   ],
+   "topic": "graph-types-and-graph-theory",
+   "source": "graph-types-and-graph-theory",
+   "source_topic": "graph-types-and-graph-theory",
+   "related": []
+  },
+  {
+   "id": "kgtyp-representation",
+   "label": "Graph Representations",
+   "desc": "Adjacency lists, adjacency and incidence matrices, edge lists and compressed sparse row formats, and their memory and speed trade-offs.",
+   "keywords": [
+    "adjacency",
+    "matrix",
+    "list",
+    "incidence",
+    "csr",
+    "sparse",
+    "memory",
+    "representation"
+   ],
+   "topic": "graph-types-and-graph-theory",
+   "source": "graph-types-and-graph-theory",
+   "source_topic": "graph-types-and-graph-theory",
+   "related": []
+  },
+  {
+   "id": "kgtyp-temporal",
+   "label": "Temporal and Dynamic Graphs",
+   "desc": "Graphs that change over time: snapshots, edge validity intervals, streaming edges and time-aware queries.",
+   "keywords": [
+    "temporal",
+    "dynamic",
+    "snapshot",
+    "validity",
+    "interval",
+    "time",
+    "streaming",
+    "change"
+   ],
+   "topic": "graph-types-and-graph-theory",
+   "source": "graph-types-and-graph-theory",
+   "source_topic": "graph-types-and-graph-theory",
+   "related": []
+  },
+  {
+   "id": "kgtyp-trees-dags",
+   "label": "Trees, DAGs and Hierarchies",
+   "desc": "Trees with one parent per node, directed acyclic graphs that allow several parents, and cycles; why a strict tree makes inheritance and routing simple.",
+   "keywords": [
+    "tree",
+    "dag",
+    "acyclic",
+    "hierarchy",
+    "parent",
+    "cycle",
+    "topological",
+    "inheritance"
+   ],
+   "topic": "graph-types-and-graph-theory",
+   "source": "graph-types-and-graph-theory",
+   "source_topic": "graph-types-and-graph-theory",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "kgtyp-degree-distribution-profiler",
+   "concept": "kgtyp-basic-types",
+   "label": "Degree Distribution Profiler",
+   "desc": "Computes in-degree and out-degree distributions and flags hubs and isolated nodes.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2230",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2231",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2232",
+     "role": "support"
+    }
+   ],
+   "source": "graph-types-and-graph-theory"
+  },
+  {
+   "id": "kgtyp-graph-type-classifier",
+   "concept": "kgtyp-basic-types",
+   "label": "Graph Type Classifier",
+   "desc": "Classifies a dataset's graph as directed or undirected, weighted or not, simple or multigraph, and says what algorithms that allows.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2230",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2231",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2232",
+     "role": "support"
+    }
+   ],
+   "source": "graph-types-and-graph-theory"
+  },
+  {
+   "id": "kgtyp-bipartite-projection-builder",
+   "concept": "kgtyp-heterogeneous",
+   "label": "Bipartite Projection Builder",
+   "desc": "Projects a bipartite graph, such as people and projects, onto one node kind and weights the new edges by shared neighbors.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2232",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2231",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2230",
+     "role": "support"
+    }
+   ],
+   "source": "graph-types-and-graph-theory"
+  },
+  {
+   "id": "kgtyp-heterogeneous-schema-mapper",
+   "concept": "kgtyp-heterogeneous",
+   "label": "Heterogeneous Schema Mapper",
+   "desc": "Maps a heterogeneous graph's node and edge types into a metagraph that shows which types connect.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2232",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2231",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2230",
+     "role": "support"
+    }
+   ],
+   "source": "graph-types-and-graph-theory"
+  },
+  {
+   "id": "kgtyp-n-ary-relation-modeler",
+   "concept": "kgtyp-hypergraphs",
+   "label": "N-ary Relation Modeler",
+   "desc": "Models a relation among three or more things as an event node with role edges and shows the hypergraph it stands for.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2232",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2231",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2230",
+     "role": "support"
+    }
+   ],
+   "source": "graph-types-and-graph-theory"
+  },
+  {
+   "id": "kgtyp-graph-representation-chooser",
+   "concept": "kgtyp-representation",
+   "label": "Graph Representation Chooser",
+   "desc": "Chooses an adjacency list, matrix or compressed sparse row format for a graph's size, density and access pattern.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2230",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2231",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2232",
+     "role": "support"
+    }
+   ],
+   "source": "graph-types-and-graph-theory"
+  },
+  {
+   "id": "kgtyp-graph-change-detector",
+   "concept": "kgtyp-temporal",
+   "label": "Graph Change Detector",
+   "desc": "Compares two graph snapshots and lists added, removed and changed nodes and edges.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2232",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2231",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2230",
+     "role": "support"
+    }
+   ],
+   "source": "graph-types-and-graph-theory"
+  },
+  {
+   "id": "kgtyp-temporal-graph-modeler",
+   "concept": "kgtyp-temporal",
+   "label": "Temporal Graph Modeler",
+   "desc": "Models when edges are valid with start and end times or snapshots and writes the query for the graph as of a date.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2232",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2231",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2230",
+     "role": "support"
+    }
+   ],
+   "source": "graph-types-and-graph-theory"
+  },
+  {
+   "id": "kgtyp-hierarchy-shape-checker",
+   "concept": "kgtyp-trees-dags",
+   "label": "Hierarchy Shape Checker",
+   "desc": "Checks whether a hierarchy is a tree, a DAG or has cycles, and lists every node with more than one parent.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2230",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2231",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2232",
+     "role": "support"
+    }
+   ],
+   "source": "graph-types-and-graph-theory"
+  },
+  {
+   "id": "kgtyp-tree-versus-dag-analyst",
+   "concept": "kgtyp-trees-dags",
+   "label": "Tree versus DAG Analyst",
+   "desc": "Explains what a one-parent tree gains and loses against a DAG for a taxonomy or routing hierarchy.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2230",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2231",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2232",
+     "role": "support"
+    }
+   ],
+   "source": "graph-types-and-graph-theory"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2230",
+   "name": "Graph Theory Agent",
+   "legacy_key": "kgtyp-theorist",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2231",
+   "name": "Graph Theory Checker Agent",
+   "legacy_key": "kgtyp-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2232",
+   "name": "Graph Structure Agent",
+   "legacy_key": "kgtyp-modeler",
+   "mcp": []
+  }
+ ],
+ "mcp": [],
+ "topic_mcp": [],
+ "agent_mcp": [],
+ "lexicon": {
+  "kgtypbasictypes": "directed undirected weighted multigraph loop edge vertex degree",
+  "kgtyptreesdags": "tree dag acyclic hierarchy parent cycle topological inheritance",
+  "kgtypheterogeneous": "bipartite heterogeneous typed multirelational knowledge schema projection",
+  "kgtyphypergraphs": "hypergraph hyperedge nary relation event node reification",
+  "kgtyptemporal": "temporal dynamic snapshot validity interval time streaming change",
+  "kgtyprepresentation": "adjacency matrix list incidence csr sparse memory representation"
+ },
+ "sources": [
+  "graph-types-and-graph-theory"
+ ]
+}

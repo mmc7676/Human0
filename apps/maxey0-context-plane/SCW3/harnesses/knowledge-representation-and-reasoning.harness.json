@@ -1,0 +1,456 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "semantics-and-ontology",
+ "topic": {
+  "id": "knowledge-representation-and-reasoning",
+  "label": "Knowledge Representation and Reasoning",
+  "desc": "Knowledge Representation and Reasoning: Description Logics, Rules, Datalog and SWRL, Frames, Events and N-ary Facts, Upper Ontologies, Neurosymbolic AI and Explainable Graph Reasoning."
+ },
+ "concepts": [
+  {
+   "id": "smkrr-description-logic",
+   "label": "Description Logics",
+   "desc": "The logics under OWL: concepts, roles, constructors, subsumption, satisfiability and decidability.",
+   "keywords": [
+    "description",
+    "logic",
+    "subsumption",
+    "satisfiability",
+    "concept",
+    "role",
+    "decidability"
+   ],
+   "topic": "knowledge-representation-and-reasoning",
+   "source": "knowledge-representation-and-reasoning",
+   "source_topic": "knowledge-representation-and-reasoning",
+   "related": []
+  },
+  {
+   "id": "smkrr-events-frames",
+   "label": "Frames, Events and N-ary Facts",
+   "desc": "Frame semantics, neo-Davidsonian events with role predicates, the W3C n-ary relation pattern, and modeling verbs and their qualifiers.",
+   "keywords": [
+    "frame",
+    "event",
+    "role",
+    "nary",
+    "davidsonian",
+    "verb",
+    "qualifier"
+   ],
+   "topic": "knowledge-representation-and-reasoning",
+   "source": "knowledge-representation-and-reasoning",
+   "source_topic": "knowledge-representation-and-reasoning",
+   "related": []
+  },
+  {
+   "id": "smkrr-explainable",
+   "label": "Explainable Graph Reasoning",
+   "desc": "Answers that carry their reasoning path: proof traces, provenance of each step and graph paths as explanations for AI outputs.",
+   "keywords": [
+    "explainable",
+    "proof",
+    "trace",
+    "path",
+    "explanation",
+    "provenance",
+    "justification"
+   ],
+   "topic": "knowledge-representation-and-reasoning",
+   "source": "knowledge-representation-and-reasoning",
+   "source_topic": "knowledge-representation-and-reasoning",
+   "related": []
+  },
+  {
+   "id": "smkrr-neurosymbolic",
+   "label": "Neurosymbolic AI",
+   "desc": "Pairing learned models that propose mappings or answers with symbolic structures that anchor, constrain and check them.",
+   "keywords": [
+    "neurosymbolic",
+    "symbolic",
+    "neural",
+    "propose",
+    "check",
+    "anchor",
+    "constrain",
+    "hybrid"
+   ],
+   "topic": "knowledge-representation-and-reasoning",
+   "source": "knowledge-representation-and-reasoning",
+   "source_topic": "knowledge-representation-and-reasoning",
+   "related": []
+  },
+  {
+   "id": "smkrr-rules",
+   "label": "Rules, Datalog and SWRL",
+   "desc": "Forward and backward chaining rules, Datalog, SWRL and SPARQL CONSTRUCT rules, and when rules beat OWL axioms.",
+   "keywords": [
+    "rule",
+    "datalog",
+    "swrl",
+    "chaining",
+    "forward",
+    "backward",
+    "construct"
+   ],
+   "topic": "knowledge-representation-and-reasoning",
+   "source": "knowledge-representation-and-reasoning",
+   "source_topic": "knowledge-representation-and-reasoning",
+   "related": []
+  },
+  {
+   "id": "smkrr-upper-ontologies",
+   "label": "Upper Ontologies",
+   "desc": "BFO, DOLCE, Cyc and schema.org as top layers that domain ontologies hang under so domains line up.",
+   "keywords": [
+    "upper",
+    "bfo",
+    "dolce",
+    "cyc",
+    "foundational",
+    "toplevel",
+    "alignment"
+   ],
+   "topic": "knowledge-representation-and-reasoning",
+   "source": "knowledge-representation-and-reasoning",
+   "source_topic": "knowledge-representation-and-reasoning",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "smkrr-dl-expressiveness-analyst",
+   "concept": "smkrr-description-logic",
+   "label": "DL Expressiveness Analyst",
+   "desc": "Names the description logic an ontology needs and what reasoning cost that implies.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2252",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2253",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2254",
+     "role": "support"
+    }
+   ],
+   "source": "knowledge-representation-and-reasoning"
+  },
+  {
+   "id": "smkrr-subsumption-explainer",
+   "concept": "smkrr-description-logic",
+   "label": "Subsumption Explainer",
+   "desc": "Explains a subsumption or satisfiability result in description logic terms for a pair of classes.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2252",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2253",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2254",
+     "role": "support"
+    }
+   ],
+   "source": "knowledge-representation-and-reasoning"
+  },
+  {
+   "id": "smkrr-event-pattern-modeler",
+   "concept": "smkrr-events-frames",
+   "label": "Event Pattern Modeler",
+   "desc": "Models an action as an event individual with agent, object, time and manner roles.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2255",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2253",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2252",
+     "role": "support"
+    }
+   ],
+   "source": "knowledge-representation-and-reasoning"
+  },
+  {
+   "id": "smkrr-part-of-speech-graph-mapper",
+   "concept": "smkrr-events-frames",
+   "label": "Part-of-Speech Graph Mapper",
+   "desc": "Maps a nouns, verbs, adjectives and adverbs graph to entities, relations, attributes and qualifiers in RDF and property graphs.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2255",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2253",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2252",
+     "role": "support"
+    }
+   ],
+   "source": "knowledge-representation-and-reasoning"
+  },
+  {
+   "id": "smkrr-justification-checker",
+   "concept": "smkrr-explainable",
+   "label": "Justification Checker",
+   "desc": "Checks that every step of an explanation is backed by an asserted fact or a named rule.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2256",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2253",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2252",
+     "role": "support"
+    }
+   ],
+   "source": "knowledge-representation-and-reasoning"
+  },
+  {
+   "id": "smkrr-reasoning-path-explainer",
+   "concept": "smkrr-explainable",
+   "label": "Reasoning Path Explainer",
+   "desc": "Turns a graph path or rule chain behind an answer into a plain explanation with each step's source.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2256",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2253",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2252",
+     "role": "support"
+    }
+   ],
+   "source": "knowledge-representation-and-reasoning"
+  },
+  {
+   "id": "smkrr-generated-knowledge-auditor",
+   "concept": "smkrr-neurosymbolic",
+   "label": "Generated Knowledge Auditor",
+   "desc": "Audits model-generated concepts or triples against shapes, counts and sources, and marks each as accepted, held or rejected.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2256",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2253",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2252",
+     "role": "support"
+    }
+   ],
+   "source": "knowledge-representation-and-reasoning"
+  },
+  {
+   "id": "smkrr-neurosymbolic-pipeline-designer",
+   "concept": "smkrr-neurosymbolic",
+   "label": "Neurosymbolic Pipeline Designer",
+   "desc": "Designs a pipeline where a model proposes mappings or triples and ontology rules and validation accept or reject them.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2256",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2253",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2252",
+     "role": "support"
+    }
+   ],
+   "source": "knowledge-representation-and-reasoning"
+  },
+  {
+   "id": "smkrr-inference-rule-writer",
+   "concept": "smkrr-rules",
+   "label": "Inference Rule Writer",
+   "desc": "Writes a business inference as a Datalog or SPARQL CONSTRUCT rule and tests it on sample data.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2254",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2253",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2255",
+     "role": "support"
+    }
+   ],
+   "source": "knowledge-representation-and-reasoning"
+  },
+  {
+   "id": "smkrr-rule-versus-axiom-chooser",
+   "concept": "smkrr-rules",
+   "label": "Rule versus Axiom Chooser",
+   "desc": "Decides whether a piece of knowledge belongs in a rule or an OWL axiom.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2254",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2253",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2255",
+     "role": "support"
+    }
+   ],
+   "source": "knowledge-representation-and-reasoning"
+  },
+  {
+   "id": "smkrr-upper-ontology-aligner",
+   "concept": "smkrr-upper-ontologies",
+   "label": "Upper Ontology Aligner",
+   "desc": "Places a domain ontology's top classes under BFO or DOLCE categories and flags classes that fit none.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2255",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2253",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey2256",
+     "role": "support"
+    }
+   ],
+   "source": "knowledge-representation-and-reasoning"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2252",
+   "name": "Description Logic Agent",
+   "legacy_key": "smkrr-logician",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2253",
+   "name": "Reasoning Checker Agent",
+   "legacy_key": "smkrr-checker",
+   "mcp": [
+    "local:stardog-cloud-mcp"
+   ]
+  },
+  {
+   "key": "Maxey2254",
+   "name": "Rule Engine Agent",
+   "legacy_key": "smkrr-rules",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2255",
+   "name": "Upper Ontology Agent",
+   "legacy_key": "smkrr-upper",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2256",
+   "name": "Neurosymbolic Agent",
+   "legacy_key": "smkrr-neurosymbolic",
+   "mcp": [
+    "local:stardog-cloud-mcp"
+   ]
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Stardog Cloud MCP",
+   "desc": "Stardog Cloud MCP server: natural language questions over a Stardog knowledge graph through Voicebox, with generated SPARQL, reasoning chain and provenance.",
+   "tools": [
+    "voicebox_settings",
+    "voicebox_ask",
+    "voicebox_generate_query"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/stardog-union/stardog-cloud-mcp",
+   "id": "local:stardog-cloud-mcp",
+   "origins": [
+    "graphrag-and-hybrid-graph-retrieval",
+    "industry-ontologies-and-semantic-interoperability",
+    "knowledge-representation-and-reasoning",
+    "owl-ontology-engineering",
+    "rdf-and-linked-data",
+    "sparql-cypher-gremlin-and-graph-query-languages"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:stardog-cloud-mcp"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2253",
+   "mcp": "local:stardog-cloud-mcp",
+   "topic": "knowledge-representation-and-reasoning",
+   "score": 0.1601,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "knowledge-representation-and-reasoning"
+  },
+  {
+   "agent": "Maxey2256",
+   "mcp": "local:stardog-cloud-mcp",
+   "topic": "knowledge-representation-and-reasoning",
+   "score": 0.1234,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "knowledge-representation-and-reasoning"
+  }
+ ],
+ "lexicon": {
+  "smkrrdescriptionlogic": "description logic subsumption satisfiability concept role decidability",
+  "smkrrrules": "rule datalog swrl chaining forward backward construct",
+  "smkrreventsframes": "frame event role nary davidsonian verb qualifier",
+  "smkrrupperontologies": "upper bfo dolce cyc foundational toplevel alignment",
+  "smkrrneurosymbolic": "neurosymbolic symbolic neural propose check anchor constrain hybrid",
+  "smkrrexplainable": "explainable proof trace path explanation provenance justification"
+ },
+ "sources": [
+  "knowledge-representation-and-reasoning"
+ ]
+}

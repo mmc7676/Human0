@@ -1,0 +1,489 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "owl-ontology-engineering",
+ "topic": {
+  "id": "owl-ontology-engineering",
+  "label": "OWL Ontology Engineering",
+  "desc": "Designing ontologies in OWL 2 and RDFS: classes and properties, subclass and part-of hierarchies, restrictions and cardinality, the OWL 2 profiles EL, QL, RL and DL, reasoners such as HermiT, ELK and OWL-RL, imports and modular ontologies, and building ontologies in code with rdflib."
+ },
+ "concepts": [
+  [
+   "smowl-classes-properties",
+   "Classes, Properties and Individuals",
+   "owl-ontology-engineering",
+   "OWL classes, object and datatype properties, individuals, domain and range, and the split between the TBox (schema) and the ABox (instances).",
+   [
+    "owl",
+    "class",
+    "property",
+    "individual",
+    "tbox",
+    "abox",
+    "domain",
+    "range",
+    "datatype",
+    "object"
+   ]
+  ],
+  [
+   "smowl-hierarchies",
+   "Subclass and Part-of Hierarchies",
+   "owl-ontology-engineering",
+   "is-a hierarchies with rdfs:subClassOf versus part-of relations, transitive properties, subproperties and why mixing them breaks inference.",
+   [
+    "subclass",
+    "isa",
+    "partof",
+    "transitive",
+    "subproperty",
+    "hierarchy",
+    "taxonomy"
+   ]
+  ],
+  [
+   "smowl-restrictions",
+   "Restrictions and Cardinality",
+   "owl-ontology-engineering",
+   "Existential and universal restrictions, qualified cardinality such as exactly one, disjointness and equivalence axioms.",
+   [
+    "restriction",
+    "cardinality",
+    "qualified",
+    "exactly",
+    "disjoint",
+    "equivalent",
+    "someValuesFrom",
+    "allValuesFrom"
+   ]
+  ],
+  [
+   "smowl-profiles",
+   "OWL 2 Profiles",
+   "owl-ontology-engineering",
+   "OWL 2 EL for large class hierarchies, QL for query rewriting over databases, RL for rule-based reasoning, and full DL, with their trade-offs in expressiveness and speed.",
+   [
+    "profile",
+    "el",
+    "ql",
+    "rl",
+    "dl",
+    "expressiveness",
+    "complexity",
+    "rule"
+   ]
+  ],
+  [
+   "smowl-reasoning",
+   "Reasoners and Inference",
+   "owl-ontology-engineering",
+   "Running HermiT, ELK, Pellet or OWL-RL closure: classification, consistency checks, materialized inferences and explaining why a triple was inferred.",
+   [
+    "reasoner",
+    "hermit",
+    "elk",
+    "pellet",
+    "owlrl",
+    "closure",
+    "classification",
+    "consistency",
+    "inference"
+   ]
+  ],
+  [
+   "smowl-build",
+   "Ontology Builds in Code",
+   "owl-ontology-engineering",
+   "Generating ontologies from source data with rdflib, versioned and deterministic builds, round-trip parity checks and ontology documentation.",
+   [
+    "rdflib",
+    "build",
+    "generate",
+    "deterministic",
+    "parity",
+    "version",
+    "documentation",
+    "python"
+   ]
+  ],
+  [
+   "smowl-modularity",
+   "Imports, Modules and Design Patterns",
+   "owl-ontology-engineering",
+   "owl:imports, modular ontologies, ontology design patterns and reuse of standard vocabularies instead of new terms.",
+   [
+    "imports",
+    "module",
+    "pattern",
+    "reuse",
+    "vocabulary",
+    "odp",
+    "alignment"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "smowl-ontology-class-designer",
+   "smowl-classes-properties",
+   "Ontology Class Designer",
+   "Designs the OWL classes, object properties and datatype properties for a domain and marks which belong to the TBox and which data is ABox.",
+   "procedural",
+   [
+    [
+     "smowl-designer",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-axioms",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smowl-domain-and-range-reviewer",
+   "smowl-classes-properties",
+   "Domain and Range Reviewer",
+   "Reviews property domains and ranges and explains the inferences each one will cause in an open world.",
+   "procedural",
+   [
+    [
+     "smowl-designer",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-axioms",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smowl-is-a-versus-part-of-checker",
+   "smowl-hierarchies",
+   "Is-a versus Part-of Checker",
+   "Checks a hierarchy for part-of links modeled as subclass links and the reverse, and rewrites them.",
+   "procedural",
+   [
+    [
+     "smowl-designer",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-axioms",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smowl-transitive-property-modeler",
+   "smowl-hierarchies",
+   "Transitive Property Modeler",
+   "Models a transitive part-of property with subproperties such as inDomain and inTopic so a reasoner infers every ancestor.",
+   "semantic",
+   [
+    [
+     "smowl-designer",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-axioms",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smowl-cardinality-axiom-writer",
+   "smowl-restrictions",
+   "Cardinality Axiom Writer",
+   "Writes qualified cardinality axioms such as exactly one primary agent per skill and explains what OWL can and cannot conclude from them.",
+   "procedural",
+   [
+    [
+     "smowl-axioms",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-reasoner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smowl-disjointness-planner",
+   "smowl-restrictions",
+   "Disjointness Planner",
+   "Plans disjointness axioms between sibling classes and shows the inconsistency a wrong instance would cause.",
+   "procedural",
+   [
+    [
+     "smowl-axioms",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-reasoner",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smowl-owl-profile-chooser",
+   "smowl-profiles",
+   "OWL Profile Chooser",
+   "Chooses OWL 2 EL, QL, RL or DL for an ontology and its workload and lists the axioms the choice forbids.",
+   "semantic",
+   [
+    [
+     "smowl-reasoner",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-designer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smowl-profile-violation-finder",
+   "smowl-profiles",
+   "Profile Violation Finder",
+   "Finds axioms that push an ontology outside its intended OWL 2 profile.",
+   "semantic",
+   [
+    [
+     "smowl-reasoner",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-designer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smowl-owl-rl-closure-runner",
+   "smowl-reasoning",
+   "OWL-RL Closure Runner",
+   "Runs an OWL 2 RL closure with the owlrl library, counts inferred triples and checks the graph stays consistent.",
+   "procedural",
+   [
+    [
+     "smowl-reasoner",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-builder",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smowl-inference-explainer",
+   "smowl-reasoning",
+   "Inference Explainer",
+   "Explains which axioms produced an inferred triple, such as a skill being part of its domain.",
+   "semantic",
+   [
+    [
+     "smowl-reasoner",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-builder",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smowl-ontology-build-script-planner",
+   "smowl-build",
+   "Ontology Build Script Planner",
+   "Plans a deterministic Python build that writes an OWL ontology and instances in Turtle from source JSON with rdflib.",
+   "procedural",
+   [
+    [
+     "smowl-builder",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-designer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smowl-round-trip-parity-checker",
+   "smowl-build",
+   "Round Trip Parity Checker",
+   "Checks that every node and edge of a source graph appears in the generated ontology and back, by count and by sample.",
+   "procedural",
+   [
+    [
+     "smowl-builder",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-designer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smowl-ontology-module-planner",
+   "smowl-modularity",
+   "Ontology Module Planner",
+   "Splits a large ontology into imported modules with clear ownership and dependency order.",
+   "semantic",
+   [
+    [
+     "smowl-designer",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-axioms",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smowl-vocabulary-reuse-advisor",
+   "smowl-modularity",
+   "Vocabulary Reuse Advisor",
+   "Finds standard vocabularies (schema.org, SKOS, PROV-O, Dublin Core) to reuse before minting new terms.",
+   "semantic",
+   [
+    [
+     "smowl-designer",
+     "primary"
+    ],
+    [
+     "smowl-checker",
+     "checker"
+    ],
+    [
+     "smowl-axioms",
+     "support"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "smowl-designer": "Ontology Designer Agent",
+  "smowl-axioms": "Axiom Writer Agent",
+  "smowl-reasoner": "Reasoner Agent",
+  "smowl-builder": "Ontology Build Agent",
+  "smowl-checker": "Ontology Checker Agent"
+ },
+ "mcp": [
+  [
+   "Neo4j Data Modeling MCP",
+   null,
+   "Neo4j MCP server for graph data modeling: validate nodes, relationships and whole models, export to OWL Turtle, Arrows JSON or Mermaid, and generate constraint and ingest Cypher.",
+   [
+    "validate_node",
+    "validate_relationship",
+    "validate_data_model",
+    "export_to_owl_turtle",
+    "load_from_owl_turtle",
+    "export_to_arrows_json",
+    "get_mermaid_config_str",
+    "get_constraints_cypher_queries"
+   ],
+   "web-listed",
+   "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-data-modeling"
+  ],
+  [
+   "Stardog Cloud MCP",
+   null,
+   "Stardog Cloud MCP server: natural language questions over a Stardog knowledge graph through Voicebox, with generated SPARQL, reasoning chain and provenance.",
+   [
+    "voicebox_settings",
+    "voicebox_ask",
+    "voicebox_generate_query"
+   ],
+   "web-listed",
+   "https://github.com/stardog-union/stardog-cloud-mcp"
+  ]
+ ],
+ "lexicon": {
+  "smowlclassesproperties": "owl class property individual tbox abox domain range datatype object",
+  "smowlhierarchies": "subclass isa partof transitive subproperty hierarchy taxonomy",
+  "smowlrestrictions": "restriction cardinality qualified exactly disjoint equivalent someValuesFrom allValuesFrom",
+  "smowlprofiles": "profile el ql rl dl expressiveness complexity rule",
+  "smowlreasoning": "reasoner hermit elk pellet owlrl closure classification consistency inference",
+  "smowlbuild": "rdflib build generate deterministic parity version documentation python",
+  "smowlmodularity": "imports module pattern reuse vocabulary odp alignment"
+ },
+ "provenance": {
+  "generated_by": "Claude (claude-opus-5-5), teradata-interview channel thread, 2026-12-22; Human0 asked for coverage of Teradata job 220772 and his resume",
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "proposed_domain": "semantics-and-ontology",
+  "covers": [
+   "RDF/OWL, ontology design (posting)",
+   "OWL 2, OWL 2 RL reasoning, rdflib, OWL-RL (resume)",
+   "build_owl.py (repo)"
+  ],
+  "mcp_checked_at": "2026-12-22",
+  "mcp_notes": {
+   "Neo4j Data Modeling MCP": "repository exists (git ls-remote https://github.com/neo4j-contrib/mcp-neo4j, 2026-12-22); README read 2026-12-22",
+   "Stardog Cloud MCP": "repository exists (git ls-remote https://github.com/stardog-union/stardog-cloud-mcp, 2026-12-22); README read 2026-12-22"
+  },
+  "limitations": "Concepts, skills and agents are generated hypotheses, not curated knowledge. Context only: nothing here executes or authorizes a query, write or deployment."
+ }
+}
