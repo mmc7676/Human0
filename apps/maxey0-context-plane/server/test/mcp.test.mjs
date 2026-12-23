@@ -50,9 +50,9 @@ test("server/discover advertises versions, capabilities, serverInfo, cache field
   assert.equal(typeof r.ttlMs, "number"); assert.equal(r.cacheScope, "public");
 });
 
-test("tools/list: 15 read-only tools, deterministic order, cacheable", async () => {
+test("tools/list: 18 read-only tools, deterministic order, cacheable", async () => {
   const a = (await modern("tools/list")).body.result, b = (await modern("tools/list")).body.result;
-  assert.equal(a.tools.length, 15);
+  assert.equal(a.tools.length, 18);
   assert.deepEqual(a.tools.map((t) => t.name), b.tools.map((t) => t.name));
   assert.ok(a.tools.every((t) => t.annotations.readOnlyHint === true && t.inputSchema.type === "object"));
   assert.equal(a.resultType, "complete"); assert.ok(a.ttlMs > 0);
@@ -241,7 +241,7 @@ test("legacy: initialize negotiates, no session id minted, tools work", async ()
   const u = await legacy("initialize", { protocolVersion: "2099-01-01" }, null);
   assert.equal(u.body.result.protocolVersion, "2025-11-25");
   const l = await legacy("tools/list");
-  assert.equal(l.body.result.tools.length, 15); assert.equal(l.body.result.resultType, undefined);
+  assert.equal(l.body.result.tools.length, 18); assert.equal(l.body.result.resultType, undefined);
   const c = await legacy("tools/call", { name: "route_task", arguments: { task: "dna transcription" } });
   assert.ok(c.body.result.structuredContent.paths.length > 0);
   assert.equal((await legacy("ping")).body.result && true, true);

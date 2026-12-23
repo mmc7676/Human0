@@ -31,7 +31,7 @@ All tools are read-only (`readOnlyHint: true`, `destructiveHint: false`, `idempo
 
 | Tool | Arguments | Returns |
 |---|---|---|
-| `list_domains` | — | The domains with topic counts (14 on `/mcp`) |
+| `list_domains` | — | The domains with topic counts (17 on `/mcp`) |
 | `list_topics` | `query?`, `domain?` | Topic ids, labels and domains, optionally filtered |
 | `get_topic` | `topic_id` | Domain, priority, concepts with skill counts, related concepts in other topics, listed MCP servers |
 | `get_harness` | `topic_id` | The complete topic: every concept, skill, agent, server and link (about 49 KB) |
@@ -46,8 +46,13 @@ All tools are read-only (`readOnlyHint: true`, `destructiveHint: false`, `idempo
 | `trace` | `node_id` | The chain from the domain down to that node |
 | `open_context_plane_graph` | `task?`, `topic_id?` | Opens the graph app (MCP App). Also returns `app_url`, and the best route when a task is given |
 | `validate_topic_pack` | `pack` | `ok`, `problems`, `warnings`, counts and the nearest existing topics for a generated topic pack. Writes nothing. |
+| `er_block` | `kind?`, `domain?`, `topic?`, `blocking?`, `show_keys?` | Duplicate finding, step one: which nodes of one kind (skill, concept, topic, mcp) get compared. Path keys (domain / topic / concept), identifier keys (repository URL, docs page URL, normalized label) and rare shared label words; candidate pairs, reduction ratio, cross-path pairs, skipped oversized blocks |
+| `er_resolve` | `kind?`, `domain?`, `topic?`, `blocking?`, `thresholds?`, `cluster?`, `log?`, `as_of?`, `limit?` | Duplicate groups with SAME_AS links (score, per-field explanation, decider), weak-link flags, one canonical node per group with every member's path, the review queue, skipped links, the log and `state_digest`. Changes nothing |
+| `er_unmerge` | the `er_resolve` arguments plus `group` and `detach` or `split`, `by?`, `reason?` | The group before and after a split, the appended never-merge (and revoke) events, the revokes that undo them, and the new log. Changes nothing |
 
-`domain` is one of the 14 domain ids: `agentic-systems`, `data-science`, `math-physical-sciences`, `engineering`, `life-health-mind`, `earth-environment-place`, `business-finance`, `society-governance`, `languages-communication`, `area-identity-studies`, `humanities-arts`, `claude`, `home-food-living`, `sports-games-recreation`. `limit` is 1–50.
+`domain` is one of the 17 domain ids: `agentic-systems`, `data-science`, `math-physical-sciences`, `engineering`, `life-health-mind`, `earth-environment-place`, `business-finance`, `society-governance`, `languages-communication`, `area-identity-studies`, `humanities-arts`, `claude`, `home-food-living`, `sports-games-recreation`, `knowledge-graphs`, `semantics-and-ontology`, `context-engineering`. `limit` is 1–50.
+
+The three `er_` tools find nodes this graph holds twice; they are described in full, with the run on all 308 topics, in [Entity resolution](ENTITY_RESOLUTION.md).
 
 ### Observer-lens routing (`mode: "lens"`)
 

@@ -8,7 +8,7 @@ export interface Concept { id: string; label: string; desc: string; keywords: st
 export interface SkillAgent { key: string; role: string }
 /** A runnable skill carries its SKILL.md (SCW3/skills/<id>/SKILL.md): the instructions an orchestrator runs. */
 export interface SkillMd { path: string; sha256: string; name: string; description: string; body: string }
-export interface Skill { id: string; concept: string; label: string; desc: string; type: string; agents: SkillAgent[]; source: string; skill_md?: SkillMd }
+export interface Skill { id: string; concept: string; label: string; desc: string; type: string; agents: SkillAgent[]; source: string; skill_md?: SkillMd; urls?: string[] }
 export interface Agent { key: string; name: string; legacy_key?: string }
 export interface Mcp { id: string; uuid: string | null; name: string; desc: string; tools: string[]; state: string; source: string; origins: string[] }
 export interface AgentMcp { agent: string; mcp: string; topic: string | null; score: number | null; basis: string; via?: { primary: string; skill: string } }

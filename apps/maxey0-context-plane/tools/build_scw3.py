@@ -300,8 +300,14 @@ def cmd_build(a):
         tid = merged_into.get(pid, pid)
         for c in p["concepts"]:
             add_concept(c[0], c[1], c[3], c[4], tid, pid)
+        urls = (p.get("provenance") or {}).get("sources")
         for s in p["skills"]:
             add_skill(s, pid)
+            # a skill's own pages (Claude domain: one docs page per skill) are its identifier, used by er_* to tell
+            # two same-titled pages apart; kept only when every entry is an https URL
+            u = urls.get(s[0]) if isinstance(urls, dict) else None
+            if isinstance(u, list) and u and all(isinstance(x, str) and x.startswith("https://") for x in u):
+                skills[s[0]]["urls"] = sorted(set(u))
     m_topic = {c: t for t, m in spec["maxey0_topics"].items() for c in m["concepts"]}
     px = spec["id_rules"]["maxey0_concept_prefix"]
     for c in D["concepts"]:

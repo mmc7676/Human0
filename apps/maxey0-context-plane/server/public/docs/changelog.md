@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.7.0 - Prefederation — 2026-12-23
+
+- **Duplicate finding on the graph itself.** Three new read-only tools (15 → 18) in `server/src/er.ts` find skills, concepts, topics and MCP servers the graph holds twice and propose one canonical node per group. They read the served graph and change nothing. Guide: `docs/ENTITY_RESOLUTION.md`.
+  - `er_block`: path keys (the node's domain, topic or concept), identifier keys (an MCP server's repository URL, a Claude docs page's URL, the normalized label) and rare shared label words.
+  - `er_resolve`: Fellegi-Sunter scores over label, description (TF-IDF cosine), identifier and MCP tool names, with a per-field explanation; SAME_AS links at 8 and a review queue from 4; union-find groups under a size cap of 10 and never-merge pairs, weak links flagged; a canonical node per group (runnable skill, then most links, then lowest id). Decisions arrive as an append-only log (`link`, `never`, `revoke`); same graph and log, same `state_digest`.
+  - `er_unmerge`: splits a group with never-merge events and returns the revokes that undo the split.
+  - `validateArgs` now rejects a non-array where a tool declares an array.
+- **Graph.** Claude domain skills now carry their docs page URLs (`urls`, from each pack's provenance), so two pages with one title stay apart. One runnable skill, `mx-find-duplicate-nodes-in-the-context-plane`, under Tiered Memory and OKF Knowledge Graph. 4,005 → 4,006 skills (3 → 4 runnable). No topic, concept or existing skill changed; TF-IDF weights are shared, so derived scores shift slightly.
+- **Run on the whole graph.** 21 duplicate skill groups (25 removable skills, 20 groups across topics), 1 concept group, 1 MCP server group (GitHub), 0 topic groups; 93 review pairs. A blind reviewer judged all 23 groups true duplicates.
+- **Checks (run 2026-12-23, local, TF-IDF only).** 56/56 server tests (47 earlier plus 9 for duplicate finding), tsc clean, two builds byte-identical. The 20 eval tasks in `tools/dense_eval` route to the same first skill as v1.6.0, flat and lens.
+- The dense (bge-m3) index is per graph digest, so it is rebuilt after deploy; routing is TF-IDF only until it is complete.
+
 ## v1.6.0 - Prefederation — 2026-12-22
 
 - **Three new domains, 22 new topics.** 286 → 308 topics, 1,421 → 1,541 concepts, 3,778 → 4,005 skills (3 runnable), 1,445 → 1,545 agents, 169 → 185 MCP servers, 699 → 782 links.

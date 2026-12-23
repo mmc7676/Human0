@@ -92,7 +92,7 @@ test("spec decisions are reflected", () => {
   // the 8 Maxey0 concepts all sit in Agentic Systems; every former Maxey0 skill survives the concept merges
   const mx = g.concepts.filter((c) => c.id.startsWith("mx-"));
   assert.equal(mx.length, 8); for (const c of mx) assert.equal(T.get(c.topic).domain, "agentic-systems", c.id);
-  assert.equal(g.skills.filter((s) => s.concept.startsWith("mx-")).length, 81);   // 26 + 30 + 25 before the merge
+  assert.equal(g.skills.filter((s) => s.concept.startsWith("mx-") && !s.skill_md).length, 81);   // 26 + 30 + 25 before the merge (runnable skills added later are not counted)
   for (const r of g.related) {
     assert.ok(C.has(r.a) && C.has(r.b)); assert.notEqual(C.get(r.a).topic, C.get(r.b).topic);
     assert.ok(r.score >= spec.similarity.thresholds.related); assert.equal(r.basis, "derived:tfidf-cosine");

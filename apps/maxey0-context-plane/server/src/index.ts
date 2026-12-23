@@ -18,8 +18,9 @@ import { DENSE_MODEL, DenseEnv, ddot, embedTask, loadIndex, rowOf, warmStep } fr
 import type { DenseSignal } from "./lens";
 import { GENERATOR_PROMPT, generatorText, validatePack } from "./generator";
 import { APP_RESOURCE, APP_URI, appHtml, appResourceContents } from "./app";
+import { KINDS, blockTool, resolve as erResolve, unmerge as erUnmerge } from "./er";
 
-const SERVER_INFO = { name: "maxey0-context-plane", version: "1.6.0", release: "Maxey0 Context Plane v1.6.0 - Prefederation" };
+const SERVER_INFO = { name: "maxey0-context-plane", version: "1.7.0", release: "Maxey0 Context Plane v1.7.0 - Prefederation" };
 const MODERN = "2026-07-28";
 const LEGACY = ["2025-11-25", "2025-06-18", "2025-03-26"];
 const SUPPORTED = [MODERN, ...LEGACY];
@@ -43,7 +44,8 @@ const instructions = (scope: string) =>
   "Data is fetched on demand: start with list_domains, search or route_task, then pull only the " +
   "concept/skill/agent detail you need. Read-only; routing returns candidate paths, never an authorization. " +
   "Agents here are context records (who should handle a skill, with which tools), not executable agents; " +
-  "execution belongs to the orchestrator's agent harness. Concepts, skills and agents are generated hypotheses, not curated knowledge.";
+  "execution belongs to the orchestrator's agent harness. Concepts, skills and agents are generated hypotheses, not curated knowledge. " +
+  "er_block, er_resolve and er_unmerge find nodes of this graph filed twice (skills, concepts, topics, MCP servers) and propose one canonical node per group; they change nothing.";
 
 // ---------------------------------------------------------------- tools
 type Json = Record<string, unknown>;
@@ -60,6 +62,18 @@ const DENSE_ARGS = {
   dense: { type: "boolean", description: "use the dense second signal (bge-m3 embeddings) next to TF-IDF when it is available (default true)" },
   dense_weight: { type: "number", minimum: 0, maximum: 1, description: "weight of the dense signal; 0 = TF-IDF only (default " + DENSE_DEFAULT.beta + ")" },
   min_score: { type: "number", minimum: 0, maximum: 1, description: "match threshold on the score (default 0.08)" } };
+const ARR = (desc: string, items: Json = { type: "object" }) => ({ type: "array", items, description: desc });
+const ER_SCOPE = {
+  kind: { type: "string", enum: KINDS, description: "which nodes to check for duplicates: skill (default), concept, topic or mcp (MCP servers)" },
+  domain: { type: "string", description: "only nodes in this domain (default all 17)" },
+  topic: { type: "string", description: "only nodes in this topic" },
+  blocking: { type: "object", description: "path_level (domain, topic or concept; default topic for skills, domain otherwise), rare_tokens (rare shared label words per node, default 2), label_key (default true: same normalized label is a key), max_block (default 300; larger blocks are skipped and listed)" } };
+const ER_RESOLVE_ARGS = { ...ER_SCOPE,
+  thresholds: { type: "object", description: "Fellegi-Sunter score thresholds: match (default 8) makes a SAME_AS link, review (default 4) puts the pair in the review queue" },
+  cluster: { type: "object", description: "min_link (default the match threshold), max_size (default 10; a link that would make a bigger group is skipped), strong (default match + 3; a bridge link below it is flagged)" },
+  log: ARR("append-only decision log from earlier calls: {op: 'link', a, b} groups two nodes, {op: 'never', a, b} keeps them apart, {op: 'revoke', ref} cancels an earlier event; each with by, at, reason"),
+  as_of: { type: "string", description: "timestamp written on this run's machine decisions (default now)" },
+  limit: { type: "integer", minimum: 1, maximum: 500, description: "groups and review pairs to list (default 50); the summary always counts all" } };
 const TOOLS: ToolDef[] = [
   { name: "open_context_plane_graph", title: "Open the Maxey0 Context Plane Graph",
     description: "Show the interactive 3D Maxey0 Context Plane Graph (domains -> topics -> concepts -> skills -> MaxeyN agents -> MCP servers). Optional 'task' routes a task and highlights its best path; optional 'topic_id' opens on one topic; 'domain' starts the observer at a domain; 'mode' picks the router (flat or lens); 'field' opens the embedding-field view. Hosts without MCP Apps get a link to the same app.",
@@ -102,6 +116,18 @@ const TOOLS: ToolDef[] = [
     inputSchema: obj({ node_id: STR, text: STR, level: { type: "string", enum: ["domain", "topic", "concept", "skill", "agent", "mcp"] }, limit: { type: "integer", minimum: 1, maximum: 50 } }, []), run: (g, a) => g.nearest(a as never) },
   { name: "trace", title: "Trace", description: "Full parent chain and links for any domain, topic, concept, skill, agent or MCP id.",
     inputSchema: obj({ node_id: STR }, ["node_id"]), run: (g, a) => g.trace(a as never) },
+  { name: "er_block", title: "Duplicates: blocking",
+    description: "First step of finding nodes this graph holds twice: puts the chosen kind of node (skill, concept, topic or MCP server) into blocks so only nodes in one block are compared. Keys: the node's own path (domain / topic / concept), identifiers (an MCP server's repository URL, a Claude docs page's URL, the normalized label) and rare shared label words, so duplicates filed under different topics still meet. Returns counts, candidate pairs, reduction ratio and blocks skipped as too large; show_keys lists the keys of named nodes. Read-only.",
+    inputSchema: obj({ ...ER_SCOPE, show_keys: ARR("node ids whose keys to list", { type: "string" }) }), run: (g, a) => blockTool(g, a as never) },
+  { name: "er_resolve", title: "Duplicates: find and group",
+    description: "Finds nodes this graph holds twice and proposes one canonical node per group: blocking, Fellegi-Sunter pair scores with a per-field explanation (label words, description TF-IDF cosine, identifier, MCP tool names), SAME_AS links above the match threshold and a review queue below it, groups from chains of links under a size cap and never-merge pairs (a group held by one weak link is flagged), and a canonical node per group (runnable skill first, then most links, then lowest id) with every member's path. Human decisions come in as an append-only 'log' (link, never, revoke); the same graph and log give the same groups (state_digest). Proposals only: nothing in the graph changes.",
+    inputSchema: obj(ER_RESOLVE_ARGS), run: (g, a) => erResolve(g, a as never) },
+  { name: "er_unmerge", title: "Duplicates: split a wrong group",
+    description: "Splits a duplicate group that er_resolve got wrong: appends never-merge events between the parts you name ('split' lists of node ids, or 'detach' node ids), revokes any human link that crosses the split, runs again and returns the group before and after, the appended events, the revokes that would undo them, and the new log. Read-only: the split lives in the log you keep.",
+    inputSchema: obj({ ...ER_RESOLVE_ARGS, group: { type: "string", description: "group_id (D-...) of the group to split, or one of its node ids" },
+      split: ARR("two or more lists of node ids; members not named join the last list", { type: "array", items: { type: "string" } }),
+      detach: ARR("node ids to take out of their group", { type: "string" }), by: { type: "string", description: "who decided (written on the events)" }, reason: { type: "string" } }),
+    run: (g, a) => erUnmerge(g, a as never) },
 ];
 const TOOL_BY_NAME = new Map(TOOLS.map((t) => [t.name, t]));
 
@@ -116,6 +142,7 @@ function validateArgs(schema: Json, args: Json): string | null {
     if (p.type === "boolean" && typeof v !== "boolean") return `'${k}' must be a boolean`;
     if (p.type === "number" && (typeof v !== "number" || !isFinite(v) || (p.minimum !== undefined && v < (p.minimum as number)) || (p.maximum !== undefined && v > (p.maximum as number)))) return `'${k}' must be a number${p.minimum !== undefined ? " in [" + p.minimum + ", " + p.maximum + "]" : ""}`;
     if (p.type === "object" && (typeof v !== "object" || v === null || Array.isArray(v))) return `'${k}' must be an object`;
+    if (p.type === "array" && !Array.isArray(v)) return `'${k}' must be an array`;
     if (p.enum && !(p.enum as unknown[]).includes(v)) return `'${k}' must be one of ${(p.enum as string[]).join(", ")}`;
   }
   return null;

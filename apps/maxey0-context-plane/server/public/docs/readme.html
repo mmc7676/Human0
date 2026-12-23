@@ -108,11 +108,11 @@ Give Maxey0 a task. It places it on one path (domain → topic → concept → s
 </tr>
 <tr>
 <td><strong>308 topics</strong></td>
-<td>formed from the concepts up, from Agent Harnesses and MCP Contracts to Derivatives, Quantum Physics and Translation Studies; the Claude domain's topics come from the Claude, Claude Code, Claude Platform and Claude Duet docs; 137 everyday topics, from cooking and car care to tenant rights and camping, were added in v1.5.0; 22 knowledge graph, semantics and context engineering topics, from RDF and SPARQL to GraphRAG and context engines, in v1.6.0</td>
+<td>formed from the concepts up, from Agent Harnesses and MCP Contracts to Derivatives, Quantum Physics and Translation Studies; the Claude domain's topics come from the Claude, Claude Code, Claude Platform and Claude Duet docs; 137 everyday topics, from cooking and car care to tenant rights and camping, were added in v1.5.0; 22 knowledge graph, semantics and context engineering topics, from RDF and SPARQL to GraphRAG and context engines, in v1.6.0; duplicate finding on the graph itself in v1.7.0</td>
 </tr>
 <tr>
-<td><strong>1,541 concepts · 4,005 skills</strong></td>
-<td>3–8 concepts per topic, 1–46 skills per concept (a Claude skill is one docs page); 3 skills are runnable: a full <code>SKILL.md</code> with steps, checks and sources, served by <code>get_skill</code></td>
+<td><strong>1,541 concepts · 4,006 skills</strong></td>
+<td>3–8 concepts per topic, 1–46 skills per concept (a Claude skill is one docs page); 4 skills are runnable: a full <code>SKILL.md</code> with steps, checks and sources, served by <code>get_skill</code></td>
 </tr>
 <tr>
 <td><strong>1,545 agents</strong></td>
@@ -124,6 +124,7 @@ Give Maxey0 a task. It places it on one path (domain → topic → concept → s
 </tr>
 </tbody>
 </table>
+<p><strong>Duplicate finding (v1.7.0).</strong> Three more tools, <code>er_block</code>, <code>er_resolve</code> and <code>er_unmerge</code>, find skills, concepts, topics and MCP servers the map holds twice and propose one canonical node for each group, with merges you can undo from an append-only log. They change nothing. See <a href="docs/ENTITY_RESOLUTION.md">docs/ENTITY_RESOLUTION.md</a>.</p>
 <p>Agents in the map are <strong>context records</strong>: a role, the skills it serves and the tools it would hold. They are not running agents.</p>
 <h2 id="use-it">Use it</h2>
 <h3 id="in-your-browser">In your browser</h3>

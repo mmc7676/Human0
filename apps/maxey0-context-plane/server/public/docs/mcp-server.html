@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MCP server and API reference · Maxey0 by Human0</title><meta name="description" content="Endpoints, the 15 MCP tools, inputs and outputs."><link rel="icon" href="/logo.png">
+<title>MCP server and API reference · Maxey0 by Human0</title><meta name="description" content="Endpoints, the 18 MCP tools, inputs and outputs."><link rel="icon" href="/logo.png">
 <style>:root{--bg:#071321;--panel:#0c1d30;--ink:#e8f1fb;--dim:#c7d6e0;--acc:#7ee7ff;--line:#ffffff1f;--or:#c2410c}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 main{max-width:980px;margin:0 auto;padding:24px 16px 64px}a{color:var(--acc)}
@@ -79,7 +79,7 @@ dl.qa dt{font-weight:700;margin-top:12px}dl.qa dd{margin:4px 0 0;color:var(--dim
 <tr>
 <td><code>list_domains</code></td>
 <td>—</td>
-<td>The domains with topic counts (14 on <code>/mcp</code>)</td>
+<td>The domains with topic counts (17 on <code>/mcp</code>)</td>
 </tr>
 <tr>
 <td><code>list_topics</code></td>
@@ -151,9 +151,25 @@ dl.qa dt{font-weight:700;margin-top:12px}dl.qa dd{margin:4px 0 0;color:var(--dim
 <td><code>pack</code></td>
 <td><code>ok</code>, <code>problems</code>, <code>warnings</code>, counts and the nearest existing topics for a generated topic pack. Writes nothing.</td>
 </tr>
+<tr>
+<td><code>er_block</code></td>
+<td><code>kind?</code>, <code>domain?</code>, <code>topic?</code>, <code>blocking?</code>, <code>show_keys?</code></td>
+<td>Duplicate finding, step one: which nodes of one kind (skill, concept, topic, mcp) get compared. Path keys (domain / topic / concept), identifier keys (repository URL, docs page URL, normalized label) and rare shared label words; candidate pairs, reduction ratio, cross-path pairs, skipped oversized blocks</td>
+</tr>
+<tr>
+<td><code>er_resolve</code></td>
+<td><code>kind?</code>, <code>domain?</code>, <code>topic?</code>, <code>blocking?</code>, <code>thresholds?</code>, <code>cluster?</code>, <code>log?</code>, <code>as_of?</code>, <code>limit?</code></td>
+<td>Duplicate groups with SAME_AS links (score, per-field explanation, decider), weak-link flags, one canonical node per group with every member's path, the review queue, skipped links, the log and <code>state_digest</code>. Changes nothing</td>
+</tr>
+<tr>
+<td><code>er_unmerge</code></td>
+<td>the <code>er_resolve</code> arguments plus <code>group</code> and <code>detach</code> or <code>split</code>, <code>by?</code>, <code>reason?</code></td>
+<td>The group before and after a split, the appended never-merge (and revoke) events, the revokes that undo them, and the new log. Changes nothing</td>
+</tr>
 </tbody>
 </table>
-<p><code>domain</code> is one of the 14 domain ids: <code>agentic-systems</code>, <code>data-science</code>, <code>math-physical-sciences</code>, <code>engineering</code>, <code>life-health-mind</code>, <code>earth-environment-place</code>, <code>business-finance</code>, <code>society-governance</code>, <code>languages-communication</code>, <code>area-identity-studies</code>, <code>humanities-arts</code>, <code>claude</code>, <code>home-food-living</code>, <code>sports-games-recreation</code>. <code>limit</code> is 1–50.</p>
+<p><code>domain</code> is one of the 17 domain ids: <code>agentic-systems</code>, <code>data-science</code>, <code>math-physical-sciences</code>, <code>engineering</code>, <code>life-health-mind</code>, <code>earth-environment-place</code>, <code>business-finance</code>, <code>society-governance</code>, <code>languages-communication</code>, <code>area-identity-studies</code>, <code>humanities-arts</code>, <code>claude</code>, <code>home-food-living</code>, <code>sports-games-recreation</code>, <code>knowledge-graphs</code>, <code>semantics-and-ontology</code>, <code>context-engineering</code>. <code>limit</code> is 1–50.</p>
+<p>The three <code>er_</code> tools find nodes this graph holds twice; they are described in full, with the run on all 308 topics, in <a href="ENTITY_RESOLUTION.md">Entity resolution</a>.</p>
 <h3 id="observer-lens-routing-mode-lens">Observer-lens routing (<code>mode: "lens"</code>)</h3>
 <p>The observer starts above the topic plane, or at the domains given in <code>domains</code> (superposed when more than one). It selects up to three topics, then reads the concept plane from those topics and the skill plane from the chosen concepts. A candidate x seen from a selected node p scores φ = λ·a + (1−λ)·s, where a = cos(x, p) and s is the cosine between what x adds beyond p and what is left of the task (it can be negative). Several selected nodes add their weighted φ (ψ = Σ wᵢφᵢ, Σ wᵢ² = 1); candidates are ranked by ψ and selected only when ψ &gt; 0. λ is 0 at the topic level, 0.5 for concepts and 0.3 for skills. Agents and servers come from the ontology (roles, gates, checker inheritance), not from the lens.</p>
 <h3 id="reading-results">Reading results</h3>

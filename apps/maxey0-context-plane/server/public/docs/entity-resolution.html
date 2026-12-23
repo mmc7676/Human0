@@ -1,0 +1,132 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entity resolution · Maxey0 by Human0</title><meta name="description" content="Finding nodes the graph holds twice: blocking, scoring, grouping and undoing a group."><link rel="icon" href="/logo.png">
+<style>:root{--bg:#071321;--panel:#0c1d30;--ink:#e8f1fb;--dim:#c7d6e0;--acc:#7ee7ff;--line:#ffffff1f;--or:#c2410c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}a{color:var(--acc)}
+nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:24px}
+nav img{width:44px;height:44px;border-radius:8px}nav b{font-size:20px;margin-right:auto}nav a{text-decoration:none}
+h1{font-size:32px;line-height:1.2;margin:8px 0}h2{margin-top:32px}p,li{color:var(--dim)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;margin:12px 0}
+.card h3{margin:0 0 6px}.meta{font-size:13px;color:var(--dim)}
+.dl{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}.dl a{padding:8px 16px;border-radius:999px;background:var(--or);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.dl a.alt{background:transparent;border:1px solid var(--acc);color:var(--acc)}
+pre{background:#0006;padding:12px;border-radius:8px;overflow:auto}code{background:#0004;padding:1px 5px;border-radius:4px}pre code{background:none;padding:0}
+table{border-collapse:collapse;display:block;overflow:auto}td,th{border:1px solid var(--line);padding:6px 10px}
+iframe{width:100%;height:85vh;border:1px solid var(--line);border-radius:8px;background:#fff}
+dl.qa dt{font-weight:700;margin-top:12px}dl.qa dd{margin:4px 0 0;color:var(--dim)}
+@media print{body{background:#fff;color:#000}nav,.dl{display:none}p,li,dd{color:#000}a{color:#000}pre,code{background:#eee}.card{border-color:#ccc;background:#fff}}</style></head><body><main><nav><a href="https://app.maxey0.com/"><img src="/logo.png" alt="Human0 logo"></a><b>Maxey0</b>
+<a href="https://app.maxey0.com/app">App</a><a href="/docs">Docs</a><a href="/research">Research</a><a href="https://github.com/mmc7676/Human0/tree/main/apps/maxey0-context-plane">Source</a></nav>
+<div class="dl"><a class="alt" href="/docs/entity-resolution.md" download>Download .md</a></div><h1 id="entity-resolution-finding-nodes-the-graph-holds-twice">Entity resolution: finding nodes the graph holds twice</h1>
+<p>Version 1.7.0 adds three read-only tools to the Maxey0 Context Plane MCP server: <code>er_block</code>, <code>er_resolve</code> and <code>er_unmerge</code>. They find skills, concepts, topics and MCP servers that the graph holds more than once, and propose one canonical node for each duplicate group. They read the served graph and change nothing. A duplicate is removed only by a pack edit and a rebuild.</p>
+<h2 id="why-the-graph-has-duplicates">Why the graph has duplicates</h2>
+<ul>
+<li><strong>Topic packs reuse skills.</strong> A pack for German literature and a pack for classics can each add Argument Reconstruction. Each skill has one parent concept, so the same job ends up filed twice under two topics.</li>
+<li><strong>Gap-loop runs add nodes.</strong> Each run can add a concept or skill that already exists under another name.</li>
+<li><strong>Servers come from several registries.</strong> The same MCP server can arrive from the connector directory and from a GitHub listing, under two names.</li>
+</ul>
+<h2 id="how-it-works">How it works</h2>
+<ol>
+<li><strong>Blocking (<code>er_block</code>).</strong> Only nodes that share a key are compared. Each node gets three kinds of key:</li>
+<li><strong>Path:</strong> its own place in the graph (domain, topic or concept). Skills are keyed by topic, everything else by domain. An MCP server gets one key per domain it was found for.</li>
+<li><strong>Identifier:</strong> an MCP server's repository URL (or registry id), a Claude docs page's URL, and the node's normalized label.</li>
+<li><strong>Rare words:</strong> the two rarest label words it shares with at least one other node, so duplicates filed under different topics still meet.</li>
+<li><strong>Scoring (<code>er_resolve</code>).</strong> Each candidate pair gets a Fellegi-Sunter score over four fields. Every pair carries its per-field explanation.
+   | Field | Similarity | Agree at |
+   |---|---|---|
+   | label | word overlap, with role endings folded (Solver = Solving) | 0.8 (partial from 0.5) |
+   | description | the graph's own TF-IDF cosine | 0.6 (partial from 0.4) |
+   | identifier | exact | equal |
+   | tools (MCP) | tool-name overlap | 0.8 (partial from 0.5) |</li>
+</ol>
+<p>Two guards keep look-alikes apart. Labels naming different numbers (Claude Fable 5.1 and 5.2) never agree. Labels that each name a word the other lacks (Agent SDK reference - Python and - TypeScript) can't agree either. Two Claude docs pages with one title but different URLs (Billing for tenant admins and Billing for org admins) score far apart on the identifier.
+3. <strong>Grouping.</strong> A pair scoring 8 or more is a SAME_AS link. Links join into groups (union-find) under a size cap of 10 and any never-merge pairs. A group held together by one weak link is flagged. Pairs scoring 4 to 8 go to the review queue.
+4. <strong>Canonical node.</strong> Each group keeps one node: a runnable skill first, then the node with the most links, then the lowest id. The rest are listed with their paths as <code>merge_in</code>.
+5. <strong>Decisions and undo (<code>er_unmerge</code>).</strong> Your decisions go in an append-only log that you keep and send back: <code>link</code> groups two nodes, <code>never</code> keeps them apart, <code>revoke</code> cancels an earlier event. <code>er_unmerge</code> splits a wrong group by appending <code>never</code> events and returns the <code>revoke</code> events that undo the split. The same graph and log always give the same groups (<code>state_digest</code>).</p>
+<h2 id="run-on-the-whole-graph-v170-december-23-2026">Run on the whole graph (v1.7.0, December 23, 2026)</h2>
+<table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Nodes</th>
+<th>Candidate pairs</th>
+<th>Duplicate groups</th>
+<th>Nodes a merge would remove</th>
+<th>Review pairs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>skill</td>
+<td>4,006</td>
+<td>64,929</td>
+<td>21</td>
+<td>25</td>
+<td>78</td>
+</tr>
+<tr>
+<td>concept</td>
+<td>1,541</td>
+<td>83,283</td>
+<td>1</td>
+<td>1</td>
+<td>15</td>
+</tr>
+<tr>
+<td>topic</td>
+<td>308</td>
+<td>3,322</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>MCP server</td>
+<td>185</td>
+<td>1,307</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>20 of the 21 skill groups cross topics: the same job filed under two subjects. An independent reviewer that saw only labels and descriptions (not scores, and not which pairs had been grouped) judged all 23 groups to be true duplicates, and 23 of 25 review pairs too. So the match threshold leans careful: most of the review queue is also duplicates and waits for a decision.</p>
+<h3 id="the-23-groups">The 23 groups</h3>
+<ul>
+<li><strong>skill:</strong> keep Plasma Parameter Calculation (apph-plasma-params, math-physical-sciences/optics-photonics-and-plasma/apph-fluids-plasmas); merge in Plasma Parameter Calculator (engp-plasma-parameter-calculator, math-physical-sciences/optics-photonics-and-plasma/engp-nuclear-plasma-computation)</li>
+<li><strong>skill:</strong> keep Literary Close Reading (asam-close-reading, area-identity-studies/asian-american-studies/asam-literature-culture); merge in Literary Close Reading (chla-close-reading, area-identity-studies/chicana-o-and-latina-o-studies/chla-literature-arts)</li>
+<li><strong>skill:</strong> keep Wind Resource Assessment (atmo-wind-resource, engineering/energy-systems-and-power-grids/ese-renewable-energy); merge in Wind Resource Assessor (ese-wind-resource-assessor, engineering/energy-systems-and-power-grids/ese-renewable-energy)</li>
+<li><strong>skill:</strong> keep Oral History Protocol (csre-oral-history, area-identity-studies/race-and-ethnicity-studies/csre-methods); merge in Oral History Protocol (chla-oral-history-protocol, area-identity-studies/chicana-o-and-latina-o-studies/chla-language-community); Oral History Protocol (hist-oral-history, humanities-arts/history/hist-modern-contemporary)</li>
+<li><strong>skill:</strong> keep Argument Reconstruction (clas-argument-reconstruction, humanities-arts/classics/clas-ancient-philosophy); merge in Argument Reconstruction (germ-argument-reconstruction, area-identity-studies/french-and-german-studies/germ-german-thought)</li>
+<li><strong>skill:</strong> keep Regression Modeler (ds-regression-modeler, data-science/statistics-and-causal-inference/ds-statistical-inference); merge in Regression Modeler (mcs-regression-modeler, data-science/statistics-and-causal-inference/mcs-probability-statistics)</li>
+<li><strong>skill:</strong> keep Option Pricer (dv-option-pricer, business-finance/derivatives/dv-pricing); merge in Option Pricer (mse-option-pricer, data-science/operations-research-and-optimization/mse-financial-engineering)</li>
+<li><strong>skill:</strong> keep Earthquake Locator (earth-seismic-locator, earth-environment-place/climate-atmosphere-and-earth-systems/earth-solid-earth); merge in Earthquake Location (geop-event-location, earth-environment-place/geophysics/geop-seismology)</li>
+<li><strong>skill:</strong> keep PID Controller Tuner (ee-pid-tuner, engineering/electrical-engineering/ee-power-control); merge in PID Controller Tuner (me-pid-tuner, engineering/control-systems/me-controls-mechatronics)</li>
+<li><strong>skill:</strong> keep Band Gap Estimator (engp-band-gap-estimator, math-physical-sciences/instrumentation-and-condensed-matter/engp-condensed-matter-materials); merge in Band Gap Estimator (matsci-band-gap-estimator, math-physical-sciences/materials-science/matsci-electronic-functional)</li>
+<li><strong>skill:</strong> keep Authentic Media Comprehension (fren-media-comprehension, area-identity-studies/french-and-german-studies/fren-culture-society); merge in Authentic Media Comprehension (germ-media-comprehension, area-identity-studies/french-and-german-studies/germ-culture-media)</li>
+<li><strong>skill:</strong> keep Literary Movement Profile (fren-period-movement, area-identity-studies/french-and-german-studies/fren-french-literature); merge in Literary Movement Profile (germ-movement-profile, area-identity-studies/french-and-german-studies/germ-german-literature)</li>
+<li><strong>skill:</strong> keep Text Translation (fren-text-translation, languages-communication/translation-studies-and-pragmatics/fren-translation); merge in Text Translation (germ-text-translation, area-identity-studies/french-and-german-studies/germ-translation)</li>
+<li><strong>skill:</strong> keep Risk Register Builder (gv-risk-register-builder, agentic-systems/agent-governance-and-control/gv-risk); merge in Risk Register Builder (ptmg-risk-register-builder, business-finance/project-and-team-management/ptmg-scope-risk)</li>
+<li><strong>skill:</strong> keep Close Reading (ilac-close-reading, languages-communication/world-literatures/ilac-iberian-literature); merge in Close Reading (ital-close-reading, languages-communication/world-literatures/ital-literature); Close Reading (kor-close-reading, languages-communication/world-literatures/kor-literature)</li>
+<li><strong>skill:</strong> keep Author and Period Context (ital-author-context, languages-communication/world-literatures/ital-literature); merge in Author and Period Context (jpn-author-context, languages-communication/world-literatures/jpn-literature); Author and Period Context (kor-author-context, languages-communication/world-literatures/kor-literature)</li>
+<li><strong>skill:</strong> keep Grammar Correction (ital-grammar-correction, languages-communication/grammar-of-modern-languages/ital-grammar); merge in Grammar Correction (jpn-grammar-correction, languages-communication/grammar-of-modern-languages/jpn-grammar); Grammar Correction (kor-grammar-correction, languages-communication/grammar-of-modern-languages/kor-grammar)</li>
+<li><strong>skill:</strong> keep Dialect Notes (jpn-dialect-notes, languages-communication/phonetics-pronunciation-and-writing-systems/jpn-phonology); merge in Dialect Notes (kor-dialect-notes, languages-communication/phonetics-pronunciation-and-writing-systems/kor-phonology)</li>
+<li><strong>skill:</strong> keep Particle Explainer (jpn-particle-explainer, languages-communication/grammar-of-modern-languages/jpn-grammar); merge in Particle Explainer (kor-particle-explainer, languages-communication/grammar-of-modern-languages/kor-grammar)</li>
+<li><strong>skill:</strong> keep Differential Equation Solver (ma-ode-solver, math-physical-sciences/algebra-calculus-and-discrete-mathematics/ma-calculus); merge in Differential Equation Solver (mcs-ode-solver, math-physical-sciences/algebra-calculus-and-discrete-mathematics/mcs-real-analysis-calculus)</li>
+<li><strong>skill:</strong> keep Schrodinger Equation Solver (schrodinger-solver, math-physical-sciences/quantum-physics/qm-foundations); merge in Schrodinger Equation Solver (qm-schrodinger-solver, math-physical-sciences/quantum-physics/qm-solvers)</li>
+<li><strong>concept:</strong> keep Optics and Photonics (apph-optics-photonics, math-physical-sciences/optics-photonics-and-plasma); merge in Photonics and Optics (engp-photonics-optics, math-physical-sciences/optics-photonics-and-plasma)</li>
+<li><strong>mcp:</strong> keep GitHub (local:github, agentic-systems/engineering/life-health-mind); merge in GitHub MCP Server (local:github-mcp-server, claude)</li>
+</ul>
+<h2 id="use-it-from-claude">Use it from Claude</h2>
+<p>After deploying, add the connector (<code>https://app.maxey0.com/mcp</code>) in a new chat and ask:</p>
+<ul>
+<li>"Using the Maxey0 Context Plane, run er_resolve for skills across the whole graph." You should see 21 duplicate groups and 78 review pairs.</li>
+<li>"Run er_resolve for MCP servers." You should see one group: GitHub and GitHub MCP Server.</li>
+<li>"Run er_unmerge on group D-asam-close-reading and detach chla-close-reading." You should see the group split, with <code>undo</code> listing the revoke that puts it back.</li>
+</ul>
+<p>The runnable skill <code>mx-find-duplicate-nodes-in-the-context-plane</code> (served by <code>get_skill</code>) walks through the steps and turns the result into a merge list for a pack edit.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>At most 250,000 candidate pairs and 5,000 log events per call. Blocks over 300 nodes are skipped and listed.</li>
+<li>m and u weights are set defaults, not fitted to labeled pairs.</li>
+<li>The tools propose; they never edit a pack. Merging means editing the source pack and rebuilding.</li>
+</ul></main></body></html>

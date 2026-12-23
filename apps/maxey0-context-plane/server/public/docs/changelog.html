@@ -17,6 +17,18 @@ dl.qa dt{font-weight:700;margin-top:12px}dl.qa dd{margin:4px 0 0;color:var(--dim
 @media print{body{background:#fff;color:#000}nav,.dl{display:none}p,li,dd{color:#000}a{color:#000}pre,code{background:#eee}.card{border-color:#ccc;background:#fff}}</style></head><body><main><nav><a href="https://app.maxey0.com/"><img src="/logo.png" alt="Human0 logo"></a><b>Maxey0</b>
 <a href="https://app.maxey0.com/app">App</a><a href="/docs">Docs</a><a href="/research">Research</a><a href="https://github.com/mmc7676/Human0/tree/main/apps/maxey0-context-plane">Source</a></nav>
 <div class="dl"><a href="/docs/changelog.pdf" download>Download PDF</a><a class="alt" href="/docs/changelog.md" download>Download .md</a></div><h1 id="changelog">Changelog</h1>
+<h2 id="v170-prefederation-2026-12-23">v1.7.0 - Prefederation — 2026-12-23</h2>
+<ul>
+<li><strong>Duplicate finding on the graph itself.</strong> Three new read-only tools (15 → 18) in <code>server/src/er.ts</code> find skills, concepts, topics and MCP servers the graph holds twice and propose one canonical node per group. They read the served graph and change nothing. Guide: <code>docs/ENTITY_RESOLUTION.md</code>.</li>
+<li><code>er_block</code>: path keys (the node's domain, topic or concept), identifier keys (an MCP server's repository URL, a Claude docs page's URL, the normalized label) and rare shared label words.</li>
+<li><code>er_resolve</code>: Fellegi-Sunter scores over label, description (TF-IDF cosine), identifier and MCP tool names, with a per-field explanation; SAME_AS links at 8 and a review queue from 4; union-find groups under a size cap of 10 and never-merge pairs, weak links flagged; a canonical node per group (runnable skill, then most links, then lowest id). Decisions arrive as an append-only log (<code>link</code>, <code>never</code>, <code>revoke</code>); same graph and log, same <code>state_digest</code>.</li>
+<li><code>er_unmerge</code>: splits a group with never-merge events and returns the revokes that undo the split.</li>
+<li><code>validateArgs</code> now rejects a non-array where a tool declares an array.</li>
+<li><strong>Graph.</strong> Claude domain skills now carry their docs page URLs (<code>urls</code>, from each pack's provenance), so two pages with one title stay apart. One runnable skill, <code>mx-find-duplicate-nodes-in-the-context-plane</code>, under Tiered Memory and OKF Knowledge Graph. 4,005 → 4,006 skills (3 → 4 runnable). No topic, concept or existing skill changed; TF-IDF weights are shared, so derived scores shift slightly.</li>
+<li><strong>Run on the whole graph.</strong> 21 duplicate skill groups (25 removable skills, 20 groups across topics), 1 concept group, 1 MCP server group (GitHub), 0 topic groups; 93 review pairs. A blind reviewer judged all 23 groups true duplicates.</li>
+<li><strong>Checks (run 2026-12-23, local, TF-IDF only).</strong> 56/56 server tests (47 earlier plus 9 for duplicate finding), tsc clean, two builds byte-identical. The 20 eval tasks in <code>tools/dense_eval</code> route to the same first skill as v1.6.0, flat and lens.</li>
+<li>The dense (bge-m3) index is per graph digest, so it is rebuilt after deploy; routing is TF-IDF only until it is complete.</li>
+</ul>
 <h2 id="v160-prefederation-2026-12-22">v1.6.0 - Prefederation — 2026-12-22</h2>
 <ul>
 <li><strong>Three new domains, 22 new topics.</strong> 286 → 308 topics, 1,421 → 1,541 concepts, 3,778 → 4,005 skills (3 runnable), 1,445 → 1,545 agents, 169 → 185 MCP servers, 699 → 782 links.</li>

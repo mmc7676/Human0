@@ -14,7 +14,8 @@ PUB = ROOT / "server" / "public"
 DOCS = [  # slug, title, source, blurb
     ("readme", "Overview", "README.md", "What Maxey0 is, what it holds, and how to use it."),
     ("user-guide", "User guide", "docs/USER_GUIDE.md", "Every feature of the app, step by step."),
-    ("mcp-server", "MCP server and API reference", "docs/MCP_SERVER.md", "Endpoints, the 15 MCP tools, inputs and outputs."),
+    ("mcp-server", "MCP server and API reference", "docs/MCP_SERVER.md", "Endpoints, the 18 MCP tools, inputs and outputs."),
+    ("entity-resolution", "Entity resolution", "docs/ENTITY_RESOLUTION.md", "Finding nodes the graph holds twice: blocking, scoring, grouping and undoing a group."),
     ("architecture", "Architecture", "docs/ARCHITECTURE.md", "How the plane is built, served and drawn."),
     ("performance", "Performance budget", "docs/PERFORMANCE.md", "The limits the tests enforce."),
     ("development", "Development", "docs/DEVELOPMENT.md", "Build, test and deploy it yourself."),
@@ -44,17 +45,24 @@ def page(title, body, desc=""):
 <a href="https://app.maxey0.com/app">App</a><a href="/docs">Docs</a><a href="/research">Research</a><a href="https://github.com/mmc7676/Human0/tree/main/apps/maxey0-context-plane">Source</a></nav>
 {body}</main></body></html>"""
 
-def build_docs():
-    out = PUB / "docs"; shutil.rmtree(out, ignore_errors=True); out.mkdir(parents=True)
+def build_docs(pdf_ok=None):
+    """pdf_ok: None = every page gets PDF links (PDFs printed afterwards); a set = only those slugs (printing failed,
+    so existing PDFs are kept and a page without one links only its .md)."""
+    out = PUB / "docs"; out.mkdir(parents=True, exist_ok=True)
+    for f in out.iterdir():
+        if f.suffix != ".pdf": f.unlink()
     cards = []
     for slug, title, src, blurb in DOCS:
+        has = pdf_ok is None or slug in pdf_ok
         text = (ROOT / src).read_text(encoding="utf-8")
         (out / f"{slug}.md").write_text(text, encoding="utf-8")
         body = markdown.markdown(text, extensions=["tables", "fenced_code", "toc"])
-        dl = f'<div class="dl"><a href="/docs/{slug}.pdf" download>Download PDF</a><a class="alt" href="/docs/{slug}.md" download>Download .md</a></div>'
+        dl = (f'<div class="dl"><a href="/docs/{slug}.pdf" download>Download PDF</a><a class="alt" href="/docs/{slug}.md" download>Download .md</a></div>' if has
+              else f'<div class="dl"><a class="alt" href="/docs/{slug}.md" download>Download .md</a></div>')
         (out / f"{slug}.html").write_text(page(title, dl + body, blurb), encoding="utf-8")
         cards.append(f'<div class="card"><h3><a href="/docs/{slug}">{html.escape(title)}</a></h3><p>{html.escape(blurb)}</p>'
-                     f'<div class="dl"><a href="/docs/{slug}.pdf" download>PDF</a><a class="alt" href="/docs/{slug}.md" download>.md</a></div></div>')
+                     + (f'<div class="dl"><a href="/docs/{slug}.pdf" download>PDF</a><a class="alt" href="/docs/{slug}.md" download>.md</a></div></div>' if has
+                        else f'<div class="dl"><a class="alt" href="/docs/{slug}.md" download>.md</a></div></div>'))
     (out / "index.html").write_text(page("Docs", "<h1>Docs</h1><p>Reference for the Maxey0 Context Plane: the app, the MCP server and API, the architecture. Each page downloads as PDF or Markdown.</p>" + "".join(cards), "Maxey0 docs, API reference and MCP spec"), encoding="utf-8")
     return [s for s, *_ in DOCS]
 
@@ -90,5 +98,10 @@ def build_research():
 if __name__ == "__main__":
     slugs = build_docs(); missing = build_research()
     r = subprocess.run(["node", str(pathlib.Path(__file__).with_name("print_pdfs.cjs")), str(PUB / "docs"), *slugs], capture_output=True, text=True)
-    if r.returncode: print(r.stderr, file=sys.stderr); sys.exit(1)
-    print(json.dumps({"ok": True, "docs": len(slugs), "pdfs": r.stdout.strip(), "missing_local_pdfs": missing}))
+    pdfs = r.stdout.strip()
+    if r.returncode:
+        # no Chromium here: keep the PDFs already built and link a PDF only where one exists
+        have = {s for s in slugs if (PUB / "docs" / f"{s}.pdf").exists()}
+        build_docs(have)
+        pdfs = f"not printed ({next((ln.strip() for ln in r.stderr.splitlines() if "Error" in ln), "print_pdfs failed")[:120]}); kept {len(have)} existing, no PDF for: {', '.join(s for s in slugs if s not in have) or 'none'}"
+    print(json.dumps({"ok": True, "docs": len(slugs), "pdfs": pdfs, "missing_local_pdfs": missing}))

@@ -1085,6 +1085,35 @@
    "source": "maxey0_base"
   },
   {
+   "id": "mx-find-duplicate-nodes-in-the-context-plane",
+   "concept": "mx-memory",
+   "label": "Find duplicate nodes in the Context Plane",
+   "desc": "Finds skills, concepts, topics and MCP servers that the Maxey0 Context Plane holds twice, using its own MCP tools er_block, er_resolve and er_unmerge, and turns the result into a short merge list for a pack edit. It scans one kind of node across all 308 topics or one domain or topic, groups duplicates with the reason for each link, sends borderline pairs to review, records Human0's decisions in an append-only log, and splits a group that was wrong. Use after a topic pack or gap-loop run, before a release, or when asked whether the graph has duplicates.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey27",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey71",
+     "role": "checker"
+    },
+    {
+     "key": "Maxey394",
+     "role": "support"
+    }
+   ],
+   "source": "skill_md",
+   "skill_md": {
+    "path": "SCW3/skills/mx-find-duplicate-nodes-in-the-context-plane/SKILL.md",
+    "sha256": "81bc8ec31a9e77eb7fcaab6dc6f6294fc4366fb99cefcb6e2dcf939e24cbbfa0",
+    "name": "mx-find-duplicate-nodes-in-the-context-plane",
+    "description": "Finds skills, concepts, topics and MCP servers that the Maxey0 Context Plane holds twice, using its own MCP tools er_block, er_resolve and er_unmerge, and turns the result into a short merge list for a pack edit. It scans one kind of node across all 308 topics or one domain or topic, groups duplicates with the reason for each link, sends borderline pairs to review, records Human0's decisions in an append-only log, and splits a group that was wrong. Use after a topic pack or gap-loop run, before a release, or when asked whether the graph has duplicates.",
+    "body": "# Find duplicate nodes in the Context Plane\n\nThe three tools read the served graph and change nothing. The result is a proposal; the graph changes only when a pack is edited and rebuilt.\n\n## Inputs\n\n- **Kind:** `skill` (default), `concept`, `topic` or `mcp`.\n- **Scope (optional):** `domain` or `topic`, to check one part of the graph.\n- **Log (optional):** the decision log returned by an earlier call. Keep it; send it back to replay decisions.\n\n## Steps\n\n1. **Block.** Call `er_block` with the kind and scope. Check `oversized_blocks_skipped` is empty and `cross_path_pairs` is above zero (duplicates filed under different topics can meet). If a block was skipped, raise `blocking.max_block` or narrow the scope.\n2. **Resolve.** Call `er_resolve` with the same arguments and `limit: 500`. Read `summary`: `duplicate_groups`, `nodes_removable` (nodes a merge would remove) and `review_pairs`.\n3. **Check each group.** For every group, read `canonical.keep`, `canonical.merge_in` (id, label, path) and each `same_as[].fields`. Keep the group only if the labels and descriptions name the same job. Labels that name different versions or different docs pages never group: the tool already scores them apart.\n4. **Decide the review queue.** For each review pair Human0 agrees with, append `{op: \"link\", a, b, by: \"Human0\", at, reason}` to the log; for each he rejects, append `{op: \"never\", a, b, ...}`. Call `er_resolve` again with the log.\n5. **Split a wrong group.** Call `er_unmerge` with `group` and `detach` (or `split`). It returns the new log and `undo` (the revokes that reverse the split).\n6. **Write the merge list.** One line per group: keep `<canonical.keep>` at `<canonical.path>`; merge in each `merge_in` id. The pack edit moves agents and links from the merged nodes to the kept one, then the build runs.\n\n## Checks\n\n- Same graph and log give the same `state_digest`. Record it with the merge list.\n- After the pack edit and rebuild, run `er_resolve` again: every group on the list is gone, and `snapshot_digest` changed.\n- No group mixes kinds, and no group is larger than `cluster.max_size` (default 10).\n\n## Sources\n\n- Fellegi, I. P. and Sunter, A. B. (1969), A Theory for Record Linkage, Journal of the American Statistical Association 64(328).\n- Server code: apps/maxey0-context-plane/server/src/er.ts; guide: docs/ENTITY_RESOLUTION.md."
+   }
+  },
+  {
    "id": "persistent-memory-management",
    "concept": "mx-memory",
    "label": "Persistent Memory Management",
@@ -2517,14 +2546,14 @@
    "agent": "Maxey00",
    "mcp": "254e954c-da06-44e1-8f83-e0c599a1a495",
    "topic": null,
-   "score": 0.1384,
+   "score": 0.1363,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey00",
    "mcp": "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
    "topic": "maxey0-context-architecture",
-   "score": 0.1216,
+   "score": 0.1215,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey27",
@@ -2548,7 +2577,7 @@
    "agent": "Maxey10",
    "mcp": "d0585e82-4190-4588-ab31-b1afd254cf0f",
    "topic": null,
-   "score": 0.1021,
+   "score": 0.1019,
    "basis": "derived:tfidf-cosine"
   },
   {
@@ -2567,7 +2596,7 @@
    "agent": "Maxey109",
    "mcp": "254e954c-da06-44e1-8f83-e0c599a1a495",
    "topic": "maxey0-context-architecture",
-   "score": 0.1384,
+   "score": 0.1363,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey00",
@@ -2579,7 +2608,7 @@
    "agent": "Maxey109",
    "mcp": "session:memory",
    "topic": null,
-   "score": 0.2383,
+   "score": 0.2398,
    "basis": "derived:tfidf-cosine"
   },
   {
@@ -2600,21 +2629,21 @@
    "agent": "Maxey145",
    "mcp": "63125588-06e1-4567-8130-f5a26ed1d20f",
    "topic": null,
-   "score": 0.1042,
+   "score": 0.1043,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey145",
    "mcp": "session:memory",
    "topic": null,
-   "score": 0.2335,
+   "score": 0.235,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey160",
    "mcp": "63125588-06e1-4567-8130-f5a26ed1d20f",
    "topic": null,
-   "score": 0.1044,
+   "score": 0.1046,
    "basis": "derived:tfidf-cosine"
   },
   {
@@ -2633,7 +2662,7 @@
    "agent": "Maxey17",
    "mcp": "254e954c-da06-44e1-8f83-e0c599a1a495",
    "topic": "maxey0-context-architecture",
-   "score": 0.1384,
+   "score": 0.1363,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey00",
@@ -2645,21 +2674,21 @@
    "agent": "Maxey180",
    "mcp": "session:Maxey0",
    "topic": null,
-   "score": 0.2874,
+   "score": 0.2885,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey27",
    "mcp": "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
    "topic": null,
-   "score": 0.1216,
+   "score": 0.1215,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey30",
    "mcp": "b9049585-f39b-45e8-8626-6ca78d9d7d22",
    "topic": null,
-   "score": 0.1469,
+   "score": 0.1468,
    "basis": "derived:tfidf-cosine"
   },
   {
@@ -2678,7 +2707,7 @@
    "agent": "Maxey307",
    "mcp": "63125588-06e1-4567-8130-f5a26ed1d20f",
    "topic": "maxey0-context-architecture",
-   "score": 0.1042,
+   "score": 0.1043,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey145",
@@ -2690,7 +2719,7 @@
    "agent": "Maxey307",
    "mcp": "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
    "topic": "maxey0-context-architecture",
-   "score": 0.1216,
+   "score": 0.1215,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey27",
@@ -2702,14 +2731,14 @@
    "agent": "Maxey307",
    "mcp": "d683d022-090c-4f0c-ad5e-77c5f4be5df8",
    "topic": null,
-   "score": 0.2131,
+   "score": 0.2132,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey307",
    "mcp": "session:memory",
    "topic": "maxey0-context-architecture",
-   "score": 0.2335,
+   "score": 0.235,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey145",
@@ -2721,14 +2750,14 @@
    "agent": "Maxey364",
    "mcp": "a6a88aa0-b038-43ba-ac83-912f459bf576",
    "topic": null,
-   "score": 0.1013,
+   "score": 0.1012,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey364",
    "mcp": "d0585e82-4190-4588-ab31-b1afd254cf0f",
    "topic": "maxey0-context-architecture",
-   "score": 0.1021,
+   "score": 0.1019,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey10",
@@ -2740,7 +2769,7 @@
    "agent": "Maxey364",
    "mcp": "session:Maxey0",
    "topic": null,
-   "score": 0.2952,
+   "score": 0.2963,
    "basis": "derived:tfidf-cosine"
   },
   {
@@ -2754,7 +2783,7 @@
    "agent": "Maxey394",
    "mcp": "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
    "topic": null,
-   "score": 0.1229,
+   "score": 0.1228,
    "basis": "derived:tfidf-cosine"
   },
   {
@@ -2768,7 +2797,7 @@
    "agent": "Maxey52",
    "mcp": "254e954c-da06-44e1-8f83-e0c599a1a495",
    "topic": null,
-   "score": 0.1389,
+   "score": 0.1369,
    "basis": "derived:tfidf-cosine"
   },
   {
@@ -2787,7 +2816,7 @@
    "agent": "Maxey52",
    "mcp": "session:Maxey0",
    "topic": "maxey0-context-architecture",
-   "score": 0.2874,
+   "score": 0.2885,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey180",
@@ -2818,7 +2847,7 @@
    "agent": "Maxey71",
    "mcp": "254e954c-da06-44e1-8f83-e0c599a1a495",
    "topic": "maxey0-context-architecture",
-   "score": 0.1384,
+   "score": 0.1363,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey00",
@@ -2837,7 +2866,7 @@
    "agent": "Maxey71",
    "mcp": "78db989f-19e7-4ff3-8b66-5b5abf5208b2",
    "topic": "maxey0-context-architecture",
-   "score": 0.1216,
+   "score": 0.1215,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey27",
@@ -2849,14 +2878,14 @@
    "agent": "Maxey71",
    "mcp": "b9049585-f39b-45e8-8626-6ca78d9d7d22",
    "topic": null,
-   "score": 0.1539,
+   "score": 0.1537,
    "basis": "derived:tfidf-cosine"
   },
   {
    "agent": "Maxey71",
    "mcp": "d0585e82-4190-4588-ab31-b1afd254cf0f",
    "topic": null,
-   "score": 0.1189,
+   "score": 0.1188,
    "basis": "derived:tfidf-cosine"
   },
   {
@@ -2875,7 +2904,7 @@
    "agent": "Maxey74",
    "mcp": "63125588-06e1-4567-8130-f5a26ed1d20f",
    "topic": "maxey0-context-architecture",
-   "score": 0.1042,
+   "score": 0.1043,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey145",
@@ -2887,7 +2916,7 @@
    "agent": "Maxey74",
    "mcp": "session:memory",
    "topic": "maxey0-context-architecture",
-   "score": 0.2335,
+   "score": 0.235,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey145",
@@ -2923,7 +2952,7 @@
    "agent": "Maxey88",
    "mcp": "254e954c-da06-44e1-8f83-e0c599a1a495",
    "topic": "maxey0-context-architecture",
-   "score": 0.1384,
+   "score": 0.1363,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey00",
@@ -2947,7 +2976,7 @@
    "agent": "Maxey88",
    "mcp": "d683d022-090c-4f0c-ad5e-77c5f4be5df8",
    "topic": "maxey0-context-architecture",
-   "score": 0.2131,
+   "score": 0.2132,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey307",
@@ -2959,7 +2988,7 @@
    "agent": "Maxey88",
    "mcp": "session:memory",
    "topic": "maxey0-context-architecture",
-   "score": 0.2383,
+   "score": 0.2398,
    "basis": "inherited:checker-of-primary",
    "via": {
     "primary": "Maxey109",
@@ -2971,7 +3000,7 @@
    "agent": "Maxey96",
    "mcp": "d7e0c27c-a722-420a-ae2c-e4fb16ea853e",
    "topic": null,
-   "score": 0.1435,
+   "score": 0.1433,
    "basis": "derived:tfidf-cosine"
   }
  ],
