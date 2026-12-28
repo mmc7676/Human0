@@ -8,6 +8,7 @@ rendering, which is slower than a desktop browser with a GPU; the limits are set
 | What | Limit | Checked by |
 |---|---|---|
 | App page (HTML, one file) | < 300 KB | `app/test_ui.cjs` 1p |
+| In-chat page (formatted, one file) | < 600 KB (the directory allows 2 MB) | `server/test/inchat.test.mjs` |
 | Graph usable after navigation (local server) | < 3 s | `app/test_ui.cjs` 1p |
 | Frame (rotate one step), full graph, with and without the field view | median < 40 ms | `app/test_ui.cjs` 1p |
 | Observer-lens route computed in the page | median < 40 ms | `app/test_ui.cjs` 1p |

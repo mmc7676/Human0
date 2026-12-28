@@ -8,7 +8,7 @@ Requirements: Node.js 20+, Python 3.10+, and for the browser tests Playwright wi
 SCW3/      the map: sources/, ontology.spec.json, maxey_registry.json, built graph and harnesses
 tools/     build_scw3.py (the map builder), new_packs_v4.py (generates the v4 topic packs)
 server/    the MCP server (Cloudflare Worker) and its tests
-app/       build_ui.py, source/ (fixed input page), the built app, browser tests, screenshots.cjs
+app/       build_ui.py, build_inchat.mjs, source/ (fixed input page), the two built pages, page tests, screenshots.cjs
 plugin/    the Claude plugin
 docs/      documentation and images
 ```
@@ -17,22 +17,28 @@ docs/      documentation and images
 
 ```bash
 python tools/build_scw3.py build      # the map → SCW3/ and server/src/scw3.bundle.json
-python app/build_ui.py                # the app → app/maxey0-context-plane-graph.html
+python app/build_ui.py                # the website page → app/maxey0-context-plane-graph.html
+node app/build_inchat.mjs             # the in-chat page, from the website page → app/maxey0-context-plane-inchat.html
 ```
 
-Both are deterministic: the same inputs give byte-identical outputs.
+All three are deterministic: the same inputs give byte-identical outputs. Run them in this order. `build_inchat.mjs` needs `npm ci` in `server/` (it uses the TypeScript there) and Prettier 3.10.2 (`npx` fetches it when it isn't installed).
 
 ## Test
 
 ```bash
 cd server
 npm install
-npm test                               # server and map tests
+npm test                               # server, map and in-chat page tests
+
+cd ..
+npm install --no-save jsdom
+node app/test_inchat.mjs               # the in-chat page next to the website page, in a simulated page
+cd server
 
 npx wrangler dev --port 8794           # in a second terminal: the server locally
 cd ../app
-node test_ui.cjs                       # the app in Chromium
-node test_host.cjs                     # the app inside a simulated MCP Apps host
+node test_ui.cjs                       # the website page in Chromium
+node test_host.cjs                     # the in-chat page in Chromium, inside a simulated MCP Apps host
 node screenshots.cjs                   # refresh docs/images
 ```
 
@@ -44,7 +50,7 @@ npx wrangler login                     # once
 npx wrangler deploy
 ```
 
-The Worker bundles the map and the app page at deploy time; rebuild both first when either changed. Check with `GET /` (version and digest) and `GET /app`.
+The Worker bundles the map and both app pages at deploy time; rebuild them first when anything they come from changed. Check with `GET /` (version and digest) and `GET /app`.
 
 ## Add or change a topic
 

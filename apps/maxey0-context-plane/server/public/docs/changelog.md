@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.7.1 - Prefederation — 2026-12-28
+
+- **The page Claude shows in the chat is now a build of its own.** Claude's directory asked for changes on December 16: its automatic review could not read the in-chat page, or took something in it for payment code or card fields. It does not say which. The page was 300 KB of tightly packed code with two API key boxes, two pictures stored as text, and the website's cost estimate. `app/build_inchat.mjs` now makes the in-chat page from the website page:
+  - Removed from the text, not hidden: the website's Claude connection (API key box, calls to api.anthropic.com, "You pay Anthropic"), the orchestrator's decision nodes (second key box, calls to a second provider; the task panel stops before it on both pages), the cost estimate and its price list, the local pack server, and leftovers of the old four-app shell.
+  - Readable: formatted with Prettier, whole words for the names its functions share and for most local names (`app/readable_code.mjs`), styles in the style sheet, longest line 194 characters (was 7,058). 370 KB; the directory allows 2 MB.
+  - No encoded pictures: the logo loads from this server's `/logo.png` (declared in `resourceDomains`).
+  - One server: the page reads only from the server that serves it; the `?api=` address setting is on the website page only.
+- **The website page (`/app`) is byte-identical to v1.7.0** and keeps every feature.
+- **Privacy policy corrected.** It said the app's only request is for the map. The app has also asked this server for routes (sending the task's text) and node values for several versions, and the website can call Anthropic with your own key. Both are now stated, per page.
+- `list_domains` no longer says "11 root domains"; the README's counts match the map.
+- **Tests.** `server/test/inchat.test.mjs` (8 tests, in `npm test`) checks the page as the server hands it out; `app/test_inchat.mjs` runs it next to the website page in a simulated page and compares routes, exports, packs, saved state, styles and every drawing command (82 checks; 64/64 server tests). The Chromium tests (`test_ui.cjs`, `test_host.cjs`) were not run for this version: no browser where it was built.
+- The map is the same as v1.7.0's (same digest).
+
 ## v1.7.0 - Prefederation — 2026-12-23
 
 - **Duplicate finding on the graph itself.** Three new read-only tools (15 → 18) in `server/src/er.ts` find skills, concepts, topics and MCP servers the graph holds twice and propose one canonical node per group. They read the served graph and change nothing. Guide: `docs/ENTITY_RESOLUTION.md`.

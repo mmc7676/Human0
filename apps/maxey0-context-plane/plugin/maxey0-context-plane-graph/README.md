@@ -20,6 +20,6 @@ Connects Claude to the **Maxey0 Context Plane**: a map of 308 topics in 17 domai
 
 - Nothing runs on your computer: the plugin is Markdown instructions and the server's address.
 - Tool calls go only to the server above, carrying what each call needs (a task, a search term, a node id, or a topic pack to validate). The server is read-only, needs no account and stores nothing. See the [privacy policy](https://github.com/mmc7676/Human0/blob/main/apps/maxey0-context-plane/PRIVACY.md).
-- The graph app inside Claude loads the map from the same server and nothing else.
+- The graph app inside Claude talks only to the same server: it loads the map and the logo, and sends the task you route or the id of the node you open.
 
 Documentation: [user guide](https://github.com/mmc7676/Human0/blob/main/apps/maxey0-context-plane/docs/USER_GUIDE.md).

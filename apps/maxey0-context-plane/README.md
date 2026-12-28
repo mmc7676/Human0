@@ -19,7 +19,7 @@ Give Maxey0 a task. It places it on one path (domain → topic → concept → s
 
 ---
 
-**Maxey0** is a context plane for agent systems. Before an agent acts on a task it has to answer *what kind of work is this?* and *who, with which tools, should do it?* Maxey0 answers both from one structured, versioned map of **12 domains, 149 topics, 844 concepts, 2,845 skills, 1,064 agents and 116 real MCP servers**, every node embedded in one shared space. It returns a candidate path, never an authorization: nothing runs until your orchestrator decides.
+**Maxey0** is a context plane for agent systems. Before an agent acts on a task it has to answer *what kind of work is this?* and *who, with which tools, should do it?* Maxey0 answers both from one structured, versioned map of **17 domains, 308 topics, 1,541 concepts, 4,006 skills, 1,545 agents and 185 real MCP servers**, every node embedded in one shared space. It returns a candidate path, never an authorization: nothing runs until your orchestrator decides.
 
 ## Why Maxey0?
 
@@ -127,7 +127,7 @@ The [user guide](docs/USER_GUIDE.md) walks through every control.
 
 ## The MCP server
 
-Fifteen read-only tools, one prompt, nine resources and one resource template, over the MCP 2026-07-28 stateless protocol (and the earlier `initialize` handshake for older clients).
+Eighteen read-only tools, one prompt, nine resources and one resource template, over the MCP 2026-07-28 stateless protocol (and the earlier `initialize` handshake for older clients).
 
 | Tool | Answers |
 |---|---|

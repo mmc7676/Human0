@@ -3,6 +3,8 @@
 // Needs the server running: (cd ../server && npx wrangler dev --port 8794)   then: node test_host.cjs
 const { chromium } = require("playwright");
 const API = process.env.API || "http://127.0.0.1:8794";
+const inchat = require("fs").readFileSync(require("path").join(__dirname, "maxey0-context-plane-inchat.html"), "utf8")   // the page Claude shows,
+  .split("https://maxey0-context-plane-mcp.maxey0.workers.dev").join(API);                                          // reading the local server
 let pass = 0, fail = 0;
 const ok = (c, m) => { if (c) pass++; else { fail++; console.log("FAIL", m) } };
 (async () => {
@@ -10,7 +12,7 @@ const ok = (c, m) => { if (c) pass++; else { fail++; console.log("FAIL", m) } };
   const errs = []; p.on("pageerror", e => errs.push(e.message));
   // the host page: served from another origin than the app, like a real sandbox
   const hostHtml = `<!doctype html><body style="margin:0">
-<iframe id="f" src="${API}/app" style="width:1300px;height:600px;border:0"></iframe>
+<iframe id="f" src="/inchat" style="width:1300px;height:600px;border:0"></iframe>
 <script>
 window.log=[];const f=document.getElementById('f');
 window.addEventListener('message',e=>{const m=e.data;if(!m||m.jsonrpc!=='2.0')return;log.push(m);
@@ -22,7 +24,7 @@ window.addEventListener('message',e=>{const m=e.data;if(!m||m.jsonrpc!=='2.0')re
  if(m.method==='ui/request-display-mode')reply({mode:m.params.mode});
 });
 </script></body>`;
-  const srv = require("http").createServer((q, s) => { s.writeHead(200, { "content-type": "text/html" }); s.end(hostHtml) }).listen(8799);
+  const srv = require("http").createServer((q, s) => { s.writeHead(200, { "content-type": "text/html; charset=utf-8" }); s.end(q.url.startsWith("/inchat") ? inchat : hostHtml) }).listen(8799);
   await p.goto("http://localhost:8799/");
   const fr = await (await p.waitForSelector("#f")).contentFrame();
   await fr.waitForFunction(() => window.__l5 && window.__l5.nodes() > 0, null, { timeout: 60000 });

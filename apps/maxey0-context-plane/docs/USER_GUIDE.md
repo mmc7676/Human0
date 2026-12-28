@@ -430,6 +430,8 @@ Select any node. The **Embedding values** block lists:
 
 ## Part 21 — v1.1.0: what a route will cost, before you run it
 
+This part is on the website only. The page shown inside Claude has no cost estimate, and its Send to Claude Code project has no `cost.json`.
+
 Route a task. Under the task box, **Estimated harness cost** gives the whole harness in input and output tokens and dollars, and each routed node carries its own figure on a dashed orbit:
 
 | Node | Label | What it counts |

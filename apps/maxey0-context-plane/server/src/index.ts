@@ -20,7 +20,7 @@ import { GENERATOR_PROMPT, generatorText, validatePack } from "./generator";
 import { APP_RESOURCE, APP_URI, appHtml, appResourceContents } from "./app";
 import { KINDS, blockTool, resolve as erResolve, unmerge as erUnmerge } from "./er";
 
-const SERVER_INFO = { name: "maxey0-context-plane", version: "1.7.0", release: "Maxey0 Context Plane v1.7.0 - Prefederation" };
+const SERVER_INFO = { name: "maxey0-context-plane", version: "1.7.1", release: "Maxey0 Context Plane v1.7.1 - Prefederation" };
 const MODERN = "2026-07-28";
 const LEGACY = ["2025-11-25", "2025-06-18", "2025-03-26"];
 const SUPPORTED = [MODERN, ...LEGACY];
@@ -88,7 +88,7 @@ const TOOLS: ToolDef[] = [
     } },
   { name: "validate_topic_pack", title: "Validate a topic pack", description: "Check a generated human0.topic-pack/1 (from the topic-graph-generator prompt) against the schema and the live graph: unique ids, 3-8 concepts, one primary and one checker per skill, MCP rows with a verification source. Also lists the nearest existing topics. Validation only; nothing is written.",
     inputSchema: obj({ pack: { type: "object", description: "the pack JSON object" } }, ["pack"]), run: (g, a) => validatePack(g, a.pack) },
-  { name: "list_domains", title: "List domains", description: "The 11 root domains with their topic counts.",
+  { name: "list_domains", title: "List domains", description: "The root domains with their topic counts.",
     inputSchema: obj({}), run: (g) => g.list_domains() },
   { name: "list_topics", title: "List topics", description: "Topic ids, labels and domain. Optional 'query' filters by id/label, 'domain' by domain.",
     inputSchema: obj({ query: STR, domain: DOM }), run: (g, a) => g.list_topics(a as never) },
@@ -394,7 +394,7 @@ export default {
       return new Response(appHtml(url.origin), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300",
         "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://api.anthropic.com; frame-ancestors *" } });
     }
-    if (url.pathname === "/logo.png") return new Response(Uint8Array.from(atob(LOGO_PNG_B64), (c) => c.charCodeAt(0)), { headers: { "content-type": "image/png", "cache-control": "public, max-age=86400" } });
+    if (url.pathname === "/logo.png") return new Response(Uint8Array.from(atob(LOGO_PNG_B64), (c) => c.charCodeAt(0)), { headers: { "content-type": "image/png", "cache-control": "public, max-age=86400", "cross-origin-resource-policy": "cross-origin" } });
     // the front page for browsers; the JSON server info for everything else (and ?format=json)
     if (url.pathname === "/" && req.method === "GET" && url.searchParams.get("format") !== "json" && (req.headers.get("accept") ?? "").includes("text/html")) {
       return new Response(landingHtml(url.origin, { domains: FULL.domains.length, topics: FULL.topics.length, concepts: FULL.concepts.length, skills: FULL.skills.length, agents: FULL.agents.length, mcp: FULL.mcp.length }, SERVER_INFO.version), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300",
