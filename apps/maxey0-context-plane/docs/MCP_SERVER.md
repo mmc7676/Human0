@@ -83,7 +83,7 @@ The observer starts above the topic plane, or at the domains given in `domains` 
 
 `open_context_plane_graph` carries `_meta.ui.resourceUri = "ui://maxey0-context-plane/graph.html"`. Reading that resource returns the in-chat page with `_meta.ui.csp.connectDomains` and `resourceDomains` set to the server it came from. The page asks that server for the map (`/graph.json`), a route for a submitted task (`/route`), a node's values (`/embedding`) and the logo (`/logo.png`), and nothing else.
 
-The in-chat page is a build of its own (`app/maxey0-context-plane-inchat.html`), made from the website page. It is plain, formatted code, and it leaves out what only the website has: the Claude connection with its API key box and the cost estimate.
+The in-chat page is a build of its own (`app/maxey0-context-plane-inchat.html`), made from the website page. It is plain, formatted code, and it leaves out what only the website has: the Claude connection with its API key box, the cost estimate with its button, and the domain views.
 
 Inside the host, the app:
 

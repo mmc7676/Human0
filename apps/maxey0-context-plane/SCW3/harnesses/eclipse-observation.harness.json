@@ -1,0 +1,355 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "math-physical-sciences",
+ "topic": {
+  "id": "eclipse-observation",
+  "label": "Eclipse Observation",
+  "desc": "Eclipse Observation: Shadow Geometry, Viewing Site, Airless Descent, Surface Imaging, Picture Relay and Mission Record."
+ },
+ "concepts": [
+  {
+   "id": "ecl-airless-descent",
+   "label": "Airless Descent",
+   "desc": "Landing under engine power where there is no air to slow the craft: descent fuel, reserve, ground hazards and slope.",
+   "keywords": [
+    "landing",
+    "powered descent",
+    "fuel reserve",
+    "airless moon",
+    "hazard"
+   ],
+   "topic": "eclipse-observation",
+   "source": "eclipse-observation",
+   "source_topic": "eclipse-observation",
+   "related": []
+  },
+  {
+   "id": "ecl-mission-record",
+   "label": "Mission Record",
+   "desc": "What a finished mission leaves behind: who did it, when it was done, the date in the simulation, where, what was read, and what is simulated.",
+   "keywords": [
+    "record",
+    "provenance",
+    "graph",
+    "source",
+    "past tense"
+   ],
+   "topic": "eclipse-observation",
+   "source": "eclipse-observation",
+   "source_topic": "eclipse-observation",
+   "related": []
+  },
+  {
+   "id": "ecl-picture-relay",
+   "label": "Picture Relay",
+   "desc": "Getting pictures from a lander to Earth: data size, downlink rate, light delay, and which pictures to send first.",
+   "keywords": [
+    "picture",
+    "relay",
+    "downlink",
+    "light delay",
+    "telemetry",
+    "Earth"
+   ],
+   "topic": "eclipse-observation",
+   "source": "eclipse-observation",
+   "source_topic": "eclipse-observation",
+   "related": []
+  },
+  {
+   "id": "ecl-shadow-geometry",
+   "label": "Shadow Geometry",
+   "desc": "Where the shadow of a planet lies and when a moon passes through it: orbits, the size of the Sun and planet in the sky, and the four contact times of an eclipse.",
+   "keywords": [
+    "eclipse",
+    "shadow",
+    "umbra",
+    "contact times",
+    "orbit",
+    "Sun"
+   ],
+   "topic": "eclipse-observation",
+   "source": "eclipse-observation",
+   "source_topic": "eclipse-observation",
+   "related": []
+  },
+  {
+   "id": "ecl-surface-imaging",
+   "label": "Surface Imaging",
+   "desc": "Recording the sky from the ground: where the camera points, exposure from daylight to darkness, how often to take a picture, and covering an event from start to end.",
+   "keywords": [
+    "camera",
+    "film",
+    "picture",
+    "exposure",
+    "timing",
+    "surface"
+   ],
+   "topic": "eclipse-observation",
+   "source": "eclipse-observation",
+   "source_topic": "eclipse-observation",
+   "related": []
+  },
+  {
+   "id": "ecl-viewing-site",
+   "label": "Viewing Site",
+   "desc": "Which ground on a moon can see the planet: a tidally locked moon keeps one face to its planet, so the planet stands nearly still in the sky and only the near side sees it.",
+   "keywords": [
+    "landing site",
+    "horizon",
+    "near side",
+    "latitude",
+    "longitude",
+    "planet"
+   ],
+   "topic": "eclipse-observation",
+   "source": "eclipse-observation",
+   "source_topic": "eclipse-observation",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "ecl-powered-descent",
+   "concept": "ecl-airless-descent",
+   "label": "Powered Descent on an Airless Moon",
+   "desc": "Land a spacecraft on an airless moon with a powered descent: price the fuel, keep a reserve, scan the terrain first and pick smoother ground.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2288",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2289",
+     "role": "checker"
+    }
+   ],
+   "source": "eclipse-observation"
+  },
+  {
+   "id": "ecl-check-record",
+   "concept": "ecl-mission-record",
+   "label": "Check a Mission Record before Saving",
+   "desc": "Check a mission record for who, when, where and source before saving it to a graph, and mark what is simulated. Send it back if any is missing.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2290",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2289",
+     "role": "checker"
+    }
+   ],
+   "source": "eclipse-observation"
+  },
+  {
+   "id": "ecl-send-pictures",
+   "concept": "ecl-picture-relay",
+   "label": "Send Pictures Home",
+   "desc": "Send pictures from a lander home to Earth with light delay telemetry: contact pictures first, then the rest, each stamped with send and receive times; hold them while the planet hides Earth.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2291",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2289",
+     "role": "checker"
+    }
+   ],
+   "source": "eclipse-observation"
+  },
+  {
+   "id": "ecl-eclipse-season",
+   "concept": "ecl-shadow-geometry",
+   "label": "Eclipse Season Check",
+   "desc": "Tell whether a tilted orbit reaches the shadow of the planet in a given year, because a moon whose tilt lifts it past the shadow has eclipses only in seasons.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2292",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2289",
+     "role": "checker"
+    }
+   ],
+   "source": "eclipse-observation"
+  },
+  {
+   "id": "ecl-predict-eclipse",
+   "concept": "ecl-shadow-geometry",
+   "label": "Predict an Eclipse at a Site",
+   "desc": "Predict when a planet covers the Sun for a landing site on its moon: find the crossing from the orbits, then refine first touch, full cover if there is one, first light and all clear.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2292",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2289",
+     "role": "checker"
+    }
+   ],
+   "source": "eclipse-observation"
+  },
+  {
+   "id": "ecl-exposure-plan",
+   "concept": "ecl-surface-imaging",
+   "label": "Exposure Plan from Day to Dark",
+   "desc": "Set exposure steps for a scene that falls from sunlight to darkness, and keep any arc of sunlight bent by the air of the planet from washing out.",
+   "type": "semantic",
+   "agents": [
+    {
+     "key": "Maxey2293",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2289",
+     "role": "checker"
+    }
+   ],
+   "source": "eclipse-observation"
+  },
+  {
+   "id": "ecl-film-eclipse",
+   "concept": "ecl-surface-imaging",
+   "label": "Film an Eclipse from the Surface",
+   "desc": "Film an eclipse from the surface of a moon with a lander camera: point at the planet, start before the Sun goes and stop after it returns, with closer pictures at each contact.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2293",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2292",
+     "role": "checker"
+    }
+   ],
+   "source": "eclipse-observation"
+  },
+  {
+   "id": "ecl-choose-site",
+   "concept": "ecl-viewing-site",
+   "label": "Choose an Eclipse Site",
+   "desc": "Choose a landing site on a moon where the planet stands high above the horizon during an eclipse, and refuse far-side sites where it never rises.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2294",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2292",
+     "role": "checker"
+    }
+   ],
+   "source": "eclipse-observation"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2288",
+   "name": "Descent Engineer",
+   "legacy_key": "ecl-descent-engineer",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2289",
+   "name": "Eclipse Verifier",
+   "legacy_key": "ecl-verifier",
+   "mcp": [
+    "local:space-at-scale"
+   ]
+  },
+  {
+   "key": "Maxey2290",
+   "name": "Mission Record Keeper",
+   "legacy_key": "ecl-record-keeper",
+   "mcp": [
+    "local:space-at-scale"
+   ]
+  },
+  {
+   "key": "Maxey2291",
+   "name": "Picture Relay Operator",
+   "legacy_key": "ecl-relay-operator",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2292",
+   "name": "Shadow Geometry Analyst",
+   "legacy_key": "ecl-shadow-analyst",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2293",
+   "name": "Surface Camera Operator",
+   "legacy_key": "ecl-camera-operator",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2294",
+   "name": "Eclipse Site Planner",
+   "legacy_key": "ecl-site-planner",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": null,
+   "name": "Space-at-Scale",
+   "desc": "Space-at-Scale MCP server: trips and mission plans with launch windows, mining targets, and the simulated positions of planets, moons and spacecraft at a date.",
+   "tools": [
+    "plan_trip",
+    "plan_mission",
+    "find_mining_targets",
+    "sim_state"
+   ],
+   "state": "web-listed",
+   "source": "https://github.com/mmc7676/Human0/tree/main/plugins/space-at-scale",
+   "id": "local:space-at-scale",
+   "origins": [
+    "eclipse-observation"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "local:space-at-scale"
+ ],
+ "agent_mcp": [
+  {
+   "agent": "Maxey2289",
+   "mcp": "local:space-at-scale",
+   "topic": "eclipse-observation",
+   "score": 0.1777,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "eclipse-observation"
+  },
+  {
+   "agent": "Maxey2290",
+   "mcp": "local:space-at-scale",
+   "topic": "eclipse-observation",
+   "score": 0.2044,
+   "basis": "derived:tfidf-cosine",
+   "source_topic": "eclipse-observation"
+  }
+ ],
+ "lexicon": {
+  "ecl-shadow": "eclipse shadow umbra contact total partial season",
+  "ecl-site": "site horizon near side far side height",
+  "ecl-film": "film camera picture exposure ring",
+  "ecl-record": "record who when where source"
+ },
+ "sources": [
+  "eclipse-observation"
+ ]
+}

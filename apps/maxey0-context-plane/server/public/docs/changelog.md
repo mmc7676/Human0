@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.7.2 - Prefederation — 2026-12-29
+
+- **Two new topics**, both in Mathematical and Physical Sciences, next to Astronomy and Astrophysics. 308 → 310 topics, 1,541 → 1,550 concepts, 4,006 → 4,017 skills (4 runnable), 1,545 → 1,558 agents, 185 → 187 MCP servers; 782 links, as before (2 lost, 2 gained); related links 46 → 45. No domain, topic, concept, skill or agent that was there changed.
+  - **Eclipse Observation** (6 concepts, 8 skills, 7 agents): predict an eclipse at a site on another world's moon, choose the site, land, film it, send the pictures home and check the record.
+  - **Planetary Tidal Cracks** (3 concepts, 3 skills, 6 agents): tidal stress on cracks in the ice shells of moons, and proposed ways to time the cracks and locate icequakes from orbit.
+  - Both were drafted by a model on 2026-12-28 for Space at Scale missions and approved by Human0 on 2026-12-29. They are generated hypotheses, not curated knowledge, and each pack's provenance says so.
+  - MCP rows checked on 2026-12-29. Consensus: unchanged in Anthropic's connector directory. Space-at-Scale: the draft listed `region_build` and `mission_run`, which the linked repository version (0.16.0) does not have, so the row names the four tools that are there.
+- **Domain views, on the website page (`/app`).** The Domains button becomes three: **All** shows every domain; **None** turns the domain level off; **Task domain** shows only the domains the task's topics came from, with everything under them down to the MCP servers. With no task it uses the selected node, then the Domain filter, else it shows every domain.
+- **Estimate Costs button, on the website page.** Shows or hides the cost labels on routed skills, agents and MCP servers, in step with the Cost checkbox. Both choices are saved in the app state; a state saved without them opens as it did before.
+  - Both were written on November 22 for v1.2 (branch `feat/domain-views-estimate-costs`) and moved to the current page. The set of nodes to show is now worked out once per picture, not once per node.
+- **The in-chat page is byte-identical to v1.7.1's.** `app/build_inchat.mjs` takes the new buttons and their code out again; tests check that.
+- **Checks (run 2026-12-29, TF-IDF only).** 65 server tests, 103 page checks in jsdom, tsc clean, two builds byte-identical, `wrangler deploy --dry-run`. The 20 eval tasks and 10 negatives route to the same first skill as v1.7.1, flat and lens, and so does the label of every one of the 4,006 earlier skills. In a wider look at 8 nearby everyday tasks, 2 moved to the new topics and should not have: "camera exposure for landscape photos" (flat, 0.31 against 0.30) and "tide tables for a beach trip" (lens). The Chromium tests were not run: no browser where it was built. One of them expected 11 domains and now reads the number from the map.
+- The dense (bge-m3) index is per graph digest, so it is rebuilt after deploy; routing is TF-IDF only until it is complete.
+
 ## v1.7.1 - Prefederation — 2026-12-28
 
 - **The page Claude shows in the chat is now a build of its own.** Claude's directory asked for changes on December 16: its automatic review could not read the in-chat page, or took something in it for payment code or card fields. It does not say which. The page was 300 KB of tightly packed code with two API key boxes, two pictures stored as text, and the website's cost estimate. `app/build_inchat.mjs` now makes the in-chat page from the website page:

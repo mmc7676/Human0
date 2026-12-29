@@ -75,13 +75,14 @@ test("the code reads as plain source: short lines, no encoded data, nothing eval
 test("the graph app itself is all there: every control on the website is in the chat too, except the removed ones", () => {
   const ids = (html) => new Set([...html.replace(/<script>[\s\S]*?<\/script>/g, "").matchAll(/\sid="([^"]+)"/g)].map((m) => m[1].replace("cpCC", "cpCode")));
   const inChat = ids(page), onWebsite = ids(website);
-  assert.deepEqual([...onWebsite].filter((id) => !inChat.has(id)).sort(), ["cpCost", "cpCostChk", "cpCostLoops", "cpCostModel"]);
+  assert.deepEqual([...onWebsite].filter((id) => !inChat.has(id)).sort(), ["cpCost", "cpCostBtn", "cpCostChk", "cpCostLoops", "cpCostModel", "cpDomNoneBtn", "cpDomTaskBtn"]);
   assert.deepEqual([...inChat].filter((id) => !onWebsite.has(id)), []);
+  assert.doesNotMatch(page, /cpDom(View|Keep|Hide|Set|None|Task)|Estimate Costs|Task domain/, "code of the website's domain views and cost button");
   for (const needed of ["ui/initialize", "ui/notifications/tool-input", "ui/message", "ui/request-display-mode"]) assert.ok(page.includes(needed), needed);
 });
 
 test("the website page keeps its own features", () => {
-  for (const kept of ["cpClaudeKey", "https://api.anthropic.com", 'id="cpCostModel"', "Connect to Claude"]) assert.ok(website.includes(kept), kept);
+  for (const kept of ["cpClaudeKey", "https://api.anthropic.com", 'id="cpCostModel"', "Connect to Claude", ">Estimate Costs</button>", ">All</button>", ">None</button>", ">Task domain</button>"]) assert.ok(website.includes(kept), kept);
 });
 
 test("/logo.png, which the page shows, is an image any page may load", async () => {

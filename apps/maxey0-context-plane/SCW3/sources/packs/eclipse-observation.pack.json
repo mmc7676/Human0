@@ -1,0 +1,277 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "eclipse-observation",
+ "topic": {
+  "id": "eclipse-observation",
+  "label": "Eclipse Observation",
+  "desc": "Watching an eclipse from the ground of another world: predict when a planet covers the Sun for a site on its moon, choose a site that can see it, land there, film it from start to end, send the pictures home and keep the record."
+ },
+ "concepts": [
+  [
+   "ecl-shadow-geometry",
+   "Shadow Geometry",
+   "eclipse-observation",
+   "Where the shadow of a planet lies and when a moon passes through it: orbits, the size of the Sun and planet in the sky, and the four contact times of an eclipse.",
+   [
+    "eclipse",
+    "shadow",
+    "umbra",
+    "contact times",
+    "orbit",
+    "Sun"
+   ]
+  ],
+  [
+   "ecl-viewing-site",
+   "Viewing Site",
+   "eclipse-observation",
+   "Which ground on a moon can see the planet: a tidally locked moon keeps one face to its planet, so the planet stands nearly still in the sky and only the near side sees it.",
+   [
+    "landing site",
+    "horizon",
+    "near side",
+    "latitude",
+    "longitude",
+    "planet"
+   ]
+  ],
+  [
+   "ecl-airless-descent",
+   "Airless Descent",
+   "eclipse-observation",
+   "Landing under engine power where there is no air to slow the craft: descent fuel, reserve, ground hazards and slope.",
+   [
+    "landing",
+    "powered descent",
+    "fuel reserve",
+    "airless moon",
+    "hazard"
+   ]
+  ],
+  [
+   "ecl-surface-imaging",
+   "Surface Imaging",
+   "eclipse-observation",
+   "Recording the sky from the ground: where the camera points, exposure from daylight to darkness, how often to take a picture, and covering an event from start to end.",
+   [
+    "camera",
+    "film",
+    "picture",
+    "exposure",
+    "timing",
+    "surface"
+   ]
+  ],
+  [
+   "ecl-picture-relay",
+   "Picture Relay",
+   "eclipse-observation",
+   "Getting pictures from a lander to Earth: data size, downlink rate, light delay, and which pictures to send first.",
+   [
+    "picture",
+    "relay",
+    "downlink",
+    "light delay",
+    "telemetry",
+    "Earth"
+   ]
+  ],
+  [
+   "ecl-mission-record",
+   "Mission Record",
+   "eclipse-observation",
+   "What a finished mission leaves behind: who did it, when it was done, the date in the simulation, where, what was read, and what is simulated.",
+   [
+    "record",
+    "provenance",
+    "graph",
+    "source",
+    "past tense"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "ecl-predict-eclipse",
+   "ecl-shadow-geometry",
+   "Predict an Eclipse at a Site",
+   "Predict when a planet covers the Sun for a landing site on its moon: find the crossing from the orbits, then refine first touch, full cover if there is one, first light and all clear.",
+   "procedural",
+   [
+    [
+     "ecl-shadow-analyst",
+     "primary"
+    ],
+    [
+     "ecl-verifier",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ecl-eclipse-season",
+   "ecl-shadow-geometry",
+   "Eclipse Season Check",
+   "Tell whether a tilted orbit reaches the shadow of the planet in a given year, because a moon whose tilt lifts it past the shadow has eclipses only in seasons.",
+   "semantic",
+   [
+    [
+     "ecl-shadow-analyst",
+     "primary"
+    ],
+    [
+     "ecl-verifier",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ecl-choose-site",
+   "ecl-viewing-site",
+   "Choose an Eclipse Site",
+   "Choose a landing site on a moon where the planet stands high above the horizon during an eclipse, and refuse far-side sites where it never rises.",
+   "procedural",
+   [
+    [
+     "ecl-site-planner",
+     "primary"
+    ],
+    [
+     "ecl-shadow-analyst",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ecl-powered-descent",
+   "ecl-airless-descent",
+   "Powered Descent on an Airless Moon",
+   "Land a spacecraft on an airless moon with a powered descent: price the fuel, keep a reserve, scan the terrain first and pick smoother ground.",
+   "procedural",
+   [
+    [
+     "ecl-descent-engineer",
+     "primary"
+    ],
+    [
+     "ecl-verifier",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ecl-film-eclipse",
+   "ecl-surface-imaging",
+   "Film an Eclipse from the Surface",
+   "Film an eclipse from the surface of a moon with a lander camera: point at the planet, start before the Sun goes and stop after it returns, with closer pictures at each contact.",
+   "procedural",
+   [
+    [
+     "ecl-camera-operator",
+     "primary"
+    ],
+    [
+     "ecl-shadow-analyst",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ecl-exposure-plan",
+   "ecl-surface-imaging",
+   "Exposure Plan from Day to Dark",
+   "Set exposure steps for a scene that falls from sunlight to darkness, and keep any arc of sunlight bent by the air of the planet from washing out.",
+   "semantic",
+   [
+    [
+     "ecl-camera-operator",
+     "primary"
+    ],
+    [
+     "ecl-verifier",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ecl-send-pictures",
+   "ecl-picture-relay",
+   "Send Pictures Home",
+   "Send pictures from a lander home to Earth with light delay telemetry: contact pictures first, then the rest, each stamped with send and receive times; hold them while the planet hides Earth.",
+   "procedural",
+   [
+    [
+     "ecl-relay-operator",
+     "primary"
+    ],
+    [
+     "ecl-verifier",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ecl-check-record",
+   "ecl-mission-record",
+   "Check a Mission Record before Saving",
+   "Check a mission record for who, when, where and source before saving it to a graph, and mark what is simulated. Send it back if any is missing.",
+   "procedural",
+   [
+    [
+     "ecl-record-keeper",
+     "primary"
+    ],
+    [
+     "ecl-verifier",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "ecl-shadow-analyst": "Shadow Geometry Analyst",
+  "ecl-site-planner": "Eclipse Site Planner",
+  "ecl-descent-engineer": "Descent Engineer",
+  "ecl-camera-operator": "Surface Camera Operator",
+  "ecl-relay-operator": "Picture Relay Operator",
+  "ecl-record-keeper": "Mission Record Keeper",
+  "ecl-verifier": "Eclipse Verifier"
+ },
+ "mcp": [
+  [
+   "Space-at-Scale",
+   null,
+   "Space-at-Scale MCP server: trips and mission plans with launch windows, mining targets, and the simulated positions of planets, moons and spacecraft at a date.",
+   [
+    "plan_trip",
+    "plan_mission",
+    "find_mining_targets",
+    "sim_state"
+   ],
+   "web-listed",
+   "https://github.com/mmc7676/Human0/tree/main/plugins/space-at-scale"
+  ]
+ ],
+ "lexicon": {
+  "ecl-shadow": "eclipse shadow umbra contact total partial season",
+  "ecl-site": "site horizon near side far side height",
+  "ecl-film": "film camera picture exposure ring",
+  "ecl-record": "record who when where source"
+ },
+ "provenance": {
+  "levels": {
+   "topic": "generated",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "mcp_checked_at": "2026-12-29",
+  "mcp_notes": "Drafted with a row copied from a Space Mission Operations pack that is not in this graph. Checked against the linked repository (main 75a1dc8, plugin 0.16.0) on 2026-12-29: the four listed tools are there. The draft also listed region_build and mission_run; they are not in that version, so they were taken out.",
+  "derived_from": "Gaps found on December 28, 2026 (UTC): live route_task found no match for predicting a shadow at a landing site, and routed filming an eclipse to Earth map coordinates.",
+  "second_reader": "Read on December 28, 2026 (UTC) by a separate reader that had not seen it being written. It found five wordings too broad or incomplete; all five were changed.",
+  "limitations": "Drafted by a model for one mission. Generated hypotheses, not curated knowledge.",
+  "proposed_domain": "math-physical-sciences",
+  "approved": "Human0, 2026-12-29, for version 1.7.2"
+ }
+}

@@ -214,7 +214,7 @@ dl.qa dt{font-weight:700;margin-top:12px}dl.qa dd{margin:4px 0 0;color:var(--dim
 </table>
 <h2 id="the-mcp-app">The MCP App</h2>
 <p><code>open_context_plane_graph</code> carries <code>_meta.ui.resourceUri = "ui://maxey0-context-plane/graph.html"</code>. Reading that resource returns the in-chat page with <code>_meta.ui.csp.connectDomains</code> and <code>resourceDomains</code> set to the server it came from. The page asks that server for the map (<code>/graph.json</code>), a route for a submitted task (<code>/route</code>), a node's values (<code>/embedding</code>) and the logo (<code>/logo.png</code>), and nothing else.</p>
-<p>The in-chat page is a build of its own (<code>app/maxey0-context-plane-inchat.html</code>), made from the website page. It is plain, formatted code, and it leaves out what only the website has: the Claude connection with its API key box and the cost estimate.</p>
+<p>The in-chat page is a build of its own (<code>app/maxey0-context-plane-inchat.html</code>), made from the website page. It is plain, formatted code, and it leaves out what only the website has: the Claude connection with its API key box, the cost estimate with its button, and the domain views.</p>
 <p>Inside the host, the app:</p>
 <ol>
 <li>sends <code>ui/initialize</code> (<code>appInfo</code>, <code>appCapabilities.availableDisplayModes: ["inline", "fullscreen"]</code>, <code>protocolVersion: "2026-01-26"</code>), then <code>ui/notifications/initialized</code>;</li>

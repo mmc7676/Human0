@@ -1,0 +1,155 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "planetary-tidal-cracks",
+ "topic": {
+  "id": "planetary-tidal-cracks",
+  "label": "Planetary Tidal Cracks",
+  "desc": "Tidal cracks in the ice shells of moons: modeling tidal stress on them, and proposed orbital radar methods to time how they open and close and to locate icequakes along them."
+ },
+ "concepts": [
+  [
+   "ptc-tidal-stress",
+   "Tidal Stress on Cracks",
+   "planetary-tidal-cracks",
+   "How the changing tide over one eccentric orbit pulls, squeezes and shears a crack of known position and direction in an ice shell.",
+   [
+    "tidal stress",
+    "eccentric orbit",
+    "ice shell",
+    "crack direction",
+    "tidal phase"
+   ]
+  ],
+  [
+   "ptc-crack-timing",
+   "Crack Opening and Closing Times",
+   "planetary-tidal-cracks",
+   "Proposed for icy moons: measuring crack-wall movement from orbit at many tidal phases to time how cracks open and close with the tide.",
+   [
+    "cracks open and close",
+    "tide",
+    "repeat-pass radar",
+    "interferometry",
+    "crack width"
+   ]
+  ],
+  [
+   "ptc-icequake-location",
+   "Icequake Location from Orbit",
+   "planetary-tidal-cracks",
+   "Proposed, never done at an icy moon: locating icequakes along cracks from orbit by the lasting ground shift they leave. Event time is known only to between two passes.",
+   [
+    "icequakes",
+    "locate from orbit",
+    "ground shift",
+    "interferogram",
+    "slip"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "ptc-model-crack-stress",
+   "ptc-tidal-stress",
+   "Model Tidal Stress on a Crack",
+   "Computes normal and shear stress on a mapped crack through one orbit with a tidal shell model, giving predicted open and closed phases to compare with measurements.",
+   "procedural",
+   [
+    [
+     "ptc-stress-modeler",
+     "primary"
+    ],
+    [
+     "ptc-shell-model-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ptc-time-crack-cycle",
+   "ptc-crack-timing",
+   "Time How Cracks Open and Close with the Tide",
+   "Proposed for icy moons: time how cracks open and close with the tide by fitting crack-wall offsets from repeat-pass radar interferometry, taken from orbit, against tidal phase.",
+   "procedural",
+   [
+    [
+     "ptc-crack-timer",
+     "primary"
+    ],
+    [
+     "ptc-phase-coverage-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ptc-locate-icequakes",
+   "ptc-icequake-location",
+   "Locate Icequakes Along Cracks from Orbit",
+   "Proposed, never done at an icy moon: locate icequakes along cracks from orbit by removing tidal motion from before-and-after radar interferograms, then inverting shifts above noise for slip position.",
+   "procedural",
+   [
+    [
+     "ptc-icequake-locator",
+     "primary"
+    ],
+    [
+     "ptc-detection-limit-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "ptc-stress-modeler": "Crack Stress Modeler",
+  "ptc-shell-model-checker": "Shell Model Checker",
+  "ptc-crack-timer": "Crack Cycle Timer",
+  "ptc-phase-coverage-checker": "Tidal Phase Coverage Checker",
+  "ptc-icequake-locator": "Icequake Locator",
+  "ptc-detection-limit-checker": "Icequake Detection Limit Checker"
+ },
+ "mcp": [
+  [
+   "Consensus",
+   "65247229-f0c7-49df-9044-fcbb8b3894c6",
+   "Explore scientific research",
+   [
+    "search",
+    "create_thread",
+    "add_to_thread",
+    "get_thread",
+    "find_threads",
+    "get_full_text",
+    "get_references",
+    "get_citations"
+   ],
+   "registry",
+   "Anthropic connector directory (SearchMcpRegistry, 2026-12-29)"
+  ]
+ ],
+ "lexicon": {
+  "tide": "tide, tidal phase, tidal stress, eccentric orbit, periapsis, apoapsis",
+  "cracks": "crack, fracture, open, close, crack wall, shear, slip, ice shell",
+  "icequakes": "icequake, locate, epicenter, ground shift, detection limit",
+  "orbital-radar": "from orbit, repeat pass, radar interferometry, interferogram, line of sight, noise"
+ },
+ "provenance": {
+  "levels": {
+   "topic": "generated",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "mcp_notes": "Copied from another pack for the draft. Checked on 2026-12-29 in the Anthropic connector directory (SearchMcpRegistry): same id, name, description and tools.",
+  "limitations": "Drafted by a model inside a mission for one uncovered step. A generated hypothesis, not curated knowledge.",
+  "lineage": {
+   "step": "time how cracks open and close with the tide and locate icequakes along them from orbit",
+   "reason": "best live match is outside spaceflight (geophysics, 0.3085)",
+   "drafted": "2026-12-28"
+  },
+  "mcp_checked_at": "2026-12-29",
+  "proposed_domain": "math-physical-sciences",
+  "approved": "Human0, 2026-12-29, for version 1.7.2"
+ }
+}

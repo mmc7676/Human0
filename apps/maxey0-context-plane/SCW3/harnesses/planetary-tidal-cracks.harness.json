@@ -1,0 +1,190 @@
+{
+ "schema": "maxey0.topic-harness/3",
+ "scw": "SCW3",
+ "domain": "math-physical-sciences",
+ "topic": {
+  "id": "planetary-tidal-cracks",
+  "label": "Planetary Tidal Cracks",
+  "desc": "Planetary Tidal Cracks: Tidal Stress on Cracks, Crack Opening and Closing Times and Icequake Location from Orbit."
+ },
+ "concepts": [
+  {
+   "id": "ptc-crack-timing",
+   "label": "Crack Opening and Closing Times",
+   "desc": "Proposed for icy moons: measuring crack-wall movement from orbit at many tidal phases to time how cracks open and close with the tide.",
+   "keywords": [
+    "cracks open and close",
+    "tide",
+    "repeat-pass radar",
+    "interferometry",
+    "crack width"
+   ],
+   "topic": "planetary-tidal-cracks",
+   "source": "planetary-tidal-cracks",
+   "source_topic": "planetary-tidal-cracks",
+   "related": []
+  },
+  {
+   "id": "ptc-icequake-location",
+   "label": "Icequake Location from Orbit",
+   "desc": "Proposed, never done at an icy moon: locating icequakes along cracks from orbit by the lasting ground shift they leave. Event time is known only to between two passes.",
+   "keywords": [
+    "icequakes",
+    "locate from orbit",
+    "ground shift",
+    "interferogram",
+    "slip"
+   ],
+   "topic": "planetary-tidal-cracks",
+   "source": "planetary-tidal-cracks",
+   "source_topic": "planetary-tidal-cracks",
+   "related": []
+  },
+  {
+   "id": "ptc-tidal-stress",
+   "label": "Tidal Stress on Cracks",
+   "desc": "How the changing tide over one eccentric orbit pulls, squeezes and shears a crack of known position and direction in an ice shell.",
+   "keywords": [
+    "tidal stress",
+    "eccentric orbit",
+    "ice shell",
+    "crack direction",
+    "tidal phase"
+   ],
+   "topic": "planetary-tidal-cracks",
+   "source": "planetary-tidal-cracks",
+   "source_topic": "planetary-tidal-cracks",
+   "related": []
+  }
+ ],
+ "skills": [
+  {
+   "id": "ptc-time-crack-cycle",
+   "concept": "ptc-crack-timing",
+   "label": "Time How Cracks Open and Close with the Tide",
+   "desc": "Proposed for icy moons: time how cracks open and close with the tide by fitting crack-wall offsets from repeat-pass radar interferometry, taken from orbit, against tidal phase.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2295",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2296",
+     "role": "checker"
+    }
+   ],
+   "source": "planetary-tidal-cracks"
+  },
+  {
+   "id": "ptc-locate-icequakes",
+   "concept": "ptc-icequake-location",
+   "label": "Locate Icequakes Along Cracks from Orbit",
+   "desc": "Proposed, never done at an icy moon: locate icequakes along cracks from orbit by removing tidal motion from before-and-after radar interferograms, then inverting shifts above noise for slip position.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2297",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2298",
+     "role": "checker"
+    }
+   ],
+   "source": "planetary-tidal-cracks"
+  },
+  {
+   "id": "ptc-model-crack-stress",
+   "concept": "ptc-tidal-stress",
+   "label": "Model Tidal Stress on a Crack",
+   "desc": "Computes normal and shear stress on a mapped crack through one orbit with a tidal shell model, giving predicted open and closed phases to compare with measurements.",
+   "type": "procedural",
+   "agents": [
+    {
+     "key": "Maxey2299",
+     "role": "primary"
+    },
+    {
+     "key": "Maxey2300",
+     "role": "checker"
+    }
+   ],
+   "source": "planetary-tidal-cracks"
+  }
+ ],
+ "agents": [
+  {
+   "key": "Maxey2295",
+   "name": "Crack Cycle Timer",
+   "legacy_key": "ptc-crack-timer",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2296",
+   "name": "Tidal Phase Coverage Checker",
+   "legacy_key": "ptc-phase-coverage-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2297",
+   "name": "Icequake Locator",
+   "legacy_key": "ptc-icequake-locator",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2298",
+   "name": "Icequake Detection Limit Checker",
+   "legacy_key": "ptc-detection-limit-checker",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2299",
+   "name": "Crack Stress Modeler",
+   "legacy_key": "ptc-stress-modeler",
+   "mcp": []
+  },
+  {
+   "key": "Maxey2300",
+   "name": "Shell Model Checker",
+   "legacy_key": "ptc-shell-model-checker",
+   "mcp": []
+  }
+ ],
+ "mcp": [
+  {
+   "uuid": "65247229-f0c7-49df-9044-fcbb8b3894c6",
+   "name": "Consensus",
+   "desc": "Explore scientific research",
+   "tools": [
+    "search",
+    "create_thread",
+    "add_to_thread",
+    "get_thread",
+    "find_threads",
+    "get_full_text",
+    "get_references",
+    "get_citations"
+   ],
+   "state": "registry",
+   "source": "Anthropic connector directory (SearchMcpRegistry, 2026-12-29)",
+   "id": "65247229-f0c7-49df-9044-fcbb8b3894c6",
+   "origins": [
+    "planetary-tidal-cracks"
+   ]
+  }
+ ],
+ "topic_mcp": [
+  "65247229-f0c7-49df-9044-fcbb8b3894c6"
+ ],
+ "agent_mcp": [],
+ "lexicon": {
+  "tide": "tide, tidal phase, tidal stress, eccentric orbit, periapsis, apoapsis",
+  "cracks": "crack, fracture, open, close, crack wall, shear, slip, ice shell",
+  "icequakes": "icequake, locate, epicenter, ground shift, detection limit",
+  "orbital-radar": "from orbit, repeat pass, radar interferometry, interferogram, line of sight, noise"
+ },
+ "sources": [
+  "planetary-tidal-cracks"
+ ]
+}

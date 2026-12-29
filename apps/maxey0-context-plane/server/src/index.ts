@@ -20,7 +20,7 @@ import { GENERATOR_PROMPT, generatorText, validatePack } from "./generator";
 import { APP_RESOURCE, APP_URI, appHtml, appResourceContents } from "./app";
 import { KINDS, blockTool, resolve as erResolve, unmerge as erUnmerge } from "./er";
 
-const SERVER_INFO = { name: "maxey0-context-plane", version: "1.7.1", release: "Maxey0 Context Plane v1.7.1 - Prefederation" };
+const SERVER_INFO = { name: "maxey0-context-plane", version: "1.7.2", release: "Maxey0 Context Plane v1.7.2 - Prefederation" };
 const MODERN = "2026-07-28";
 const LEGACY = ["2025-11-25", "2025-06-18", "2025-03-26"];
 const SUPPORTED = [MODERN, ...LEGACY];

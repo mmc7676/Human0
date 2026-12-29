@@ -111,6 +111,27 @@ test("physics: normal-size topics carry the declared priority of the topics they
   assert.ok(others.every((t) => t.priority === 0));
 });
 
+test("eclipse and tidal crack topics: filed, linked to servers, routed to, and still marked as generated", async () => {
+  const want = {
+    "eclipse-observation": { counts: [6, 8], mcp: "Space-at-Scale", tasks: { "pick a landing site on a moon where an eclipse can be seen": "ecl-choose-site", "film the Sun going dark behind Jupiter from the ground of Callisto": "ecl-film-eclipse", "send the pictures from the lander back to Earth": "ecl-send-pictures" } },
+    "planetary-tidal-cracks": { counts: [3, 3], mcp: "Consensus", tasks: { "work out when the cracks on Europa open and close as the tide changes": "ptc-time-crack-cycle", "find where icequakes happen along the cracks from an orbiter": "ptc-locate-icequakes", "how much does Jupiter's tide stress the ice shell on Europa": "ptc-model-crack-stress" } },
+  };
+  for (const [id, w] of Object.entries(want)) {
+    const h = (await call("get_harness", { topic_id: id })).structuredContent;
+    assert.equal((await call("get_topic", { topic_id: id })).structuredContent.domain, "math-physical-sciences");
+    assert.deepEqual([h.concepts.length, h.skills.length], w.counts, id);
+    assert.ok(JSON.stringify(h).includes(`"name":"${w.mcp}"`), w.mcp);
+    for (const [task, skill] of Object.entries(w.tasks)) assert.equal((await call("route_task", { task })).structuredContent.paths[0].skill, skill, task);
+    const pack = JSON.parse(readFileSync(join(here, "..", "..", "SCW3", "sources", "packs", id + ".pack.json"), "utf8"));
+    for (const level of ["topic", "concepts", "skills", "agents"]) assert.equal(pack.provenance.levels[level], "generated");
+    assert.match(pack.provenance.limitations, /not curated knowledge/);
+    assert.match(pack.provenance.mcp_notes, /2026-12-29/);
+  }
+  // nearby tasks keep their own topics
+  assert.equal((await call("route_task", { task: "locate an earthquake from seismometer arrival times" })).structuredContent.paths[0].skill, "geop-event-location");
+  assert.equal((await call("route_task", { task: "InSAR ground deformation" })).structuredContent.paths[0].topic, "geophysics");
+});
+
 test("priority only breaks exact ties: scores are identical with and without it", async () => {
   const a = (await call("search", { query: "relativity spacetime gravity", limit: 20 })).structuredContent;
   const b = (await call("search", { query: "relativity spacetime gravity", limit: 20, use_priority: false })).structuredContent;

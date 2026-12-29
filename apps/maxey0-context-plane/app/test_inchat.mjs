@@ -123,7 +123,10 @@ const pack = JSON.parse(readFileSync(join(here, "test_android_pack.json"), "utf8
 for (const p of [chat, site]) p.added = p.w.__v6.addPack(p.w.JSON.parse(JSON.stringify(pack)));
 ok(chat.added.ok, "a generated topic is added"); same(chat.added, site.added, "same result of adding a topic");
 same(run(chat, "build an android app", "flat").task, run(site, "build an android app", "flat").task, "same route through the added topic");
-const state = JSON.parse(JSON.stringify(chat.w.__cpv.getState())); same(state, site.w.__cpv.getState(), "same saved state");
+const state = JSON.parse(JSON.stringify(chat.w.__cpv.getState())), siteState = JSON.parse(JSON.stringify(site.w.__cpv.getState()));
+ok(siteState.observer.domView === "all" && siteState.observer.cost === false, "the website also saves its domain view and cost button");
+delete siteState.observer.domView; delete siteState.observer.cost;
+same(state, siteState, "same saved state otherwise");
 ok(state.user_packs.length === 1, "the added topic is in the saved state");
 ok(chat.w.__v6.removePack(pack.id).ok, "the topic is removed again");
 chat.w.__cpv.setState(chat.w.JSON.parse(JSON.stringify(state)));
@@ -135,6 +138,50 @@ chat.w.__cpv.ask("generate a topic for falconry"); await wait(30);
 ok(chat.hostLog.some((m) => m.method === "ui/message" && m.params.content[0].text === "generate a topic for falconry"), "Ask Claude goes to the conversation");
 chat.w.__v3.submit(TASK); await wait(60); chat.$("cpCodeBtn").click();
 ok(chat.downloads.length === 1 && /Downloaded maxey0-harness/.test(chat.$("cpCodeMsg").textContent), "Send to Claude Code makes the project file");
+
+// ---- on the website only: domain views (All / None / Task domain) and the Estimate Costs button
+{
+  const { w, $, drawn, errors } = await open(websiteHtml);
+  const pressed = (id) => $(id).getAttribute("aria-pressed") === "true" && $(id).classList.contains("on");
+  const view = (id) => ["cpDomBtn", "cpDomNoneBtn", "cpDomTaskBtn"].every((b) => pressed(b) === (b === id));
+  const labels = () => { drawn.length = 0; w.__cpv.track(1, 0, false); return drawn.filter((d) => /^fillText.* tok . /.test(d)).length; };
+  const allNodes = { domain: graph.domains.length, topic: graph.topics.length, concept: graph.concepts.length, skill: graph.skills.length, agent: graph.agents.length, mcp: graph.mcp.length };
+  // what the domains hold, worked out here from /graph.json, not by the page
+  const under = (...domains) => { const topics = new Set(graph.topics.filter((t) => domains.includes(t.domain)).map((t) => t.id)), concepts = new Set(graph.concepts.filter((c) => topics.has(c.topic)).map((c) => c.id));
+    const skills = graph.skills.filter((s) => concepts.has(s.concept)), agents = new Set(skills.flatMap((s) => s.agents.map((a) => a.key)));
+    return { domain: domains.length, topic: topics.size, concept: concepts.size, skill: skills.length, agent: agents.size, mcp: new Set(graph.agent_mcp.filter((l) => agents.has(l.agent)).map((l) => l.mcp)).size }; };
+  const shown = () => Object.fromEntries(Object.keys(allNodes).map((k) => [k, w.__cpv.cnt()[k] ?? 0]));
+  const whole = () => { if ($("iso").className === "on") $("iso").click(); };   // a routed task isolates its path; look at the whole view
+  ok(view("cpDomBtn"), "the page opens with All"); same(shown(), allNodes, "All shows every node");
+  $("cpDomTaskBtn").click();
+  ok(view("cpDomTaskBtn") && /route a task or select a topic first; showing all domains/.test(w.__cpv.live()), "Task domain with nothing chosen says so"); same(shown(), allNodes, "and shows every node");
+  w.__cpv.select("t:quantum-physics"); same(shown(), under("math-physical-sciences"), "Task domain: the selected topic's domain, down to its MCP servers");
+  $("taskMode").value = "flat"; w.__v3.submit("price a call option"); whole();
+  const domainOf = (topic) => graph.topics.find((t) => t.id === topic).domain;
+  const route = async (body) => (await worker.fetch(new Request(ORIGIN + "/route", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }), {})).json();
+  const routed = domainOf((await route({ task: "price a call option" })).paths[0].topic);
+  same(shown(), under(routed), "Task domain: the routed task's domain (" + routed + ")");
+  $("taskMode").value = "lens"; w.__v3.submit("film an eclipse from the surface of a moon"); whole();
+  const lens = await route({ task: "film an eclipse from the surface of a moon", mode: "lens" });
+  const chosen = [...new Set(lens.lens.find((l) => l.level === "topic").selected.map((x) => domainOf(x.id)))].sort();
+  same(shown(), under(...chosen), "Task domain, observer lens: the chosen topics' domains (" + chosen + ")");
+  const start = performance.now(); for (let i = 0; i < 5; i++) w.__cpv.track(1, 0, false); const each = (performance.now() - start) / 5;
+  $("cpDomBtn").click(); const start2 = performance.now(); for (let i = 0; i < 5; i++) w.__cpv.track(1, 0, false); const eachAll = (performance.now() - start2) / 5;
+  ok(each < eachAll * 1.5, `Task domain draws no slower than All (${each.toFixed(0)} and ${eachAll.toFixed(0)} ms)`);
+  $("cpDomNoneBtn").click(); ok(view("cpDomNoneBtn"), "None is pressed"); same(shown(), { ...allNodes, domain: 0 }, "None hides the domain level only");
+  $("cpDomBtn").click(); same(shown(), allNodes, "All brings everything back");
+  ok(pressed("cpCostBtn") && $("cpCostChk").checked && labels() > 0, "cost labels are on, button and checkbox agree");
+  $("cpCostBtn").click(); ok(!pressed("cpCostBtn") && !$("cpCostChk").checked && labels() === 0, "Estimate Costs off: no labels, the checkbox follows");
+  ok(/Estimated harness|estimate/i.test($("cpCost").textContent), "the cost line under the task stays");
+  $("cpDomTaskBtn").click(); const saved = JSON.parse(JSON.stringify(w.__cpv.getState()));
+  same([saved.observer.domView, saved.observer.cost], ["task", false], "both are saved");
+  $("cpDomBtn").click(); $("cpCostChk").checked = true; $("cpCostChk").onchange(); ok(pressed("cpCostBtn") && labels() > 0, "the checkbox moves the button");
+  w.__cpv.setState(w.JSON.parse(JSON.stringify(saved))); ok(view("cpDomTaskBtn") && !pressed("cpCostBtn") && !$("cpCostChk").checked, "both are restored");
+  const old = JSON.parse(JSON.stringify(saved)); delete old.observer.domView; delete old.observer.cost; old.observer.domains = false;
+  w.__cpv.setState(w.JSON.parse(JSON.stringify(old))); ok(view("cpDomNoneBtn"), "a state saved before 1.7.2 with Domains off opens as None");
+  chat.w.__cpv.setState(chat.w.JSON.parse(JSON.stringify(saved))); ok(chat.$("cpDomBtn").getAttribute("aria-pressed") === "true" && !chat.$("cpDomTaskBtn"), "the chat opens a website state and keeps its one Domains button");
+  same(errors, [], "no errors on the website page");
+}
 
 // ---- press every button once: nothing may throw, and nothing may call another address
 let pressed = 0;

@@ -129,7 +129,7 @@ const ok = (c, msg) => { if (c) pass++; else { fail++; console.log("FAIL", msg) 
       $('bfDomain').value = ''; $('bfDomain').dispatchEvent(new Event('change'));
       return { dn: dn.length, z: dn.every(n => n.kind === 'domain' && n.z > v.node('t:quantum-physics').z), met, det, det2, o: o.label, mode, field, lo } });
     ok(r.dn === graph.domains.length && r.z, "domain level: " + r.dn + " domain nodes above the topic plane");
-    ok(r.met.some(m => /^11\s*Domains/i.test(m.trim())), "metrics include domains: " + r.met[0]);
+    ok(r.met.some(m => new RegExp("^" + graph.domains.length + "\\s*Domains", "i").test(m.trim())), "metrics include domains: " + r.met[0]);
     ok(/Embedding values/.test(r.det) && /Field place, 3D/.test(r.det) && /Agents: /.test(r.det) && /Topics: /.test(r.det2), "embedding values in Details");
     ok(r.mode === 'lens' && r.field && /from Business, Finance and Economics/.test(r.lo) && /routed task \(lens\)/.test(r.o), "host args: domain + lens + field: " + r.lo.slice(0, 60));
   }

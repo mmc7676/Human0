@@ -47,18 +47,18 @@ test("no customer-record leftovers: no email, phone, sample dataset or records i
 test("er_block: path, identifier and rare-word keys; cross-topic pairs exist; nothing oversized by default", async () => {
   const b = await call("er_block", { kind: "skill", show_keys: ["graph-memory-construction"] });
   assert.ok(b.keys["graph-memory-construction"].some((k) => k.startsWith("P:")));
-  assert.equal(b.nodes, 4006);
+  assert.equal(b.nodes, 4017);
   assert.ok(b.candidate_pairs > 1000 && b.reduction_ratio > 0.99);
   assert.ok(b.pairs_by_key_family.path > 0 && b.pairs_by_key_family.identifier > 0 && b.pairs_by_key_family.rare_word > 0);
   assert.ok(b.cross_path_pairs > 0);
   assert.deepEqual(b.oversized_blocks_skipped, []);
   const m = await call("er_block", { kind: "mcp" });
-  assert.equal(m.nodes, 185); assert.equal(m.path_level, "domain (origins)");
+  assert.equal(m.nodes, 187); assert.equal(m.path_level, "domain (origins)");
 });
 
 test("er_resolve skills: a real cross-topic copy is grouped, with the canonical node and every member path", async () => {
   const r = await call("er_resolve", { kind: "skill", as_of: AS_OF, limit: 500 });
-  assert.equal(r.summary.nodes, 4006);
+  assert.equal(r.summary.nodes, 4017);
   assert.ok(r.summary.duplicate_groups >= 10, "expected duplicate groups");
   const pid = r.groups.find((g) => g.canonical.label === "PID Controller Tuner");
   assert.ok(pid, "PID Controller Tuner filed twice should group");
@@ -90,7 +90,7 @@ test("er_resolve mcp: the same server listed twice groups, and the canonical nod
 
 test("topics have no duplicates; scope and kind errors are tool errors", async () => {
   const t = await call("er_resolve", { kind: "topic", as_of: AS_OF });
-  assert.equal(t.summary.duplicate_groups, 0); assert.equal(t.summary.nodes, 308);
+  assert.equal(t.summary.duplicate_groups, 0); assert.equal(t.summary.nodes, 310);
   assert.match(await call("er_resolve", { kind: "agent" }, true), /kind/);
   assert.match(await call("er_resolve", { domain: "nope" }, true), /unknown domain/);
   assert.match(await call("er_resolve", { thresholds: { match: 2, review: 5 } }, true), /review/);

@@ -7,7 +7,8 @@
 //
 // The directory review reads this page, so three things hold for it (tested in server/test/inchat.test.mjs):
 //  1. It holds only what works in the chat. Left out: the website's Claude connection and its API key box, the decision
-//     nodes the orchestrator runs (with their key box), the cost estimate, the local pack server, and unused helpers.
+//     nodes the orchestrator runs (with their key box), the cost estimate, the domain views, the local pack server, and
+//     unused helpers.
 //     They are removed from the text, not hidden.
 //  2. It is plain, readable code: whole-word names, formatted by Prettier, no encoded data. The logo is loaded from /logo.png.
 //  3. The graph, routing, lens, embeddings, packs, uploads, state and Claude Code export work as on the website.
@@ -89,6 +90,11 @@ cut("cost estimate", "// ---- Cost estimate for a route's harness", '// ---- Cov
 cut("cost controls", '<label title="Show estimated token cost', '<button type="button" id="cpCCBtn"');
 cut("cost readout", '<div id="cpCost"', "<br><label title=\"Route on the server");
 cut("cost wiring", "const ck=$('cpCostChk')", "},0);\n{const _st=submitTask");
+cut("cost button", '<button type="button" id="cpCostBtn"', '<button type="button" id="cpColorBtn"');
+swap("cost button: wiring", "on('cpCostBtn',()=>{cpCostOn=!cpCostOn;const c=$('cpCostChk');if(c)c.checked=cpCostOn});", "");
+swap("cost button: look", "try{t('cpCostBtn',cpCostOn)}catch(e){}", "");
+swap("cost button: save", ",cost:cpCostOn", "");
+swap("cost button: restore", "if(typeof ob.cost==='boolean'){cpCostOn=ob.cost;if($('cpCostChk'))$('cpCostChk').checked=cpCostOn}", "");
 swap("cost after a route", "setTimeout(cpCostOut,0);", "");
 swap("cost labels on the graph", "cpDrawCost(w,h);", "");
 cut("cost in the Claude Code project", " if(!cpHarness._inCost)", " files.push(['route.json'");
@@ -96,6 +102,21 @@ swap("cost copy button", "#cpCost, ", "");
 swap("cost copy field", ",'cpCost']", "]");
 swap("test hook: cost", "cost:p=>cpCost(task,p),", "");
 swap("test hook: cost text", "costText:()=>($('cpCost')||{}).textContent||'',", "");
+
+// ---- 3b. Domain views (All / None / Task domain): on the website only; the chat keeps its one Domains button ----------
+cut("domain views: buttons", '<span class="cplbl">Domains</span>', '<div id="cpLive"', `<button type="button" id="cpDomBtn" class="on" aria-pressed="true" title="Show each topic's domain as a coloured ring and label each domain where its topics are">Domains</button>`);
+cut("domain views: code", "// Domain view: 'all' every domain;", "function cpObserver(){");
+swap("domain views: once per picture", " cpDomKeepSet();cpDrawRings", " cpDrawRings");
+swap("domain views: counts", "||cpDomHide(n.id))continue;cpCnt[n.kind]", ")continue;cpCnt[n.kind]");
+swap("domain views: nodes", "if(cpDomHide(n.id))continue;", "");
+swap("domain views: edges", "if(cpDomHide(e.a)||cpDomHide(e.b))continue;", "");
+swap("domain views: picking", "||cpDomHide(o.n.id)", "");
+swap("domain views: labels", "if(cpDomHide('d:'+d))continue;if(!cpField&&d!==sel&&cpDomView!=='task')continue;", "if(!cpField&&d!==sel)continue;");
+swap("domain views: keyboard list", "&&!cpDomHide(n.id)", "");
+swap("domain views: look", "t('cpDomBtn',cpDomView==='all');t('cpDomNoneBtn',cpDomView==='none');t('cpDomTaskBtn',cpDomView==='task');", "t('cpDomBtn',cpDomOn);");
+swap("domain views: wiring", "on('cpDomBtn',()=>cpDomSet('all'));on('cpDomNoneBtn',()=>cpDomSet('none'));on('cpDomTaskBtn',()=>cpDomSet('task'));", "on('cpDomBtn',()=>{cpDomOn=!cpDomOn;vis.domain=cpDomOn});");
+swap("domain views: save", ",domView:cpDomView", "");
+swap("domain views: restore", "if(ob.domView)cpDomSet(ob.domView);else cpDomSet(cpDomOn?'all':'none');", "");
 
 // ---- 4. Decision nodes: they run in the orchestrator, and the task panel on both pages stops before them -------------
 swap("decision state", ",dec={},s1On=true,harness='Claude Agent SDK',apiKey='',endpoint='https://api.typesafe.ai/v1/systemone';", ";");

@@ -19,7 +19,7 @@ Give Maxey0 a task. It places it on one path (domain → topic → concept → s
 
 ---
 
-**Maxey0** is a context plane for agent systems. Before an agent acts on a task it has to answer *what kind of work is this?* and *who, with which tools, should do it?* Maxey0 answers both from one structured, versioned map of **17 domains, 308 topics, 1,541 concepts, 4,006 skills, 1,545 agents and 185 real MCP servers**, every node embedded in one shared space. It returns a candidate path, never an authorization: nothing runs until your orchestrator decides.
+**Maxey0** is a context plane for agent systems. Before an agent acts on a task it has to answer *what kind of work is this?* and *who, with which tools, should do it?* Maxey0 answers both from one structured, versioned map of **17 domains, 310 topics, 1,550 concepts, 4,017 skills, 1,558 agents and 187 real MCP servers**, every node embedded in one shared space. It returns a candidate path, never an authorization: nothing runs until your orchestrator decides.
 
 ## Why Maxey0?
 
@@ -63,10 +63,10 @@ The papers behind Maxey0 (the Context Plane, Structured Context Worlds, System O
 | | |
 |---|---|
 | **17 domains** | Agentic Systems and Software Engineering · Data Science and Quantitative Methods · Mathematical and Physical Sciences · Engineering · Life, Health and Mind Sciences · Earth, Environment and Place · Business, Finance and Economics · Society, Governance and Ethics · Languages, Literatures and Communication · Area and Identity Studies · Humanities and Arts · Claude · Home, Food and Everyday Living · Sports, Games and Recreation · Knowledge Graphs and Graph Data · Semantics and Ontology · Context Engineering |
-| **308 topics** | formed from the concepts up, from Agent Harnesses and MCP Contracts to Derivatives, Quantum Physics and Translation Studies; the Claude domain's topics come from the Claude, Claude Code, Claude Platform and Claude Duet docs; 137 everyday topics, from cooking and car care to tenant rights and camping, were added in v1.5.0; 22 knowledge graph, semantics and context engineering topics, from RDF and SPARQL to GraphRAG and context engines, in v1.6.0; duplicate finding on the graph itself in v1.7.0 |
-| **1,541 concepts · 4,006 skills** | 3–8 concepts per topic, 1–46 skills per concept (a Claude skill is one docs page); 4 skills are runnable: a full `SKILL.md` with steps, checks and sources, served by `get_skill` |
-| **1,545 agents** | every one a permanent **MaxeyN** key (Maxey0 is the orchestrator); each skill has a primary, a checker and support agents |
-| **185 MCP servers · 782 links** | real, existence-checked servers, linked to the agents whose skills they fit |
+| **310 topics** | formed from the concepts up, from Agent Harnesses and MCP Contracts to Derivatives, Quantum Physics and Translation Studies; the Claude domain's topics come from the Claude, Claude Code, Claude Platform and Claude Duet docs; 137 everyday topics, from cooking and car care to tenant rights and camping, were added in v1.5.0; 22 knowledge graph, semantics and context engineering topics, from RDF and SPARQL to GraphRAG and context engines, in v1.6.0; Eclipse Observation and Planetary Tidal Cracks in v1.7.2; duplicate finding on the graph itself in v1.7.0 |
+| **1,550 concepts · 4,017 skills** | 3–8 concepts per topic, 1–46 skills per concept (a Claude skill is one docs page); 4 skills are runnable: a full `SKILL.md` with steps, checks and sources, served by `get_skill` |
+| **1,558 agents** | every one a permanent **MaxeyN** key (Maxey0 is the orchestrator); each skill has a primary, a checker and support agents |
+| **187 MCP servers · 782 links** | real, existence-checked servers, linked to the agents whose skills they fit |
 
 **Duplicate finding (v1.7.0).** Three more tools, `er_block`, `er_resolve` and `er_unmerge`, find skills, concepts, topics and MCP servers the map holds twice and propose one canonical node for each group, with merges you can undo from an append-only log. They change nothing. See [docs/ENTITY_RESOLUTION.md](docs/ENTITY_RESOLUTION.md).
 

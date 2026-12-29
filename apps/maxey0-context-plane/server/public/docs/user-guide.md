@@ -161,7 +161,9 @@ Everything below sits in the **Workspace** panel. Its first line, **App state & 
 | **720°** | Tumble the graph through two full turns and land where it started |
 | **Full screen** | Inside Claude only: ask Claude to show the app full screen |
 | **Fit view** | Reset rotation, zoom and pan so the whole graph fits |
-| **Domains** | Show the domain level: the top plane of the graph, one node per domain in its own colour, linked to its topics; every topic also carries its domain's colour as a ring. **D** in Labels names them; selecting a domain lights up its topics |
+| **Domains: All / None / Task domain** | On the website. **All** shows every domain. **None** turns the domain level off: its nodes, rings and labels. **Task domain** shows only the domains your task's topics came from, with everything under them down to the MCP servers. With no task it uses the node you selected, then the Domain filter; with none of these it shows every domain. The choice is saved with the app state |
+| **Estimate Costs** | On the website. Show or hide the cost labels on the routed skills, agents and MCP servers (on by default); the cost line under the task stays. It is the same switch as **Cost** in the task panel (Part 21) and is saved with the app state |
+| **Domains** (inside Claude) | One button, on or off, for the domain level: the top plane of the graph, one node per domain in its own colour, linked to its topics; every topic also carries its domain's colour as a ring. **D** in Labels names them; selecting a domain lights up its topics |
 | **Observer** | Where the field is read from: *above the graph*, a chosen domain, topic or concept, or the routed task's lens chain |
 | **Embedding values** | Select any node: Details shows its field location, its value as seen from the current observer, and its three nearest nodes on every level (the same ranking as the server's `nearest` tool; a domain counts as near as its nearest topic). Click a neighbour to jump to it. In the embedding field with an observer inside the graph, nodes the observer barely explains fade |
 | **Embedding field** | Place nodes by the field. Seen from above the graph, every node sits at its location in the shared space, so nodes that mean the same thing line up across levels. Once the observer is inside the graph (a lens route, or a domain, topic or concept chosen), every plane below it is laid out from there: the chosen nodes at the centre, each other node as far out as the observer leaves it unexplained, in its field direction. Off: the ring layout |
@@ -430,7 +432,7 @@ Select any node. The **Embedding values** block lists:
 
 ## Part 21 — v1.1.0: what a route will cost, before you run it
 
-This part is on the website only. The page shown inside Claude has no cost estimate, and its Send to Claude Code project has no `cost.json`.
+This part is on the website only. The page shown inside Claude has no cost estimate and no Estimate Costs button, and its Send to Claude Code project has no `cost.json`.
 
 Route a task. Under the task box, **Estimated harness cost** gives the whole harness in input and output tokens and dollars, and each routed node carries its own figure on a dashed orbit:
 
@@ -440,7 +442,7 @@ Route a task. Under the task box, **Estimated harness cost** gives the whole har
 | Agent | `31k tok · $0.11` or `on request` | Its turns × (CLAUDE.md + its prompt + skill specs + tool definitions of the servers it holds), plus growing history, plus its output. Primary: 4 work turns; checker: 1 review turn; support: nothing unless asked. |
 | MCP server | `~2 calls · 2.2k tok` | Tool definitions (120 tokens per tool, assumed) plus the expected calls for this task (tools whose names share a word with the task, at least one) at 1,000 tokens per result. "tools not listed" means the directory gives no tool names. |
 
-Controls on the same row: **Cost** (show or hide the labels), the **model** (Sonnet 5.5, Opus 5.5, Haiku 5.5, Fable 5.1, at Anthropic's list prices checked 2026-11-10) and **Loops** (maker → checker rounds; each round repeats the primary's and checker's turns).
+Controls on the same row: **Cost** (show or hide the labels; the **Estimate Costs** button above the graph is the same switch), the **model** (Sonnet 5.5, Opus 5.5, Haiku 5.5, Fable 5.1, at Anthropic's list prices checked 2026-11-10) and **Loops** (maker → checker rounds; each round repeats the primary's and checker's turns).
 
 These are estimates for planning, not a bill: no prompt caching is assumed (so real costs with caching are lower), the turn counts and result sizes are fixed assumptions, and the tool-call guess reads tool names only. Send to Claude Code writes every figure and assumption to `cost.json`.
 
