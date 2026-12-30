@@ -20,7 +20,7 @@ import { GENERATOR_PROMPT, generatorText, validatePack } from "./generator";
 import { APP_RESOURCE, APP_URI, appHtml, appResourceContents } from "./app";
 import { KINDS, blockTool, resolve as erResolve, unmerge as erUnmerge } from "./er";
 
-const SERVER_INFO = { name: "maxey0-context-plane", version: "1.7.2", release: "Maxey0 Context Plane v1.7.2 - Prefederation" };
+const SERVER_INFO = { name: "maxey0-context-plane", version: "1.7.3", release: "Maxey0 Context Plane v1.7.3 - Prefederation" };
 const MODERN = "2026-07-28";
 const LEGACY = ["2025-11-25", "2025-06-18", "2025-03-26"];
 const SUPPORTED = [MODERN, ...LEGACY];
@@ -270,7 +270,7 @@ async function densePrep(env: Env, ctx: ExecutionContext | undefined, p: Json): 
   try {
     const idx = await loadIndex(env, FULL);
     if (!idx) {
-      const w = warmStep(env, FULL).catch(() => null);
+      const w = warmStep(env, FULL).catch((e) => { console.error("dense warm step failed: " + String((e as Error).message ?? e)); return null; });
       if (ctx) ctx.waitUntil(w);
       return { _dense_status: { available: false, reason: "dense index for this graph is being built (one step per call); TF-IDF only until it is ready", status: "/dense" } };
     }
@@ -376,7 +376,11 @@ export default {
     if (url.pathname === "/dense") {
       const cors = { "access-control-allow-origin": "*" };
       if (!env.AI || !env.DENSE) return json({ model: DENSE_MODEL, available: false, reason: "no Workers AI / KV binding" }, 200, cors);
-      if (req.method === "POST") return json({ model: DENSE_MODEL, digest: FULL.snapshot_digest, ...(await warmStep(env, FULL)) }, 200, cors);
+      if (req.method === "POST") {
+        try { return json({ model: DENSE_MODEL, digest: FULL.snapshot_digest, ...(await warmStep(env, FULL)) }, 200, cors); }
+        catch (e) { const error = String((e as Error).message ?? e).slice(0, 300); console.error("dense warm step failed: " + error);
+          return json({ model: DENSE_MODEL, digest: FULL.snapshot_digest, ready: false, error }, 500, cors); }
+      }
       const ready = !!(await loadIndex(env, FULL));
       return json({ model: DENSE_MODEL, digest: FULL.snapshot_digest, ready, default_weight: DENSE_DEFAULT.beta, warm: "POST /dense runs one step" }, 200, cors);
     }

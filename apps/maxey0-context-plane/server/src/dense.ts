@@ -4,14 +4,17 @@
 // TF-IDF cosine and the two can be mixed by one weight beta.
 //
 // Storage (KV namespace DENSE): `bge-m3:<digest>:c<i>` = Float32 raw embeddings of chunk i (CHUNK nodes, in sorted key
-// order); `bge-m3:<digest>:full` = Float32 centred, normalised embeddings of every node followed by the mean (one extra
-// row). A warm step embeds up to STEP missing chunks; when every chunk exists it assembles `full`. Reads use `full` only,
-// cached per isolate. Nothing here is required: with no AI or KV binding, or before `full` exists, routing is TF-IDF only.
+// order); `bge-m3:<digest>:p<j>` = Float32 centred, normalised embeddings of PART chunks (a KV value holds 25 MiB at most,
+// so the index is saved in parts); `bge-m3:<digest>:mean` = the mean, written last: when it exists, every part does.
+// A warm step embeds up to STEP missing chunks; when every chunk exists it writes the parts and the mean. Reads use the
+// parts and the mean only, cached per isolate. Nothing here is required: with no AI or KV binding, or before the index
+// exists, routing is TF-IDF only.
 import type { GraphData } from "./graph";
 
 export const DENSE_MODEL = "@cf/baai/bge-m3";
 export const DIMS = 1024;
 const CHUNK = 50, STEP = 8, MAXCHARS = 900;
+const PART = 40, PART_ROWS = PART * CHUNK;   // 2,000 nodes = 8.2 MB per part
 
 export interface AiLike { run(model: string, input: { text: string[] }): Promise<unknown> }
 export interface KvLike {
@@ -45,11 +48,11 @@ async function embed(ai: AiLike, texts: string[]): Promise<Float32Array[]> {
   return r.data.map((v) => { if (v.length !== DIMS) throw new Error(`embedding has ${v.length} dims, expected ${DIMS}`); return Float32Array.from(v); });
 }
 
-/** Warm one step: embed up to STEP missing chunks; assemble `full` when all chunks exist. Returns progress. */
+/** Warm one step: embed up to STEP missing chunks; write the index (parts, then the mean) when all chunks exist. Returns progress. */
 export async function warmStep(env: DenseEnv, g: GraphData): Promise<{ ready: boolean; chunks: number; total: number; embedded_now: number }> {
   if (!env.AI || !env.DENSE) return { ready: false, chunks: 0, total: 0, embedded_now: 0 };
   const P = prefix(g.snapshot_digest), { keys, text } = nodeTexts(g), total = chunkCount(keys.length);
-  if (await env.DENSE.get(P + "full", "arrayBuffer")) return { ready: true, chunks: total, total, embedded_now: 0 };
+  if (await env.DENSE.get(P + "mean", "arrayBuffer")) return { ready: true, chunks: total, total, embedded_now: 0 };
   // which chunks exist: a progress bitmap written with each step (read-your-write in the same location), joined with a
   // KV list (eventually consistent, so it can lag behind recent writes)
   const have = new Set<string>();
@@ -65,14 +68,22 @@ export async function warmStep(env: DenseEnv, g: GraphData): Promise<{ ready: bo
   if (now) { const bm = new Uint8Array(total); for (let i = 0; i < total; i++) bm[i] = have.has(P + "c" + i) ? 1 : 0; await env.DENSE.put(P + "progress", bm.buffer); }
   const done = [...Array(total).keys()].filter((i) => have.has(P + "c" + i)).length;
   if (done < total) return { ready: false, chunks: done, total, embedded_now: now };
-  // assemble: centre on the mean node embedding, normalise each row; append the mean as the last row
-  const M = new Float32Array((keys.length + 1) * DIMS);
-  for (let i = 0; i < total; i++) { const b = await env.DENSE.get(P + "c" + i, "arrayBuffer"); if (!b) return { ready: false, chunks: i, total, embedded_now: now }; M.set(new Float32Array(b), i * CHUNK * DIMS); }
-  const mean = new Float32Array(DIMS); for (let r = 0; r < keys.length; r++) for (let j = 0; j < DIMS; j++) mean[j] += M[r * DIMS + j] / keys.length;
-  for (let r = 0; r < keys.length; r++) { let n = 0; for (let j = 0; j < DIMS; j++) { const x = M[r * DIMS + j] - mean[j]; M[r * DIMS + j] = x; n += x * x; }
-    n = Math.sqrt(n) || 1; for (let j = 0; j < DIMS; j++) M[r * DIMS + j] /= n; }
-  M.set(mean, keys.length * DIMS);
-  await env.DENSE.put(P + "full", M.buffer);
+  // assemble in two passes, one part in memory at a time: the mean node embedding; then each part centred and normalised
+  const kv = env.DENSE, parts = Math.ceil(total / PART);
+  const rows = async (p: number): Promise<Float32Array | null> => {
+    const from = p * PART, bs = await Promise.all([...Array(Math.min(PART, total - from)).keys()].map((i) => kv.get(P + "c" + (from + i), "arrayBuffer")));
+    const M = new Float32Array(Math.min(PART_ROWS, keys.length - p * PART_ROWS) * DIMS);
+    for (let i = 0; i < bs.length; i++) { if (!bs[i]) return null; M.set(new Float32Array(bs[i]!), i * CHUNK * DIMS); }
+    return M; };
+  const wait = { ready: false, chunks: done, total, embedded_now: now };   // a chunk is not readable here yet: the next step tries again
+  const mean = new Float32Array(DIMS);
+  for (let p = 0; p < parts; p++) { const M = await rows(p); if (!M) return wait;
+    for (let r = 0; r < M.length; r += DIMS) for (let j = 0; j < DIMS; j++) mean[j] += M[r + j] / keys.length; }
+  for (let p = 0; p < parts; p++) { const M = await rows(p); if (!M) return wait;
+    for (let r = 0; r < M.length; r += DIMS) { let n = 0; for (let j = 0; j < DIMS; j++) { const x = M[r + j] - mean[j]; M[r + j] = x; n += x * x; }
+      n = Math.sqrt(n) || 1; for (let j = 0; j < DIMS; j++) M[r + j] /= n; }
+    await kv.put(P + "p" + p, M.buffer as ArrayBuffer); }
+  await kv.put(P + "mean", mean.buffer as ArrayBuffer);
   return { ready: true, chunks: total, total, embedded_now: now };
 }
 
@@ -81,10 +92,13 @@ let CACHE: { digest: string; idx: DenseIndex } | null = null;
 export async function loadIndex(env: DenseEnv, g: GraphData): Promise<DenseIndex | null> {
   if (CACHE && CACHE.digest === g.snapshot_digest) return CACHE.idx;
   if (!env.DENSE) return null;
-  const b = await env.DENSE.get(prefix(g.snapshot_digest) + "full", "arrayBuffer"); if (!b) return null;
-  const { keys } = nodeTexts(g), all = new Float32Array(b);
-  if (all.length !== (keys.length + 1) * DIMS) return null;
-  const idx: DenseIndex = { keys, pos: new Map(keys.map((k, i) => [k, i])), M: all.subarray(0, keys.length * DIMS), mean: all.subarray(keys.length * DIMS) };
+  const P = prefix(g.snapshot_digest), m = await env.DENSE.get(P + "mean", "arrayBuffer"); if (!m || m.byteLength !== DIMS * 4) return null;
+  const { keys } = nodeTexts(g), M = new Float32Array(keys.length * DIMS);
+  for (let p = 0; p * PART_ROWS < keys.length; p++) {
+    const b = await env.DENSE.get(P + "p" + p, "arrayBuffer"), at = p * PART_ROWS;
+    if (!b || b.byteLength !== Math.min(PART_ROWS, keys.length - at) * DIMS * 4) return null;
+    M.set(new Float32Array(b), at * DIMS); }
+  const idx: DenseIndex = { keys, pos: new Map(keys.map((k, i) => [k, i])), M, mean: new Float32Array(m) };
   CACHE = { digest: g.snapshot_digest, idx }; return idx;
 }
 export const rowOf = (idx: DenseIndex, key: string): Float32Array | undefined => { const i = idx.pos.get(key); return i === undefined ? undefined : idx.M.subarray(i * DIMS, (i + 1) * DIMS); };

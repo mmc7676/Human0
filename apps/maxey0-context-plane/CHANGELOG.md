@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.7.3 - Prefederation — 2026-12-30
+
+- **Fix: the dense (bge-m3) index can be finished again.** Since the map passed about 6,400 nodes, `POST /dense` failed at its last step ("error code: 1101") and routing stayed TF-IDF only. The index was saved as one value: 7,639 nodes make 31.3 MB, and a Workers KV value holds 25 MiB at most. It is now saved in parts of 2,000 nodes (8.2 MB), with the mean written last as the sign that every part is there.
+  - Embeddings already stored for this map are kept, because the map and its digest are the same as v1.7.2's.
+  - Building the index holds one part in memory at a time, not the whole index.
+- **Errors are shown.** `POST /dense` answers a failure with its reason as JSON, and background steps write theirs to the Worker's log. Before, the first was a bare error page and the second was dropped.
+- **Tests.** The stand-in KV store in `server/test/dense.test.mjs` now refuses values over 25 MiB, as the real one does; the old code fails on it. Two new tests: the stored index equals the centred, normalised embeddings across parts, and a chunk that cannot be read yet only delays the index.
+
 ## v1.7.2 - Prefederation — 2026-12-29
 
 - **Two new topics**, both in Mathematical and Physical Sciences, next to Astronomy and Astrophysics. 308 → 310 topics, 1,541 → 1,550 concepts, 4,006 → 4,017 skills (4 runnable), 1,545 → 1,558 agents, 185 → 187 MCP servers; 782 links, as before (2 lost, 2 gained); related links 46 → 45. No domain, topic, concept, skill or agent that was there changed.
