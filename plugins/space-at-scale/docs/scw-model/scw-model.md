@@ -1,3 +1,5 @@
+> This page describes v0.15.0. Since December 28, 2026 the Solar System's parent is the Milky Way, and the Local Bubble is a region it lies inside, not a parent. See `docs/agents/MISSION-SCW.md`.
+
 ```
 SCW-Server       Space-at-Scale MCP Server                bounded object; hosts the multiverse
  ├─ governs ─────── SCW-Laws         Law registry                             (instructions, not mass)

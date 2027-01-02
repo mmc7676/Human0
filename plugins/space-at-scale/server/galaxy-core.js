@@ -4,7 +4,8 @@
 'use strict';
 const D2R=Math.PI/180;
 // ---- constants (SI: CODATA 2018 / IAU 2015 nominal) ----
-const C={c_ms:299792458,c_kms:299792.458,G_si:6.6743e-11,GMsun_si:1.32712440018e20,kpc_m:3.0856775814913673e19,
+let SAS_K;try{SAS_K=require('./constants.js')}catch(e){SAS_K=SAS_CONSTANTS} // one place for every constant
+const C={c_ms:SAS_K.HOME.c,c_kms:SAS_K.HOME_UNITS.C_KMS,G_si:SAS_K.HOME.G,GMsun_si:SAS_K.HOME.GMs,kpc_m:3.0856775814913673e19,
  ly_m:9.4607304725808e15,au_m:1.495978707e11,yr_s:31557600,Lsun_W:3.828e26,Mearth_kg:5.9722e24,Mjup_kg:1.89813e27};
 C.Msun_kg=C.GMsun_si/C.G_si;            // 1.98841e30 kg
 C.kpc_kly=C.kpc_m/C.ly_m/1e3;           // 3.2615637769
@@ -170,7 +171,7 @@ function ledger(GAL){const c2=C.c_ms**2,Ms=C.Msun_kg,rows=[],row=(scale,system,o
   row('Galaxy (SCW4)','Milky Way as one system',{matter_kg:h.total_msun*Ms,rest_J:h.total_msun*Ms*c2,binding_J:W*J*Ms/2,note:'binding energy (spherical estimate, virial: half the potential energy) = '+(Math.abs(W)/2*J/c2/h.total_msun).toExponential(1)+' of its rest energy'})}
  row('Signals','Supernova (canonical)',{radiated_J:1e44,note:'kinetic energy of the ejecta (10^51 erg); about 3 x 10^46 J more leaves as neutrinos in a core collapse. Typical values, not per-object measurements'});
  row('Signals','Local Bubble (SCW5)',{radiated_J:15e44,note:'about 15 supernovae over 14.4 Myr blew the cavity (Zucker et al. 2022), at the canonical 10^44 J each'});
- if(GAL.gwc){const ok=GAL.gwc.filter(g=>g[7]!=null),m=ok.reduce((a,g)=>a+g[7],0),big=ok.reduce((a,g)=>g[7]>a[7]?g:a,ok[0]);row('Signals','Gravitational-wave catalog: '+GAL.gwc.length+' detected mergers (GWTC)',{radiated_J:m*Ms*c2,matter_kg:m*Ms,note:ok.length+' events with masses radiated '+m.toFixed(1)+' Msun c^2 in total; the largest, '+big[0]+', radiated '+big[7]+' Msun c^2. All far outside the Milky Way'})}
+ if(GAL.gwc){const ok=GAL.gwc.filter(g=>g[7]!=null),m=ok.reduce((a,g)=>a+g[7],0),big=ok.reduce((a,g)=>g[7]>a[7]?g:a,ok[0]);row('Signals','Gravitational-wave catalog: '+GAL.gwc.length+' mergers and candidates (GWTC)',{radiated_J:m*Ms*c2,matter_kg:m*Ms,note:ok.length+' events with masses radiated '+m.toFixed(1)+' Msun c^2 in total; the largest, '+big[0]+', radiated '+big[7]+' Msun c^2. All far outside the Milky Way'})}
  (GAL.gw||[]).forEach(g=>row('Signals',g.name,{matter_kg:g.erad_msun*Ms,radiated_J:g.erad_msun*Ms*c2,power_W:g.peak_W,note:g.note}));
  (GAL.dns||[]).forEach(b=>{const p=peters(b.m1,b.m2,b.pb_d,b.e);row('Signals',b.name+' (gravitational waves now)',{matter_kg:(b.m1+b.m2)*Ms,rest_J:(b.m1+b.m2)*Ms*c2,power_W:p.L_W,note:'continuous; '+(p.L_W/C.Lsun_W*100).toFixed(1)+'% of the Sun\'s light output; merges in '+(p.merge_yr/1e6).toFixed(0)+' Myr'})});
  return rows}

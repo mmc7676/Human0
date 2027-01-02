@@ -1,0 +1,459 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "search-for-life",
+ "topic": {
+  "id": "search-for-life",
+  "label": "Search for Life",
+  "desc": "Space missions that look for life beyond Earth: pick a habitable target, reach it, land where the ocean is reachable, keep Earth life out, breach the ice, sample, detect biosignatures, judge the evidence and send it home."
+ },
+ "concepts": [
+  [
+   "sfl-habitability",
+   "Habitability Assessment",
+   "search-for-life",
+   "Judge whether a world can host life: liquid water, an energy source and the chemistry life needs. Rank targets such as Europa, Enceladus, Titan and Mars for a search for life mission.",
+   [
+    "habitability",
+    "liquid water",
+    "subsurface ocean",
+    "energy",
+    "astrobiology",
+    "target"
+   ]
+  ],
+  [
+   "sfl-site-selection",
+   "Ice Access Site Selection",
+   "search-for-life",
+   "Choose where to land on an icy moon so the probe reaches the ocean: thinnest ice shell, chaos terrain, active plume sources, radar sounding of ice thickness.",
+   [
+    "landing site",
+    "ice shell",
+    "ice thickness",
+    "chaos terrain",
+    "plume",
+    "radar sounding"
+   ]
+  ],
+  [
+   "sfl-planetary-protection",
+   "Planetary Protection",
+   "search-for-life",
+   "Keep Earth life out of an ocean world: sterilize the spacecraft, limit bioburden, follow the protection category, and refuse a landing that could contaminate the ocean.",
+   [
+    "planetary protection",
+    "sterilize",
+    "bioburden",
+    "contamination",
+    "category",
+    "forward contamination"
+   ]
+  ],
+  [
+   "sfl-ice-penetration",
+   "Ice Shell Penetration",
+   "search-for-life",
+   "Breach the ice shell with a melt probe or cryobot: heat budget, melt rate, descent time, tethered communication and what to do when the ice is thicker than planned.",
+   [
+    "melt probe",
+    "cryobot",
+    "breach",
+    "ice shell",
+    "melt rate",
+    "subsurface ocean"
+   ]
+  ],
+  [
+   "sfl-biosignature-detection",
+   "Biosignature Detection",
+   "search-for-life",
+   "Sample ocean water and look for signs of life: organic molecules, chirality, cell-like structures and chemical disequilibrium, with a mass spectrometer and microscope.",
+   [
+    "biosignature",
+    "sample",
+    "ocean water",
+    "organic",
+    "chirality",
+    "mass spectrometer"
+   ]
+  ],
+  [
+   "sfl-evidence-confidence",
+   "Evidence and Confidence",
+   "search-for-life",
+   "Decide how strong a life detection is: independent instruments, false positives from abiotic chemistry, contamination checks and a confidence scale before any claim goes home.",
+   [
+    "confidence",
+    "false positive",
+    "abiotic",
+    "evidence",
+    "independent check",
+    "claim"
+   ]
+  ],
+  [
+   "sfl-science-relay",
+   "Science Data Relay",
+   "search-for-life",
+   "Get the science home: relay orbiter, light delay telemetry to Earth, downlink budget and which data to send first when bandwidth is short.",
+   [
+    "relay",
+    "telemetry",
+    "light delay",
+    "downlink",
+    "data priority",
+    "Earth"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "sfl-rank-targets",
+   "sfl-habitability",
+   "Rank Life Search Targets",
+   "Score candidate worlds for a search for life by water, energy and chemistry, and pick the mission target.",
+   "semantic",
+   [
+    [
+     "sfl-astrobiologist",
+     "primary"
+    ],
+    [
+     "sfl-habitability-checker",
+     "checker"
+    ],
+    [
+     "sfl-literature-reviewer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "sfl-classify-life-mission",
+   "sfl-habitability",
+   "Classify a Search for Life Mission",
+   "Recognize a mission instruction as a search for life (probe, look for life, biosignatures, habitable ocean) rather than mining or survey, and route it here.",
+   "procedural",
+   [
+    [
+     "sfl-astrobiologist",
+     "primary"
+    ],
+    [
+     "sfl-habitability-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "sfl-ice-thickness-map",
+   "sfl-site-selection",
+   "Map Ice Shell Thickness",
+   "Estimate ice shell thickness across candidate landing sites from radar sounding, chaos terrain and plume observations.",
+   "semantic",
+   [
+    [
+     "sfl-ice-geophysicist",
+     "primary"
+    ],
+    [
+     "sfl-site-planner",
+     "checker"
+    ],
+    [
+     "sfl-literature-reviewer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "sfl-pick-landing-site",
+   "sfl-site-selection",
+   "Pick the Landing Site",
+   "Choose the landing site where the ice is thinnest and the ocean most reachable, and name a backup site if the first proves too thick.",
+   "procedural",
+   [
+    [
+     "sfl-site-planner",
+     "primary"
+    ],
+    [
+     "sfl-ice-geophysicist",
+     "checker"
+    ],
+    [
+     "sfl-probe-engineer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "sfl-sterilization-check",
+   "sfl-planetary-protection",
+   "Sterilization Check",
+   "Confirm the spacecraft and probe were sterilized to the protection category before landing; refuse the landing if not.",
+   "procedural",
+   [
+    [
+     "sfl-protection-officer",
+     "primary"
+    ],
+    [
+     "sfl-evidence-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "sfl-bioburden-budget",
+   "sfl-planetary-protection",
+   "Bioburden Budget",
+   "Keep the count of Earth microbes on hardware that touches the ocean within the allowed limit, so a detection is not our own contamination.",
+   "semantic",
+   [
+    [
+     "sfl-protection-officer",
+     "primary"
+    ],
+    [
+     "sfl-biosignature-analyst",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "sfl-melt-descent-plan",
+   "sfl-ice-penetration",
+   "Melt Descent Plan",
+   "Plan a melt probe descent: heat power, melt rate, descent days through the ice shell and tether length for communication.",
+   "procedural",
+   [
+    [
+     "sfl-probe-engineer",
+     "primary"
+    ],
+    [
+     "sfl-ice-geophysicist",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "sfl-breach-replan",
+   "sfl-ice-penetration",
+   "Breach Replan",
+   "When the ice is thicker than planned or the probe stalls, decide to keep melting, move to the backup site or stop, within the power budget.",
+   "procedural",
+   [
+    [
+     "sfl-probe-engineer",
+     "primary"
+    ],
+    [
+     "sfl-site-planner",
+     "checker"
+    ],
+    [
+     "sfl-ice-geophysicist",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "sfl-ocean-sampling",
+   "sfl-biosignature-detection",
+   "Ocean Sampling",
+   "Sample ocean water below the ice and prepare it for instruments without adding contamination.",
+   "procedural",
+   [
+    [
+     "sfl-biosignature-analyst",
+     "primary"
+    ],
+    [
+     "sfl-protection-officer",
+     "checker"
+    ],
+    [
+     "sfl-probe-engineer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "sfl-detect-biosignatures",
+   "sfl-biosignature-detection",
+   "Detect Biosignatures",
+   "Look for organic molecules, chirality and chemical disequilibrium with a mass spectrometer and microscope, and record each signal.",
+   "semantic",
+   [
+    [
+     "sfl-biosignature-analyst",
+     "primary"
+    ],
+    [
+     "sfl-evidence-checker",
+     "checker"
+    ],
+    [
+     "sfl-astrobiologist",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "sfl-false-positive-review",
+   "sfl-evidence-confidence",
+   "False Positive Review",
+   "Test each signal against abiotic chemistry and contamination before it counts as evidence of life.",
+   "semantic",
+   [
+    [
+     "sfl-evidence-checker",
+     "primary"
+    ],
+    [
+     "sfl-biosignature-analyst",
+     "checker"
+    ],
+    [
+     "sfl-literature-reviewer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "sfl-confidence-score",
+   "sfl-evidence-confidence",
+   "Life Detection Confidence Score",
+   "Combine independent instrument results into one confidence level and say what claim, if any, the evidence supports.",
+   "semantic",
+   [
+    [
+     "sfl-evidence-checker",
+     "primary"
+    ],
+    [
+     "sfl-astrobiologist",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "sfl-relay-plan",
+   "sfl-science-relay",
+   "Relay and Downlink Plan",
+   "Plan how probe data reaches Earth: tether to lander, lander to relay orbiter, orbiter to Earth with light delay and a downlink budget.",
+   "procedural",
+   [
+    [
+     "sfl-comms-engineer",
+     "primary"
+    ],
+    [
+     "sfl-probe-engineer",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "sfl-data-priority",
+   "sfl-science-relay",
+   "Science Data Priority",
+   "Choose which science data to send home first when bandwidth is short, with life detection results ahead of routine telemetry.",
+   "procedural",
+   [
+    [
+     "sfl-comms-engineer",
+     "primary"
+    ],
+    [
+     "sfl-evidence-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "sfl-astrobiologist": "Astrobiologist",
+  "sfl-habitability-checker": "Habitability Checker",
+  "sfl-site-planner": "Landing Site Planner",
+  "sfl-ice-geophysicist": "Ice Shell Geophysicist",
+  "sfl-protection-officer": "Planetary Protection Officer",
+  "sfl-probe-engineer": "Melt Probe Engineer",
+  "sfl-biosignature-analyst": "Biosignature Analyst",
+  "sfl-evidence-checker": "Life Detection Evidence Checker",
+  "sfl-comms-engineer": "Deep Space Comms Engineer",
+  "sfl-literature-reviewer": "Astrobiology Literature Reviewer"
+ },
+ "mcp": [
+  [
+   "PubMed",
+   "81cc5080-a204-4aa1-a694-fa868a3c8721",
+   "Search biomedical literature from PubMed",
+   [
+    "search_articles",
+    "get_article_metadata",
+    "find_related_articles",
+    "lookup_article_by_citation",
+    "convert_article_ids",
+    "get_full_text_article",
+    "get_copyright_status"
+   ],
+   "registry",
+   "SearchMcpRegistry 2026-12-26"
+  ],
+  [
+   "Consensus",
+   "65247229-f0c7-49df-9044-fcbb8b3894c6",
+   "Explore scientific research",
+   [
+    "search",
+    "create_thread",
+    "add_to_thread",
+    "get_thread",
+    "find_threads",
+    "get_full_text",
+    "get_references",
+    "get_citations"
+   ],
+   "registry",
+   "SearchMcpRegistry 2026-12-26"
+  ],
+  [
+   "Space-at-Scale",
+   null,
+   "Space-at-Scale MCP server: mission agents (mission_run), region builder (region_build), mission plans, the SCW graph and its laws.",
+   [
+    "mission_run",
+    "region_build",
+    "plan_mission",
+    "sim_state",
+    "scw_laws",
+    "scw_children"
+   ],
+   "web-listed",
+   "https://github.com/mmc7676/Human0/tree/main/plugins/space-at-scale"
+  ]
+ ],
+ "lexicon": {
+  "life-habitats": "habitability water energy astrobiology target world",
+  "life-ice": "ice thickness radar chaos terrain plume melt cryobot",
+  "life-protection": "protection sterilize sterilized bioburden contamination microbes",
+  "life-detection": "biosignature organic chirality spectrometer microscope disequilibrium",
+  "life-evidence": "confidence abiotic evidence claim false positive",
+  "life-relay": "relay downlink bandwidth tether orbiter telemetry"
+ },
+ "provenance": {
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "mcp_checked_at": "2026-12-26",
+  "mcp_notes": "PubMed and Consensus found in the connector directory on 2026-12-26 (existence checked, not connected or tested). Space-at-Scale mission_run and region_build are on the unpushed branch space-at-scale-0.17-agent-runtime.",
+  "limitations": "Concepts, skills and agents are generated hypotheses from the mission steps Human0 gave (reach Europa, breach the ice, search for life), not curated astrobiology knowledge. Lineage: built because live route_task on 2026-12-26 matched 1 of 7 Europa steps inside a space domain (fixture europa-coverage-before-2026-12-26.json)."
+ }
+}

@@ -1,0 +1,476 @@
+{
+ "schema": "human0.history-slice/1",
+ "event": {
+  "id": "moon-forming-impact",
+  "name": "giant impact that made the Moon",
+  "also_called": [
+   "giant impact that made the Moon"
+  ],
+  "from_ga": 4.54,
+  "to_ga": 4.5,
+  "standing": "agreed",
+  "claims": [
+   "moon-from-impact",
+   "reigning-explanation",
+   "impact-date-early",
+   "moon-crust-date",
+   "calendar-anchor"
+  ],
+  "against": []
+ },
+ "events": [
+  {
+   "id": "giant-planet-instability",
+   "name": "early upheaval of the giant planets' orbits",
+   "from_ga": 4.55,
+   "to_ga": 4.5,
+   "standing": "proposed",
+   "claims": [
+    "instability-trigger"
+   ],
+   "against": []
+  },
+  {
+   "id": "tidal-drift",
+   "name": "tides push the Moon outward",
+   "from_ga": 4.5,
+   "to_ga": 0,
+   "standing": "agreed",
+   "claims": [
+    "tides-push-moon"
+   ],
+   "against": []
+  },
+  {
+   "id": "lunar-bombardment",
+   "name": "early bombardment of the Moon",
+   "from_ga": 4.5,
+   "to_ga": 3.5,
+   "standing": "agreed",
+   "claims": [
+    "bombardment-intense",
+    "impacts-on-surface"
+   ],
+   "against": []
+  }
+ ],
+ "causes": [
+  {
+   "cause": "giant-planet-instability",
+   "effect": "moon-forming-impact",
+   "claims": [
+    "instability-trigger"
+   ]
+  },
+  {
+   "cause": "moon-forming-impact",
+   "effect": "tidal-drift",
+   "claims": [
+    "moon-from-impact",
+    "tides-push-moon"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "desouza-2021",
+   "arxiv": "2107.04181",
+   "title": "Can a jumping-Jupiter trigger the Moon's formation impact?",
+   "year": 2021
+  },
+  {
+   "id": "canup-2021",
+   "arxiv": "2103.02045",
+   "title": "Origin of the Moon",
+   "year": 2021
+  },
+  {
+   "id": "quarles-2014",
+   "arxiv": "1410.7444",
+   "title": "Dynamical Evolution of the Earth-Moon Progenitors - Whence Theia?",
+   "year": 2014
+  },
+  {
+   "id": "barboni-2017",
+   "doi": "10.1126/sciadv.1602365",
+   "title": "Early formation of the Moon 4.51 billion years ago",
+   "year": 2017
+  },
+  {
+   "id": "lammer-2021",
+   "doi": "10.1007/s11214-020-00778-4",
+   "arxiv": "2102.06173",
+   "title": "Formation of Venus, Earth and Mars: Constrained by isotopes",
+   "year": 2021
+  },
+  {
+   "id": "schiller-2020",
+   "doi": "10.1126/sciadv.aay7604",
+   "title": "Iron isotope evidence for very rapid accretion and differentiation of the proto-Earth",
+   "year": 2020
+  },
+  {
+   "id": "dvorak-2015",
+   "arxiv": "1506.09043",
+   "title": "On the probability of the collision of a Mars-sized planet with the Earth to form the Moon",
+   "year": 2015
+  },
+  {
+   "id": "farhat-2022",
+   "arxiv": "2207.00438",
+   "title": "The Resonant Tidal Evolution of the Earth-Moon Distance",
+   "year": 2022
+  },
+  {
+   "id": "nesvorny-2023",
+   "arxiv": "2303.17736",
+   "title": "Early Bombardment of the Moon: Connecting the Lunar Crater Record to the Terrestrial Planet Formation",
+   "year": 2023
+  }
+ ],
+ "facts": [
+  {
+   "id": "moon-exists",
+   "place": "Moon",
+   "part": "exists",
+   "shaped_by": [
+    "moon-forming-impact"
+   ],
+   "without": [
+    {
+     "event": "moon-forming-impact",
+     "answer": "gone",
+     "says": "The Moon is made of what the impact threw out. Without the impact, this Moon is not there.",
+     "claims": [
+      "moon-from-impact",
+      "moon-from-disk"
+     ]
+    },
+    {
+     "event": "giant-planet-instability",
+     "answer": "unknown",
+     "says": "The instability is only one proposed trigger. Ordinary planet growth could also have led to the impact, so nobody can say.",
+     "claims": [
+      "impact-without-instability"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moon-orbit-size",
+   "place": "Moon",
+   "part": "orbit_size",
+   "shaped_by": [
+    "moon-forming-impact",
+    "tidal-drift"
+   ],
+   "without": [
+    {
+     "event": "moon-forming-impact",
+     "answer": "gone",
+     "says": "No Moon, so no orbit to measure.",
+     "claims": [
+      "moon-from-impact",
+      "moon-from-disk"
+     ]
+    },
+    {
+     "event": "giant-planet-instability",
+     "answer": "unknown",
+     "says": "The instability is only one proposed trigger. Ordinary planet growth could also have led to the impact, so nobody can say.",
+     "claims": [
+      "impact-without-instability"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moon-orbit-shape",
+   "place": "Moon",
+   "part": "orbit_shape",
+   "shaped_by": [
+    "moon-forming-impact"
+   ],
+   "without": [
+    {
+     "event": "moon-forming-impact",
+     "answer": "gone",
+     "says": "No Moon, so no orbit with a shape.",
+     "claims": [
+      "moon-from-impact",
+      "moon-from-disk"
+     ]
+    },
+    {
+     "event": "giant-planet-instability",
+     "answer": "unknown",
+     "says": "The instability is only one proposed trigger. Ordinary planet growth could also have led to the impact, so nobody can say.",
+     "claims": [
+      "impact-without-instability"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moon-where",
+   "place": "Moon",
+   "part": "where_on_a_date",
+   "shaped_by": [
+    "moon-forming-impact",
+    "tidal-drift"
+   ],
+   "without": [
+    {
+     "event": "moon-forming-impact",
+     "answer": "gone",
+     "says": "No Moon, so there is no place where it is on any date.",
+     "claims": [
+      "moon-from-impact",
+      "moon-from-disk"
+     ]
+    },
+    {
+     "event": "giant-planet-instability",
+     "answer": "unknown",
+     "says": "The instability is only one proposed trigger. Ordinary planet growth could also have led to the impact, so nobody can say.",
+     "claims": [
+      "impact-without-instability"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moon-mass",
+   "place": "Moon",
+   "part": "mass",
+   "shaped_by": [
+    "moon-forming-impact"
+   ],
+   "without": [
+    {
+     "event": "moon-forming-impact",
+     "answer": "gone",
+     "says": "No Moon, so no mass there.",
+     "claims": [
+      "moon-from-impact",
+      "moon-from-disk"
+     ]
+    },
+    {
+     "event": "giant-planet-instability",
+     "answer": "unknown",
+     "says": "The instability is only one proposed trigger. Ordinary planet growth could also have led to the impact, so nobody can say.",
+     "claims": [
+      "impact-without-instability"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moon-radius",
+   "place": "Moon",
+   "part": "radius",
+   "shaped_by": [
+    "moon-forming-impact"
+   ],
+   "without": [
+    {
+     "event": "moon-forming-impact",
+     "answer": "gone",
+     "says": "No Moon, so no size to give.",
+     "claims": [
+      "moon-from-impact",
+      "moon-from-disk"
+     ]
+    },
+    {
+     "event": "giant-planet-instability",
+     "answer": "unknown",
+     "says": "The instability is only one proposed trigger. Ordinary planet growth could also have led to the impact, so nobody can say.",
+     "claims": [
+      "impact-without-instability"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moon-surface",
+   "place": "Moon",
+   "part": "surface",
+   "shaped_by": [
+    "moon-forming-impact",
+    "lunar-bombardment"
+   ],
+   "without": [
+    {
+     "event": "moon-forming-impact",
+     "answer": "gone",
+     "says": "No Moon, so no surface to fly over.",
+     "claims": [
+      "moon-from-impact",
+      "moon-from-disk"
+     ]
+    },
+    {
+     "event": "giant-planet-instability",
+     "answer": "unknown",
+     "says": "The instability is only one proposed trigger. Ordinary planet growth could also have led to the impact, so nobody can say.",
+     "claims": [
+      "impact-without-instability"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "earth-exists",
+   "place": "Earth",
+   "part": "exists",
+   "shaped_by": [],
+   "without": [
+    {
+     "event": "moon-forming-impact",
+     "answer": "same",
+     "says": "The Earth is the body that was hit, so it was there before the impact.",
+     "claims": [
+      "moon-from-impact"
+     ]
+    },
+    {
+     "event": "giant-planet-instability",
+     "answer": "unknown",
+     "says": "No paper found says what the Earth would be without this upheaval.",
+     "claims": []
+    },
+    {
+     "event": "tidal-drift",
+     "answer": "same",
+     "says": "The tides slow the spin of the Earth and move the Moon away. They do not decide whether the Earth is there.",
+     "claims": [
+      "tides-push-moon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "earth-orbit-size",
+   "place": "Earth",
+   "part": "orbit_size",
+   "shaped_by": [],
+   "without": [
+    {
+     "event": "moon-forming-impact",
+     "answer": "unknown",
+     "says": "No paper found gives Earth's orbit without the impact. In one model, close passes of the other body also nudge the Earth.",
+     "claims": [
+      "earth-nudged"
+     ]
+    },
+    {
+     "event": "giant-planet-instability",
+     "answer": "unknown",
+     "says": "No paper found says what size Earth's orbit has without this instability.",
+     "claims": []
+    },
+    {
+     "event": "tidal-drift",
+     "answer": "unknown",
+     "says": "No paper found says what the tides did to the size of the Earth's orbit.",
+     "claims": []
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "moon-from-impact",
+   "source": "desouza-2021",
+   "how": "review",
+   "quote": "it is accepted that the Moon formed from the impact of a Mars-sized or larger proto-planet on the proto-Earth",
+   "says": "The accepted view is that the Moon formed from a Mars-sized or larger proto-planet hitting the young Earth."
+  },
+  {
+   "id": "reigning-explanation",
+   "source": "quarles-2014",
+   "how": "review",
+   "quote": "The reigning explanation is that the Moon comes from a Giant Impact on the Earth",
+   "says": "The leading explanation is that the Moon comes from a giant impact on the Earth."
+  },
+  {
+   "id": "moon-from-disk",
+   "source": "canup-2021",
+   "how": "review",
+   "quote": "a disk with enough mass and angular momentum to later accrete into a lunar-mass Moon",
+   "says": "In the impact models, the Moon later gathers out of a disk that must hold enough mass and spin to build it."
+  },
+  {
+   "id": "impact-date-early",
+   "source": "desouza-2021",
+   "how": "review",
+   "quote": "Isotopic dating of Earth core formation indicates that this event happened 30 to 60 My",
+   "says": "Isotope dates of Earth's core put the impact at 30 to 60 million years in their count."
+  },
+  {
+   "id": "moon-crust-date",
+   "source": "barboni-2017",
+   "how": "measured",
+   "quote": "Our data indicate differentiation of the lunar crust by 4.51 billion years",
+   "says": "The Moon already had a separate crust by 4.51 billion years ago, these authors find from their data."
+  },
+  {
+   "id": "calendar-anchor",
+   "source": "lammer-2021",
+   "how": "review",
+   "quote": "the Moon-forming giant impact occurred later than 50 Myr (i.e. after 4510 Myr ago)",
+   "says": "This review counts 50 million years after the start as 4510 million years ago."
+  },
+  {
+   "id": "instability-trigger",
+   "source": "desouza-2021",
+   "how": "simulation",
+   "quote": "we propose that the Giant Impact could have been triggered by an early jumping Jupiter instability",
+   "says": "The authors propose that an early upheaval of the giant planets' orbits could have set off the impact."
+  },
+  {
+   "id": "impact-without-instability",
+   "source": "desouza-2021",
+   "how": "review",
+   "quote": "could provide the natural conditions for the Giant Impact to occur",
+   "says": "The late stage of ordinary planet growth could also have led to the giant impact."
+  },
+  {
+   "id": "earth-grew-early",
+   "source": "schiller-2020",
+   "how": "measured",
+   "quote": "requires planetary growth within 5 Ma of solar system formation",
+   "says": "The iron in Earth's mantle requires that the planet grew within 5 million years of the Solar System's formation."
+  },
+  {
+   "id": "earth-nudged",
+   "source": "dvorak-2015",
+   "how": "simulation",
+   "quote": "Also the Earth is suffering from these repeatedly close encounters and moves a little outside",
+   "says": "Close passes of the other body move the Earth slightly outward in this model."
+  },
+  {
+   "id": "tides-push-moon",
+   "source": "farhat-2022",
+   "how": "review",
+   "quote": "Due to tidal interactions in the Earth-Moon system, the spin of the Earth slows down and the Moon drifts away",
+   "says": "Tides slow the Earth's spin and make the Moon drift away."
+  },
+  {
+   "id": "impacts-on-surface",
+   "source": "nesvorny-2023",
+   "how": "review",
+   "quote": "The overwhelming majority of impacts observed on the lunar surface must date back to",
+   "says": "Nearly all impacts seen on the Moon's surface are old."
+  },
+  {
+   "id": "bombardment-intense",
+   "source": "nesvorny-2023",
+   "how": "simulation",
+   "quote": "The early bombardment of the Moon was intense",
+   "says": "Early in its history the Moon was hit heavily."
+  }
+ ]
+}

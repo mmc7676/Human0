@@ -47,16 +47,19 @@ Requires Node 18 or later. The server ships as one bundled file (`server/server.
 
 **Offline:** open `server/dist/space-at-scale.html` in any modern browser. It has no network requests and no install.
 
-## 25 tools
+## 43 tools
 
 | Group | Tools |
 |---|---|
 | View | `open_space_at_scale` |
 | Simulation | `sim_state`, `sim_clock`, `events`, `run_evals` |
-| SCW graph | `scw_get`, `scw_children`, `scw_search`, `scw_laws`, `scw_inheritance_rules`, `scw_relations`, `validate_app_dropin` |
+| SCW graph | `scw_get`, `scw_children`, `scw_search`, `scw_laws`, `scw_inheritance_rules`, `scw_relations`, `graph_status`, `validate_app_dropin` |
 | Galaxy | `galaxy_field`, `galaxy_object`, `energy_ledger`, `link_hidden_universe` |
 | Missions and mining | `plan_trip`, `plan_mission`, `find_mining_targets`, `find_mining_targets_parallel`, `run_extraction_campaign` |
-| What-ifs | `inject_interstellar_comet`, `generate_universe`, `generate_exotic_universe`, `remove_state` |
+| Physical laws | `physics_laws`: 326 laws, each with its formula, its parent laws, its values for every body, and the checks that refuse what breaks one |
+| Sky and stars | `sky_check`, `sky_region`, `stream_catalog_region`, `densify_region`, `exoplanet_system`, `star_system`, `build_galaxy` |
+| Agents and missions | `agent_route_trace`, `agent_scw_spawn`, `region_build`, `mission_run`, `mission_loop`, `mission_fly`, `mission_places`, `route_trigger` |
+| What-ifs | `what_if_universe` (change any constant and every law follows, see [WHAT-IF-UNIVERSE](docs/WHAT-IF-UNIVERSE.md)), `inject_interstellar_comet`, `generate_universe`, `generate_exotic_universe`, `remove_state` |
 
 Public mode (`SCW_PUBLIC=1`, the default in this plugin) stores nothing. Generated universes and comets are returned, not persisted.
 
@@ -66,7 +69,7 @@ Public mode (`SCW_PUBLIC=1`, the default in this plugin) stores nothing. Generat
 cd server && npm ci && node test.js && node test-http.js
 ```
 
-The last run passed 87 of 87 checks over stdio and 9 of 9 over HTTP (`TEST-REPORT.md`). `PROVENANCE.json` records the SHA-256 and byte length of every shipped file and raw catalog. `node release.js` rebuilds, bundles, tests, packages and verifies the plugin. `server/tools/build-galaxy.js` rebuilds `galaxy.json` deterministically from the raw catalogs.
+`TEST-REPORT.md` holds the last run's counts. `PROVENANCE.json` records the SHA-256 and byte length of every shipped file and raw catalog. `node release.js` rebuilds, bundles, tests, packages and verifies the plugin. `server/tools/build-galaxy.js` rebuilds `galaxy.json` deterministically from the raw catalogs. `server/clean-catalogs.js` takes the planets that `server/not-real.json` rules out off the star catalogs, with the source for each.
 
 ## Data
 

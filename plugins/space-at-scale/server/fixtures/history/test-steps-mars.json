@@ -1,0 +1,80 @@
+[
+ {
+  "kind": "find",
+  "does": "Telescopes at Earth search the sky for Mars and follow it until its orbit is known. Mars settled before the bombardment, so it is there, but without those hits it wandered another way, so our own tables of where it is cannot be used.",
+  "uses": [
+   "SCW1:what-if-no-late-heavy-bombardment#mars-exists",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-where-on-a-date",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-orbit-shape",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-orbit-size",
+   "SCW1:what-if-no-late-heavy-bombardment#earth-exists"
+  ],
+  "follows_from": "SCW1:what-if-no-late-heavy-bombardment"
+ },
+ {
+  "kind": "window",
+  "does": "Work out from the orbit just measured when Earth and Mars line up so that a coasting craft meets Mars, and pick the launch window. Without the bombardment both orbits are a little different and Mars is elsewhere on its own, so our known launch windows do not hold.",
+  "uses": [
+   "SCW1:what-if-no-late-heavy-bombardment#mars-orbit-size",
+   "SCW1:what-if-no-late-heavy-bombardment#earth-orbit-size",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-orbit-shape",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-where-on-a-date"
+  ],
+  "follows_from": "SCW1:what-if-no-late-heavy-bombardment"
+ },
+ {
+  "kind": "launch",
+  "does": "Launch from Earth in that window onto a coasting path around the Sun that reaches the orbit of Mars. Earth is there to leave from, because it settled before the bombardment, and the push is set by the measured orbit of Mars, since without the hits that orbit is not quite ours.",
+  "uses": [
+   "SCW1:what-if-no-late-heavy-bombardment#earth-exists",
+   "SCW1:what-if-no-late-heavy-bombardment#earth-orbit-size",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-orbit-size",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-orbit-shape"
+  ],
+  "follows_from": "SCW1:what-if-no-late-heavy-bombardment"
+ },
+ {
+  "kind": "cruise",
+  "does": "Coast to Mars, keep taking pictures of it against the stars and correct the path with small burns. Without the bombardment Mars goes round on an orbit we know only from our own new measurements, so the craft must steer by what it sees and not by our tables.",
+  "uses": [
+   "SCW1:what-if-no-late-heavy-bombardment#mars-orbit-size",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-orbit-shape",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-where-on-a-date",
+   "SCW1:what-if-no-late-heavy-bombardment#earth-orbit-size"
+  ],
+  "follows_from": "SCW1:what-if-no-late-heavy-bombardment"
+ },
+ {
+  "kind": "pass",
+  "does": "Fly past Mars without stopping, high enough to stay clear of its air, and let its pull bend the path. Without what the bombardment brought, Mars may be a little lighter and smaller, so the aim point uses its whole possible range of mass and size, not only today's.",
+  "uses": [
+   "SCW1:what-if-no-late-heavy-bombardment#mars-mass",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-radius",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-orbit-size",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-orbit-shape",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-exists"
+  ],
+  "follows_from": "SCW1:what-if-no-late-heavy-bombardment"
+ },
+ {
+  "kind": "look",
+  "does": "During the pass, photograph and map the ground of Mars, above all where our own great basins lie. Without the bombardment some or all of those basins may be missing and nobody knows which, so the craft looks for what is there and does not expect our map.",
+  "uses": [
+   "SCW1:what-if-no-late-heavy-bombardment#mars-surface",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-radius"
+  ],
+  "follows_from": "SCW1:what-if-no-late-heavy-bombardment"
+ },
+ {
+  "kind": "send",
+  "does": "Radio the pictures and measurements back to Earth, which is there to listen because it settled before the bombardment. How far apart the two planets are then depends on orbits that the missing hits left a little different, so the antenna points by the measured orbits.",
+  "uses": [
+   "SCW1:what-if-no-late-heavy-bombardment#earth-exists",
+   "SCW1:what-if-no-late-heavy-bombardment#earth-orbit-size",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-orbit-size",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-orbit-shape",
+   "SCW1:what-if-no-late-heavy-bombardment#mars-surface"
+  ],
+  "follows_from": "SCW1:what-if-no-late-heavy-bombardment"
+ }
+]

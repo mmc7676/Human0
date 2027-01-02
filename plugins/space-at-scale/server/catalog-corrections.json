@@ -1,0 +1,1096 @@
+{
+ "what": "Every value that a physics check found wrong in the app's tables, what it is now and who says so. correct-catalogs.js applies the ones of the two catalogs; the ones of the .js files are already in the code. export.js writes them on the graph.",
+ "read_on": "2026-12-28",
+ "pulsars": {
+  "table": "galaxy.json",
+  "field": "spin period and age",
+  "old": 0,
+  "new": null,
+  "why": "the ATNF Pulsar Catalogue gives no value for these; the table had 0. 30 spin periods and 847 ages"
+ },
+ "values": [
+  {
+   "table": "physics-core.js",
+   "body": "Miranda",
+   "field": "orbit size, km",
+   "old": 129390,
+   "new": 129846,
+   "source": "NASA JPL, Planetary Satellite Mean Elements, URA182 (read December 28, 2026)",
+   "url": "https://ssd.jpl.nasa.gov/sats/elem/sep.html",
+   "why": "the old size did not fit its period; JPL Horizons puts it 129,677 to 129,965 km away on three dates"
+  },
+  {
+   "table": "laws-core.js",
+   "body": "Charon",
+   "field": "density, g/cm3",
+   "old": 1.853,
+   "new": 1.701,
+   "source": "Nimmo et al. 2017, Icarus 287",
+   "url": "https://arxiv.org/abs/1603.00821",
+   "why": "JPL's table prints 1.853, which its own mass and radius for Charon do not give (1.705)"
+  },
+  {
+   "table": "laws-core.js",
+   "body": "Jupiter",
+   "field": "J2",
+   "old": 0.014736,
+   "new": 0.0146965735,
+   "source": "Durante et al. 2020 (Juno), table 2",
+   "url": "https://cris.unibo.it/retrieve/e1dcb333-d587-7715-e053-1705fe0a6cc9/2020%20Durante%20-%20Jupiter%20Juno%20mid-mission.pdf",
+   "why": "the laws and the orbit code used two different values"
+  },
+  {
+   "table": "physics-core.js",
+   "body": "Jupiter",
+   "field": "J2",
+   "old": 0.014697,
+   "new": 0.0146965735,
+   "source": "Durante et al. 2020 (Juno), table 2",
+   "url": "https://cris.unibo.it/retrieve/e1dcb333-d587-7715-e053-1705fe0a6cc9/2020%20Durante%20-%20Jupiter%20Juno%20mid-mission.pdf",
+   "why": "the laws and the orbit code used two different values"
+  },
+  {
+   "table": "laws-core.js",
+   "body": "Moon",
+   "field": "J2",
+   "old": 0.0002027,
+   "new": 0.00020321572,
+   "source": "Williams et al. 2014 (GRAIL, GL0660B)",
+   "url": "https://doi.org/10.1002/2013JE004559",
+   "why": "the laws and the orbit code used two different values"
+  },
+  {
+   "table": "physics-core.js",
+   "body": "Moon",
+   "field": "J2",
+   "old": 0.00020323,
+   "new": 0.00020321572,
+   "source": "Williams et al. 2014 (GRAIL, GL0660B)",
+   "url": "https://doi.org/10.1002/2013JE004559",
+   "why": "the laws and the orbit code used two different values"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "HD 93351 b",
+   "field": "e",
+   "old": -0.129287,
+   "new": 0.549,
+   "source": "NASA Exoplanet Archive, Planetary Systems table (read December 28, 2026)",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/",
+   "why": "an eccentricity cannot be negative"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "HD 155918 b",
+   "field": "e",
+   "old": -0.079533,
+   "new": 0.194,
+   "source": "NASA Exoplanet Archive, Planetary Systems table (read December 28, 2026)",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/",
+   "why": "an eccentricity cannot be negative"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "HD 39392 b",
+   "field": "a",
+   "old": 0.11,
+   "new": 1.08,
+   "source": "Wilson et al. 2016, table 3",
+   "url": "https://arxiv.org/abs/1602.02749",
+   "why": "the catalog slipped a decimal"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "HIP 12961 b",
+   "field": "a",
+   "old": 0.13,
+   "new": 0.25,
+   "source": "Forveille et al. 2011, table 2",
+   "url": "https://arxiv.org/abs/1012.1168",
+   "why": "the catalog has another number than the paper"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "WASP-79 b",
+   "field": "a",
+   "old": 0.0362,
+   "new": 0.0539,
+   "source": "Smalley et al. 2012, table 4",
+   "url": "https://arxiv.org/abs/1206.1177",
+   "why": "the catalog has another number than the paper"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "OGLE2-TR-L9 b",
+   "field": "a",
+   "old": 0.0308,
+   "new": 0.0418,
+   "source": "Lendl et al. 2010, table 2",
+   "url": "https://arxiv.org/abs/1007.0589",
+   "why": "the later paper says the first one made a calculation error"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "LTT 1445 A c",
+   "field": "a",
+   "old": 0.0396,
+   "new": 0.02661,
+   "source": "Winters et al. 2022, table 3",
+   "url": "https://arxiv.org/abs/2107.14737",
+   "why": "the catalog has another number than the paper"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "WASP-91 b",
+   "field": "P",
+   "old": 1.798581,
+   "new": 2.798581,
+   "source": "Anderson et al. 2017, table 2",
+   "url": "https://arxiv.org/abs/1701.03776",
+   "why": "the catalog mistyped the first digit"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "Kepler-538 b",
+   "field": "a",
+   "old": 0.4669,
+   "new": 0.3548,
+   "source": "Mayo et al. 2019, table 2",
+   "url": "https://arxiv.org/abs/1908.08585",
+   "why": "the catalog has another number than the paper"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "EPIC 220674823 c",
+   "field": "a",
+   "old": 0.064,
+   "new": 0.105,
+   "source": "Guenther et al. 2017, table 4",
+   "url": "https://arxiv.org/abs/1705.04163",
+   "why": "the catalog has another number than the paper"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "TOI-519 b",
+   "field": "a",
+   "old": 0.012,
+   "new": 0.0159,
+   "source": "Kagetani et al. 2023, tables 1 and 4",
+   "url": "https://arxiv.org/abs/2304.14703",
+   "why": "the first paper only had the star's rough size"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "TOI-519 b",
+   "field": "mass",
+   "old": 14,
+   "new": 0.463,
+   "source": "Kagetani et al. 2023, tables 1 and 4",
+   "url": "https://arxiv.org/abs/2304.14703",
+   "why": "14 was an upper limit; the mass has since been measured"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "Kepler-1705 b",
+   "field": "a",
+   "old": 0.08,
+   "new": 0.08905,
+   "source": "Leleu et al. 2021, tables 1 and 2",
+   "url": "https://arxiv.org/abs/2111.06825",
+   "why": "the paper's orbit in star radii (15.21) times its star radius (1.259 Suns)"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "Kepler-1705 c",
+   "field": "a",
+   "old": 0.0416,
+   "new": 0.1033,
+   "source": "Leleu et al. 2021, tables 1 and 2",
+   "url": "https://arxiv.org/abs/2111.06825",
+   "why": "the paper's orbit in star radii (17.64) times its star radius (1.259 Suns)"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "Kepler-445 b",
+   "field": "a",
+   "old": 0.102,
+   "new": 0.02139,
+   "source": "Muirhead et al. 2015, tables 2 to 4",
+   "url": "https://arxiv.org/abs/1501.01305",
+   "why": "the catalog took the orbit in star radii (21.9) as if the star were as wide as the Sun; it is 0.21 as wide"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "Kepler-445 c",
+   "field": "a",
+   "old": 0.141,
+   "new": 0.02949,
+   "source": "Muirhead et al. 2015, tables 2 to 4",
+   "url": "https://arxiv.org/abs/1501.01305",
+   "why": "the catalog took the orbit in star radii (30.2) as if the star were as wide as the Sun; it is 0.21 as wide"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "Kepler-445 d",
+   "field": "a",
+   "old": 0.2,
+   "new": 0.0419,
+   "source": "Muirhead et al. 2015, tables 2 to 4",
+   "url": "https://arxiv.org/abs/1501.01305",
+   "why": "the catalog took the orbit in star radii (42.9) as if the star were as wide as the Sun; it is 0.21 as wide"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "Kepler-446 b",
+   "field": "a",
+   "old": 0.067,
+   "new": 0.01585,
+   "source": "Muirhead et al. 2015, tables 2 to 4",
+   "url": "https://arxiv.org/abs/1501.01305",
+   "why": "the catalog took the orbit in star radii (14.2) as if the star were as wide as the Sun; it is 0.24 as wide"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "Kepler-446 c",
+   "field": "a",
+   "old": 0.104,
+   "new": 0.025,
+   "source": "Muirhead et al. 2015, tables 2 to 4",
+   "url": "https://arxiv.org/abs/1501.01305",
+   "why": "the catalog took the orbit in star radii (22.4) as if the star were as wide as the Sun; it is 0.24 as wide"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "Kepler-446 d",
+   "field": "a",
+   "old": 0.147,
+   "new": 0.03527,
+   "source": "Muirhead et al. 2015, tables 2 to 4",
+   "url": "https://arxiv.org/abs/1501.01305",
+   "why": "the catalog took the orbit in star radii (31.6) as if the star were as wide as the Sun; it is 0.24 as wide"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "HAT-P-65 b",
+   "field": "e",
+   "old": 0.3,
+   "new": null,
+   "source": "Hartman et al. 2016",
+   "url": "https://arxiv.org/abs/1609.02767",
+   "why": "0.3 was the upper limit; the paper takes the orbit as round and measures no stretch"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "WASP-34 c",
+   "field": "a",
+   "old": 14.96,
+   "new": null,
+   "source": "Knutson et al. 2014",
+   "url": "https://arxiv.org/abs/1312.2954",
+   "why": "14.96 is the planet's mass, copied into its orbit size; the paper gives no size"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "planet",
+   "body": "TOI-2048 b",
+   "field": "a",
+   "old": 0.19,
+   "new": null,
+   "source": "Newton et al. 2022, table 8",
+   "url": "https://arxiv.org/abs/2206.06254",
+   "why": "the paper gives no size in AU, only 32.5 star radii"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "star",
+   "body": "WASP-60",
+   "field": "mass",
+   "old": 0.514,
+   "new": 1.078,
+   "source": "Hebrard et al. 2013, table 3",
+   "url": "https://arxiv.org/abs/1211.0810",
+   "why": "0.514 is the planet's mass, copied to the star"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "star",
+   "body": "WASP-109",
+   "field": "mass",
+   "old": 0.91,
+   "new": 1.203,
+   "source": "Anderson et al. 2014 (WASP-109), table 6",
+   "url": "https://arxiv.org/abs/1410.3449",
+   "why": "0.91 is the planet's mass, copied to the star"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "star",
+   "body": "Kepler-441",
+   "field": "mass",
+   "old": 0.0572,
+   "new": 0.572,
+   "source": "Torres et al. 2015, table 6",
+   "url": "https://arxiv.org/abs/1501.01101",
+   "why": "the catalog slipped a decimal"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "star",
+   "body": "Kepler-1705",
+   "field": "mass",
+   "old": 0.838,
+   "new": 1.139,
+   "source": "Leleu et al. 2021, tables 1 and 2",
+   "url": "https://arxiv.org/abs/2111.06825",
+   "why": "the star was measured again"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "star",
+   "body": "Kepler-1705",
+   "field": "radius",
+   "old": 0.768,
+   "new": 1.259,
+   "source": "Leleu et al. 2021, tables 1 and 2",
+   "url": "https://arxiv.org/abs/2111.06825",
+   "why": "the star was measured again"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "star",
+   "body": "TOI-519",
+   "field": "mass",
+   "old": 0.37,
+   "new": 0.335,
+   "source": "Kagetani et al. 2023, tables 1 and 4",
+   "url": "https://arxiv.org/abs/2304.14703",
+   "why": "the star was measured again"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "star",
+   "body": "TOI-519",
+   "field": "radius",
+   "old": 0.37,
+   "new": 0.35,
+   "source": "Kagetani et al. 2023, tables 1 and 4",
+   "url": "https://arxiv.org/abs/2304.14703",
+   "why": "the star was measured again"
+  },
+  {
+   "table": "exo_systems.json",
+   "type": "binary",
+   "body": "Kepler-34",
+   "field": "a",
+   "old": 0.11590877,
+   "new": 0.22882,
+   "source": "Welsh et al. 2012, supplementary table 1",
+   "url": "https://arxiv.org/abs/1204.3955",
+   "why": "the catalog lists how far one star is from the middle, not from the other star"
+  },
+  {
+   "table": "galaxy.json",
+   "type": "event",
+   "body": "GW170817",
+   "field": "final mass, Suns",
+   "old": 2.8,
+   "new": null,
+   "source": "Abbott et al. 2019 (GWTC-1), table III",
+   "url": "https://arxiv.org/abs/1811.12907",
+   "why": "2.8 is an upper limit in the paper, not a mass; it is kept as final_mass_max_msun",
+   "max": 2.8
+  }
+ ],
+ "moved": [
+  {
+   "planet": "OGLE-2019-BLG-0299 b",
+   "from": "KMT-2017-BLG-2509",
+   "why": "two different stars in two parts of the sky, reported in one paper and filed as one system",
+   "source": "Han et al. 2021, tables 1 and 6",
+   "url": "https://arxiv.org/abs/2109.07068",
+   "system": {
+    "name": "OGLE-2019-BLG-0299",
+    "aliases": [
+     "KMT-2019-BLG-2735"
+    ],
+    "ra": 266.67946,
+    "dec": -23.58431,
+    "dist_pc": 5830
+   },
+   "star_mass": 0.59
+  }
+ ],
+ "inconsistent": {
+  "what": "The orbit size, period and star mass on file do not fit Kepler's third law within 10%, and no source read settles which is wrong. The values stay as the catalog has them. off_percent: how far the period on file is from the one that size and mass give",
+  "planets": {
+   "CoRoT-29 b": {
+    "off_percent": 14,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "DE CVn b": {
+    "off_percent": -41.2,
+    "why": "it circles two stars, 0.92 Suns together; the catalog lists only the white dwarf, 0.51",
+    "url": "https://arxiv.org/abs/1811.08625"
+   },
+   "EPIC 201170410 b": {
+    "off_percent": 53.7,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2009.09285"
+   },
+   "EPIC 201596316 b": {
+    "off_percent": 18.5,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "EPIC 220504338 b": {
+    "off_percent": 16,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "EPIC 220674823 b": {
+    "off_percent": 30.7,
+    "why": "two papers give 0.011 and 0.0116 AU, both too small for the period; the error bar of the second reaches it",
+    "url": "https://arxiv.org/abs/1705.04163"
+   },
+   "EPIC 228735255 b": {
+    "off_percent": 25.6,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "EPIC 22881391 b": {
+    "off_percent": -24.1,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "FN Lyr b": {
+    "off_percent": 380,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "G 9-40 b": {
+    "off_percent": 12.1,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "GJ 180 b": {
+    "off_percent": 10.2,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "GJ 180 d": {
+    "off_percent": 11.1,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "GJ 229 b": {
+    "off_percent": 28.9,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "GJ 229 c": {
+    "off_percent": 28.9,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "GJ 422 b": {
+    "off_percent": -11.8,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "GJ 682 c": {
+    "off_percent": 10.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Gliese 3470 b": {
+    "off_percent": 19.5,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Gliese 676 A c": {
+    "off_percent": -14.2,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HAT-P-31 b": {
+    "off_percent": 17.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 102329 b": {
+    "off_percent": -15.8,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 104985 b": {
+    "off_percent": -10.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 113337 b": {
+    "off_percent": 19.1,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 116029 b": {
+    "off_percent": -10.9,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 122430 b": {
+    "off_percent": 19,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 12661 c": {
+    "off_percent": 18.2,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 128356 b": {
+    "off_percent": -18.8,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 141399 e": {
+    "off_percent": 26.7,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 148156 b": {
+    "off_percent": -20.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 148427 b": {
+    "off_percent": 21.9,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 164604 b": {
+    "off_percent": 23.8,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 178911 B b": {
+    "off_percent": 12.2,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 179079 b": {
+    "off_percent": 13.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 192699 b": {
+    "off_percent": -18.9,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 208487 b": {
+    "off_percent": 11.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 212771 b": {
+    "off_percent": -18.6,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 219828 b": {
+    "off_percent": 22,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 224538 b": {
+    "off_percent": 17.6,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 224693 b": {
+    "off_percent": -24.9,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 22532 b": {
+    "off_percent": 14.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 22946 b": {
+    "off_percent": -15.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 22946 c": {
+    "off_percent": -15.2,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 22946 d": {
+    "off_percent": -15.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 240210 b": {
+    "off_percent": -18.7,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 28109 b": {
+    "off_percent": 40.7,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2205.09046"
+   },
+   "HD 28185 b": {
+    "off_percent": 11.9,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 330075 b": {
+    "off_percent": 17.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 33283 b": {
+    "off_percent": -19.5,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 39091 b": {
+    "off_percent": 10.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 40956 b": {
+    "off_percent": 35.3,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/1711.07173"
+   },
+   "HD 41004 A b": {
+    "off_percent": -24.5,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 62509 b": {
+    "off_percent": -10.8,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 64121 b": {
+    "off_percent": 17.8,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 86081 b": {
+    "off_percent": -16.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HD 95089 b": {
+    "off_percent": -12.1,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HIP 67851 b": {
+    "off_percent": -11,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HIP 67851 c": {
+    "off_percent": -10.7,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "HIP 70849 b": {
+    "off_percent": -30.8,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "K2-285 b": {
+    "off_percent": 16.1,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://research.chalmers.se/publication/509604"
+   },
+   "K2-285 c": {
+    "off_percent": -24.7,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://research.chalmers.se/publication/509604"
+   },
+   "K2-285 d": {
+    "off_percent": -35.5,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://research.chalmers.se/publication/509604"
+   },
+   "K2-285 e": {
+    "off_percent": -51.9,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://research.chalmers.se/publication/509604"
+   },
+   "K2-286 b": {
+    "off_percent": -19.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "K2-288 B b": {
+    "off_percent": -25.7,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "K2-290 c": {
+    "off_percent": -14.2,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "K2-316 b": {
+    "off_percent": 11.4,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2007.12744"
+   },
+   "K2-316 c": {
+    "off_percent": -34.3,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2007.12744"
+   },
+   "K2-317 b": {
+    "off_percent": -14.6,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2007.12744"
+   },
+   "K2-318 b": {
+    "off_percent": -47.8,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2007.12744"
+   },
+   "K2-319 b": {
+    "off_percent": 20.6,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2007.12744"
+   },
+   "K2-320 b": {
+    "off_percent": 11.8,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2007.12744"
+   },
+   "K2-321 b": {
+    "off_percent": -41.3,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2007.12744"
+   },
+   "K2-322 b": {
+    "off_percent": 23.2,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2007.12744"
+   },
+   "K2-325 b": {
+    "off_percent": 14.9,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2007.12744"
+   },
+   "K2-326 b": {
+    "off_percent": -11.9,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2007.12744"
+   },
+   "K2-33 b": {
+    "off_percent": 32.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "K2-356 b": {
+    "off_percent": -14.6,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "K2-357 b": {
+    "off_percent": -19.7,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "K2-358 b": {
+    "off_percent": 17.2,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "K2-411 b": {
+    "off_percent": -23.1,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2210.10805"
+   },
+   "K2-413 b": {
+    "off_percent": 57.6,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2210.10805"
+   },
+   "K2-413 c": {
+    "off_percent": 49.4,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2210.10805"
+   },
+   "K2-414 c": {
+    "off_percent": 26.7,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/2210.10805"
+   },
+   "K2-417 b": {
+    "off_percent": -14.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "K2-60 b": {
+    "off_percent": -15.2,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "KIC 10001893 b": {
+    "off_percent": 16.6,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "KIC 10001893 d": {
+    "off_percent": 52.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "KOI-1860 b": {
+    "off_percent": 76.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "KOI-806.01": {
+    "off_percent": 10.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-1004 b": {
+    "off_percent": -12,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-1661 b": {
+    "off_percent": -12.8,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-1708 b-i": {
+    "off_percent": 17.5,
+    "why": "it is a possible moon of Kepler-1708 b, not confirmed, and these numbers are not an orbit around the star",
+    "url": "https://arxiv.org/abs/2201.04643"
+   },
+   "Kepler-186 b": {
+    "off_percent": 15.8,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-186 c": {
+    "off_percent": 16,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-186 d": {
+    "off_percent": 15.7,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-186 e": {
+    "off_percent": 16.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-210 b": {
+    "off_percent": 210.3,
+    "why": "the paper measures the orbit in star radii from the transits, and that does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/1403.3238"
+   },
+   "Kepler-210 c": {
+    "off_percent": 138.9,
+    "why": "the paper measures the orbit in star radii from the transits, and that does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/1403.3238"
+   },
+   "Kepler-27 b": {
+    "off_percent": -16.5,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-27 c": {
+    "off_percent": -17.2,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-410 A b": {
+    "off_percent": 25.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-421 b": {
+    "off_percent": 27.6,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-436 b": {
+    "off_percent": -24.2,
+    "why": "the paper's own orbit size does not fit its star mass and period; its error bars reach that far",
+    "url": "https://arxiv.org/abs/1501.01101"
+   },
+   "Kepler-440 b": {
+    "off_percent": 76.3,
+    "why": "the paper's own orbit size does not fit its star mass and period; its error bars reach that far",
+    "url": "https://arxiv.org/abs/1501.01101"
+   },
+   "Kepler-441 b": {
+    "off_percent": -16.2,
+    "why": "the paper's own orbit size does not fit its star mass and period; its error bars reach that far",
+    "url": "https://arxiv.org/abs/1501.01101"
+   },
+   "Kepler-443 b": {
+    "off_percent": 20,
+    "why": "the paper's own orbit size does not fit its star mass and period; its error bars reach that far",
+    "url": "https://arxiv.org/abs/1501.01101"
+   },
+   "Kepler-445 b": {
+    "off_percent": 10.8,
+    "why": "corrected, but the star's radius is only known to 14%, and the orbit size rests on it",
+    "url": "https://arxiv.org/abs/1501.01305"
+   },
+   "Kepler-445 c": {
+    "off_percent": 11.7,
+    "why": "corrected, but the star's radius is only known to 14%, and the orbit size rests on it",
+    "url": "https://arxiv.org/abs/1501.01305"
+   },
+   "Kepler-445 d": {
+    "off_percent": 10.4,
+    "why": "corrected, but the star's radius is only known to 14%, and the orbit size rests on it",
+    "url": "https://arxiv.org/abs/1501.01305"
+   },
+   "Kepler-447 b": {
+    "off_percent": -12.5,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-45 b": {
+    "off_percent": 16.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-50 b": {
+    "off_percent": 11.5,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-50 c": {
+    "off_percent": 11.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-63 b": {
+    "off_percent": 13.2,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-69 b": {
+    "off_percent": 17.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-69 c": {
+    "off_percent": 16.7,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-90 f": {
+    "off_percent": 12.7,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-968 b": {
+    "off_percent": 14.9,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-968 c": {
+    "off_percent": 14.9,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Kepler-968 d": {
+    "off_percent": 14.9,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "LTT 9779 b": {
+    "off_percent": -12.5,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "MASCARA-1 b": {
+    "off_percent": -13.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "NGTS-14 A b": {
+    "off_percent": 13.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "NGTS-16 b": {
+    "off_percent": 11.1,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "NGTS-17 b": {
+    "off_percent": 16.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "NGTS-18 b": {
+    "off_percent": -11.8,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "NGTS-4 b": {
+    "off_percent": 21.1,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-1098 b": {
+    "off_percent": -19.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-1227 b": {
+    "off_percent": 17.1,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-1268 b": {
+    "off_percent": 13.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-1288 b": {
+    "off_percent": -21.5,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-132 b": {
+    "off_percent": 35.7,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/1911.02012"
+   },
+   "TOI-1411 b": {
+    "off_percent": -12.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-1807 b": {
+    "off_percent": 78,
+    "why": "a later paper gives 0.0135 AU, give or take 0.002, and that does not settle it",
+    "url": "https://arxiv.org/abs/2210.04162"
+   },
+   "TOI-181 b": {
+    "off_percent": -10.2,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-1820 b": {
+    "off_percent": -25,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-198 b": {
+    "off_percent": -39.4,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-2076 b": {
+    "off_percent": 64.9,
+    "why": "the first paper's size (0.0631 AU) and a later one's (0.0682 AU) both miss what the period and star mass need",
+    "url": "https://arxiv.org/abs/2203.03194"
+   },
+   "TOI-2158 b": {
+    "off_percent": 23.8,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-262 b": {
+    "off_percent": -55.8,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-451 b": {
+    "off_percent": 11.2,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-470 b": {
+    "off_percent": -24.2,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-615 b": {
+    "off_percent": -12.9,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-733 b": {
+    "off_percent": -14.7,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "TOI-892 b": {
+    "off_percent": 18,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "WASP-33 b": {
+    "off_percent": 10.8,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   },
+   "Wendelstein-1 b": {
+    "off_percent": 24.2,
+    "why": "the paper's own orbit size does not fit its star mass and period; its error bars reach that far",
+    "url": "https://arxiv.org/abs/2005.13560"
+   },
+   "Wendelstein-2 b": {
+    "off_percent": 14.6,
+    "why": "the paper's own orbit size does not fit its star mass and period; its error bars reach that far",
+    "url": "https://arxiv.org/abs/2005.13560"
+   },
+   "XO-6 b": {
+    "off_percent": -46.3,
+    "why": "the paper's own orbit size does not fit its star mass and period",
+    "url": "https://arxiv.org/abs/1612.02776"
+   },
+   "iota Draconis b": {
+    "off_percent": 15.3,
+    "why": "the catalog's orbit size, period and star mass do not fit each other, and its papers were not read one by one; most often the star was measured again after the size was worked out"
+   }
+  },
+  "pairs": {
+   "30 Ari A": {
+    "why": "the catalog lists its size to one figure (0.02 AU)"
+   }
+  },
+  "close_approach": {
+   "GJ 3222 b": {
+    "why": "its radius is an estimate, not a measurement, and its stretch (0.929) is known only to within about 0.08, which decides how close it comes",
+    "url": "https://exoplanet.eu/catalog/gj_3222_ab--9299/"
+   }
+  }
+ }
+}

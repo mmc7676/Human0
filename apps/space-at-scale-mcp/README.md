@@ -43,3 +43,14 @@ npm ci
 npm run build
 npm test
 ```
+
+## Neo4j beside memory
+
+The six nested-space tools (`scw_get`, `scw_children`, `scw_search`, `scw_laws`, `scw_inheritance_rules`, `scw_relations`) can answer from a Neo4j database. Everything else runs on the tables in memory.
+
+- Set four secrets on the Worker: `NEO4J_URI`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`, `NEO4J_DATABASE`. Without them nothing changes.
+- With them, Neo4j answers by default and each answer ends with `Source: Neo4j.` If it can't answer, memory does, and the answer says why.
+- `source` picks one: `memory`, `neo4j` (an error if it can't answer) or `compare` (both, and whether they agree). `graph_status` says what is connected.
+- The Worker reads over HTTPS with read-only requests. It has no way to write.
+
+The graph package (`space-at-scale-neo4j`) loads the database, and its `connect-server.js` deploys `wrangler.preview.jsonc` and sets the secrets.

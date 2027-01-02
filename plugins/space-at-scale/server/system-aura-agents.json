@@ -1,0 +1,38 @@
+{
+ "_note": "The agents that run inside Neo4j Aura. Their full files are not in this repository; this is their name, what they say they do and their tools, copied on December 31, 2026.",
+ "agents": [
+  {
+   "name": "Space at Scale physics checker",
+   "says": "Checks whether the numbers stored in the Space at Scale graph obey the laws of physics, and names what fails. It only reads.",
+   "tools": [
+    "check_solar_system_orbits",
+    "check_star_and_exoplanet_orbits",
+    "check_bodies",
+    "check_black_holes_and_waves",
+    "check_law_values_of_worlds",
+    "check_law_values_of_craft_and_stars",
+    "check_structure",
+    "look_up",
+    "show_what_is_covered"
+   ],
+   "file": "neo4j-agent/space-at-scale-physics-agent-2.json"
+  },
+  {
+   "name": "Space at Scale mission auditor",
+   "says": "Checks that saved missions were written correctly and stayed inside their limits, sets each report beside what the craft found, and evaluates how the missions went. It only reads.",
+   "tools": [
+    "check_missions_and_places",
+    "check_steps_and_totals",
+    "check_links_and_skills",
+    "check_dates_and_recordings",
+    "check_teams_and_messages",
+    "check_scw_limits",
+    "check_approvals_and_claims",
+    "how_the_missions_went",
+    "read_the_report",
+    "show_what_is_not_checked"
+   ],
+   "file": "neo4j-mission-auditor/space-at-scale-mission-auditor.json"
+  }
+ ]
+}

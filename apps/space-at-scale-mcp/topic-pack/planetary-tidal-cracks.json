@@ -1,0 +1,164 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "planetary-tidal-cracks",
+ "topic": {
+  "id": "planetary-tidal-cracks",
+  "label": "Planetary Tidal Cracks",
+  "desc": "Reading moving cracks and icequakes on ice-covered moons from orbit: when the tide opens and closes them, where the quakes run, and what that means for a landing."
+ },
+ "concepts": [
+  [
+   "ptc-tidal-timing",
+   "Tidal Crack Timing",
+   "planetary-tidal-cracks",
+   "When cracks in an ice shell open and close as the tide from the planet rises and falls over one orbit.",
+   [
+    "tide",
+    "crack",
+    "open",
+    "close",
+    "orbit",
+    "period"
+   ]
+  ],
+  [
+   "ptc-icequake-location",
+   "Icequake Location",
+   "planetary-tidal-cracks",
+   "Finding where icequakes start along a crack, and how sure the location is, from orbit or from the surface.",
+   [
+    "icequake",
+    "locate",
+    "seismic",
+    "crack",
+    "error"
+   ]
+  ],
+  [
+   "ptc-landing-hazard",
+   "Moving Ice Landing Hazard",
+   "planetary-tidal-cracks",
+   "Judging the risk moving ice adds to a landing site, separate from how rough the ground is.",
+   [
+    "hazard",
+    "landing",
+    "risk",
+    "moving ice"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "ptc-time-open-close",
+   "ptc-tidal-timing",
+   "Time How Cracks Open and Close",
+   "From orbit, time how cracks open and close with the tide over repeated passes, and locate icequakes along them.",
+   "procedural",
+   [
+    [
+     "ptc-tide-analyst",
+     "primary"
+    ],
+    [
+     "ptc-ice-seismologist",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ptc-locate-icequakes",
+   "ptc-icequake-location",
+   "Locate Icequakes Along a Crack",
+   "Locate icequakes along a crack from repeated radar or seismic readings, and state the location error.",
+   "semantic",
+   [
+    [
+     "ptc-ice-seismologist",
+     "primary"
+    ],
+    [
+     "ptc-tide-analyst",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "ptc-rate-moving-ice",
+   "ptc-landing-hazard",
+   "Rate Moving Ice at a Site",
+   "Compare crack motion at a landing site with a still site, and say how much landing risk the motion adds.",
+   "semantic",
+   [
+    [
+     "ptc-hazard-assessor",
+     "primary"
+    ],
+    [
+     "ptc-ice-seismologist",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "ptc-tide-analyst": "Tidal Motion Analyst",
+  "ptc-ice-seismologist": "Ice Shell Seismologist",
+  "ptc-hazard-assessor": "Landing Hazard Assessor"
+ },
+ "mcp": [
+  [
+   "Consensus",
+   "65247229-f0c7-49df-9044-fcbb8b3894c6",
+   "Explore scientific research",
+   [
+    "search",
+    "create_thread",
+    "add_to_thread",
+    "get_thread",
+    "find_threads",
+    "get_full_text",
+    "get_references",
+    "get_citations"
+   ],
+   "registry",
+   "SearchMcpRegistry 2026-12-26"
+  ],
+  [
+   "Space-at-Scale",
+   null,
+   "Space-at-Scale MCP server: mission agents (mission_run), region builder (region_build), trips, mining targets and the SCW graph.",
+   [
+    "region_build",
+    "mission_run",
+    "plan_trip",
+    "plan_mission",
+    "find_mining_targets",
+    "sim_state"
+   ],
+   "web-listed",
+   "https://github.com/mmc7676/Human0/tree/main/plugins/space-at-scale"
+  ]
+ ],
+ "lexicon": {
+  "tidal-motion": "tide crack open close orbit period",
+  "icequakes": "icequake locate seismic error",
+  "landing-hazard": "hazard landing risk moving ice"
+ },
+ "provenance": {
+  "levels": {
+   "topic": "generated",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "mcp_notes": "Rows copied from packs whose servers were already verified; not checked again for this draft.",
+  "limitations": "Drafted by a model inside a mission for one uncovered step. A generated hypothesis, not curated knowledge.",
+  "lineage": {
+   "step": "time how cracks open and close with the tide and locate icequakes along them from orbit",
+   "reason": "best live match is outside spaceflight (earth-environment-place, 0.3085)",
+   "drafted": "2026-12-28"
+  },
+  "status": "Draft. Written by hand by a Claude session from the exact prompt mission-replan.js sends; validate_topic_pack returned ok on 2026-12-28. Not independently reviewed, not approved, not loaded."
+ }
+}

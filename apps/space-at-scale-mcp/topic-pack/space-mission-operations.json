@@ -1,0 +1,369 @@
+{
+ "schema": "human0.topic-pack/1",
+ "id": "space-mission-operations",
+ "topic": {
+  "id": "space-mission-operations",
+  "label": "Space Mission Operations",
+  "desc": "Planning, flying and replanning autonomous space missions inside enforced SCWs: goals to plans, transfer legs and Lagrange anchors, survey and assay, shortfall replanning, light-delayed telemetry, region building and scoring."
+ },
+ "concepts": [
+  [
+   "smo-mission-planning",
+   "Mission Planning",
+   "space-mission-operations",
+   "Turn a goal into a plan graph of decision nodes: launch site, launch window, targets, staging anchors and the trip home, priced in delta-v and days.",
+   [
+    "mission",
+    "plan",
+    "launch window",
+    "delta-v",
+    "target"
+   ]
+  ],
+  [
+   "smo-navigation",
+   "Navigation and Course Correction",
+   "space-mission-operations",
+   "Fly the plan on real ephemerides: transfer legs, arrival, correction burns, and moving anchors such as Lagrange points tied to a body pair.",
+   [
+    "navigation",
+    "trajectory",
+    "burn",
+    "lagrange",
+    "ephemeris"
+   ]
+  ],
+  [
+   "smo-survey-assay",
+   "Survey and Assay",
+   "space-mission-operations",
+   "Measure a body before committing to it: remote sensing by band within sensor range, assay on arrival, and the gap between catalog estimate and measured grade.",
+   [
+    "survey",
+    "assay",
+    "spectrometer",
+    "grade",
+    "remote sensing"
+   ]
+  ],
+  [
+   "smo-autonomous-replanning",
+   "Autonomous Replanning",
+   "space-mission-operations",
+   "When reality differs from the plan, pick the next best reachable option inside the SCW while keeping fuel to return; the new path is a trace.",
+   [
+    "replan",
+    "adapt",
+    "fuel reserve",
+    "option",
+    "trace"
+   ]
+  ],
+  [
+   "smo-telemetry",
+   "Signal-Delayed Telemetry",
+   "space-mission-operations",
+   "What Earth knows: craft reports arrive after the light time, distinct from the simulator's full observability.",
+   [
+    "telemetry",
+    "light delay",
+    "signal",
+    "report",
+    "observability"
+   ]
+  ],
+  [
+   "smo-region-building",
+   "Region Building",
+   "space-mission-operations",
+   "A builder agent maps a region before missions enter: bodies, estimates and anchors inside the SCW bound.",
+   [
+    "builder",
+    "map",
+    "region",
+    "catalog",
+    "anchor"
+   ]
+  ],
+  [
+   "smo-mission-scoring",
+   "Mission Scoring",
+   "space-mission-operations",
+   "Score each mission against the simulator's truth: delivered amount, fuel used, bounds kept, replans and refusals.",
+   [
+    "score",
+    "delivered",
+    "fuel",
+    "bounds",
+    "eval"
+   ]
+  ]
+ ],
+ "skills": [
+  [
+   "smo-goal-to-plan",
+   "smo-mission-planning",
+   "Goal to Plan",
+   "Parse a goal (amount, material, destination) and build the first plan from mapped estimates.",
+   "procedural",
+   [
+    [
+     "smo-flight-director",
+     "primary"
+    ],
+    [
+     "smo-mission-checker",
+     "checker"
+    ],
+    [
+     "smo-navigator",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smo-launch-site-choice",
+   "smo-mission-planning",
+   "Launch Site Choice",
+   "Compare Earth, the Moon and Sun-Earth L1/L2 as departure points by departure delta-v.",
+   "procedural",
+   [
+    [
+     "smo-flight-director",
+     "primary"
+    ],
+    [
+     "smo-mission-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "smo-transfer-legs",
+   "smo-navigation",
+   "Transfer Legs",
+   "Price and time a leg between two orbits, with the plane change at the slower end.",
+   "procedural",
+   [
+    [
+     "smo-navigator",
+     "primary"
+    ],
+    [
+     "smo-mission-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "smo-lagrange-anchors",
+   "smo-navigation",
+   "Lagrange Anchors",
+   "Place L1-L5 of a Sun-planet pair at a date and use them as staging or parking nodes.",
+   "semantic",
+   [
+    [
+     "smo-navigator",
+     "primary"
+    ],
+    [
+     "smo-mission-checker",
+     "checker"
+    ],
+    [
+     "smo-cartographer",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smo-remote-assay",
+   "smo-survey-assay",
+   "Remote Assay",
+   "Measure bodies within sensor range by band and refine their expected yield.",
+   "procedural",
+   [
+    [
+     "smo-prospector",
+     "primary"
+    ],
+    [
+     "smo-mission-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "smo-arrival-assay",
+   "smo-survey-assay",
+   "Arrival Assay",
+   "Assay a target on arrival and compare with the catalog estimate.",
+   "procedural",
+   [
+    [
+     "smo-prospector",
+     "primary"
+    ],
+    [
+     "smo-mission-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "smo-shortfall-replan",
+   "smo-autonomous-replanning",
+   "Shortfall Replan",
+   "Choose the next target by expected yield per delta-v among options that pass the SCW, map and fuel-reserve checks.",
+   "procedural",
+   [
+    [
+     "smo-flight-director",
+     "primary"
+    ],
+    [
+     "smo-mission-checker",
+     "checker"
+    ],
+    [
+     "smo-prospector",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smo-light-time-reports",
+   "smo-telemetry",
+   "Light-Time Reports",
+   "Stamp each craft report with send and receive times from the craft-Earth distance.",
+   "procedural",
+   [
+    [
+     "smo-capcom",
+     "primary"
+    ],
+    [
+     "smo-mission-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "smo-map-region",
+   "smo-region-building",
+   "Map a Region",
+   "List the bodies, estimates and anchors inside a mission region bound.",
+   "procedural",
+   [
+    [
+     "smo-cartographer",
+     "primary"
+    ],
+    [
+     "smo-mission-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "smo-score-mission",
+   "smo-mission-scoring",
+   "Score a Mission",
+   "Report delivered fraction, delta-v used against budget, bounds kept, replans and refused options.",
+   "procedural",
+   [
+    [
+     "smo-flight-director",
+     "primary"
+    ],
+    [
+     "smo-mission-checker",
+     "checker"
+    ]
+   ]
+  ],
+  [
+   "smo-return-with-cargo",
+   "smo-navigation",
+   "Return with Cargo",
+   "Fly the spacecraft home to Earth with its cargo, using aerocapture in the atmosphere to save the capture burn, with the fuel reserve kept for the return.",
+   "procedural",
+   [
+    [
+     "smo-navigator",
+     "primary"
+    ],
+    [
+     "smo-mission-checker",
+     "checker"
+    ],
+    [
+     "smo-flight-director",
+     "support"
+    ]
+   ]
+  ],
+  [
+   "smo-classify-mission-type",
+   "smo-mission-planning",
+   "Classify the Mission Type",
+   "Read mission instructions and route them to the part of the graph for that mission type: mining when the goal is a material or an amount to bring back, search for life when it asks to probe an ocean or look for biosignatures, and a new mission type when nothing fits.",
+   "procedural",
+   [
+    [
+     "smo-flight-director",
+     "primary"
+    ],
+    [
+     "smo-mission-checker",
+     "checker"
+    ]
+   ]
+  ]
+ ],
+ "agents": {
+  "smo-flight-director": "Flight Director",
+  "smo-navigator": "Navigator",
+  "smo-prospector": "Prospector",
+  "smo-capcom": "CAPCOM",
+  "smo-cartographer": "Region Cartographer",
+  "smo-mission-checker": "Mission Checker"
+ },
+ "mcp": [
+  [
+   "Space-at-Scale",
+   null,
+   "Space-at-Scale MCP server: mission agents (mission_run), region builder (region_build), trips, mining targets and the SCW graph.",
+   [
+    "region_build",
+    "mission_run",
+    "plan_trip",
+    "plan_mission",
+    "find_mining_targets",
+    "sim_state"
+   ],
+   "web-listed",
+   "https://github.com/mmc7676/Human0/tree/main/plugins/space-at-scale"
+  ]
+ ],
+ "lexicon": {
+  "astro-missions": "mission plan launch window delta-v target goal",
+  "astro-navigation": "navigation trajectory burn lagrange ephemeris transfer",
+  "astro-assay": "survey assay spectrometer grade remote sensing",
+  "astro-replan": "replan adapt fuel reserve option trace",
+  "astro-telemetry": "telemetry light delay signal report"
+ },
+ "provenance": {
+  "levels": {
+   "topic": "user",
+   "concepts": "generated",
+   "skills": "generated",
+   "agents": "generated",
+   "mcp": "real"
+  },
+  "mcp_checked_at": "2026-12-26",
+  "mcp_notes": "Only the Space-at-Scale server is listed; mission_run and region_build are on the unpushed branch space-at-scale-0.17-agent-runtime.",
+  "derived_from": "Gaps found on December 26, 2026: route_task found no skill for spacecraft navigation or return, and routed asteroid survey to archaeology.",
+  "limitations": "Proposal only; not loaded into the Context Plane. Concepts, skills and agents are generated hypotheses. Version 2 (2026-12-26): added Return with Cargo and Classify the Mission Type after the mission loop found the return step uncovered (local TF-IDF 0.155) and Human0 asked that mission types route to their part of the graph."
+ }
+}
